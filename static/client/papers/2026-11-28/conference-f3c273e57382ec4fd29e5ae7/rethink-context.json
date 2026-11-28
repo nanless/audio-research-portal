@@ -1,0 +1,55 @@
+{
+  "abstract": "Speech-generative large audio-language models (LALMs) can produce expressive speech, yet reliable emotion control remains elusive: conversions often miss the target affect and may degrade linguistic fidelity through refusals, hallucinations, or paraphrase. We present, to our knowledge, one of the first neuron-level studies of emotional voice conversion (EVC) in LALMs and provide intervention-based evidence that compact sets of emotion-sensitive neuron (ESN) are functionally involved in, and can be exploited for, steering expressive speech generation at inference time. ESNs are identified via success-filtered activation aggregation enforcing both emotion realization and content preservation. Across three LALMs (Qwen2.5-Omni-7B, MiniCPM-o 4.5, Kimi-Audio), ESN interventions yield emotion-specific gains that generalize to unseen speakers. Controllability depends on selector design, mask sparsity, filtering, and intervention strength. Our results provide an intervention-based framework for training-free emotion control in LALMs for EVC.",
+  "abstractSha256": "397d97618ffcda088739908708c8d3cd7810deebe6bc1943c90778f52f3fcc2c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "激活因果干预",
+    "primaryTask": "语音转换",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University, USA"
+      ],
+      "name": "Xiutian Zhao"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University, USA"
+      ],
+      "name": "Ismail Rasim Ulgen"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University, USA"
+      ],
+      "name": "Philipp Koehn"
+    },
+    {
+      "affiliations": [
+        "Group on Language, Audio & Music (GLAM), Imperial College London, UK"
+      ],
+      "name": "Björn Schuller"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University, USA"
+      ],
+      "name": "Berrak Sisman"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对大音频语言模型指令式情感语音转换中情感实现与内容保真难以兼得的问题，提出经成功过滤聚合识别情感敏感神经元并在推理时干预门控分支的免训练框架，在 Qwen2.5-Omni-7B 上以适度增益放缩获得可感知且可部分泛化至未见说话人的情感增益代价是过强干预会显著损害内容保真。",
+  "originalTitle": "Neuron-Level Emotion Control in Speech-Generative Large Audio-Language Models",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.findings-aacl.97",
+  "pdfUrl": "https://aclanthology.org/2026.findings-aacl.97.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "神经元级情感控制如何实现免训练语音情感转换",
+  "recordUrl": "https://aclanthology.org/2026.findings-aacl.97/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ecacdbf5135bd0d895ee3bb276a57ffbe37f30df5d4910a43f7989c62beaf1c4"
+}

@@ -1,0 +1,73 @@
+{
+  "abstract": "Automatic Speech Recognition (ASR) can ease clinical documentation in resource-constrained regions, but deployment is hindered by a “Reality Gap” between laboratory performance and noisy, real-world clinical telephony, compounded by strict data residency and compute constraints. We study this gap using Gram Vaani, a telephonic Hindi corpus spanning rural healthcare and agricultural helplines, as the closest publicly available proxy for clinical telephony speech, and show that a robust multilingual model (IndicWav2Vec) degrades from 11.60% WER on clean read Hindi to 41.72% WER on this data. We evaluate a progression of adaptation regimes, from full fine-tuning and offline Low-Rank Adaptation (LoRA) upper bounds to an on-device, stream-based continual adaptation framework in which raw audio never leaves the local device, and characterize the trade-offs between data-driven and parameter-driven stabilization strategies. Our evaluation covers both lexical accuracy (WER and CER) and semantic fidelity (BERTScore) on the target domain, alongside the retention of general-domain knowledge. Multi-domain Experience Replay (ER) yields the primary gains, improving target WER by 18.2% relative and reducing catastrophic forgetting by 54% compared to naive adaptation, with BERTScore reflecting consistent gains in semantic fidelity. Combining replay with Elastic Weight Consolidation based on a stabilized importance estimate (Absolute Fisher) yields the strongest retention at a small cost in plasticity. Finally, a language model spot check empirically verifies that the core mismatch lies at the acoustic level and cannot be resolved by language models alone.",
+  "abstractSha256": "a1a93ca3322573636b9f06ff756fd4e60750e7d87cc23a0ee7c422b309a91d9f",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "持续学习",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "BITS Pilani, Pilani Campus, India"
+      ],
+      "name": "Darshil Chauhan"
+    },
+    {
+      "affiliations": [
+        "BITS Pilani, Pilani Campus, India"
+      ],
+      "name": "Adityasinh Solanki"
+    },
+    {
+      "affiliations": [
+        "BITS Pilani, Pilani Campus, India"
+      ],
+      "name": "Vansh Patel"
+    },
+    {
+      "affiliations": [
+        "BITS Pilani, Pilani Campus, India"
+      ],
+      "name": "Kanav Kapoor"
+    },
+    {
+      "affiliations": [
+        "Qure.ai, India"
+      ],
+      "name": "Ritvik Jain"
+    },
+    {
+      "affiliations": [
+        "Qure.ai, India"
+      ],
+      "name": "Aditya Bansal"
+    },
+    {
+      "affiliations": [
+        "BITS Pilani, Pilani Campus, India"
+      ],
+      "name": "Pratik Narang"
+    },
+    {
+      "affiliations": [
+        "BITS Pilani, Pilani Campus, India"
+      ],
+      "name": "Dhruv Kumar"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对 IndicWav2Vec 从 11.60% 恶化至 41.72% 的乡村电话失配，论文以冻结基座加 LoRA 的流式多域回放将目标降至 34.11% 并减少 54% 遗忘，混合弹性巩固进一步将保持推至 14.15% 但以目标升至 34.66% 为代价。",
+  "originalTitle": "Navigating the Reality Gap: On-Device Continual Adaptation of ASR for Clinical Telephony",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.aacl-long.6",
+  "pdfUrl": "https://aclanthology.org/2026.aacl-long.6.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "设备端持续适配如何弥合乡村电话语音识别的现实差距",
+  "recordUrl": "https://aclanthology.org/2026.aacl-long.6/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "805c84f188ea08939bb304295949ba6ad32ecd509a526d371546a8943911db8e"
+}

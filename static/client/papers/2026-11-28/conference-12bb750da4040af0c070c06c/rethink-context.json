@@ -1,0 +1,61 @@
+{
+  "abstract": "Sight-singing is a fundamental yet challenging task in music education, where timely and fine-grained feedback is crucial for helping learners identify mistakes and improve their performance efficiently. However, existing automatic methods mainly focus on isolated subtasks such as alignment or scoring, and are unable to provide end-to-end diagnostic feedback with explicit identification of pitch, rhythm, and musical fluency errors. In this paper, we propose Cantus, a novel multimodal large language model framework for sight-singing assessment and exercise recommendation generation. Cantus jointly models vocal audio and symbolic musical representations, and leverages a pedagogically grounded error representation module together with a large language model to diagnose performance errors, generate structured assessment comments, and provide personalized exercise recommendations. To support this task, we construct a new dataset MIVO (MIDI-Voice) containing 1,003 real-world sight-singing samples with aligned MIDI notes and vocal recordings collected from authentic teaching scenarios. Experimental results demonstrate the effectiveness of Cantus in sight-singing assessment, achieving strong performance across multiple metrics. Human evaluation of feedback quality shows the potential of Cantus in supporting student-centered sight-singing learning.",
+  "abstractSha256": "b79592ced53bba00235a800d3bb521cebe5b3b6be6e4195d69a36cd00abfb6d0",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "歌唱技能与音准质量评估",
+    "rankBucket": "前50%",
+    "score": 6.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science, South China Normal University"
+      ],
+      "name": "Jiale Chen"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, South China Normal University"
+      ],
+      "name": "Xuelian Dong"
+    },
+    {
+      "affiliations": [
+        "School of Music, South China Normal University"
+      ],
+      "name": "Yubing Chen"
+    },
+    {
+      "affiliations": [
+        "Musicology Department, China Conservatory of Music"
+      ],
+      "name": "Yongxin Hu"
+    },
+    {
+      "affiliations": [
+        "School of Artificial Intelligence, Guangdong Polytechnic Normal University"
+      ],
+      "name": "Wenxiu Xie"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, South China Normal University"
+      ],
+      "name": "Tianyong Hao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对视唱教学中孤立打分无法给出可执行诊断的问题，Cantus 以演唱音频加 MIDI 乐谱为输入经教学锚定的误差表示引导大语言模型生成三维度评分与评语加练习建议，在 1,003 个真实样本上取得 0.43 平均绝对误差与 55.70% 综合判定准确率及人工评测三项最高分，代价是细粒度错误诊断绝对值仍偏低且学习增益仅由短期小样本验证。",
+  "originalTitle": "Cantus: Toward Pedagogical Feedback Generation for Sight-Singing Learning",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.aacl-long.83",
+  "pdfUrl": "https://aclanthology.org/2026.aacl-long.83.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "从只给分数到给出练法：Cantus 视唱反馈生成解读",
+  "recordUrl": "https://aclanthology.org/2026.aacl-long.83/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "feb90135ee3853c7e2cc173281875dcf3d3d68d890f03cc0c0b61f2d9afc0331"
+}

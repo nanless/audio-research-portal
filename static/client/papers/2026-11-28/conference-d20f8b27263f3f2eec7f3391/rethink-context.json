@@ -1,0 +1,49 @@
+{
+  "abstract": "Multimodal emotion recognition (MER) in conversation is inherently ambiguous, as linguistic, acoustic, and visual cues may support multiple plausible interpretations. Existing approaches often treat ambiguity as prediction uncertainty rather than modeling its structured sources. We propose UAF, an ambiguity-aware framework for MER built around a single unified ambiguity signal. UAF estimates a normalized per-sample Model-based Ambiguity Degree (MAD) from the predicted emotion distribution by measuring its proximity to the maximally ambiguous uniform distribution, and uses it as a shared control signal rather than a post-hoc uncertainty score. This single scalar coordinates three parts of learning: it aligns representation radius with ambiguity, emphasizes ambiguous samples during optimization, and scales OT-based perturbation consistency. The fused evidence is organized into context, speaker, temporal, cross-modal, and residual subspaces that serve as the substrate on which this signal operates. Experiments on IEMOCAP, CMU-MOSEI, and MELD show that UAF yields consistently better calibration and high-ambiguity reliability alongside competitive accuracy and weighted-F1, showing that a single ambiguity signal can be an effective shared training signal for reliable MER",
+  "abstractSha256": "1cc7774e4bdaf5ca9593535795d388530afd2a7ecf38cd423fb9795a4caf1f48",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "正则化",
+    "primaryTask": "多模态情感极性分析",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, Jeju National University, Jeju-do, Republic of Korea"
+      ],
+      "name": "Tahir Ahmad"
+    },
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, Jeju National University, Jeju-do, Republic of Korea"
+      ],
+      "name": "Raza Mukhtar"
+    },
+    {
+      "affiliations": [
+        "School of Software, Soongsil University, Republic of Korea"
+      ],
+      "name": "Chanjun Park"
+    },
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, Jeju National University, Jeju-do, Republic of Korea"
+      ],
+      "name": "Yeo Chan Yoon"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文提出以有界含糊度标量统一协调径向几何加权与扰动一致性的框架，在三个会话情绪数据集上改善校准与高含糊样本可靠性，同时保持有竞争力的识别准确率，但结论依赖特定协议与额外计算开销。",
+  "originalTitle": "A Unified Ambiguity Signal for Calibrated Multimodal Emotion Recognition",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.aacl-long.111",
+  "pdfUrl": "https://aclanthology.org/2026.aacl-long.111.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "统一含糊度标量如何协调多模态情绪识别的表示与训练",
+  "recordUrl": "https://aclanthology.org/2026.aacl-long.111/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "5abe434e98b1cb3e61bc1650dd3394f6b8f29378c91bb40c1574e140912b2f14"
+}

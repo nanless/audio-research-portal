@@ -1,0 +1,121 @@
+{
+  "abstract": "Nüshu is an endangered phonetic script historically used by women in Jiangyong County, southern Hunan, China. While existing computational studies of Nüshu mainly focus on textual digitization and visual recognition, the acoustic reconstruction of its authentic pronunciation remains largely unexplored. Building a Nüshu text-to-speech (TTS) system is particularly challenging because available recordings are extremely limited and mostly consist of isolated syllable-level pronunciations rather than natural sentence-level utterances. In this work, we introduce NüshuVoice, the first TTS benchmark for Nüshu. We construct a sentence-level Nüshu text-to-audio dataset that aligns standardized Unicode Nüshu text, phonetic transcriptions, standard Chinese translations, and archival recordings. To synthesize speech under this extreme low-resource setting, we propose Nüshu-PitchVITS, an -conditioned VITS framework that leverages Nüshu’s five-level pitch notation as an explicit prosodic inductive bias. Experimental results show that Nüshu-PitchVITS outperforms strong TTS baselines in spectral fidelity, pitch reconstruction, and human-rated intelligibility. We publicly release the dataset and code at: https://anonymous.4open.science/r/Nvshu-TTS-2EB6.",
+  "abstractSha256": "1b6963714c684f517ff8481c913d66c1458a0edc983d1317413b6837a10fc51c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "变分自编码器",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Ocean University of China"
+      ],
+      "name": "Hongkun Yang"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong Polytechnic University"
+      ],
+      "name": "YI Xinhui"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong Polytechnic University"
+      ],
+      "name": "Zhao Xiyan"
+    },
+    {
+      "affiliations": [
+        "Cornell University"
+      ],
+      "name": "Yibo Meng"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong Polytechnic University"
+      ],
+      "name": "Lionel Z. Wang"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Lixu Wang"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Yaqi Zhang"
+    },
+    {
+      "affiliations": [
+        "University of Michigan–Ann Arbor"
+      ],
+      "name": "Ruiqi Chen"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Xuanyue Zhao"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Lanxin Zhang"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China"
+      ],
+      "name": "Yu Zeng"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong Polytechnic University"
+      ],
+      "name": "Chu Weijia"
+    },
+    {
+      "affiliations": [
+        "Harbin Institute of Technology"
+      ],
+      "name": "Yiming Ma"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong Polytechnic University"
+      ],
+      "name": "Chenyu Liu"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China"
+      ],
+      "name": "Jianghao Lin"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong Polytechnic University"
+      ],
+      "name": "Xu Xin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "女书语音合成面临仅有 873 个孤立档案音节而无整句语料的困难，本文拼接出 1,252 条 98.80 分钟的整句数据集并提出在 VITS 中加入帧级音高分支的 Nüshu-PitchVITS ，在同切分下取得 MCD 3.11 、 F0 相关 0.92 与可懂度 4.97 的最优结果，代价是拼接语流缺失自然韵律且训练测试可能共享底层单元。",
+  "originalTitle": "NüshuVoice: Reviving the Voice of Endangered Nüshu with Pitch-Aware Text-to-Speech",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.findings-aacl.123",
+  "pdfUrl": "https://aclanthology.org/2026.findings-aacl.123.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "从孤立音节到整句可懂语音的女书复声之路",
+  "recordUrl": "https://aclanthology.org/2026.findings-aacl.123/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ead3462d81f310fe8ea69e60997ef00855412b85dea6d71c5a6d429a70e47eb3"
+}

@@ -1,0 +1,69 @@
+{
+  "abstract": "Speaking-style captioning (SSC) aims to generate natural language descriptions of how speech is delivered, capturing paralinguistic attributes such as vocal timbre, prosody, and expressivity. Many downstream applications, including conversational AI agents, controllable speech generation, and large-scale audio annotation, require dimension-specific style captions that describe targeted aspects of speech (e.g., speaker traits, emotion, or delivery style), rather than a single undifferentiated description. However, existing work lacks a unified formulation for controllable speaking-style captioning. We address this gap by formulating SSC as an instruction-following audio-language task, where explicit instructions specify the speaking-style dimensions to be described. We introduce StyleInstructCaps, the first standardized benchmark for controllable speaking-style captioning in audio-language models. StyleInstructCaps provides a dataset and evaluation framework that measures metadata groundedness, hallucination, instruction-following ability, generalization to unseen instructions and audio datasets, and speaker-style consistency. Across nine state-of-the-art audio-language models, we find that strong instruction-following ability does not necessarily imply grounded speaking-style understanding, and that SSC-specific instruction-diverse training substantially improves groundedness, controllability, and speaker consistency.",
+  "abstractSha256": "1ac98e0f6ef273549b50a1a339c1bf7aa80238451c93ba150409a3749f763fb5",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音频字幕生成",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing, Johns Hopkins University, USA",
+        "Otter AI",
+        "The University of Texas at Dallas, USA"
+      ],
+      "name": "Shreeram Suresh Chandra"
+    },
+    {
+      "affiliations": [
+        "Otter AI"
+      ],
+      "name": "Ashwyn Sharma"
+    },
+    {
+      "affiliations": [
+        "Otter AI"
+      ],
+      "name": "Liang Lu"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing, Johns Hopkins University, USA"
+      ],
+      "name": "Xiutian Zhao"
+    },
+    {
+      "affiliations": [
+        "Otter AI"
+      ],
+      "name": "Leda Sari"
+    },
+    {
+      "affiliations": [
+        "GLAM – Group on Language, Audio, & Music, Imperial College London, UK"
+      ],
+      "name": "Björn Schuller"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing, Johns Hopkins University, USA"
+      ],
+      "name": "Berrak Sisman"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文把说话风格描述重写为按显式指令生成目标维度字幕的任务，构建 2.7k 小时六维平行语料与五维评测，证实指令遵循好不等于风格贴合好，而指令多样化多任务训练能显著提升贴合与一致性，但域外增益有限且格式敏感仍在。",
+  "originalTitle": "A Benchmark for Controllable Speaking-Style Captioning in Audio-Language Models",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.aacl-long.172",
+  "pdfUrl": "https://aclanthology.org/2026.aacl-long.172.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "按指令描述说话风格：可控字幕任务与基准",
+  "recordUrl": "https://aclanthology.org/2026.aacl-long.172/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4a1fcd967a2748d9c089b7741cdd58de1c3afaa1f5d01354ddea3e73f413de4a"
+}

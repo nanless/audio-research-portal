@@ -1,0 +1,59 @@
+{
+  "abstract": "Reliable cross-modal reasoning requires Multimodal Large Language Model (MLLMs) with interpretable and controllable computation. However, existing models rely on data-driven architectures that entangle multimodal processing, obscuring the functional processes underlying their outputs. Inspired by the human brain’s specialized and dynamically collaborative networks, we propose BrainMoE, a multimodal MoE model with six sensory and cognitive experts: Language, Logic, Social, World Knowledge, Vision, and Auditory. To support flexible sensory–cognitive coordination, we incorporates a layer-wise adaptive router that dynamically determines which experts are activated at each layer based on task-processing demands. Experiments on text, image, and audio reasoning benchmarks demonstrate that BrainMoE outperforms strong baselines by 1.59 and 2.2 points on text-only and multimodal benchmarks, while matching competitive external multimodal models. Routing and ablation analyses demonstrate clear expert specialization and causally important module-level contributions. Experiments on the cognitive benchmark further show that adaptive-routing BrainMoE aligns more closely with human behavioral patterns than baselines and static routing methods.",
+  "abstractSha256": "98a22e0c9b7994d1820824703fab5886bd7e6aec04380e803c26e1e2f13c23f8",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "混合专家模型",
+    "primaryTask": "音频推理",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "State Key Laboratory of Multimodal Artificial Intelligence Systems (MAIS), Institute of Automation, Chinese Academy of Sciences, Beijing, China",
+        "School of Artificial Intelligence, University of Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Siyao Song"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory of Multimodal Artificial Intelligence Systems (MAIS), Institute of Automation, Chinese Academy of Sciences, Beijing, China",
+        "School of Artificial Intelligence, University of Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Yunhao Zhang"
+    },
+    {
+      "affiliations": [
+        "University of Manchester, Manchester, United Kingdom"
+      ],
+      "name": "Jingyuan Sun"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory of Multimodal Artificial Intelligence Systems (MAIS), Institute of Automation, Chinese Academy of Sciences, Beijing, China",
+        "School of Artificial Intelligence, University of Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Yaping Zhang"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory of Multimodal Artificial Intelligence Systems (MAIS), Institute of Automation, Chinese Academy of Sciences, Beijing, China",
+        "School of Artificial Intelligence, University of Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Chengqing Zong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对稠密共享参数纠缠感知与认知过程的问题，BrainMoE 以六个感觉与认知专家加逐层自适应路由组织推理，在文本与多模态基准上分别提升 1.59 与 2.2 个百分点并在行为基准上更贴近人类，代价是三阶段功能标注成本与全激活时的干扰稀释。",
+  "originalTitle": "BrainMoE: A Brain-Inspired Modular Mixture-of-Experts Model for Multimodal Reasoning",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.aacl-long.271",
+  "pdfUrl": "https://aclanthology.org/2026.aacl-long.271.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "脑启发六专家与自适应路由如何组织可解释多模态推理",
+  "recordUrl": "https://aclanthology.org/2026.aacl-long.271/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0ebc78a693a6c8b61d0be1870a24f254d040defd9b8e39e44d3eb731868e0da8"
+}

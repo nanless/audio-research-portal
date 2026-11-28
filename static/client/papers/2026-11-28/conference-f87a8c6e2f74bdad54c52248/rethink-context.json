@@ -1,0 +1,37 @@
+{
+  "abstract": "Tone languages constitute over 50-70% of the world’s languages, but the vast majority are low-resource, lacking the large transcribed corpora needed for automatic tone classification. Existing datasets are typically collected at the sentence level, whereas field linguists require fine-grained syllable-level annotations. We propose ToneCL, a lightweight contrastive learning framework for few-shot syllable-level tone classification. We simulate low-resource conditions on Mandarin and Vietnamese, limiting labeled data to tens of examples per tone class. ToneCL is pretrained on unlabeled speech with augmentations that preserve tonal identity, then fine-tuned on few-shot examples. Experiments show our method consistently outperforms baselines, achieving 91.6% on six-speaker Mandarin at 10 shots. Cross-lingual transfer is also effective: pretraining on Vietnamese and fine-tuning on Mandarin reaches 91.0% accuracy at 10 shots. Ablation confirms that frequency band rejection is the most critical augmentation.",
+  "abstractSha256": "b978f0ad7057174a3817474e25c337023962b80704d2a5cd22b02796ddab493b",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Linguistics, The University of Hong Kong"
+      ],
+      "name": "Qisheng Liao"
+    },
+    {
+      "affiliations": [
+        "Department of Linguistics, The University of Hong Kong"
+      ],
+      "name": "Youngah Do"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对句子级语料难以支撑逐音节田野标注的问题，ToneCL 以保持声调同一性的增强对比预训练加少样本微调，在六人混合普通话 10 轮达 91.6% 并实现跨语言迁移，代价是仅验证孤立音节与近缘语言且大模型在短时条件下失效。",
+  "originalTitle": "ToneCL:Contrastive Learning for Few-Shot Syllable-Level Tone Classification",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.aacl-long.69",
+  "pdfUrl": "https://aclanthology.org/2026.aacl-long.69.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "对比学习支撑少样本音节级声调分类",
+  "recordUrl": "https://aclanthology.org/2026.aacl-long.69/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "854b73014d085c7a6ebd6b4bc9d0d68a58dbc8436217c7c2407cf5e2be441c17"
+}

@@ -1,0 +1,74 @@
+{
+  "abstract": "Conversational multimodal emotion recognition MER requires reliable prediction when language acoustic or visual observations are missing or unreliable. Many missing-modality methods reconstruct absent inputs yet such recovery can be non-unique in dialogue context and nonverbal cues may conflict with the target utterance. To this end we propose CoRe-KD Complete-view Reference-guided Knowledge Distillation a state-anchored conflict-regularized complete-view distillation framework for robust conversational MER. A complete-view teacher provides structured references including prediction-level references fused states and modality-specific states. Complete-view State Anchoring CSA aligns incomplete-view student predictions and states with these references while Nonverbal Conflict Exposure NCE trains on target-preserving nonverbal conflict views to reduce donor-label bias. Experiments on IEMOCAP and MELD with CMU-MOSEI as a supplementary utterance-level check show consistent gains under fixed- and random-missing protocols. Comprehensive ablation studies and further analyses support the role of CSA and the complementary effect of NCE.",
+  "abstractSha256": "042e23da170d7d74aa049b77ae54d7e622d79adcb13914eda3d64ee7f8dad52c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shcool of Software Technology, Zhejiang University"
+      ],
+      "name": "Zhaoyan Pan"
+    },
+    {
+      "affiliations": [
+        "Shcool of Software Technology, Zhejiang University"
+      ],
+      "name": "Xiangdong Li"
+    },
+    {
+      "affiliations": [
+        "Shcool of Software Technology, Zhejiang University"
+      ],
+      "name": "Wenke Wu"
+    },
+    {
+      "affiliations": [
+        "Shcool of Computer Science and Technology, Zhejiang University"
+      ],
+      "name": "Mengting Ma"
+    },
+    {
+      "affiliations": [
+        "Shcool of Software Technology, Zhejiang University"
+      ],
+      "name": "Ye Lou"
+    },
+    {
+      "affiliations": [
+        "Shcool of Software Technology, Zhejiang University"
+      ],
+      "name": "Ji Zhou"
+    },
+    {
+      "affiliations": [
+        "Shcool of Software Technology, Zhejiang University"
+      ],
+      "name": "Jiatong Pan"
+    },
+    {
+      "affiliations": [
+        "Shcool of Software Technology, Zhejiang University",
+        "Shcool of Computer Science and Technology, Zhejiang University"
+      ],
+      "name": "Wei Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对缺失与不可靠非言语观察，CoRe-KD 以冻结完整视图教师提供预测与融合及模态专属状态参考，用状态锚定保持证据并用目标保持冲突视图降低供体偏置，在 IEMOCAP 与 MELD 固定与随机缺失下取得一致增益而推理仅保留单个学生。",
+  "originalTitle": "State-Anchored Complete-View Distillation for Robust Conversational Multimodal Emotion Recognition",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.aacl-long.76",
+  "pdfUrl": "https://aclanthology.org/2026.aacl-long.76.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "完整视图状态锚定与冲突暴露如何支撑鲁棒对话多模态情感识别",
+  "recordUrl": "https://aclanthology.org/2026.aacl-long.76/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "bdc4e02a70fb4005cb4534cb7bc4f38e7654f283200419b5c359184fc0179d7a"
+}

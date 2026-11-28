@@ -1,0 +1,73 @@
+{
+  "abstract": "Recent diffusion and autoregressive video generators have substantially improved short-form synthesis, yet composing multiple independently generated clips into a coherent audiovisual story remains challenging. Character identities may drift across scenes, narrative events can become inconsistent, and dialogue or sound may not align with the evolving visual context. We present DramaAgent, a hierarchical, agentic, and model-agnostic framework for multi-scene long-horizon audiovisual story generation. Rather than modifying the underlying video backbone, DramaAgent introduces a stateful control layer that combines hierarchical story planning, persistent character conditioning, scene-wise generation, and reflection-guided targeted repair. The framework maintains reusable story and character states across scenes, diagnoses failures along identity, semantic, temporal, and audio-visual dimensions, and maps each diagnosed failure to a corresponding localized repair operation. Experiments on 50 narrative scripts across five video-generation backbones show consistent improvements in semantic alignment, character consistency, narrative fidelity, and scene-level audio-visual compatibility. Controlled same-backbone comparisons further show that these gains cannot be explained solely by stronger generators or additional sampling. Our results suggest that persistent state, failure diagnosis, and targeted repair provide a practical control paradigm for coherent multi-scene audiovisual generation.",
+  "abstractSha256": "9038ed9702d90288ac8c445482d8c21cbb34f7db9a09165b65bcce1c4b0b0dfa",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Ting Huang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Biao Wu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Ronghao Chen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Zeyu Zhang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Tengfei Cheng"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Qizhen Lan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Huacan Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Hao Tang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多短片段拼接易出现身份漂移与叙事断裂的问题，DramaAgent 以分层规划、持久角色定妆与按失败类型定向修复在冻结主干上组织生成，在 50 个脚本上将故事板 CLIP 提升至 23.02 、成片 CLIP 提升至 24.34 且人工四维偏好均超六成，代价是每场景约 4.1 次调用与约 7.8 美元 每分钟的预算增加。",
+  "originalTitle": "DramaAgent: Agentic Storytelling Video Generation",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.aacl-long.163",
+  "pdfUrl": "https://aclanthology.org/2026.aacl-long.163.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "分层控制如何让多场景故事视频保持连贯",
+  "recordUrl": "https://aclanthology.org/2026.aacl-long.163/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a2d393ffff30aa44c22bfe94a88ce9c628fca748b16aa267fec2239e35f2e6be"
+}

@@ -1,0 +1,62 @@
+{
+  "abstract": "Large Audio Language Models (LALMs) are increasingly applied in affective and conversational AI, yet their ability to align with human empathetic judgments in spoken dialogue remains poorly understood. We introduce BAEmpEval, a multimodal evaluation framework for analyzing empathetic response judgment in instruction-following LALMs under subjective conversational settings. The framework contains 5,436 dialogue pairs collected from three speech sources, where models evaluate listener responses across six fine-grained dimensions spanning both vocal perception (Vocal Warmth, Perceived Genuineness, Prosodic Attunement) and conversational response strategies (Exploration, Interpretation, Emotional Reaction). Experiments reveal a challenging setting: experiments across recent LALMs reveal uneven alignment with human relational judgments across empathy dimensions and speech conditions. Our findings suggest that empathetic response judgment remains a challenging multidimensional perceptual task for current LALMs and highlight the importance of evaluation frameworks that account for subjective relational variability. We release the dataset and evaluation code to support future research in human-centric AI.",
+  "abstractSha256": "01ac33bbf2ab5d221a565339328492f03edcfb902d034f0e20be3909d509168e",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音频理解",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "NLP2CT Lab, Department of Artificial Intelligence, University of Macau"
+      ],
+      "name": "Jingxi Liang"
+    },
+    {
+      "affiliations": [
+        "NLP2CT Lab, Department of Artificial Intelligence, University of Macau"
+      ],
+      "name": "Pengze Guo"
+    },
+    {
+      "affiliations": [
+        "NLP2CT Lab, Department of Artificial Intelligence, University of Macau",
+        "School of Computer Science, Central China Normal University"
+      ],
+      "name": "Zhiwen Xie"
+    },
+    {
+      "affiliations": [
+        "NLP2CT Lab, Department of Artificial Intelligence, University of Macau"
+      ],
+      "name": "Qifeng Wang"
+    },
+    {
+      "affiliations": [
+        "School of Data Science and Information Engineering"
+      ],
+      "name": "Yujia Huo"
+    },
+    {
+      "affiliations": [
+        "NLP2CT Lab, Department of Artificial Intelligence, University of Macau"
+      ],
+      "name": "Derek F. Wong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对口语安慰回应难以用单一总体分数区分声音感受与对话策略的问题，BAEmpEval 以六维三级量表在 5,436 轮三类语音对话上评测七个大音频语言模型，发现 Gemini-2.5-Pro 以 75.5% 到 87.5% 的严格准确率领先但仍存在向高分偏移与合成语音敏感等代价。",
+  "originalTitle": "BAEmpEval: A Framework for Probing Large Audio Language Models on Multidimensional Empathetic Response Assessment",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.findings-aacl.121",
+  "pdfUrl": "https://aclanthology.org/2026.findings-aacl.121.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多维倾听判断如何检验大音频语言模型的共情感知",
+  "recordUrl": "https://aclanthology.org/2026.findings-aacl.121/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b0a4166f39c53611733a609dd09c9c2b0e104d82d8d35c46fac40283c50b98da"
+}

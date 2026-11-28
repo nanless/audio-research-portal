@@ -1,0 +1,43 @@
+{
+  "abstract": "Lightweight neural network models deployed on edge devices are susceptible to performance degradation under unseen acoustic conditions due to domain mismatch between training and deployment environments. This is particularly relevant in causal low latency applications such as cochlear implants (CIs), where limited temporal context and strict computational constraints restrict model robustness. Domain adversarial learning can improve generalization by encouraging representations that are both task-discriminative and domain-invariant; however, jointly learning these representations becomes difficult in limited capacity models. We introduce an adapter-based adversarial learning framework for robust and parameter-efficient domain adaptation. The proposed approach incorporates an adapter module into a pretrained causal backbone. We first establish a robust pretrained baseline network and subsequently perform adversarial adaptation under mismatched acoustic conditions. We evaluate the proposed framework on framewise phonetic group classification to guide phoneme-based time-frequency mask estimation. Empirical results demonstrate consistent improvements in phoneme classification over both standard supervised training and conventional adversarial learning, particularly under low signal-to-noise ratio levels, resulting in statistically significant improvements in objective intelligibility measures of CI vocoded speech.",
+  "abstractSha256": "cdc91f377412e9261abd91f414b4ad8ee78f33af365b9ca39219246c4ccc2e17",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Adapter",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Duke University, Durham, NC, USA"
+      ],
+      "name": "Sohini Saha"
+    },
+    {
+      "affiliations": [
+        "Duke University, Durham, NC, USA"
+      ],
+      "name": "Leslie M. Collins"
+    },
+    {
+      "affiliations": [
+        "Duke University, Durham, NC, USA"
+      ],
+      "name": "Boyla Mainsah"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对边缘因果网络在噪声混响失配下退化的问题，本文提出先仅混响预训练再联合优化主干与瓶颈适配器的两阶段对抗框架，在低信噪比下提升音素分类与 SRMR-CI 和 STOI，代价是参数与 MACs 小幅增加且缺乏真机部署与人工听测验证。",
+  "originalTitle": "Parameter-Efficient Domain Adversarial Training for Lightweight Framewise Phoneme Classification",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.findings-aacl.235",
+  "pdfUrl": "https://aclanthology.org/2026.findings-aacl.235.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "轻量因果网络的适配器对抗域适应与耳蜗可懂度提升",
+  "recordUrl": "https://aclanthology.org/2026.findings-aacl.235/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "96bba404f968afe19d28e15b547de6b1b242f66b7d6fa90f269a96077c4cbc24"
+}

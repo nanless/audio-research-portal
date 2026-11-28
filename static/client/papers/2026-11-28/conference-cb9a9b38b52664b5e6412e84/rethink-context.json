@@ -1,0 +1,73 @@
+{
+  "abstract": "Speech-based Alzheimer’s disease (AD) detection increasingly relies on speech-enhanced and curated versions of the Pitt Corpus, where speech enhancement, sample selection, and demographic balancing are often treated as beneficial preprocessing steps. However, whether these transformations improve real-world AD detection or instead affect model generalization and prediction behavior remains unclear. In this work, we revisit the role of speech preprocessing and dataset curation across widely used benchmarks for speech-based AD detection. We evaluated the speech quality of different datasets, the cross-dataset generalization of multiple deep learning models under matched and mismatched enhancement settings, and the behavior of several recent large audio-language models (LALMs). Experimental results show that across multiple supervised speech models, speech-enhanced datasets often improve in-domain performance while reducing robustness in cross-domain evaluation. Matched enhancement between training and test data alleviates, but does not eliminate, this degradation. LALMs show a similar sensitivity: enhanced datasets induce stronger class imbalance and prediction shifts than unprocessed data. These results suggest that speech preprocessing and dataset curation can substantially influence downstream AD detection behavior, indicating that “cleaner” speech datasets are not necessarily more reliable for real-world AD detection.",
+  "abstractSha256": "9004f0afd1b6be880ac0d4425d680c8a8dd3432212d46491c9b18da1052cbbbf",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "评测协议",
+    "primaryTask": "病理语音评估",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University"
+      ],
+      "name": "Luqi Sun"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University"
+      ],
+      "name": "Shreeram Suresh Chandra"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University"
+      ],
+      "name": "Lin Zhang"
+    },
+    {
+      "affiliations": [
+        "Research Center for Information Technology Innovation, Academia Sinica"
+      ],
+      "name": "You-Jin Li"
+    },
+    {
+      "affiliations": [
+        "University of Michigan, Ann Arbor"
+      ],
+      "name": "Brian MacWhinney"
+    },
+    {
+      "affiliations": [
+        "Research Center for Information Technology Innovation, Academia Sinica"
+      ],
+      "name": "Yu Tsao"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University"
+      ],
+      "name": "Emily Mower Provost"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University"
+      ],
+      "name": "Berrak Sisman"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对 Pitt 派生集把增强与筛选视为有益预处理的问题，以三类监督模型与五种增强对照加五种大音频语言模型系统比较域内与跨库 Lu 评测，发现降噪集域内最高达 0.8964 却跨库跌至 0.4166 而原始训练保持 0.7449 最优，代价是匹配增强仍无法恢复且大模型出现系统性类别偏置。",
+  "originalTitle": "Cleaner Speech, Weaker Generalization: Revisiting Pitt-Derived Benchmarks for Alzheimer’s Disease Detection",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.aacl-long.62",
+  "pdfUrl": "https://aclanthology.org/2026.aacl-long.62.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "更干净的语音 更弱的泛化： Pitt 派生基准的阿尔茨海默病检测再审视",
+  "recordUrl": "https://aclanthology.org/2026.aacl-long.62/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6bb589dca1408cd431ac320ca3c4b93a02f314c6f84f6459886f9f073049d4b7"
+}

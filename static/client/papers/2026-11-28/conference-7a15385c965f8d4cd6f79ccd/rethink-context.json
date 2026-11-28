@@ -1,0 +1,43 @@
+{
+  "abstract": "Neural audio codecs discretize speech into token sequences, but the resulting token spaces differ in vocabulary and codebook structure, preventing direct communication across models. This limitation affects applications such as conversational voice agents and speech to speech translation systems where multiple speech models must interact. As a result, transferring information between speech systems typically requires decoding to waveform audio and re-encoding with a second tokenizer, increasing latency and introducing potential information loss. To address these limitations, we present TokenMapper, a direction aware framework for direct token to token translation between heterogeneous speech tokenizers in the discrete domain. TokenMapper supports structurally mismatched token spaces, including mappings between single codebook and multi codebook representations, under a shared effective token rate. Experiments on GLM-4-Voice, MiMi and DualCodec show consistent cross model performance. Specifically, translation WER approaches native reconstructions within 2.5-6.8% absolute WER, human MOS for TokenMapper outputs ranges from 2.29 to 4.39, following the same direction level trends as UTMOS and end to end latency is reduced by 4.8-94.5% relative to waveform bridging, reaching up to 972 ms per utterance. These results provide a practical step toward cross model speech token interoperability without intermediate waveform reconstruction.",
+  "abstractSha256": "d3c62a24846d12442576ffe37d83e0e37aff965839d7cb3456f001ad49446ca1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Transformer",
+    "primaryTask": "语音离散词元化",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Tal Kozakov"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Tal Rosenwein"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Eliya Nachmani"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对不同神经音频编解码器词表互不相通的问题， TokenMapper 用共享编码器加方向条件与分向输出头实现单多码本记号直译，在 LibriSpeech 与 VCTK 上把跨模型词错误率控制在接近原生重建 2.56 至 6.83 个百分点内并带来 4.8% 至 94.5% 的离线延迟下降但多码本细粒度音质仍有明显损失。",
+  "originalTitle": "TokenMapper: A Step Toward Interoperable Speech Token Translation",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.findings-aacl.100",
+  "pdfUrl": "https://aclanthology.org/2026.findings-aacl.100.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "不同语音记号器之间直接翻译记号而不经过波形",
+  "recordUrl": "https://aclanthology.org/2026.findings-aacl.100/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4a2c63bf96cd9955036204e423df17ce283092b609af4721fbd18519da4bbe93"
+}

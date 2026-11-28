@@ -1,0 +1,43 @@
+{
+  "abstract": "Large-scale ASR models such as Whisper perform well in general domains but struggle with specialized terminology, particularly in sensitive domains like medicine. We propose WhisperX-LLM-TermFixer, a lightweight post-decoding framework that improves term recognition without retraining or modifying the acoustic model. The method combines N-best decoding, phonetic n-gram correction, and LLM-based contextual filtering. We evaluate the method on a controlled synthetic benchmark containing 1,005 utterances per language in English, Spanish, Catalan, and Basque, with one target medical term per utterance and full lexicon coverage. Across six Whisper sizes, the selected configurations improve term accuracy by 16.12-35.32 percentage points and reduce WER by 0.88-4.01 points relative to WhisperX. LLM filtering reduces WER relative to the phonetic stage in all evaluated configurations, although it reduces term accuracy in three Basque configurations. Perplexity results provide additional evidence of improved linguistic plausibility. The selected configurations require approximately 1.26x-2.38x the baseline inference time. Our code and data are publicly available at https://github.com/NLP-UMUTeam/WhisperX-LLM-TermFixer.",
+  "abstractSha256": "5282af022e278e6e7c11d97b2e747a288b31b988d154ebcdef90517ed0dbd3ec",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Ronghao Pan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "José Antonio García-Díaz"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Rafael Valencia-García"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对通用识别模型在医疗术语上系统性失准的问题，本文提出冻结声学模型的三段后解码修正流程，依托词典重排与形近匹配加语言模型过滤，在四语合成闭集上将术语准确率提升 16.12–35.32 个百分点并降低误差 0.88–4.01 个点，代价为 1.26 倍至 2.38 倍耗时且巴斯克语仍残留高误差。",
+  "originalTitle": "WhisperX-LLM-TermFixer: Enhancing Whisper with LLM-Guided Post-Decoding for Domain-Specific Terminology",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.findings-aacl.153",
+  "pdfUrl": "https://aclanthology.org/2026.findings-aacl.153.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "不改声学模型如何找回医疗术语：后解码修正的增益与代价",
+  "recordUrl": "https://aclanthology.org/2026.findings-aacl.153/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "fb6a02cf88b833952733d737c17e80208de84c70f94a1142452012f3c7bfea08"
+}

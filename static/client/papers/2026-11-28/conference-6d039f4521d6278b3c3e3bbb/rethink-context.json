@@ -1,0 +1,79 @@
+{
+  "abstract": "Recent Large Audio Language Models (LALMs) demonstrate impressive performance on speech benchmarks, yet it remains unclear whether these models genuinely process acoustic signals or rely on text-based semantic inference. To systematically study this question, we introduce DEAF (Diagnostic Evaluation of Acoustic Faithfulness), a bench- mark of over 2,700 conflict stimuli spanning three acoustic dimensions: emotional prosody, background sounds, and speaker identity. Then, we design a controlled multi-level evaluation framework that progressively increases textual influence, ranging from semantic conflicts in the content to misleading prompts and their combination, allowing us to disentangle content-driven bias from prompt-induced sycophancy. We further introduce diagnostic metrics to quantify model reliance on textual cues over acoustic signals. Our evaluation of seven LALMs reveals a consistent pattern of text dominance: models are sensitive to acoustic variations, yet predictions are predominantly driven by textual inputs, revealing a gap between high performance on standard speech benchmarks and genuine acoustic understanding. Code and benchmark resources are publicly available at: https://github.com/kikixiong/DEAF",
+  "abstractSha256": "976590e2856172a32ffd593fd7bd5e59ce1058620b63e42e7df8e5d6383c8d11",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "前25%",
+    "score": 7.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Oxford"
+      ],
+      "name": "Jiaqi Xiong"
+    },
+    {
+      "affiliations": [
+        "University of Oxford"
+      ],
+      "name": "Yunjia Qi"
+    },
+    {
+      "affiliations": [
+        "Xi’an Jiaotong-Liverpool University"
+      ],
+      "name": "Qi Cao"
+    },
+    {
+      "affiliations": [
+        "Hunan University"
+      ],
+      "name": "Yu Zheng"
+    },
+    {
+      "affiliations": [
+        "University of Oxford"
+      ],
+      "name": "Yutong Zhang"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Ziteng Wang"
+    },
+    {
+      "affiliations": [
+        "Peking University"
+      ],
+      "name": "Ruofan Liao"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "name": "Weisheng Xu"
+    },
+    {
+      "affiliations": [
+        "Xi’an Jiaotong-Liverpool University"
+      ],
+      "name": "Sichen Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对大型音频语言模型是真听声音还是跟随文字的问题，DEAF 用 2,756 条三类声学语义冲突与三级文本干扰做诊断，发现随干扰增强声学稳健性崩塌至情绪不足 7.0% 而人类仍可辨，代价是合成刺激与模型评判带来的真实性与偏差局限。",
+  "originalTitle": "DEAF: A Benchmark for Diagnostic Evaluation of Acoustic Faithfulness in Large Audio Language Models",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.findings-aacl.165",
+  "pdfUrl": "https://aclanthology.org/2026.findings-aacl.165.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "听见还是猜中：DEAF 对大型音频语言模型声学忠实度的诊断",
+  "recordUrl": "https://aclanthology.org/2026.findings-aacl.165/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "eb5ca643d4bb34d49f135d74c4624aaca5d31d7108571bcc9cb431d8260eca49"
+}

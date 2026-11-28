@@ -1,0 +1,61 @@
+{
+  "abstract": "Text-to-Audio (T2A) retrievers are typically evaluated with caption style queries, but the same user intent can be expressed in many forms. We introduce CORA (Caption-Offset Retrieval for Audio), a caption anchored diagnostic protocol that rewrites each source caption into five intent preserving forms (Command, Question, Indirect, Key phrase, and Statement) while fixing the target audio. By tracking the same target across query forms, CORA defines RankDrop, a metric revealing failures hidden by Recall@k. Using Pearson’s correlation coefficient r, we find that RankDrop is weakly associated with raw text space movement (r=0.084), but strongly associated with Target Alignment Loss and Target Boundary Margin Degradation (r=0.508 and r=0.615). The same pattern appears in OEA retrievers, where RankDrop is better explained by boundary degradation (r=0.472/0.478) than by query movement (r=0.084/0.046). Overall, these results suggest that robust T2A retrieval requires preserving the target’s boundary advantage over competing audio under reformulation.",
+  "abstractSha256": "88035019e7ccdb3546ea06b0c524ba1c97fc360b6b593a6a0c797b5cf129a0a3",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音频检索",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Sogang University"
+      ],
+      "name": "Jae Min Woo"
+    },
+    {
+      "affiliations": [
+        "Sogang University"
+      ],
+      "name": "Kyongmin Kong"
+    },
+    {
+      "affiliations": [
+        "Sogang University"
+      ],
+      "name": "Bogyung Jeong"
+    },
+    {
+      "affiliations": [
+        "Sogang University"
+      ],
+      "name": "Minjeong Kim"
+    },
+    {
+      "affiliations": [
+        "Sogang University"
+      ],
+      "name": "HaeJun Yoo"
+    },
+    {
+      "affiliations": [
+        "Sogang University"
+      ],
+      "name": "Du-Seong Chang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "CORA 通过固定目标音频与候选池的 5 种意图保持改写与 66,100 个配对评估揭示排名下降主要由目标对齐损失与目标边界间隔退化解释而非文本位移距离解释，代价是结论依赖大语言模型生成查询与冻结检索器诊断且未验证真实部署条件。",
+  "originalTitle": "CORA: A Protocol for Diagnosing Boundary Robustness in Text-to-Audio Retrieval under Query Reformulations",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.findings-aacl.210",
+  "pdfUrl": "https://aclanthology.org/2026.findings-aacl.210.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "改写查询下文本到音频检索的边界稳健性诊断",
+  "recordUrl": "https://aclanthology.org/2026.findings-aacl.210/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ea8830643330e55c8ff32f7a9e959bafe14500d6f1547533b4a594e43585009e"
+}

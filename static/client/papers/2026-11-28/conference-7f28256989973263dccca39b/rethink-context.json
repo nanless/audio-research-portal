@@ -1,0 +1,67 @@
+{
+  "abstract": "Large Audio Language Models (LALMs) have shown strong performance on audio reasoning benchmarks, but accuracy alone cannot distinguish true reasoning from superficial pattern matching, often overestimating reasoning ability since high scores may result from guessing rather than genuine audio understanding. Evaluating the reasoning process itself is essential for improving LALMs’ reasoning ability, yet remains challenging. Existing methods either rely on costly human annotation or opaque LLM-as-judge approaches, making them impractical, biased, and lacking transparency. Moreover, audio reasoning introduces unique challenges absent in text-based settings, perceptual hallucination and cross-modal alignment between audio understanding and textual inference, hence text-based evaluation frameworks cannot be directly applied. Therefore, we propose ARIA-Rubrics (Audio Reasoning Integrity Assessment), a lightweight, annotation-free gold reasoning chains, automatic and transparent framework comprising six complementary metrics that evaluate audio reasoning quality across perceptual grounding, reasoning coherence, and answer consistency. We use Chain-of-Thought prompting as an externalization mechanism to make the reasoning process observable. Experiments on 9 models across 2 benchmarks identify three reasoning modes of current LALMs with actionable directions for future development, with ARIA-Rubrics achieving high correlation with human judgments. The code is available at the https://github.com/glam-imperial/allm_assessment.",
+  "abstractSha256": "bb3ae616d1485bd6bf00d840c6c280d0a487146ac6630345d3f23f850a786b5c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音频推理",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Imperial College London, UK"
+      ],
+      "name": "Yupei Li"
+    },
+    {
+      "affiliations": [
+        "Imperial College London, UK"
+      ],
+      "name": "Qiyang Sun"
+    },
+    {
+      "affiliations": [
+        "Technische Universität München, München, Germany"
+      ],
+      "name": "Mohamed Mady"
+    },
+    {
+      "affiliations": [
+        "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, AE"
+      ],
+      "name": "Chenxi Wang"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University, Shanghai, CN"
+      ],
+      "name": "Zhengwei Gong"
+    },
+    {
+      "affiliations": [
+        "Johns Hopkins University, Maryland, US"
+      ],
+      "name": "Berrak Sisman"
+    },
+    {
+      "affiliations": [
+        "Technische Universität München, München, Germnay"
+      ],
+      "name": "Björn Schuller"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对准确率无法区分猜中与真推理的问题，论文提出无需人工标注标准推理链的 ARIA 六指标流程，在 9 个模型与 2 个各 1,000 题基准上揭示推理型支架型装饰型三分化，并以与人工判断 0.671 的相关性为证，代价是依赖轻量打分器与封闭集选择题。",
+  "originalTitle": "Beyond Accuracy: ARIA-Rubrics for Evaluating Audio Reasoning in Large Audio Language Models",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.findings-aacl.79",
+  "pdfUrl": "https://aclanthology.org/2026.findings-aacl.79.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "超越准确率：用六维细则检验大音频语言模型是否真在推理",
+  "recordUrl": "https://aclanthology.org/2026.findings-aacl.79/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d227cf5b34bcdf6bc1e6d5a5fbbf9f2ea3372550e1ce0b23d7d42b74cee4db85"
+}

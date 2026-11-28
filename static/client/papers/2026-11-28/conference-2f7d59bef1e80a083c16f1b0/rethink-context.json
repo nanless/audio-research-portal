@@ -1,0 +1,49 @@
+{
+  "abstract": "Recent large audio language models (LALMs) have achieved impressive progress in audio understanding. However, existing evaluations remain largely constrained to English and narrow audio domains. Prior benchmarks typically focus on a single audio modality, i.e., speech, sound, or music, limiting the systematic investigation into how these models generalize across diverse visual scenarios. In this paper, we introduce EXAM2, a benchmark for multilingual and multimodal audio understanding spanning six languages and multiple modalities, including speech, sound, music, mixed-audio settings, and visual images. By incorporating visual information alongside heterogeneous audio inputs, EXAM2 enables more realistic evaluation of scene-aware audio reasoning and cross-modal comprehension. EXAM2 comprises 5,667 multiple-choice questions, 22,614 image instances, and 135,684 multilingual translations. We evaluate state-of-the-art open-source and proprietary LALMs as well as multimodal LLMs, revealing substantial performance gaps in multilingual and cross-modal understanding. Furthermore, we propose Gemma3n-EXAM2, a lightweight fusion-model fine-tuned on EXAM2-train, achieves up to 15.8% improvement in multilingual settings and 16.5% gains in multimodal evaluation over a strong baseline. Empirical results establish EXAM2 as a challenging benchmark and pioneer future multilingual and multimodal audio intelligence research.",
+  "abstractSha256": "ee7447175556c595ddcaf38a6159a8fea666a1dce4de78b8764cae23dce29727",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "LoRA",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 7.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Munich, Germany"
+      ],
+      "name": "Jiawen Wang"
+    },
+    {
+      "affiliations": [
+        "School of Artiﬁcial Intelligence, The Chinese University of Hong Kong, Shenzhen, China"
+      ],
+      "name": "Xiaoxue Gao"
+    },
+    {
+      "affiliations": [
+        "Kyoto University, Japan"
+      ],
+      "name": "Zi Haur Pang"
+    },
+    {
+      "affiliations": [
+        "A*STAR, Singapore"
+      ],
+      "name": "Nancy F. Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对纯音频英语评测难以检验场景相关理解的问题，EXAM2 以 5,667 道单选题统一六种语言与图像选项，Gemma3n-EXAM2 在原始音频加图像条件下以平均 61.24% 居该条件下开源最高，代价是声音子域仍低于级联文本的 67.12% 且未评估效率与更广语系。",
+  "originalTitle": "EXAM2: ̲Extending ̲Audio Understanding in ̲Multilingual and ̲Multimodal Analysis",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.findings-aacl.129",
+  "pdfUrl": "https://aclanthology.org/2026.findings-aacl.129.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多语言多模态音频理解基准 EXAM2 的构建与轻量融合验证",
+  "recordUrl": "https://aclanthology.org/2026.findings-aacl.129/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "90f700bb2bd1ee1a5281363ef612eb5ffdc1a87b47a6f8d20be2fe68fbb99dac"
+}

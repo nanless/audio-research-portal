@@ -1,0 +1,87 @@
+{
+  "abstract": "Depression is one of the most prevalent mental health disorders globally. In recent years, multi-modal data, such as speech, video, and transcripts, has been increasingly used to develop AI-assisted depression assessment systems. Large language models (LLMs) have further advanced this field due to their strong language understanding and generalization capabilities. However, conventional LLMs remain text-centric and cannot process the rich non-verbal cues found in audio and visual modalities, which are critical components in mental health evaluation. While multi-modal LLMs offer a promising direction, few are tailored for psychological applications. In this study, we propose a novel multi-modal LLM framework for depression detection. Our approach augments an audio language model with visual understanding and aligns audio-visual features at the timestamp level. This fine-grained alignment improves modeling of temporal dynamics across modalities while reducing the need for extensive training data and computational resources. Experiments on the DAIC-WoZ and E-DAIC datasets demonstrate that our model consistently outperforms both single-modality approaches and previous multi-modal methods. Moreover, the proposed framework can be extended to incorporate additional physiological signals, paving the way for broader clinical applications beyond mental health.",
+  "abstractSha256": "28e0b8f141ff80e92a2913e6c99093b4d4ad5aba05bb9826f61e2ebb5249a02e",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "会话抑郁风险筛查",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Monash University"
+      ],
+      "name": "Xiangyu Zhao"
+    },
+    {
+      "affiliations": [
+        "Monash University"
+      ],
+      "name": "Yaling Shen"
+    },
+    {
+      "affiliations": [
+        "Monash University"
+      ],
+      "name": "Yiwen Jiang"
+    },
+    {
+      "affiliations": [
+        "University of Liverpool"
+      ],
+      "name": "Zimu Wang"
+    },
+    {
+      "affiliations": [
+        "Monash University"
+      ],
+      "name": "Jiahe Liu"
+    },
+    {
+      "affiliations": [
+        "Monash University"
+      ],
+      "name": "Maxmartwell H Cheng"
+    },
+    {
+      "affiliations": [
+        "Monash University"
+      ],
+      "name": "Guilherme C Oliveira"
+    },
+    {
+      "affiliations": [
+        "McGovern Institute for Brain Research, MIT"
+      ],
+      "name": "Robert Desimone"
+    },
+    {
+      "affiliations": [
+        "Monash University",
+        "Orygen",
+        "University of Melbourne"
+      ],
+      "name": "Dominic Dwyer"
+    },
+    {
+      "affiliations": [
+        "Monash University"
+      ],
+      "name": "Zongyuan Ge"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对文本模型丢失声学与视觉非言语线索的问题，本文在 Qwen2-Audio 上叠加镜像视觉编码器并做时间戳同步与三阶段训练，在 DAIC-WoZ 与 E-DAIC 测试集上分别取得 0.825 与 0.857 的 F1 新纪录，代价是约 90 个 GPU 小时训练与三尺度共 600 个子对话投票推理。",
+  "originalTitle": "It Hears, It Sees too: Multi-Modal LLM for Depression Detection By Integrating Visual Understanding into Audio Language Models",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.findings-aacl.211",
+  "pdfUrl": "https://aclanthology.org/2026.findings-aacl.211.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "听见与看见结合的多模态大模型抑郁检测",
+  "recordUrl": "https://aclanthology.org/2026.findings-aacl.211/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0b1bc6ba71bbc783ee1d5ac98deae0efcf2f99f56dc856e9694bf2f05ad5837f"
+}

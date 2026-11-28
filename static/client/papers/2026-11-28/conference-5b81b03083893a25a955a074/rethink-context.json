@@ -1,0 +1,62 @@
+{
+  "abstract": "Large Audio Language Models (LALMs) exhibit strong speech understanding ability, yet it remains unclear whether they meaningfully utilize subtle speech-conditioned emotional cues beyond coarse acted emotions. In this work, we investigate whether the evaluated LALMs exhibit measurable sensitivity to fine-grained emotional variation in speech through controlled perturbation experiments, fine-grained emotion elicitation tasks, and representation geometry analysis. Our results show that vocal delivery variations systematically influence both model behavior and hidden representations, indicating that the evaluated LALMs already encode non-trivial speech-conditioned affective information. However, models struggle under emotionally ambiguous settings, particularly for semantically related fine-grained emotions. Representation analysis further suggests that subtle emotional structure is partially preserved despite weak downstream utilization. Overall, our findings suggest that the evaluated LALMs do not completely ignore subtle speech emotion cues, but instead utilize them inconsistently under ambiguous affective conditions",
+  "abstractSha256": "503db5053e64d70ed4d4f008867cd3d9bf7aec64b8e8bbc6d94b7d22c951a1ce",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "表示探测",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "前50%",
+    "score": 6.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "NLP2CT Lab, Department of Artificial Intelligence, University of Macau"
+      ],
+      "name": "Jingxi Liang"
+    },
+    {
+      "affiliations": [
+        "NLP2CT Lab, Department of Artificial Intelligence, University of Macau"
+      ],
+      "name": "Pengze Guo"
+    },
+    {
+      "affiliations": [
+        "NLP2CT Lab, Department of Artificial Intelligence, University of Macau",
+        "School of Computer Science, Central China Normal University"
+      ],
+      "name": "Zhiwen Xie"
+    },
+    {
+      "affiliations": [
+        "NLP2CT Lab, Department of Artificial Intelligence, University of Macau"
+      ],
+      "name": "Qifeng Wang"
+    },
+    {
+      "affiliations": [
+        "School of Data Science and Information Engineering"
+      ],
+      "name": "Yujia Huo"
+    },
+    {
+      "affiliations": [
+        "NLP2CT Lab, Department of Artificial Intelligence, University of Macau"
+      ],
+      "name": "Derek F. Wong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对细粒度语音情感在歧义下行为下降原因不明的难题，用最小对扰动加多标签几何与残差融合检验两个开源模型与一个闭源对照，发现簇内选择与开放生成明显变弱而质心位移仍超出随机基线，但增益微弱且依赖条件与种子。",
+  "originalTitle": "Encoded but Not Express: Probing Subtle Speech-Conditioned Emotion in Large Audio Language Models",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.aacl-long.262",
+  "pdfUrl": "https://aclanthology.org/2026.aacl-long.262.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语音情感是未编码还是未用好：受控扰动与表征几何的联合检验",
+  "recordUrl": "https://aclanthology.org/2026.aacl-long.262/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b1bee89210de15766b72ad51fca595e2ad69aacb0d6ef16e6f0618c260787225"
+}

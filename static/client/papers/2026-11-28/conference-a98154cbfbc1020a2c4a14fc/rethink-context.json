@@ -1,0 +1,43 @@
+{
+  "abstract": "Cochlear implant (CI) users often experience reduced speech understanding in noisy and reverberant environments. Our recent work has shown the benefits of exploiting knowledge of speech content to drive speech enhancement for CI applications by estimating time-frequency masks based on predictions from a phoneme classifier. However, phonemes with similar temporal and spectral characteristics are likely to be confused, leading to misclassifications that negatively impact the downstream phoneme-based task. Also, machine learning models are generally vulnerable to performance degradation in unseen acoustic conditions. Using a lightweight and causal phoneme-based speech enhancement model developed for CI applications, we demonstrate the utility of alternative phoneme groups to improve model robustness in diverse acoustic settings. Results from objective measures of speech enhancement show that manner of articulation (MOA) groups provide a balance between fine-grained but error-prone phonemes and limited acoustic specificity with voicing groups. In particular, a counterintuitive finding is that MOA-based models trained in reverberant conditions are particularly robust under mismatched train-test conditions. Our findings highlight the importance of linguistically motivated phonetic grouping and selective training strategies for developing robust speech enhancement models for CI applications while maintaining lightweight model complexity for edge deployment.",
+  "abstractSha256": "91b9b8b9d3c0a9c4e3ef5873bb31113c7317f8fed515732c2cbb0a205bb56e99",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "混合专家模型",
+    "primaryTask": "语音增强",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Duke University, Durham, NC, USA"
+      ],
+      "name": "Sohini Saha"
+    },
+    {
+      "affiliations": [
+        "Duke University, Durham, NC, USA"
+      ],
+      "name": "Leslie M. Collins"
+    },
+    {
+      "affiliations": [
+        "Duke University, Durham, NC, USA"
+      ],
+      "name": "Boyla Mainsah"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对噪声与混响叠加下耳蜗植入语音增强易受音素误分与训练测试失配影响的问题，提出以发音方式组作为轻量因果掩蔽估计的条件信号，并在混响单独训练与混合训练对比中证明其在失配条件下的稳健优势，代价是仍依赖仿真声码器客观指标且无人工听测验证。",
+  "originalTitle": "Leveraging Articulatory Phonetic Groupings for Robust Speech Enhancement for Cochlear Implants in Complex Acoustic Environments",
+  "paperId": "conference:aacl:2026:conference-paper-id:2026.findings-aacl.228",
+  "pdfUrl": "https://aclanthology.org/2026.findings-aacl.228.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "发音方式分组如何让耳蜗植入语音增强更稳健",
+  "recordUrl": "https://aclanthology.org/2026.findings-aacl.228/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "07e65882fda1478f74054030ffc14b9a57d875211ab51be543f68f0755983845"
+}
