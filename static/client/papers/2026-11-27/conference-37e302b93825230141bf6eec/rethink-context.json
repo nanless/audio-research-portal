@@ -1,0 +1,37 @@
+{
+  "abstract": "MËSH is a wireless, networked system for music performances and installations. The next development of the SPRAWL system, it consists of a set of interaction nodes that are wirelessly dispersed throughout a space. The system distributes sound generation, control, and interaction across compact, self-contained nodes, each capable of operating independently while remaining networked through OSC-based communication. Designed for use as a performance instrument and for interactive installations, the MËSH system is portable and can be set up quickly. The design is motivated by prior experience with SPRAWL, a wired distributed ensemble system, and reflects a shift toward lightweight, decentralized infrastructure. This paper outlines the system’s hardware and software architecture and documents its use across domestic and international performances, installations, and workshops. This evaluation contributes a practical and scalable approach to networked music performance, emphasizing portability, reduced technical overhead, and adaptability to diverse venues.",
+  "abstractSha256": "fad5eea9881c442caf967a746bc186f8408448b59900e5d755b669b33e3b3911",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "硬件系统设计与验证",
+    "primaryTask": "音频交互",
+    "rankBucket": "后50%",
+    "score": 5.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Georgia Institute of Technology, Atlanta, United States"
+      ],
+      "name": "WINDISH, Henry"
+    },
+    {
+      "affiliations": [
+        "Georgia Institute of Technology, Atlanta, United States"
+      ],
+      "name": "VON COLER, Henrik"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对有线分散合奏布线重、难巡演的问题，MESH 以专用无线局域网上的自包含节点与只传控制的 SuperCollider 加自动化部署替代集中有线架构，并以 8 个节点装入 3 个路箱、2 人用 2 小时在陌生场地搭完的两次国际部署验证便携，代价是暂不支持节点间音频流。",
+  "originalTitle": "FROM SPRAWL TO MËSH: NETWORKED MUSIC SYSTEMS FOR TOURING AND STAGE INTEGRATION",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24023125",
+  "pdfUrl": "https://zenodo.org/api/records/24023125/files/Paper_122.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "从 SPRAWL 到 MESH：为巡演而生的无线分散音乐系统",
+  "recordUrl": "https://zenodo.org/records/24023125",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "709d5d3a20c20c0f63cd0a581af09902a0fbde63143ed1b2dc52655072ab2c2e"
+}

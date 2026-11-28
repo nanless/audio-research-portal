@@ -1,0 +1,49 @@
+{
+  "abstract": "Beat and downbeat tracking, jointly referred to as meter tracking, are fundamental tasks in the computational analysis of musical rhythm. However, state-of-the-art models often perform less reliably on musical traditions underrepresented in their training data. The South Indian musical tradition known as Carnatic music is one such case. In this study, we evaluate two state-of-the-art metertracking models–the Temporal Convolutional Network and Beat This!–in the Carnatic music context, and explore musically informed strategies to adapt them to this tradition. Our results show that while off-the-shelf models do not always outperform the existing baseline for Carnatic music, their performance improves substantially with domainspecific training or transfer learning, matching or surpassing the existing state-of-the-art, and demonstrating that deep learning models can be effectively adapted to underrepresented traditions. Our code is made publicly available, and the Carnatic meter-tracking models are released as part of an existing tools repository for the computational analysis of Carnatic music.",
+  "abstractSha256": "65899f73d447bb9a44ae10cc5ec22f13bc93d309e29d800c7ab26ab4beda20e1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "节拍跟踪",
+    "rankBucket": "前50%",
+    "score": 6.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "PRABHU, Satyajeet"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "NUTTALL, Thomas"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "VIJAYAN, Vivek"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "ROCAMORA, Martín"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对卡纳蒂克不常见拍号与即兴导致的西方模型下拍失效问题，研究对比时间卷积与变换器两条路线，证明经卡纳蒂克训练或微调后拍 F 达 90.3、下拍 F 达 66.8 反超强基线，代价是大模型数百倍参数量与对速度先验的依赖。",
+  "originalTitle": "ADAPTING DEEP LEARNING-BASED METER TRACKING TO CARNATIC MUSIC",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24025314",
+  "pdfUrl": "https://zenodo.org/api/records/24025314/files/Paper_247.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "西方节拍跟踪向卡纳蒂克音乐的适配",
+  "recordUrl": "https://zenodo.org/records/24025314",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "74274a333b2e8e462513947e13935a500e50c8e643d46c9499afbe2d471e9da7"
+}

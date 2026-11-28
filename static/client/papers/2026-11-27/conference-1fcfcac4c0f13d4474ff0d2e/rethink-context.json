@@ -1,0 +1,31 @@
+{
+  "abstract": "We present a distributed gaze-based musical performance system designed as a prototype for remote gaze-driven co-performance. The system coordinates visual targets with pre-cues and scheduled effect times, while audible MIDI events remain controlled locally through gaze-based grid selection. Three real-world conductor–performer sessions were analyzed through the same cloud-routed architecture: a co-located Korea–Korea trained-use reference session and two first-time remote sessions in India and South Africa. Cue-error p95 (95th percentile), defined here as participant-side cue-lifecycle timing error rather than audio-onset error, stayed near 10 ms while round-trip time (RTT) ranged from 164 ms to 357 ms. The main failures appeared in other layers. Gaze acquisition was lower in the first-time sessions and appeared sensitive to calibration familiarity, while reconnect conditions produced missing and duplicate cue-fire reports. The sessions suggest that distributed gaze performance should be evaluated by separating scheduled cue activation, gaze-driven sound generation, onboarding, and session-state management.",
+  "abstractSha256": "e7ec72797d949e7525d770fd9b3b81c54e0ef7db47622f69b71a4df1331827fe",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "案例研究与实践报告",
+    "primaryTask": "数字乐器接口设计",
+    "rankBucket": "后50%",
+    "score": 5.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "JUNG, Doohyun"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对异地视线合奏的协同难题，论文提出生效时刻提示调度并经韩国与韩国、印度、南非三场云路由部署验证，在 RTT 从 164 ms 增至 357 ms 时提示生命周期误差 p95 仍保持在 9.5 ms 至 11.1 ms 附近，代价是首次使用场的视线命中率降至 38% 与 28% 并出现缺失与重复状态报告。",
+  "originalTitle": "EFFECT-TIME CUE SCHEDULING FOR DISTRIBUTED GAZE-BASED MUSICAL PERFORMANCE",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24025681",
+  "pdfUrl": "https://zenodo.org/api/records/24025681/files/Paper_273.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "生效时刻调度如何支撑分布式视线音乐表演",
+  "recordUrl": "https://zenodo.org/records/24025681",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2bbd1e4c45e2ecdc869a508c74aec91f455da5d1e42418e99000c39e7fab7a63"
+}

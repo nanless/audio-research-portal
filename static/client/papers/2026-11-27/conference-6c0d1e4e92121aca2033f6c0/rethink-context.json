@@ -1,0 +1,37 @@
+{
+  "abstract": "This study presents a computational model of perceived musical tension in Electronic Dance Music (EDM) buildup sections, grounded in the Gestalt principles of pitch proximity, timbral similarity, and temporal proximity. The model derives a composite Tension Index from audio features representing pitch, timbre, and temporal density. We evaluated the model in a continuous-rating study in which 14 listeners rated twelve extended excerpts spanning breakdown, build-up, and drop. Continuous listener ratings were compared with the model using Pearson correlation. Accounting for a 2.0 s response lag, the model correlated positively with listener ratings (mean r = .57, 95% bootstrap CI [.51,.62], p < .001). Inter-rater reliability, assessed per track, was high (ICC(2,k) .85 to .95). After removing the shared linear trend, the model retained significant predictive power, although a linear-ramp baseline performed better on average, indicating that substantial track-specific tension remains unexplained. These findings show that Gestalt-based audio features capture a meaningful component of perceived tension in EDM break routines and establish a quantified benchmark for future genre-aware tension models.",
+  "abstractSha256": "b9904ac7c780091880aa2cf96d0022aa6f225af02d98808cf7ae5f38063e3cd1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "声音感知情感估计",
+    "rankBucket": "前50%",
+    "score": 6.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Architecture, Design and Media Technology, Aalborg University, Copenhagen, Denmark"
+      ],
+      "name": "BILIOUSIS, Stefanos"
+    },
+    {
+      "affiliations": [
+        "Department of Architecture, Design and Media Technology, Aalborg University, Copenhagen, Denmark"
+      ],
+      "name": "DAHL, Sofia"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对电子舞曲 buildup 紧张感难以用和声模型刻画的问题，论文以音高上行、音色变亮与节奏加密三路特征等权合成紧张指数，在 12 首曲目 14 名听众连续评分中取得平均 r 为 0.57 的一致性，代价是平均不及线性斜坡基线且曲目特异波动仍多未解释。",
+  "originalTitle": "A COMPUTATIONAL MODEL FOR PREDICTING PERCEIVED TENSION IN ELECTRONIC DANCE MUSIC BUILDUPS",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24023747",
+  "pdfUrl": "https://zenodo.org/api/records/24023747/files/Paper_134.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "格式塔三特征如何预测电子舞曲 buildup 的紧张感",
+  "recordUrl": "https://zenodo.org/records/24023747",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "74644a02ed3917acf03efa942621aebe36ceb9caf0e2c28728cdfa8e50d32e8f"
+}

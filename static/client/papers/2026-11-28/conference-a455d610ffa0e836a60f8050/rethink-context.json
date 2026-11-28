@@ -1,0 +1,43 @@
+{
+  "abstract": "In this paper, we present Curve2Melody, a multimodal AI generative system that enables the creation of new melodies based on a melodic context and a hand-drawn sketch. Our work builds upon sketch-based melodic generative models, specifically the inpainting system “Draw and Listen”, optimizing its architecture by utilizing a simplified input data structure and conditioning the model on a single context measure. We introduce a novel methodology for representing melodic contours using spline curves, encoding them through their derivatives to extract relevant features. The model employs a variational autoencoder with two encoders and three decoders, predicting pitch range, rhythm, and key from the context measure, while pitch is generated from the input sketch. To evaluate the performance, we design three experiments using the same pitch, rhythm-, and context-matching metrics as in the baseline. Results show that our approach improves contour and rhythm matching while achieving tonal consistency, outperforming the baseline model on the same dataset using a smaller model with more than thirty times fewer trainable parameters.",
+  "abstractSha256": "4473ffca3b0cf719dfe46da264631df8d6fda8fb6fbe5d58266266995081d90e",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "变分自编码器",
+    "primaryTask": "符号音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "JORDA I CUSTAL, Cristina"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "KELKAR, Tejaswinee"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "FASCIANI, Stefano"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对手绘轮廓加单小节上下文生成下一小节的因果任务，Curve2Melody 以三次样条一阶导数替代相对音高函数，结合两编码器三解码器变分自编码器实现轮廓与节奏匹配提升，在爱尔兰民谣过滤数据上超越 Draw and Listen 基线，代价是评估依赖模拟曲线与动态时间规整等代理指标且风格与时域范围受限。",
+  "originalTitle": "CURVE2MELODY: SKETCH-GUIDED MELODY GENERATION",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24022229",
+  "pdfUrl": "https://zenodo.org/api/records/24022229/files/Paper_80.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "手绘曲线引导的因果旋律续写：Curve2Melody 的样条轮廓与轻量结构",
+  "recordUrl": "https://zenodo.org/records/24022229",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "c8831860d5978b0add31eeff126bdf71b8ce3318535ded2267a8cb8809762800"
+}

@@ -1,0 +1,43 @@
+{
+  "abstract": "This paper introduces the open-source Python toolbox Ambiviz, which focuses on visualizing Ambisonic audio and 360-degree video recordings. While many audio plugins and proprietary programs support different forms of spatial audio visualization, we found two main issues when using them for research purposes: (1) existing plug-ins and programs do not support a programming interface, making it difficult to either batch process datasets or modify the visualizations according to different needs; (2) current visualization graphs cannot represent stationary indoor environments well. Ambiviz supports batch processing, easily modifiable via the matplotlib backend, and includes custom visualizations for indoor environments: the audio energy map, anglegrams, and directograms. These visualizations can show different spatial-temporal aspects of immersive audio–video recordings. The source code for Ambiviz is available at https://github.com/fisheggg/ ambiviz.",
+  "abstractSha256": "ad458f2bf2021807011b23328aa3497e49bbe5fdc7ec76d4d4b8dddccff12b69",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "信号处理",
+    "primaryTask": "声源定位",
+    "rankBucket": "后50%",
+    "score": 5.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "GUO, Jinyue"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "RIAZ, Maham"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "JENSENIUS, Alexander Refsum"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对商业插件难批量处理与 Python 工具缺空间分析的问题，Ambiviz 以三个可调函数实现 Ambisonic 能量解码与 360° 视频叠加，并以 0.77 相关与动捕误差展示室内分析能力，代价是单峰归约假设与有限设备验证。",
+  "originalTitle": "AMBIVIZ: A PYTHON TOOLBOX FOR AMBISONIC AUDIO AND 360-DEGREE VIDEO VISUALIZATION",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24025268",
+  "pdfUrl": "https://zenodo.org/api/records/24025268/files/Paper_244.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "室内空间音频与全景视频的可视化工具箱解读",
+  "recordUrl": "https://zenodo.org/records/24025268",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6f5c5924ec5a412ccf85ed246a68e8446f466f2480efcfadf82180a1f112694d"
+}

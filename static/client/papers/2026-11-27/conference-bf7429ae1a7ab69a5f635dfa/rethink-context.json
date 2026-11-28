@@ -1,0 +1,31 @@
+{
+  "abstract": "The Informer is a comprehensive open-source solution for real-time extraction and distribution of audio features. The system comprises a VST3/AU/LV2 plugin, a standalone application, a VCV Rack module, and Max/MSP externals. All these components compute a wide range of timeand frequency-domain sound descriptors. The results are broadcast via Open Sound Control (OSC) across all components, with the exception of the Max/MSP externals, which communicate directly with other objects. A detailed overview of the implemented descriptors, such as kurtosis, skewness, spectral centroid, flux, flatness, and more, is provided, along with their mathematical formulations and domain-specific interpretations. The accompanying C++ header-only library (with Python and JavaScript bindings) makes these computational algorithms accessible to developers, while a Max for Live device facilitates dynamic parameter modulation within Ableton Live. Built on opensource frameworks and distributed under free software licenses, The Informer bridges technical audio analysis with creative applications in music production, audiovisual performance, interactive installations, and scientific research.",
+  "abstractSha256": "74e9a999b81ea49a9f74eb2d882771ca6b3f3a96fcb74a0ac23b2a0442889763",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "信号处理",
+    "primaryTask": "音频特征提取",
+    "rankBucket": "后50%",
+    "score": 5.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "ORLANDINI, Valerio"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对实时描述符工具分散于单一生态且缺乏统一广播的问题， The Informer 以同一无依赖 C++ 算法核心串起插件、机架、 Max 对象与多语言绑定并经由开放声音控制协议约每秒 20 次分发，其成立前提是默认分块与经验归一化下的功能可用而非精度或速度最优。",
+  "originalTitle": "AN OPEN SOURCE SOLUTION FOR LIVE COMPUTATION AND BROADCASTING OF SOUND DESCRIPTORS",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24021420",
+  "pdfUrl": "https://zenodo.org/api/records/24021420/files/Paper_53.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "实时计算与广播声音描述符的开源多宿主方案",
+  "recordUrl": "https://zenodo.org/records/24021420",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "1327b408b30c4b5917a1efe90b5002a9d33bc3786944d0d66579447ac0b887c8"
+}

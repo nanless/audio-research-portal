@@ -1,0 +1,37 @@
+{
+  "abstract": "This paper presents a participatory performance system that enables audience members to contribute directly to the sonic material of a live electronic music performance using their smartphones. The system builds on earlier iterations developed for projects Freedom Collective and Exo Signals, where smartphones functioned as a distributed speaker array and interactive control interface. The current iteration introduces a new module, allowing participants to record short sound bytes that are integrated into the performance in near real time. This development represents a shift from audience interaction through control to audience participation through sound generation. The system was evaluated in three performances at the Australian National University (Canberra), Emory University (Atlanta), and CCRMA (Stanford), followed by a post-concert survey examining usability, enjoyment, and perceived agency. The findings suggest that enabling audience members to contribute their own recorded material increases perceived engagement and sense of participation in the performance.",
+  "abstractSha256": "ee0ac5393cd30aa40a080aae3b480464777af9371ffc781eb223032ec99634ac",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "音频交互",
+    "rankBucket": "后50%",
+    "score": 5.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "VINCZE, Davor"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "OESER, Maurice"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对观众只能控制预制材料而缺少声音生成参与的问题，该工作以双向 WebSocket 网页应用加 Max 8 内嵌 Node.js 的 RECORD 模块实现短窗录音采集与粒状拼接重组，三场共 42 份问卷显示录音以 52.4% 首选率领先但个体辨认率仅 11.9%，代价是强处理带来的低可辨识度与小样本的有限推广性。",
+  "originalTitle": "AUDIENCE AS PERFORMER: A SMARTPHONE WEB-APPLICATION FOR REAL-TIME SOUND CONTRIBUTION",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-23876271",
+  "pdfUrl": "https://zenodo.org/api/records/23876271/files/Paper_185.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "观众作为表演者：用手机录音实时共创的参与式演出系统",
+  "recordUrl": "https://zenodo.org/records/23876271",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8311fd5e6e05bd659a4e9bc052c35eaca40e5c3d8053ffa6ed2a066b9ff1e644"
+}

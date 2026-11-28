@@ -1,0 +1,43 @@
+{
+  "abstract": "Symbolic music research has relied predominantly on MIDI-based datasets; text-based engraving formats such as LilyPond remain unexplored for music understanding. We present BMdataset, a musicologically curated dataset of 391 LilyPond scores (2,645 movements) transcribed by experts directly from original Baroque manuscripts, with metadata covering composer, musical form, instrumentation, and sectional attributes. Building on this resource, we introduce LilyBERT 1 , a CodeBERT-based encoder adapted to symbolic music through vocabulary extension with 115 LilyPond-specific tokens and masked language model pre-training. Linear probing on the out-ofdomain Mutopia corpus shows that, despite its modest size (∼90M tokens), fine-tuning on BMdataset alone outperforms in terms of accuracy continuous pre-training on the full PDMX corpus (∼15B tokens) for both composer and style classification, demonstrating that small, expertly curated datasets can be more effective than large, noisy corpora for music understanding. Combining broad pretraining with domain-specific fine-tuning yields the best results overall (84.3% composer accuracy), confirming that the two data regimes are complementary. We release the dataset, tokenizer, and model to establish a baseline for representation learning on LilyPond.",
+  "abstractSha256": "7080b13b810c237273aea52d0fcf7d5ae57ab56dc892394895e141f968951040",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "SPANIO, Matteo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "GULER, Ilay"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "RODÁ, Antonio"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对 MIDI 丢失记谱细节而 LilyPond 缺乏精调语料的问题，作者构建 391 个专家转录乐谱并用 115 个原子词元适配代码模型，在域外探测中以 84.3% 作曲家精度显示小规模精调可超越大规模自动转换语料，而两阶段串联代价更高且风格增益有限。",
+  "originalTitle": "BMDATASET: A MUSICOLOGICALLY CURATED LILYPOND DATASET",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24025569",
+  "pdfUrl": "https://zenodo.org/api/records/24025569/files/Paper_271.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "小而精的巴洛克乐谱文本如何训练音乐理解模型",
+  "recordUrl": "https://zenodo.org/records/24025569",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e2ce29e3dd5dc2e38c3fd4442bea77759d30f4d2cc3f7f91bc9595e35e49b93b"
+}

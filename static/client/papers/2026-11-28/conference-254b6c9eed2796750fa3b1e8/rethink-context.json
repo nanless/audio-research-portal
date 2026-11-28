@@ -1,0 +1,61 @@
+{
+  "abstract": "This paper proposes InvisiblePiano, an interactive system that enables gesture-based right-hand monophonic piano performance without an actual piano keyboard. The system captures the user’s hand movements using an existing hand tracking method, without requiring a physical interface or virtual visual guides such as VR overlays. To achieve musically natural interaction, InvisiblePiano incorporates a pitch estimation model that infers pitch sequences (i.e., individual MIDI note numbers) directly from the tracking results. This model combines an N-gram pitch language model with a translation model based on key press changes and fingering, enabling the mapping of piano-like hand gestures to structured musical output. Experiments using known melodies to evaluate the pitch estimation model achieved a pitch accuracy of 98.43%. A user study with 18 participants confirmed the system’s intuitiveness and usability. These results suggest that InvisiblePiano enables accessible and highly accurate gesture-based right-hand monophonic piano performance without an actual piano keyboard or visual guidance.",
+  "abstractSha256": "1f5db4e78bcd56ac417dc18862bedfbf747a8d3e8da1357b70847a547eaffcfa",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "视觉音乐转录",
+    "rankBucket": "后50%",
+    "score": 5.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "MITA, Chihiro"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "WATANABE, Kento"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "NAKATSUKA, Takayuki"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "NAKANO, Tomoyasu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "GOTO, Masataka"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "ITOH, Takayuki"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对无实体琴键且无视觉引导时难以兼顾定位精度与音乐合理性的问题，InvisiblePiano 仅用手机相机追踪右手并以位移高斯、指法计数与 N 元旋律先验构成的统计机器翻译模型估计音高，在已知旋律离线仿真中达到平均 98.43% 匹配率并在 18 人不看键演奏中以平均 87.88% 超过纯位置判定，代价是对未见旋律与跨风格泛化急剧下降并伴随延迟与误检。",
+  "originalTitle": "INVISIBLEPIANO: ENABLING GESTURE-BASED RIGHT-HAND MONOPHONIC PIANO PERFORMANCE USING A SMARTPHONE CAMERA VIA STATISTICAL MACHINE TRANSLATION",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24024262",
+  "pdfUrl": "https://zenodo.org/api/records/24024262/files/Paper_178.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "看不见琴键时如何只靠手机相机弹对右手单音",
+  "recordUrl": "https://zenodo.org/records/24024262",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b757177bc1330c5638510c821ad9aa0890976e1e76ef16739567c30a4da3814f"
+}

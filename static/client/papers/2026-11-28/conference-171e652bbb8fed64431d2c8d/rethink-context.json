@@ -1,0 +1,73 @@
+{
+  "abstract": "Audio Dynamic Range Compression (DRC) is one of the most widely used audio effects for controlling the dynamic range of an audio signal and shaping perceived audio quality. In the field of music production, particularly during mixing and mastering, efforts have been made to standardise engineering practices. However, many plugins have idiosyncratic parameters and implementations, and parameter choices remain largely empirical and depend on the individual experience and auditory perception of sound engineers. This work aims to fill this gap by introducing a proof-of-concept application that enables users to explore different sets of DRC profiles. These profiles are projected into a feature space designed to capture the perceptually relevant characteristics of the output audio. By navigating this space, users can compare plugins and compression settings based on features related to perceived audio quality. We believe that this contribution can support sound engineers in selecting appropriate DRC parameters before applying compression to an audio mixture. In addition, the tool may serve pedagogical purposes by helping students and practitioners understand best practices in music production and dynamic range processing.",
+  "abstractSha256": "175a06c20b2a8bf7792967597c72df0188ba86f7fc49f443e3d2376797f4cc50",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "音乐后期制作",
+    "rankBucket": "后50%",
+    "score": 5.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Ircam STMS, Paris, France"
+      ],
+      "name": "SCHWARZ, Diemo"
+    },
+    {
+      "affiliations": [
+        "Ircam STMS, Paris, France"
+      ],
+      "name": "MIGNOT, Rémi"
+    },
+    {
+      "affiliations": [
+        "LTCI, Télécom-Paris, IP-Paris, Paris, France"
+      ],
+      "name": "PELADEAU, Côme"
+    },
+    {
+      "affiliations": [
+        "IBISC, Univ. Evry Paris-Saclay, Evry, France"
+      ],
+      "name": "SUN, Haoran"
+    },
+    {
+      "affiliations": [
+        "Ircam STMS, Paris, France"
+      ],
+      "name": "DEMOULIN, Étienne"
+    },
+    {
+      "affiliations": [
+        "LTCI, Télécom-Paris, IP-Paris, Paris, France"
+      ],
+      "name": "PEETERS, Geoffroy"
+    },
+    {
+      "affiliations": [
+        "IBISC, Univ. Evry Paris-Saclay, Evry, France"
+      ],
+      "name": "MAAREF, Hichem"
+    },
+    {
+      "affiliations": [
+        "IBISC, Univ. Evry Paris-Saclay, Evry, France"
+      ],
+      "name": "FOURER, Dominique"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对压缩器参数经验化且跨插件不可比的问题，本文构建 21 个插件在 5 个输入下共 9,975 个输出的语料库并投影到感知与动态描述子空间实现二维试听，发现挤压感与失真多随统一压缩量上升但映射高度分化且传统音色描述子失效，代价是无正式听测验证且仅覆盖免费插件与离线归一化条件。",
+  "originalTitle": "FIFTY SHADES OF COMPRESSION",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24024795",
+  "pdfUrl": "https://zenodo.org/api/records/24024795/files/Paper_209.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "五十种压缩：用可听特征空间比较插件与参数",
+  "recordUrl": "https://zenodo.org/records/24024795",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "786d3d477e77c15cf08e45b0674461517b98ba6f7c90c844673927fd70891104"
+}

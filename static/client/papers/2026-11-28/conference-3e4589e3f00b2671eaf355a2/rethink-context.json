@@ -1,0 +1,43 @@
+{
+  "abstract": "Content-based music similarity estimation aims to provide a measure of similarity between music audio recordings, disregarding any associated metadata. This has potential applications in e.g. cold-start music recommendation scenarios, where there is no user interaction data. In this work, we propose JukeSim, a new approach to estimating musical similarity based on embeddings created by Jukebox, a generative music model. In evaluations on multiple datasets, we find that JukeSim performs on par with an existing learning-based approach, and both outperform the best hand-designed approaches, which had never been compared to recent work before. Even though the required compute for JukeSim is higher than for other measures, we demonstrate the viability of utilizing generative embeddings for this task, encouraging further research.",
+  "abstractSha256": "db6197eb5d7856d8f5aecab33c530337db46cb872707b1808189461766efead6",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "音乐检索",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "GRAFINGER, Johannes"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "WIDMER, Gerhard"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "SCHLÜTER, Jan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对无元数据冷启动下音乐相似度难以定义的问题，提出冻结 Jukebox 嵌入经主成分降维加单高斯近似散度与距离归一化的 JukeSim 流程，在人工三元组上与 DEEPSIM 持平并优于手工方法，但依赖 8,000,000,000 参数大模型推理与通用投影的精度损失。",
+  "originalTitle": "MUSIC SIMILARITY ESTIMATION FROM JUKEBOX EMBEDDINGS",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24022980",
+  "pdfUrl": "https://zenodo.org/api/records/24022980/files/Paper_119.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "生成式嵌入能否度量音乐相似度",
+  "recordUrl": "https://zenodo.org/records/24022980",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0f5911758ac708eaea8164df1e7bcf1d6f91ff7dfa24a2ff1a1d6f205e7e6380"
+}

@@ -1,0 +1,43 @@
+{
+  "abstract": "MIDI velocity is crucial for capturing expressive dynamics in human performances. In practical scenarios, a music score with inaccurate velocities may be available alongside the performance audio (e.g., music education and free online archives), enabling the task of score-informed MIDI velocity estimation. In this work, we propose a modular, lightweight score-informed Transformer correction module that refines the velocity estimates of Automatic Music Transcription (AMT) systems. Leveraging high-quality expressive datasets for rigorous evaluation, we focus on piano transcription, integrating our module into multiple existing systems. Trained exclusively on the MAESTRO dataset, our method consistently reduces velocity errors and improves cross-dataset generalization to SMD and MAPS datasets. Under this training protocol, integrating our score-informed module with HPT (named Score-HPT) establishes a new state-of-the-art, outperforming existing score-informed methods and piano transcription models while adding only 1 M parameters. Furthermore, our framework remains robust to temporal misalignments caused by imperfect audio-score synchronization, a common real-world challenge.",
+  "abstractSha256": "68113864a14849df17745901bf4a211af9f2b4af7c06c78d73ace1dec8d89951",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Transformer",
+    "primaryTask": "MIDI力度估计",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "HE, Zhanhong"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "TOGNERI, Roberto"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "HUANG, David"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对已有对齐乐谱却缺少可靠力度标注时的钢琴力度估计，本文提出可外挂的轻量 Transformer 残差修正模块来复用已有转录系统的力度分支，仅用 MAESTRO 训练就在 SMD 上把平均绝对误差降至 8.0 并保持对时间错位的稳健，代价是增加约 1 M 参数并依赖已知音符位置。",
+  "originalTitle": "SCORE-INFORMED TRANSFORMER FOR REFINING MIDI VELOCITY IN AUTOMATIC PIANO TRANSCRIPTION",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24021321",
+  "pdfUrl": "https://zenodo.org/api/records/24021321/files/Paper_38.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "借助乐谱修正钢琴转录中的 MIDI 力度",
+  "recordUrl": "https://zenodo.org/records/24021321",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f759034a7db897b03a53eb50d669fc8cb2a85bcfcb27c6028dc1fc22d99ad599"
+}

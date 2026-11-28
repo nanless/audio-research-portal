@@ -1,0 +1,31 @@
+{
+  "abstract": "This paper presents a hybrid interaction system engineered for inclusive musical performance, investigating how physiological signals and computer vision can enable real-time, hands-free control of musical structures. The architecture integrates two complementary modalities: EEG signals acquired via an OpenBCI headset and facial gesture tracking using MediaPipe FaceMesh. Raw EEG data are processed through a custom Python bridge that extracts spectral and statistical features to train machine learning models within Wekinator for classification and regression, with resulting parameters mapped via Open Sound Control (OSC) to generative processes in Ableton Live. In parallel, a webcam-based interface detects head movements to navigate a circular graphical UI, allowing discrete selection of root notes, scales, arpeggiator patterns, and tempo divisions through dwell-time interaction and specific facial gestures. By combining continuous neural control with discrete facial selection, the system enhances interaction stability and expressive capabilities, offering a novel approach to neuroadaptive instruments, particularly for users with limited motor abilities. The paper delineates the system architecture, interaction design, and signal-processing strategies. Preliminary single-participant tests demonstrate system feasibility, confirming a real-time total system latency below 10 ms and validating the viability of this multi-modal approach.",
+  "abstractSha256": "13f5a0893c87a750f86b3e1270f710d8f043def7c623d1a9bac76fee668aaed1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "信号处理",
+    "primaryTask": "音频交互",
+    "rankBucket": "后50%",
+    "score": 4.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "MONTAGNI, Sara"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对运动能力受限者难以同时实现连续表情调制与离散结构选择的难题，该文用 OpenBCI 脑电经 Wekinator 映射连续调制与音符开关、用鼻尖圆形界面承担结构选择，在单人自由探索中实现低于 10 ms 的总延迟，但结论仅依赖每类约 30 个分类样本与非正式观察，未经多人与正式评估验证。",
+  "originalTitle": "INCLUSIVE PERFORMATIVE ECOSYSTEMS: AI, BCI, AND BIOFEEDBACK FOR ACCESSIBLE MUSICAL INTERACTION",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24022874",
+  "pdfUrl": "https://zenodo.org/api/records/24022874/files/Paper_116.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "脑电连续调制与面部离散选择如何共建免手演奏生态",
+  "recordUrl": "https://zenodo.org/records/24022874",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "76acb45295aef3e9d00dd74a4c23d5104c1002bb568ca6c8985699fe547f5df5"
+}

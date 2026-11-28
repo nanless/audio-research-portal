@@ -1,0 +1,43 @@
+{
+  "abstract": "Beat tracking is a fundamental task in computational musicology, with applications ranging from music analysis to interactive performance systems. While many existing approaches achieve high accuracy in offline settings, they typically rely on access to the complete musical signal and are not designed for real-time use. In live performance and human–computer interaction scenarios, beat tracking must operate under strict latency constraints while remaining robust to expressive timing, tempo fluctuations, and structural variability. In this paper, we evaluate a set of beat tracking methods within a real-time framework, with a particular focus on MIDI-based input. We compare several classes of approaches, including inter-onset interval models, onset-driven methods, and frequency-domain techniques, within a modular streaming pipeline. Experiments are conducted on classical and jazz piano datasets, including augmented data to simulate tempo variation. Our results show that while most methods provide reliable tempo estimation, they struggle to maintain precise and stable beat localization under real-time constraints. This discrepancy highlights a limitation of current evaluation paradigms, which may overestimate performance by not fully accounting for temporal alignment in interactive settings. These findings underline the need for beat tracking approaches and evaluation frameworks specifically designed for real-time musical interaction. Keywords: Beat tracking, Beat induction, real-time music analysis, MIDI, interactive music systems, tempo estimation",
+  "abstractSha256": "6ac2b8942c7b200a07dc631d63a45dcab22566c4ec8c0ed5cf58effbff872c4a",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "节拍跟踪",
+    "rankBucket": "后50%",
+    "score": 5.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Digital and Cognitive Musicology Lab (EPFL), Lausanne, Switzerland"
+      ],
+      "name": "MONNET, Joris"
+    },
+    {
+      "affiliations": [
+        "Hochschule f¨ur Musik und Theater Felix Mendelssohn Bartholdy, Leipzig, Germany"
+      ],
+      "name": "WOLLNY, Michael"
+    },
+    {
+      "affiliations": [
+        "Digital and Cognitive Musicology Lab (EPFL), Lausanne, Switzerland"
+      ],
+      "name": "ROHRMEIER, Martin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对现场即兴需要低延迟 MIDI 拍点追踪的问题，本文在 3 s 与 5 s 流式流程中系统比较多类非神经方法，发现多数方法平均速度误差可低至 0.083 s，但 F1 仅 0.2 量级且定位不稳，而加长窗口反而增加计算并降低对齐精度。",
+  "originalTitle": "BEAT TRACKING FOR REAL-TIME HUMAN-COMPUTER LIVE IMPROVISATION",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24025598",
+  "pdfUrl": "https://zenodo.org/api/records/24025598/files/Paper_272.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "实时人机即兴中的 MIDI 拍点追踪：速度易准而定位难稳",
+  "recordUrl": "https://zenodo.org/records/24025598",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a612fc38ed8712fd69db086001fb946e5f9a7853eeb28dd6d648a68bd3035c05"
+}

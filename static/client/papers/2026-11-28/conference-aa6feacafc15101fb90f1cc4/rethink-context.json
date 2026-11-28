@@ -1,0 +1,37 @@
+{
+  "abstract": "TidalBind bridges the gap between symbolic logic and gestural immediacy in live coding by enabling real-time MIDI control in Tidal Cycles. Its novelty is the use of declarative in-code mapping of MIDI interactions based on semantic markups. Being an integral part of the code, mapping configurations become dynamic material, enabling interactivity, while reducing performer’s cognitive load. TidalBind provides triggering functions that initiate certain actions, such as evaluating specific blocks or navigating the code sequence, based on conditional MIDI events. Additionally, it includes a mapping function that dynamically substitutes semantic markups with raw or linearly scaled MIDI values immediately before code execution. The variety of mappable MIDI events implies a great control flexibility. TidalBind improves the ergodynamics of live coding and maintains the “show us your screens” principle by displaying incoming MIDI data directly within the text buffer. While current limitations include the initialization of continuous parameters, TidalBind offers a more embodied and transparent live coding workflow.",
+  "abstractSha256": "2122ff0df2b6467c38bef63b3302a188167c4513e67af15f81565f2c2a6ebd4f",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "数字乐器接口设计",
+    "rankBucket": "后50%",
+    "score": 4.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "KREKOVIĆ, Gordan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "POŠĆIĆ, Antonio"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对现场编码中符号逻辑与手势控制脱节及后端映射僵化问题，论文提出把声明式语义标记直接写进 Tidal Cycles 文本的 TidalBind 系统，以触发与映射两类函数实现脚踏开关导航与连续参数控制，钢琴与诗歌现场自述显示导航效率与沉浸感提升，代价是连续参数缺少缺省值且每次变化需重新执行代码。",
+  "originalTitle": "TIDALBIND: TOWARDS INTERACTIVE REAL-TIME CONTROL AND DECLARATIVE MAPPING IN LIVE CODING",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24024550",
+  "pdfUrl": "https://zenodo.org/api/records/24024550/files/Paper_197.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "把 MIDI 映射写进代码文本的现场编码控制",
+  "recordUrl": "https://zenodo.org/records/24024550",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "895ad4fc407eacfa91f740fa163765a350764758da49106b909a5eedea487620"
+}

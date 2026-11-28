@@ -1,0 +1,31 @@
+{
+  "abstract": "ESP-NOW MIDI is a lightweight wireless layer for lowlatency links between distributed devices in musical instruments and interactive systems. It uses Espressif’s ESP-NOW to carry MIDI directly between devices, without relying on external network infrastructure. Wireless hops are converted to standard MIDI streams at the edges, preserving compatibility with existing software and hardware. The API follows established MIDI libraries closely and can often be used as a near drop-in replacement. Section 4 reports round-trip latency measurements. Enomik (ESP-NOW MIDI Kit) adds utilities for multidevice setups: a USB dongle bridging wireless nodes to a host, a WebMIDI-based configuration interface, Pure Data patches, and modular PCBs with standardized connectors and common sensors and actuators. Together, these aim to reduce infrastructural overhead, support interplay among networked devices, and keep physical controllers and digital sound-making environments tightly coupled in musical exploration.",
+  "abstractSha256": "14f366ab9e891cf98f1c680bf3e28bf6bcb67775a5e93dc628413f134ad71b84",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "硬件系统设计与验证",
+    "primaryTask": "数字乐器接口设计",
+    "rankBucket": "后50%",
+    "score": 5.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "GEISSL, Thomas"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对分布式乐器搭建中无线依赖基础设施与重复造轮子的问题，论文提出直接搬运 MIDI 字节的 ESP-NOW 无线层加 Enomik 工具箱，并在 1 m 至 75 m 的往返测量中取得室内平均约 13.4 ms 至 14.9 ms 的可用延迟，代价是尾部随距离变差且暂不支持高表现力控制与通用分组。",
+  "originalTitle": "ESP-NOW MIDI PROTOCOL AND ENOMIK (ESP-NOW MIDI KIT): WIRED AND WIRELESS MIDI DEVICES WITH AN OPTIONAL CODE-FREE WORKFLOW",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24023840",
+  "pdfUrl": "https://zenodo.org/api/records/24023840/files/Paper_138.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "不用搭网络也能玩的无线 MIDI：ESP-NOW 传输与免代码工具箱",
+  "recordUrl": "https://zenodo.org/records/24023840",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b72e489144a9847e38aa42187faaaab8f43be83bdd2e8027bd11eb2423630471"
+}

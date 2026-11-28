@@ -1,0 +1,55 @@
+{
+  "abstract": "This paper presents an accessible, distributed approach to higher order ambisonics using a network of low-cost microcontroller-based devices. Leveraging recent advances in embedded computing, networked audio, and precise time synchronization, the system offers an alternative to conventional centralized architectures that typically require expensive multichannel interfaces and high-performance digital signal processing hardware. The proposed architecture combines an audio plugin for soundfield design with a modular network of ambisonics processing units, which, exploiting the parallelisable nature of ambisonics decoding, are each responsible for a subset of loudspeaker outputs. Synchronization is achieved through the IEEE 1588 Precision Time Protocol, complemented by adaptive clock correction to maintain sub-microsecond alignment between devices. A third-order ambisonics implementation demonstratestheviabilityoftheapproach, withpotentialscalability to higher orders and larger arrays. Overall, this work contributes to the development of frugal, distributed solutions for immersive audio, expanding access to ambisonics-based systems for a wide range of applications.",
+  "abstractSha256": "2d2e266c4013010716ac847ca70370993b1518ed6efb78bc67016a570cf3324a",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "硬件系统设计与验证",
+    "primaryTask": "空间音频渲染",
+    "rankBucket": "后50%",
+    "score": 5.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "RUSHTON, Thomas"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "MICHON, Romain"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "RISSET, Tanguy"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "WEGENER, Clemens"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "LECOMTE, Pierre"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对集中式高阶沉浸声接口昂贵且多机难同步的问题，论文用 DAW 插件加 8 个廉价单片机分片解码实现三阶 16 扬声器重放并保持 200 ns 量级同步，代价是无听测验证且配置与扩展仍繁琐。",
+  "originalTitle": "AMBISONICS: INTRODUCING AN ACCESSIBLE, DISTRIBUTED APPROACH",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24024979",
+  "pdfUrl": "https://zenodo.org/api/records/24024979/files/Paper_215.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "廉价单片机网络如何分算高阶沉浸声",
+  "recordUrl": "https://zenodo.org/records/24024979",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d551a95aff51cf214d195326bcdd8b740d35899a54d76e2533b4930121627790"
+}

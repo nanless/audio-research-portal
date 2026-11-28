@@ -1,0 +1,37 @@
+{
+  "abstract": "In psychoacoustics, frequency-elevation mapping (FEM) refers to the widespread spatial connotation of auditory pitch: e.g., ascending and descending scales. We evaluate whether FEM is an emergent property in two deep learning models which are based on contrastive language-audio pretraining (CLAP): namely, MS-CLAP and LAION-CLAP. With MS-CLAP, the answer seems negative: after multiple attempts at prompt engineering, spatial elevation does not correlate with musical pitch in the TinySOL dataset of isolated notes from 14 instruments. The situation is different with LAION-CLAP, for which the prompt “This sound source is located above my ears” yields a surprisingly good zero-shot fundamental frequency estimator (Spearman’s ρ = 0.673). However, the same prompt yields chance-level performance in binary classification between environmental sounds which are typically placed above the listener (e.g., fireworks) versus below (e.g., pouring water into a glass). Together, these results suggest that FEM is not robustly or consistently available in the current generation of pretrained audio–language models. We attribute this shortcoming to a misalignment between the two encoders, rather than a limitation of the audio encoder on its own.",
+  "abstractSha256": "6a23d362bbfd98fe348281a7b018743eb5ddf065bb6aa8e9a3742d1292b7b8b9",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音高与旋律提取",
+    "rankBucket": "前50%",
+    "score": 6.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Nantes Universit´e, Centrale Nantes, CNRS, LS2N, UMR 6004, F-44000, Nantes, France"
+      ],
+      "name": "LOSTANLEN, Vincent"
+    },
+    {
+      "affiliations": [
+        "Nantes Universit´e, Centrale Nantes, CNRS, LS2N, UMR 6004, F-44000, Nantes, France"
+      ],
+      "name": "LAGRANGE, Mathieu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文检验对比语言音频模型是否自发具备频率高度映射，用同一上下提示词轴同时做 TinySOL 音高秩相关与环境声上下分类，发现两款模型呈现镜像分离，最强单点为 LAION-CLAP 以双耳之上之下取得 0.673 相关却在方位分类仅 50%，代价是措辞极敏感且跨模态对齐错位。",
+  "originalTitle": "THIS WAY UP: EVALUATING FREQUENCY–ELEVATION MAPPING IN AUDIO–LANGUAGE MODELS",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24025070",
+  "pdfUrl": "https://zenodo.org/api/records/24025070/files/Paper_218.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "朝上听还是往下听：音频语言模型有无频率高度映射",
+  "recordUrl": "https://zenodo.org/records/24025070",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2532dc2c0bd193e740934c0a839c9f6e200e01782d083b94d8e4688315fd5b67"
+}

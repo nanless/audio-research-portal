@@ -1,0 +1,37 @@
+{
+  "abstract": "The Feedback Delay Network (FDN) is a widely used structure for artificial reverberation, but its Infinite Impulse Response (IIR) nature makes differentiable training nontrivial. The dominant approach, Frequency Sampling (FS), approximates gradients in the frequency domain, introducing frame-independence and possibly temporal-aliasing artifacts that can be detrimental for reverberant systems. In this paper, we derive the exact backward pass of the FDN in the time domain as a closed-form recursive formula, including a frequency-dependent feedback matrix. Unlike FS, the proposed method computes exact gradients without approximation and preserves the true IIR dynamics across successive input segments via a memory buffer, enabling streaming processing of arbitrarily long sequences. We describe a full differentiable FDN implementation and evaluate it on the task of room impulse response matching, showing that the proposed method is significantly faster than FS for comparable performance and uniquely supports streaming processing, where FS fails in this setting.",
+  "abstractSha256": "9ac4224f6dca1c224cdce7c7126fb72a73663115dfe71f3178c8b9e87f799e4a",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "房间脉冲响应估计",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "STMS Lab - IRCAM, Sorbonne Université, CNRS (UMR9912), Paris, France"
+      ],
+      "name": "SALMONA, Antoine"
+    },
+    {
+      "affiliations": [
+        "STMS Lab - IRCAM, Sorbonne Université, CNRS (UMR9912), Paris, France"
+      ],
+      "name": "MIGNOT, Rémi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对反馈延迟网络无限冲激响应难以精确求导且频率采样存在帧独立与混叠的问题，本文推导含频率相关矩阵的时域闭式精确反向并借助记忆缓存实现流式处理，在房间冲激响应匹配中取得约 5.4 倍于频率采样的 CPU 加速且保持相当损失与内存，而代价是逐点顺序递推无法数据并行且流式仍存两处近似。",
+  "originalTitle": "DIFFERENTIABLE FEEDBACK DELAY NETWORKS VIA CLOSED-FORM TIME-DOMAIN BACKPROPAGATION",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24021608",
+  "pdfUrl": "https://zenodo.org/api/records/24021608/files/Paper_59.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "时域精确反向如何让反馈延迟网络支撑流式混响学习",
+  "recordUrl": "https://zenodo.org/records/24021608",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "37c8b65fdeac9325214135c08313035e2cb557a689f87305c9c85d20e7ec1101"
+}

@@ -1,0 +1,37 @@
+{
+  "abstract": "Sonification commonly relies on parameter-mapping techniques that directly translate data values into sound synthesis parameters. In this work, we investigate an alternative approach that utilizes latent space audio generation for data sonification. We propose a method that maps data features to trajectories within the latent space of a pretrained RAVE model, enabling the generation of short audio snippets whose perceptual characteristics are controlled by the data. The approach is evaluated using the Iris dataset as an example for instances and the AirPassenger dataset as a time-series example. To assess the resulting sonifications, distances between Mel-frequency cepstral coefficient (MFCC) derived features are analyzed as a proxy for perceptual similarity. The results indicate that instances from the same class tend to produce more similar audio representations than instances from different classes, suggesting that the data structure is reflected in the generated sound. Furthermore, the time-series sonification demonstrates that temporal changes in the data are translated into perceptible variations in the audio. These findings highlight the potential of latent-space-based audio generation as a flexible approach for data-driven sound design and exploratory sonification.",
+  "abstractSha256": "298ba196eddf58d6a0d12acd4f72bac6a30dfe9eb731a1b8115fd7fd3b247432",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "变分自编码器",
+    "primaryTask": "数据声化",
+    "rankBucket": "后50%",
+    "score": 5.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "STÖTZNER, Ernst"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "NÜRNBERGER, Andreas"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该文把数据特征映射为 RAVE 解码器的潜轨迹以生成短音频，用 Iris 实例与 Air Passenger 时间序列验证同类 MFCC 距离更小而时间趋势转化为频谱演化，代价是仅以 MFCC 代理感知且无听测验证。",
+  "originalTitle": "EXPLORING LATENT SPACE AUDIO GENERATION FOR DATA SONIFICATION",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24023376",
+  "pdfUrl": "https://zenodo.org/api/records/24023376/files/Paper_131.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "潜空间音频生成支撑数据可听化的探索",
+  "recordUrl": "https://zenodo.org/records/24023376",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "edc9dbb4a2263a6ca49e0d59aafd5c108cbb73caf21b089aabebf2c3e14b9708"
+}

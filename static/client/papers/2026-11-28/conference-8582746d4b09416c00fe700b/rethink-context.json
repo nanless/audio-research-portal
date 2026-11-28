@@ -1,0 +1,43 @@
+{
+  "abstract": "This paper presents a proof of concept for a software architecture designed to generate real-time procedural music based on the affective content of arbitrary video streams, utilizing low-level video features. We achieved this objective by implementing a demonstrative application developed entirely within the Unreal Engine 5.4 environment. The system utilizes MetaSounds for music generation and the Pleasure-Arousal-Dominance (PAD) model to map affective values from imagery to music. Furthermore, it employs asynchronous computation to optimize processing load, ensuring suitability for real-time applications. The work has been validated through performance measurements and empirical testing.",
+  "abstractSha256": "efc49456f0dc26e78a9da14a3abce1d7d0066a7aab536cc337fb9579f7056377",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "视频到声音生成",
+    "rankBucket": "后50%",
+    "score": 5.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "GIABELLI, Filippo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "AVANZINI, Federico"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "PRESTI, Giorgio"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对实时视频流情绪配乐难以兼顾轻量与可解释的问题，论文在 Unreal Engine 5.4 中用颜色光照运动低层特征经愉悦度唤醒度优势度驱动 MetaSounds 程序化合成，在 120 FPS 开销可忽略且总体听测差异显著的条件下验证了可行性，代价是抽象片段无显著差异且语义内容无法处理。",
+  "originalTitle": "A REAL-TIME PROCEDURAL MUSIC GENERATION SYSTEM BASED ON AFFECTIVE CONTENT OF LOW-LEVEL VIDEO FEATURES",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24024376",
+  "pdfUrl": "https://zenodo.org/api/records/24024376/files/Paper_181.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "低层视觉特征驱动的实时程序化情绪配乐",
+  "recordUrl": "https://zenodo.org/records/24024376",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a2a7bc801b53fbb969da42c0a04af924e5067cd6c8077f34ae261c46f8a523c1"
+}

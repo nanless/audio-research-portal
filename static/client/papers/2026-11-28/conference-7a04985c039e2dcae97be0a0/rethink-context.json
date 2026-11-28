@@ -1,0 +1,43 @@
+{
+  "abstract": "Audio textures exhibit complex temporal dynamics that are not well represented by single-scale models. We propose a multi-scale latent trajectory approach for audio texture synthesis using latent representations extracted from a pretrained neural audio codec. By decomposing latent trajectories into slow structural and fast stochastic components, we enable direct modeling and interpretation of the longterm temporal structure and fine-grained detail of audio textures. Our experiments on environmental audio textures suggest that the proposed method significantly improves audio quality over a single-scale baseline and achieves performance competitive with a latent diffusion model. Using perceptually motivated summary statistics, we demonstrate that generated continuations preserve texture identity. Through the proposed methods, we enable continuous texture generation from a given context and expose a latent structure that may support control over long-term dynamics.",
+  "abstractSha256": "8ee31ea07e6b60f0d57ca156d8c14df7d541d26cbdf478a652412b606d3ca25d",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "变分自编码器",
+    "primaryTask": "音频生成",
+    "rankBucket": "前50%",
+    "score": 6.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Technological University of Dublin, Dublin, Ireland"
+      ],
+      "name": "DEES, Aaron"
+    },
+    {
+      "affiliations": [
+        "Technological University of Dublin, Dublin, Ireland"
+      ],
+      "name": "MCKEEVER, Susan"
+    },
+    {
+      "affiliations": [
+        "Technological University of Dublin, Dublin, Ireland"
+      ],
+      "name": "O'LEARY, Seán"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音频纹理长期结构与局部随机难以兼顾的问题，论文以高斯低通慢快分解加变分自编码器与自回归高斯在冻结编码器潜在空间中建模，以分类型平均 FAD 0.939 接近隐扩散 0.918 并大幅优于单尺度 3.572 ，代价是仅验证三类环境纹理且无人工听测与长期漂移分析。",
+  "originalTitle": "MULTI-SCALE LATENT TRAJECTORY MODELLING FOR AUDIO TEXTURE SYNTHESIS",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24023913",
+  "pdfUrl": "https://zenodo.org/api/records/24023913/files/Paper_155.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多尺度潜在轨迹建模如何实现高质量可延长的音频纹理合成",
+  "recordUrl": "https://zenodo.org/records/24023913",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b0878c88dae8a7083712b578430208e972c2927b76e1645bb6f56f1b78f5d145"
+}

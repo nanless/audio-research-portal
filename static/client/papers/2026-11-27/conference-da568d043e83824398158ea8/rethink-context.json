@@ -1,0 +1,37 @@
+{
+  "abstract": "Vigil 17 is a site-specific installation, tracking depth signals from a camera input mapped to an emergent soundscape. Drawing on technical dialogues within Sensory Substitution of Vision by Audition (SSVA) research, this paper presents a novel application of Monocular Depth Estimation (MDE) algorithms to artistic practice. Through practice-led exploration, a framework for translating spatial distance to a procedural audio system is proposed. Here, depth is explored as material, situating the project within established practices of stochastic processes for procedural composition and site-specific sound-art installation. The implementation advances existing SSVA approaches through gradient-based sonification mapping — capturing contours and boundaries, mapped to wavetable synthesis geometry. The viability of real-time embedded MDE-based sonification is demonstrated, performing ondevice depth extraction and audio processing. Through public deployment, Vigil 17 suggests a broader ecology — a co-creation process, unfolding through authored technological mediation, between our device and the outside world.",
+  "abstractSha256": "ee29e45b12788d5c9334d5c63925d073c4b67cdca0aa4f6ef1cec2d3e1971dbc",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "数据声化",
+    "rankBucket": "后50%",
+    "score": 5.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "MANZ, Daniel"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "HEARN, Daniel"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对单目深度难以在嵌入式端侧实时转写为可演奏声音的问题，Vigil 17 以 SC-DepthV3 加梯度脊线到波表位移的链路在 Raspberry Pi 5 上实现 27 fps 实时声景，并在黑衣修士桥单次约 1 小时 15 分钟部署中验证可行，代价是无客观听测支撑且映射可读性模糊与续航提前耗尽。",
+  "originalTitle": "VIGIL 17: EMBEDDED MONOCULAR DEPTH ESTIMATION AND GRADIENT SONIFICATION IN SITE-SPECIFIC PRACTICE",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24025103",
+  "pdfUrl": "https://zenodo.org/api/records/24025103/files/Paper_223.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "深度轮廓如何变成波表音色：Vigil 17 嵌入式实时声景解读",
+  "recordUrl": "https://zenodo.org/records/24025103",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "175077cb194eeb777a782388c902d7031ef25eada9b3609ccf4b278e971b50dd"
+}

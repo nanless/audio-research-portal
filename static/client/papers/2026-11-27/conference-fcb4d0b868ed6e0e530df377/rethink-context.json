@@ -1,0 +1,37 @@
+{
+  "abstract": "This paper explores how visual feedback can actively shape real-time co-creative interaction between human improvisors and music AI systems. While corpus-based systems such as Somax2 offer high reactivity and sophisticated responsiveness, the lack of transparency regarding the machine’s internal state and choices can limit the human response choices to a passive reactive dynamic. To address this issue, we have developed two new user interface (UI) modules that allow the performer to “sightreading the machine”: a chord-symbol-based module for harmonic navigation (used with Thelonious Monk’s Introspection as the corpus of source) and a staff-based reading module for melodic anticipation (using the Max library bach). We discuss case studies from two live performances (ICMC2025 in Boston and the Improtech Festival at IRCAM in Paris), demonstrating how the visualization of harmonic and melodic intent transforms the humanmachine relationship into a mechanics of interplay that unfolds in real time, enabling new strategies for counterpoint, synchronization, and shared action.",
+  "abstractSha256": "2495c24e4af0b1f6b74c53c951c915bdd5306865f18ebd85c7e683f5f9f0089c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "案例研究与实践报告",
+    "primaryTask": "音乐生成",
+    "rankBucket": "后50%",
+    "score": 5.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "FIORINI, Marco"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "OKAZAKI, Miles"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对人机即兴中人只能听声追赶机器的反应滞后，本文在保留 Somax2 生成引擎下并行外挂和弦标签与 4,000 ms 谱面预读两个可视模块，使职业乐手能视谱预判意图并在两场音乐会中实现齐奏、对位与领随策展，代价是依赖爵士识谱素养、固定延迟与定性观察而无量化显著性。",
+  "originalTitle": "STRATEGIES FOR MUSICAL ENTANGLEMENT SHAPING CO-CREATIVE INTERPLAY THROUGH HARMONIC AND MELODIC VISUALIZATION OF INTENT IN SOMAX2",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24021932",
+  "pdfUrl": "https://zenodo.org/api/records/24021932/files/Paper_68.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "视谱演奏机器：和声与旋律可视化如何把人机跟随变成共创纠缠",
+  "recordUrl": "https://zenodo.org/records/24021932",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4deecff68659e564e6eea0af7a03b00d33f3ff30d1937a49c27a27e08ff53894"
+}

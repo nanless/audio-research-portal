@@ -1,0 +1,44 @@
+{
+  "abstract": "Current implementations of Real-Time Just Intonation (JI) are faced with a conundrum of precision versus compatibility. Tuning within MIDI is supported by the MIDI Tuning Standard (MTS) and pitch bend-based methods. MTS features good resolution but suffers from limited hardware support. Pitch bend-based methods provide ample compatibility but not enough granular resolution for microtonal tuning. This paper outlines an adaptive, multi-stage tuning architecture that extends the capabilities of the Web MIDI API and solves both of these problems. Within the ubiquitous music (Ubimus) research agenda for struck-string interactions, this proposed system utilises a hierarchical fallback strategy: (1) MTS for scale-based tuning, (2) an MPE mode optimised for locking the sensitivity of pitch bend to ±2 semitones for high resolution tuning, and (3) a forwardcompatible prototype engine that complies with the emerging MIDI 2.0 standard. Both MTS and MPE techniques provide resolution at least one order of magnitude finer than the deviation intervals present in equal temperament, enabling perceptually transparent adaptive tuning via native deployment in the browser.",
+  "abstractSha256": "d77e664f6950a3385c9fdf4b005dee6bf8ef8df6627b8443f0c6201ec248f62e",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "数字乐器接口设计",
+    "rankBucket": "后50%",
+    "score": 5.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Maynooth University, Maynooth, Ireland"
+      ],
+      "name": "SU, Rui"
+    },
+    {
+      "affiliations": [
+        "Maynooth University, Maynooth, Ireland"
+      ],
+      "name": "TIMONEY, Joseph"
+    },
+    {
+      "affiliations": [
+        "Federal University of Acre, Brazil",
+        "Ubiquitous Music Group"
+      ],
+      "name": "KELLER, Damián"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对浏览器中纯律精细重调与 MIDI 兼容及安全拦截之间的矛盾，提出按 SysEx 授权自动降级的 MTS 、 MPE 与 MIDI 2.0 三层架构，以约 0.0122 音分约 246 倍与约 0.0244 音分约 123 倍的分辨率余量越过 3 音分阈值，代价是 33 字节常数与每音符 6 字节的传输权衡、 15 声部复音上限与 Chromium 为主的部署限制。",
+  "originalTitle": "A MULTI-PROTOCOL ADAPTIVE MICROTUNING ARCHITECTURE: BRIDGING MTS, MPE, AND MIDI 2.0 FOR STRUCK-STRING JUST INTONATION",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24022642",
+  "pdfUrl": "https://zenodo.org/api/records/24022642/files/Paper_96.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多协议回退如何让浏览器实现纯律调音",
+  "recordUrl": "https://zenodo.org/records/24022642",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ee06fe8560b6568833d579ee0bf143300a35634b41cfaa91631d5684a833706f"
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "This paper introduces Neuralyzer, an extension to the sound analysis software Partiels developed at IRCAM. Implemented as a conversational agent coupled with a server based on the Model Context Protocol (MCP), Neuralyzer assists users in the analysis of digital audio files by facilitating parameter configuration and automating repetitive tasks. We investigate how large language models (LLMs) can introduce an intelligent assistance layer within a sound analysis environment. Particular attention is given to local inference, motivated by constraints related to accessibility, data privacy, and computational efficiency. The text retraces the technical evolution of the project, from an initial phase based on remote APIs to the integration of locally executed models and adoption of MCP, enabling structured and controlled interaction between the model and the software’s internal features without compromising application stability. The different architectures tested are critically analyzed, and initial technical and functional results are presented. Overall, this work suggests that a controlled integration of language models can make sound exploration more accessible in research, pedagogy, and musical creation contexts. These features also make it possible to use them in place of a scripting language to perform automation.",
+  "abstractSha256": "5b2a8929aad26e341747c61aff5295847037541d260ee36c671a6d9c1e9af9d0",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "音频交互",
+    "rankBucket": "后50%",
+    "score": 5.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "GUILLOT, Pierre"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对 Partiels 中离散傅里叶变换难调与 20 轨谐波分音重复建轨繁琐的问题，论文提出经模型上下文协议约束的本地大语言模型辅助层，仅凭一句自然语言提示即可批量生成 20 条分音轨并在特定笔记本上达到不足 20 次中 1 次的观察失败率，代价是仍需高内存机器且缺乏形式化评测与通用保证。",
+  "originalTitle": "NEURALYZER: AN AI CHATBOT IN PARTIELS",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24024340",
+  "pdfUrl": "https://zenodo.org/api/records/24024340/files/Paper_179.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "用对话代替脚本：在声音分析软件中安全调用本地大语言模型",
+  "recordUrl": "https://zenodo.org/records/24024340",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "9cb278f51fd6a77e79beea6b5bc78629179456ce6f43d33a03c4ee5c3faaadae"
+}

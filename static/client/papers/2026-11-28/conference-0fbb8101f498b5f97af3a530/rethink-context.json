@@ -1,0 +1,43 @@
+{
+  "abstract": "We present MuSA Voice, an open, web-based platform for reflective feedback on vocal technique. The system deploys specialised Vocal Technique Classification (VTC) using two large pretrained audio models, CLAP and Whisper, trained separately by singer gender and modulation type (pitch and timbre), within an analysis pipeline that visualises technique usage across a recording. Applying these models to VTC for the first time, we find that Whisper achieves state-of-the-art accuracy and CLAP offers a competitive lightweight alternative, consistent with their strong generalisation to downstream audio tasks. MuSA employs descriptive rather than corrective feedback design to support reflection and development of individual expression. We further conduct the first cross-dataset generalisation evaluation of VTC, using GTSinger, which shows that generalisation to real-world singing remains an open challenge. Model performance is evaluated on VocalSet, and system performance is characterised on a real deployment server. MuSA Voice integrates these models into a deployed, pedagogically motivated platform, offering a starting point for technique-aware feedback tools for singers.",
+  "abstractSha256": "3cad7d4f4a0b12d95ddfd3df7c043b4a6c9f83cda8863c93cc81f7fbf7dc65e3",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "音频分类",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "HÄÄRÄ, Suvi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "OKTAY, Isabelle"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "RAMÍREZ-MELÉNDEZ, Rafael"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对歌唱训练缺少表现维度自动反馈的问题， MuSA Voice 以性别与调制类型特化的 Whisper 与 CLAP 分类器在 500 ms 分辨率下输出技巧分布可视化，在 VocalSet 上以女性 10 路 F1 为 0.936 取得特化最优，却以跨数据集大幅下跌与 92 秒级延迟为代价并坚持描述性设计以支撑反思。",
+  "originalTitle": "MUSA VOICE: AN INTELLIGENT PLATFORM FOR AUTOMATED, REFLECTIVE VOCAL TECHNIQUE ANALYSIS",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24023468",
+  "pdfUrl": "https://zenodo.org/api/records/24023468/files/Paper_133.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "MuSA Voice 用特化分类器支撑歌唱技巧的描述性反馈",
+  "recordUrl": "https://zenodo.org/records/24023468",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b5d29180a19f95cd8417f86f316c34fd41769fe7a7cd3e1a259ebf87bbed21d5"
+}

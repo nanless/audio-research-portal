@@ -1,0 +1,55 @@
+{
+  "abstract": "Measuring neural audio synthesizers’ performance is now routinely conducted using distribution based metrics such as the Frechet Audio Distance (FAD). Although this met-´ ric can be correlated with human perception, it offers limited interpretability beyond ranking different approaches. In this paper, we introduce a deep neural timbre trait predictor composed of a pretrained audio neural embedding (CLAP), and a shallow learnable component. The latter is trained using the RWC musical instrument database and human judgments of 20 timbre descriptions (e.g., woody, percussive, rumbling, etc.) for 31 instruments. The resulting model shows strong correlation with average human ratings (r = 0.66, p < 0.001). We then demonstrate the benefit of this predictor for evaluating the performance of TokenSynth, a neural sound synthesizer. First, the Mean Absolute Error (MAE) computed over the set of generated sounds under different conditioning modalities of the model provides the same ranking as a FAD computed with the RWC database as a reference, suggesting that the proposed predictors are able to provide equivalent information on a distributional basis. Second, because the model is able to qualitatively analyze isolated sounds, we can determine which generated sounds could be improved and identify specific timbral dimensions that need adjustment.",
+  "abstractSha256": "1460d799942ef043075cb41f12d4588fb01416f15b83aa159064aeb3139ce8ba",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "HASLE CAUCHY, Theo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "TAILLEUR, Modan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "REYMORE, Lindsey"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "ROCHE, Fanny"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "LAGRANGE, Mathieu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对分布距离只能排序无法定位音色缺陷的问题，本文用冻结 CLAP 嵌入加浅层多层感知器预测 20 维人类音色画像，以 .663 的相关接近人类一致性并复现合成器排序，代价是依赖典型性假设与少样本偏差且无人工听测验证。",
+  "originalTitle": "PREDICTING TIMBRE TRAITS FOR INTERPRETABLE ASSESSMENT OF MUSICAL SOUND SYNTHESIZERS",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24021991",
+  "pdfUrl": "https://zenodo.org/api/records/24021991/files/Paper_74.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "用可解释音色画像补充分布距离评估乐器合成器",
+  "recordUrl": "https://zenodo.org/records/24021991",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "43da59206ffa7d87692fa95485228edfc2ae1367c34f96b265d43cca6e41a9ca"
+}

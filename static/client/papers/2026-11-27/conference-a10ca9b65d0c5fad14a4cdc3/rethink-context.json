@@ -1,0 +1,31 @@
+{
+  "abstract": "This paper presents a real-time audiovisual composition framework in which sound and image are shaped by the same stochastic decisions, producing structurally coupled output without post-hoc synchronisation. Built entirely within Unreal Engine 5, the system uses a weighted-probability scheduler to simultaneously select from five heterogeneous sound engines, implemented in MetaSounds using analogue-modelled synthesis, granular processing, and sample playback, and route the resulting amplitude envelopes to Niagara GPU particle systems, shaping mesh speed, birth rate, force, and scale in real time. The framework externalises compositional decision-making into a generative system: the composer authors a possibility space of gestural and textural audiovisual behaviours, and the scheduler navigates it in real time, producing structurally guaranteed synchresis through shared kineto-morphological evolution. The system deploys from a single project to three presentation modes, mobile augmented reality, virtual reality on Meta Quest, and projection, preserving the parametric audiovisual bond while reshaping the audience’s spatial relationship to the work. The framework is demonstrated through the generative audiovisual work Organic Reflections. Keywords: audiovisual composition, real-time synthesis, parameter mapping, particle systems, Unreal Engine 5, MetaSounds, Niagara, visual music A video demonstration of Organic Reflections is available at: https://youtu.be/AJKcg9nryEQ An archived audiovisual documentation is available at: doi.org/10.5281/zenodo.20710728",
+  "abstractSha256": "d009318ce4d9a348c93da02304c357e9713185542baad489b6bb21bb0c69b837",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "信号处理",
+    "primaryTask": "音视频生成",
+    "rankBucket": "后50%",
+    "score": 5.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of California, Santa Barbara, CA, USA"
+      ],
+      "name": "CAGLARCAN, Deniz"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对事后对齐难以保证声画同源的问题，本文在同一个 Unreal Engine 5 工程内以平稳无记忆加权随机调度同时驱动 5 路 MetaSounds 合成与 Niagara 粒子参数，用共享振幅包络实现结构耦合并覆盖移动 AR、VR 与投影三端呈现，展览观察到有机感与手势融合，但结论建立在非受控观察与作者听感调参之上且映射单向、权重与开销未公开。",
+  "originalTitle": "ORGANIC REFLECTIONS: A STOCHASTIC FRAMEWORK FOR REAL-TIME AUDIOVISUAL COMPOSITION ACROSS AR, VR, AND PROJECTION",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24025327",
+  "pdfUrl": "https://zenodo.org/api/records/24025327/files/Paper_259.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "同一随机源同时谱写声音与图像的跨端实时视听作曲",
+  "recordUrl": "https://zenodo.org/records/24025327",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "fefac7d64407cbdfd860098e4bbd1b124cd7da3ce68e3333e3768f436bef0023"
+}

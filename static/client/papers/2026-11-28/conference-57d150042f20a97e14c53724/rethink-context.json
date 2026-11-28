@@ -1,0 +1,31 @@
+{
+  "abstract": "Spatialization has become a central dimension of electroacoustic music, yet compositional approaches often remain tied to specific rendering technologies such as Wave Field Synthesis, Ambisonics, or multichannel diffusion. This dependency raises a compositional challenge: how can spatial structures remain meaningful across different spatial audio systems? This paper proposes Spatial Grammar as a compositional framework that separates spatial structure from rendering technologies. Drawing on spectromorphological theory, spatial perception, and perceptual articulation, the framework organizes spatial processes across multiple levels—parametric, functional, syntactic, and gestural—through which spatial relationships contribute to musical form and perceptual organization. The approach is developed through the electroacoustic work Risonanze, originally composed in a Wave Field Synthesis environment, where spatial parameters directly influence sound generation and transformation. Its translation into an eight-channel configuration highlights the limitations of system-dependent spatial composition. To address this issue, the paper presents a compositional tool that translates spatial structures across rendering environments via intermediate data representations. More broadly, the study proposes a compositional paradigm in which spatial structure is decoupled from rendering, allowing space to function as an active and transferable dimension of musical organization.",
+  "abstractSha256": "d818360534a5d9d9b55309dd3105efd633ec7c06f3cb073ca0e46a19bd4b0a49",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "理论研究",
+    "primaryMethod": "案例研究与实践报告",
+    "primaryTask": "空间音频渲染",
+    "rankBucket": "后50%",
+    "score": 5.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Conservatorio di Musica Umberto Giordano, Foggia, Italy"
+      ],
+      "name": "PAVIA, Marcela"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对空间作曲与特定渲染系统绑定而难以迁移的问题，论文提出区分参数、手势、功能与句法的空间语法并以中间表示转译轨迹，以 Risonanze 从波场合成到 8 通道的改编中保留从融合统一到外化多元的功能重组为证，代价是放弃参数逐点保真且暂无感知等价测量与自动化工具。",
+  "originalTitle": "FROM SPATIALIZATION TO SPATIAL STRUCTURE: A SPATIAL GRAMMAR FOR ELECTROACOUSTIC COMPOSITION",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24022547",
+  "pdfUrl": "https://zenodo.org/api/records/24022547/files/Paper_88.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "从空间化到空间结构：电声作曲中可迁移的空间语法",
+  "recordUrl": "https://zenodo.org/records/24022547",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "bd5f911944c9bd1aa0b49881218db123446d3b6e846ac2b906f584b51502458d"
+}

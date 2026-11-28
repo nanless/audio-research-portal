@@ -1,0 +1,49 @@
+{
+  "abstract": "Musical pattern discovery is central in computational music analysis, as repeated structures reveal information about compositional intentions and listener perceptions. Traditional symbolic pattern discovery methods usually extract all repeating patterns in musical data but sometimes discover many patterns that are musically irrelevant. To overcome these limitations, we introduce in this paper a method based on mathematical morphology that specifically targets patterns repeated at exact regular time intervals. By analyzing the length of the extracted patterns, our approach provides insights into the rhythmic signature of a piece and enables automatic structural analysis. We apply this method to Polygondwanaland by King Gizzard & The Lizard Wizard to describe its rhythmic complexity and extensive use of polymetric structures. The proposed approach extracts fewer patterns than state-of-the-art algorithms while significantly reducing computation time. These results highlight both the analytical potential of the method for musicological study and its effectiveness as a computational tool for large-scale pattern discovery.",
+  "abstractSha256": "df047fcd365e33185c43307e6b7c196f9972b0ac813dc4cd68a5492346aece21",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "音乐结构分析",
+    "rankBucket": "前50%",
+    "score": 6.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "DANIEL, Mathys"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "LASCABETTES, Paul"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "ANDREATTA, Moreno"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "BLOCH, Isabelle"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对符号音乐穷举发现模式过多过慢且难对应节拍的问题，论文提出只用等间隔水平结构元做腐蚀并经开窗、精炼与紧凑度筛选输出节拍可读模式，在 44 分钟复节拍专辑上将输出压缩至数百分之一并平均提速 11.8 倍，代价是仅捕获精确等间隔重复且依赖周期性适配的数据与缺人声的表示。",
+  "originalTitle": "MUSICAL PATTERN DISCOVERY AT REGULAR TIME INTERVALS THROUGH MATHEMATICAL MORPHOLOGY: AN APPLICATION TO POLYMETRIC STRUCTURE ANALYSIS",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24023277",
+  "pdfUrl": "https://zenodo.org/api/records/24023277/files/Paper_127.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "只找等间隔精确重复：数学形态学的复节拍结构分析",
+  "recordUrl": "https://zenodo.org/records/24023277",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "7f168edaa4aeafdb8e7810dc17cb426105275adba494a48b19649d6a201706dd"
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "Chelys Sonorum is a hybrid electroacoustic guitar that combines hexaphonic electromagnetic sustain and motorized string-tension control to investigate quasiautonomous sound production. Each string integrates an independent pickup-exciter pair for sustained selfresonance, while six geared DC motors adjust tuning in real time via Arduino and a Max control patch. A control pipeline based on loudness, pitch, and spectral descriptors modulates feedback response and an auto-tuning system during operation. The paper documents the design of the instrument and reports on its deployment in the installation I’ve Used to Play It, presented at the To Listen To 2025 festival in Turin, as a case study of long-duration operation in a public installation context. In this setting, a database of popular music riffs was used to destabilize the feedback and to force transitions. The installation demonstrated robust long-duration operation with limited technical intervention, while also revealing limitations in chroma-based analysis under feedback-driven conditions.",
+  "abstractSha256": "aeb6b55e5695eb2d319b3ac4a935cffa738b3df4e3b6fa2a4ac47a4e7523f276",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "硬件系统设计与验证",
+    "primaryTask": "数字乐器接口设计",
+    "rankBucket": "后50%",
+    "score": 5.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Conservatorio Statale di Musica ”Giuseppe Verdi” di Torino, Turin, Italy"
+      ],
+      "name": "DIANA, Guglielmo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对电磁反馈延音与实时调弦难以在无人值守下长期稳定共存的问题，Chelys Sonorum 以六路独立拾音激励对、六路电机调弦与基于响度音高频谱的 Max 控制闭环实现准自主演化，并在都灵两周每天约 4 小时的公共装置中证明了热与调音稳定性，代价是色度分析在锁定高次谐波时失效导致流行素材多不可辨。",
+  "originalTitle": "CHELYS SONORUM: A QUASI-AUTONOMOUS GUITAR",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24022100",
+  "pdfUrl": "https://zenodo.org/api/records/24022100/files/Paper_78.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "准自主吉他如何用反馈延音与电机调弦实现长时间无人值守演奏",
+  "recordUrl": "https://zenodo.org/records/24022100",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "312e599f4ea44a3a354f1a90afd542600cd14f050e3a54c216b52c9b88f0f1a7"
+}

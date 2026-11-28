@@ -1,0 +1,43 @@
+{
+  "abstract": "Style-specific accompaniment generation aims to produce accompaniment for a given melody in a target style. Despite the success of recent methods like deep neural networks (DNNs) and hidden Markov models, they have several shortcomings. To adapt to different styles, they require separate training on style-specific datasets, increasing total training time. Training on mixed-style datasets can result in diluted, inconsistent outputs. Moreover, they cannot handle section closure and global music structure effectively. The proposed method, FlexFlow, overcomes the shortcomings of existing methods by formulating style-specific accompaniment generation as a constrained discrete optimization problem. It defines style as the pitch progression in user-specified reference phrases, enabling adaptation to any target style expressed in those references. It can generate accompaniment with as little as one reference phrase. It adopts a training-free approach that adjusts individual pitches to satisfy chord constraints while preserving pitch direction and pitch difference of reference phrases. It can handle section closure, contrast and phrase repetition to match the structure of full-length melodies. Performance tests and a user study indicate that FlexFlow’s accompaniments are more harmonious than those of comparable DNNs and its quality is closer to human-composed accompaniments compared to that of DNNs.",
+  "abstractSha256": "708dac52c01655262056a4bd2dae1ab9bf79579026e43ca6e39b9ecde1428367",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "约束数值优化",
+    "primaryTask": "符号音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science, National University of Singapore, Singapore"
+      ],
+      "name": "LEW, Stephanie"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, National University of Singapore, Singapore"
+      ],
+      "name": "LEOW, Wee Kheng"
+    },
+    {
+      "affiliations": [
+        "Centre for Music and Health, Yong Siew Toh Conservatory of Music, National University of Singapore, Singapore"
+      ],
+      "name": "AGRES, Kat R."
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对给定旋律生成目标风格伴奏时既有网络需分风格训练且缺失闭合与结构控制的问题，FlexFlow 以单个参考乐句的离散音高优化实现免训练生成，在定量指标与 40 位听众投票中和谐性优于可比网络，代价是依赖用户提供的准确和弦、参考与结构标注且除闭合外保留原节奏。",
+  "originalTitle": "STYLE-SPECIFIC ACCOMPANIMENT GENERATION VIA CONSTRAINED DISCRETE OPTIMIZATION",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24023186",
+  "pdfUrl": "https://zenodo.org/api/records/24023186/files/Paper_126.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "单参考乐句的免训练风格伴奏：约束离散优化如何保留音高进行",
+  "recordUrl": "https://zenodo.org/records/24023186",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d31456c36a780566443c95959ca5ae2980c7a3cb2f927798ef6395e8957f6679"
+}

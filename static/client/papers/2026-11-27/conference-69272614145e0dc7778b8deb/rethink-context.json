@@ -1,0 +1,37 @@
+{
+  "abstract": "Real-time, controllable music generation is important for interactive applications, yet many state-of-the-art systems remain oriented toward offline synthesis, with limited support for responsive interaction. In this work, we present InteractiveMusicFlow (IMF), a compact generative framework based on latent flow matching for low-latency music generation. IMF extends a text-to-audio flow matching backbone with audio-context conditioning and multi-task training, enabling a unified model that supports text-tomusic generation, audio continuation, and text-instructed editing. Across MusicCaps and MusDB benchmarks, IMF demonstrates a consistent pattern: it achieves substantially lower inference latency than diffusion-based baselines, while producing outputs that remain broadly aligned with the target data distribution under standard evaluation metrics. At the same time, IMF does not yet match stronger offline models in perceptual fidelity or fine-grained control, particularly in tasks requiring precise source preservation. We view these results as evidence that flow matching provides a practical foundation for interactive music systems, where responsiveness and flexible control are essential.",
+  "abstractSha256": "e4322b9cd096e1a8c79b0e37b1bc7ed029f2d11feebe1b77488dadca85c622f3",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "MA, Yinghao"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "GAMPER, Hannes"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对离线系统延迟高且难以续写与编辑的问题，论文提出 515M 参数的潜在整流流匹配统一模型 IMF ，在 MusicCaps 与 MusDB18-HQ 上以 RTF 0.2 实现约 7 倍加速并在 KL 与 FD 统计上接近目标分布，代价是 FAD 与 CLAP 感知保真度落后且乐器去除仍不可靠。",
+  "originalTitle": "TOWARD INSTRUCTION-GUIDED INTERACTIVE LOW-LATENCY GENERATION FOR ACOUSTIC MUSIC",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24024008",
+  "pdfUrl": "https://zenodo.org/api/records/24024008/files/Paper_159.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "面向交互的低延迟音乐生成：统一文本生成、续写与指令编辑的流匹配框架",
+  "recordUrl": "https://zenodo.org/records/24024008",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2103ebb837743207c8a0115e394403adad8225a82e3fa298cff208df2c9063ca"
+}

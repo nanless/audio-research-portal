@@ -1,0 +1,43 @@
+{
+  "abstract": "How do different musical traditions achieve tonal coherence? Most computational measures to date have analysed tonal coherence in terms of a single dimension, whereas multi-dimensional analyses have not been sufficiently explored. We propose a new model drawing on the concept of the Tonnetz—we define two partially independent measures: tonal focus, the concentration of pitch content near a tonal center; and tonal connection, the degree to which pitch content reflects structured intervallic pathways back to that center. Analyzing over 2,800 pieces from Western classical and popular traditions, we find that these traditions occupy overlapping yet distinguishable regions of the two-dimensional space. Popular music shows higher tonal focus, while classical music exhibits higher tonal connection. Our complementary measures ground the differences between different tonal styles in quantitative evidence, and offer interpretable dimensions for computational music analysis and controllable generation.",
+  "abstractSha256": "e4e9352e7c35eafd780a107e81602151dd7d51870379fbaf2f94ce828f501f5f",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "XU, Weilun"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "HALL, Edward"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "ROHRMEIER, Martin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对单维音高统计难以区分调性策略的问题，提出聚焦与连通两个 Tonnetz 度量，在 1,280 首古典与 1,569 首流行作品上发现流行更聚焦而古典更连通且权重更具层级，代价是静态单中心假设与 MIDI 拼写噪声使结论限于分布层面。",
+  "originalTitle": "DIACHRONIC MODELING OF TONAL COHERENCE ON THE TONNETZ ACROSS CLASSICAL AND POPULAR REPERTOIRES",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24025187",
+  "pdfUrl": "https://zenodo.org/api/records/24025187/files/Paper_229.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "调性连贯的二维刻画：聚焦与连通如何区分古典与流行",
+  "recordUrl": "https://zenodo.org/records/24025187",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "c3b31a1cad680b7e3a378a0e551c50a21a97628a5fa54dc943515104e031bbd5"
+}

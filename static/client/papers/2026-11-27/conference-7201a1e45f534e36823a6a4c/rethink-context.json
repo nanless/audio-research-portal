@@ -1,0 +1,49 @@
+{
+  "abstract": "This paper introduces a grey-box approach for automatic guitar amplifier modeling based on evolutionary optimization. We propose a generic digital amplifier model implemented in the Faust programming language, combining domain knowledge of tube amplification with parameterized signal processing blocks. The model includes four nonlinear gain stages, tone shaping, and filtering components, resulting in a 33-parameter system. Parameter estimation is performed using an evolutionary strategy, guided by a compound loss function designed to capture spectral, temporal, and dynamic characteristics of the target amplifier. Experiments conducted on a dataset of 94 reference models demonstrate rapid convergence the proposed approach offers a computationally efficient alternative to neural methods and eliminates the need for manual parameter tuning.",
+  "abstractSha256": "9dedd13a46f94085e5bb66f79cdbc559f89bc05042e153d0312d805e3a6a923d",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "进化优化",
+    "primaryTask": "声音合成器反演",
+    "rankBucket": "后50%",
+    "score": 5.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Grame, Grame-CNCM, INSA Lyon, Inria, CITI, UR3720, 69621 Villeurbanne, France"
+      ],
+      "name": "QUIÉDEVILLE, Benjamin"
+    },
+    {
+      "affiliations": [
+        "INSA Lyon, INSA Lyon, Inria, CITI, UR3720, 69621 Villeurbanne, France"
+      ],
+      "name": "RISSET, Tanguy"
+    },
+    {
+      "affiliations": [
+        "INRIA, Inria, INSA Lyon, CITI, UR3720, 69621 Villeurbanne, France"
+      ],
+      "name": "MICHON, Romain"
+    },
+    {
+      "affiliations": [
+        "Grame, Grame-CNCM, INSA Lyon, Inria, CITI, UR3720, 69621 Villeurbanne, France"
+      ],
+      "name": "LETZ, Stéphane"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对电子管吉他放大器手动调参繁琐与神经建模开销大的问题，该文提出基于 Faust 的 33 个参数四级灰盒模型并以进化策略在约 13 秒探测信号上自动寻参，在 94 个无箱体模型上平均约 550 秒收敛到平均损失 96.00 并接近目标听感，代价是低增益拓扑失配偏离大且仅有非正式听感评价。",
+  "originalTitle": "AN EVOLUTIONARY ALGORITHM FOR AUTOMATIC GUITAR AMPLIFIER MODELING",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24024442",
+  "pdfUrl": "https://zenodo.org/api/records/24024442/files/Paper_186.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "进化算法自动匹配吉他放大器： 33 个参数灰盒模型的快速调参路径",
+  "recordUrl": "https://zenodo.org/records/24024442",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "862185bcb573fc263def2f12f8cd6148e8d55a60b9edc559771b1156dce011a1"
+}

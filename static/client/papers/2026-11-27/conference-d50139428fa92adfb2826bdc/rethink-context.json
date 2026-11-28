@@ -1,0 +1,37 @@
+{
+  "abstract": "Reharmonisation is a core mechanism through which jazz improvisers shape cadential drive, local tension, and harmonic direction. This paper proposes an interpretable grammar of jazz reharmonisation consisting of 10 generative rules (19 including subrules), derived from a corpus of 30 piano improvisations using left-hand voicings as evidence of harmonic intent and informed by established accounts of harmonic function and jazz reharmonisation. The grammar formalizes recurrent mechanisms including quality reinterpretation, tritone substitution, cadential insertion and omission, diminished interpolation, and chromatic approach. Evaluation suggests that reharmonisation is widespread and frequently compositional. In the 30-improvisation source corpus, 50.5% of 192 annotated occurrences require multi-rule primary explanations, and 25.5% admit a second annotated explanation. In an external validation on 30 additional improvisations, the fixed rule inventory achieves full coverage of 350/350 under the present annotation protocol, with 60.6% of occurrences requiring multi-rule explanations and 26.0% admitting a second annotated explanation. These results suggest that the rule inventory transfers beyond the source corpus. Implemented in an explainable prototype (“Reharmonizer”), the transformation grammar generates alternative reharmonisations with explicit derivation traces. The study thus extends grammar-based harmonic modeling to improvisational reharmonisation and offers a compact rule inventory for analysis, computation, and pedagogy.",
+  "abstractSha256": "4e71a142df1f82ac5dcc76b899a750f2934e14bbdce39408bc2890e14f310ad3",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "音乐分析",
+    "rankBucket": "后50%",
+    "score": 5.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "KONSTANTELAKIS, George"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "ANAGNOSTOPOULOU, Christina"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对爵士即兴偏离标准进行难以用单标签说清的问题，本文提出 10 条生成规则、计入子规则共 19 条的可组合重写文法并用可解释原型验证，在外部 30 首 350 个片段上实现 350 / 350 全覆盖且 60.6% 需多规则解释，代价是覆盖依赖作者标注协议与功能调性边界且无听测与跨标注者验证。",
+  "originalTitle": "REHARMONISATION GRAMMAR RULES IN JAZZ IMPROVISATION",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24024521",
+  "pdfUrl": "https://zenodo.org/api/records/24024521/files/Paper_195.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "爵士即兴再和声的十条可组合重写文法",
+  "recordUrl": "https://zenodo.org/records/24024521",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b24c4dae4c8dd58972e35b65f32e91449a673b8e72a08026be6c72bbe5912bfd"
+}

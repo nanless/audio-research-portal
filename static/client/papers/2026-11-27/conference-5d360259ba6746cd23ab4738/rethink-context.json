@@ -1,0 +1,31 @@
+{
+  "abstract": "Music Structure Analysis (MSA) aims to uncover the highlevel organization of musical pieces. State-of-the-art methods are often based on supervised deep learning, but these methods are bottlenecked by the need for heavily annotated data and inherent structural ambiguities. In this paper, we propose an unsupervised evaluation of nine opensource, generic pre-trained deep audio models, on MSA. For each model, we extract barwise embeddings and segment them using three unsupervised segmentation algorithms (Foote’s checkerboard kernels, spectral clustering, and Correlation Block-Matching (CBM)), focusing exclusively on boundary retrieval. Our results demonstrate that modern, generic deep embeddings generally outperform traditional spectrogram-based baselines, but not systematically. Furthermore, our unsupervised boundary estimation methodology generally yields stronger performance than recent linear probing baselines. Among the evaluated techniques, the CBM algorithm consistently emerges as the most effective downstream segmentation method. Finally, we highlight the artificial inflation of standard evaluation metrics and advocate for the systematic adoption of “trimming”, or even “double trimming” annotations to establish more rigorous MSA evaluation standards.",
+  "abstractSha256": "688278e536055c093a2b02933ab5685eed1b8c99492c04160bff67e013c706d6",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音乐结构分析",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "MARMORET, Axel"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文用冻结的 9 个通用音频模型的小节嵌入加三种无监督切分只做边界找回，最优组合 MATPAC++ 加 CBM 在 RWC-Pop 上达到 F0.5s 69.26% 与 F3s 82.13% 接近全监督水平，但优势依赖事后选优且在 SALAMI 上被传统基线反超，修剪后虚高分数大幅回落。",
+  "originalTitle": "UNSUPERVISED EVALUATION OF DEEP AUDIO EMBEDDINGS FOR MUSIC STRUCTURE ANALYSIS",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24024236",
+  "pdfUrl": "https://zenodo.org/api/records/24024236/files/Paper_171.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "冻结通用音频嵌入能否支撑无监督音乐结构边界检索",
+  "recordUrl": "https://zenodo.org/records/24024236",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "88a5d6d836298002d7bdc3fc1da0a3c41c7a9fa9cfdbfd9d7c2690118ae43795"
+}

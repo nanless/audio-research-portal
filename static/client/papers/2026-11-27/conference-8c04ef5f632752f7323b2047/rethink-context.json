@@ -1,0 +1,43 @@
+{
+  "abstract": "This paper explores how hierarchical RetrievalAugmented Generation (RAG) can support natural language interaction with multimodal music datasets. Such datasets consist of heterogeneous data formats that are difficult to explore with conventional file-based or metadata-driven tools. We present a lightweight prototype that combines multimodal feature extraction with vector-based semantic retrieval and a locally deployed Llama model (via Jan) to enable semantic querying and question–answering across data sources. We evaluate the system using crossmodal retrieval and dataset summarization, demonstrating its ability to integrate information across the dataset and generate contextually appropriate responses. Our results show that the system reduces interaction costs by over 50% while maintaining high retrieval accuracy. Results also suggest that the system can synthesize evidence from different data types to answer complex questions and uncover relationships within datasets that are otherwise difficult to access manually.",
+  "abstractSha256": "e0379a63e64a3b66c1af2a5c7e3f568b59aeb00d8534a8d81524a6e3bbdd13c4",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "检索增强",
+    "primaryTask": "通用多模态问答",
+    "rankBucket": "后50%",
+    "score": 5.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "CHRISTODOULOU, Anna-Maria"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "GLETTE, Kyrre"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "JENSENIUS, Alexander Refsum"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多模态音乐档案难以跨文件探索的问题，论文用同一文本嵌入加文件夹与文件双层检索与本地大语言模型综合回答，在 56 组问答上取得 0.78 的模态准确率与 4.09 分左右的人工评分，代价是启发式口径可能高估语义正确性且本地小模型存在事实与格式错误。",
+  "originalTitle": "HIERARCHICAL RETRIEVAL-AUGMENTED GENERATION FOR MULTIMODAL MUSIC QUESTION–ANSWERING USING VECTOR-BASED SEMANTIC RETRIEVAL",
+  "paperId": "conference:smc:2026:conference-paper-id:zenodo-24025216",
+  "pdfUrl": "https://zenodo.org/api/records/24025216/files/Paper_233.pdf/content",
+  "publicUrlAvailability": "available",
+  "readerTitle": "分层检索增强如何支持多模态音乐问答",
+  "recordUrl": "https://zenodo.org/records/24025216",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6d8dca17298fa15920affc2eb072b2cf539659f02696bd21f44f4ed977d01fb8"
+}
