@@ -1,0 +1,49 @@
+{
+  "abstract": "How much audio is needed to fully observe a multilingual ASR model’s learned sub-token inventory across languages, and does data disparity in multilingual pre-training affect how these tokens are utilized during inference? We address this question by analyzing Whisper’s decoding behavior during inference across 49 languages. By logging decoding candidate sub-tokens and tracking their cumulative discovery over time, we study the utilization pattern of the model’s sub-token space. Results show that the total number of discovered tokens remains largely independent of a language’s pre-training hours, indicating that data disparity does not strongly influence lexical diversity in the model’s hypothesis space. Sub-token discovery rates follow a consistent exponential saturation pattern across languages, suggesting a stable time window after which additional audio yields minimal new token activation. We refer to this convergence threshold as acoustic saturation time AST. Further analyses of rank–frequency distributions reveal Zipf-like patterns better modeled by a Zipf–Mandelbrot law, and mean sub-token length shows a positive correlation with resource level. Additionally, those metrics show more favorable patterns for languages in the Latin script than those in scripts such as Cyrillic, CJK and Semitic. Together, our study suggests that sub-token utilization during multilingual ASR inference is constrained more by the statistical, typological, and orthographical structure of the speech than by training data scale, providing an empirical basis for more equitable corpus construction and cross-lingual evaluation.",
+  "abstractSha256": "c43b92a2340a0799674b8c0f622708e9ad2010cf3e32bcfd10df44c081886f16",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Linguistics, University of Washington, Seattle, WA, USA"
+      ],
+      "name": "Siyu Liang"
+    },
+    {
+      "affiliations": [
+        "ALTAE, Université Paris Cité, F-75013 Paris, France"
+      ],
+      "name": "Nicolas Ballier"
+    },
+    {
+      "affiliations": [
+        "Department of Linguistics, University of Washington, Seattle, WA, USA"
+      ],
+      "name": "Gina-Anne Levow"
+    },
+    {
+      "affiliations": [
+        "Department of Linguistics, University of Washington, Seattle, WA, USA"
+      ],
+      "name": "Richard Wright"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以冻结 Whisper 在 49 种语言上的前 50 候选累计发现为探针，证明 120 分钟发现广度与预训练时长基本无关而主要由文字体系决定，并给出约 2 小时的声学饱和时间作为语料充分性标准，其代价是结论仅在朗读语音与单一字节对编码模型下成立。",
+  "originalTitle": "The Limits of Data Scaling: Sub-token Utilization and Acoustic Saturation in Multilingual ASR",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.457",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.457.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "数据规模之外：多语言识别中子词利用与声学饱和的限度",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.457/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "15fcf0342d3fcd7c45196fb77e3df7521244b5400b757b5f2f699b4cbd4418f2"
+}

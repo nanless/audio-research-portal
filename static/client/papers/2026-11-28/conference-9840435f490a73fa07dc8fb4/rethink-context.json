@@ -1,0 +1,61 @@
+{
+  "abstract": "Taiwanese Hakka is a low-resource, endangered language that poses significant challenges for automatic speech recognition (ASR), including high dialectal variability and the presence of two distinct writing systems (Hanzi and Pinyin). Traditional ASR models often encounter difficulties in this context, as they tend to conflate essential linguistic content with dialect-specific variations across both phonological and lexical dimensions. To address these challenges, we propose a unified framework grounded in the Recurrent Neural Network Transducers (RNN-T). Central to our approach is the introduction of dialect-aware modeling strategies designed to disentangle dialectal ”style” from linguistic ”content”, which enhances the model’s capacity to learn robust and generalized representations. Additionally, the framework employs parameter-efficient prediction networks to concurrently model ASR (Hanzi and Pinyin). We demonstrate that these tasks create a powerful synergy, wherein the cross-script objective serves as a mutual regularizer to improve the primary ASR tasks. Experiments conducted on the HAT corpus reveal that our model achieves 57.00% and 40.41% relative error rate reduction on Hanzi and Pinyin ASR, respectively. To our knowledge, this is the first systematic investigation into the impact of Hakka dialectal variations on ASR and the first single model capable of jointly addressing these tasks.",
+  "abstractSha256": "3eea3b5bb35cd812ee81f348eb3e6abf2e94a7c37e24faab3f45908c98b88a1b",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多任务学习",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Peng An-Ci"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Kuan-Tang Huang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Tien-Hong Lo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Hung-Shin Lee"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Hsin-Min Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Berlin Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对低资源台湾客家话方言分歧与汉字拼音双文字需求，本文以共享编码器加双解码器多任务换能器结合编码器侧感知与交错序列条件实现解耦，最终组合相对单任务基线降低汉字错误率 57.00% 与拼音错误率 40.41% ，代价是参数量从 71.73 M 增至 78.71 M 且结论仅限 3 种方言与单卡测速条件。",
+  "originalTitle": "Efficient Dialect-Aware Modeling and Conditioning for Low-Resource Taiwanese Hakka Speech Processing",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.491",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.491.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "方言感知与双文字联合如何提升低资源台湾客家话识别",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.491/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d8ee23e38318409ba7a56f6e1a86f2c74f4ff7a32ea598b86455771fac75b858"
+}

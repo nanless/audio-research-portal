@@ -1,0 +1,49 @@
+{
+  "abstract": "We present M3-SLU, a new multimodal large language model (MLLM) benchmark for evaluating multi-speaker, multi-turn spoken language understanding. While recent models show strong performance in speech and text comprehension, they still struggle with speaker-attributed reasoning, the ability to understand who said what and when in natural conversations. M3-SLU is built from four open corpora (CHiME-6, MELD, MultiDialog, and AMI) and comprises over 12,000 validated instances with paired audio, transcripts, and metadata. It includes two tasks: (1) Speaker-Attributed Question Answering and (2) Speaker Attribution via Utterance Matching. We provide baseline results for both cascaded pipelines and end-to-end MLLMs, evaluated using an LLM-as-Judge and accuracy metrics. Results show that while models can capture what was said, they often fail to identify who said it, revealing a key gap in speaker-aware dialogue understanding. M3-SLU offers as a challenging benchmark to advance research in speaker-aware multimodal understanding.",
+  "abstractSha256": "403b8ddf5e85c9605e1f54353200aeaa802bc108ed5507f1588b1b3536b986b1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "口语理解",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Industrial Engineering, Yonsei University, Seoul, Republic of Korea"
+      ],
+      "name": "Yejin Kwon"
+    },
+    {
+      "affiliations": [
+        "Department of Industrial Engineering, Yonsei University, Seoul, Republic of Korea"
+      ],
+      "name": "Taewoo Kang"
+    },
+    {
+      "affiliations": [
+        "Department of Industrial Engineering, Yonsei University, Seoul, Republic of Korea"
+      ],
+      "name": "Hyunsoo Yoon"
+    },
+    {
+      "affiliations": [
+        "Department of Industrial Engineering, Yonsei University, Seoul, Republic of Korea"
+      ],
+      "name": "Chang Ouk Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长时多人对话中模型能听懂内容却分不清说话人的问题，M3-SLU 用 11,954 个真实长段实例与归属问答加话语匹配两类任务证明即使提供完美转写金标准任务 2 准确率仍不足 0.66 而端到端小模型在任务 1 上低至 0.0602，代价是评测依赖 GPT-4o 裁判且仅覆盖英语。",
+  "originalTitle": "M3-SLU: Evaluating Speaker-Attributed Reasoning in Multimodal Large Language Models",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.451",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.451.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "听懂内容不等于分清说话人：M3-SLU 长对话归属推理评测解读",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.451/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "01a1d698d1213e0fd5a5c03876e671585d873f3e4e89f05e28b719581b1e4f18"
+}

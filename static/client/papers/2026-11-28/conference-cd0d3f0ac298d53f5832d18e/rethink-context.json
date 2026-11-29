@@ -1,0 +1,37 @@
+{
+  "abstract": "Manual transcription of intonation by experts remains an essential part of research on the structure and meaning of intonation across languages, as well as for developing computational methods for automatic intonation transcription. We present ToneSwiper, a Python program with a graphical user interface that facilitates manual intonation transcription in the ToDI framework (Transcription of Dutch Intonation; Gussenhoven, 2005), with possible adaptation to similar (e.g., ToBI-like) frameworks for other languages. For the trained annotator, it enables efficient ToDI transcription of speech by integrating an audio-player, a spectrogram and pitch contour plot, auto-scroll, dynamic audio stretching, and an intuitive hotkey interface that maps key sequences to ToDI elements, e.g., pressing up-down for a high-to-low accent (H*L). In this way, transcription is conducted by ‘swiping‘ over the arrow keys on the keyboard. We present the program and its motivation, as well as a small-scale pilot study on annotation efficiency and inter-rater agreement, using a highly challenging sample of task-oriented dialogue from the Dutch Map Task Corpus (Ladd and Schepman, 2003).",
+  "abstractSha256": "0c1e9a39e82edb9310b8e4bf6036f7c28f4a40d5762dd7bc98374aa0f31c81a1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "数据标注",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "后50%",
+    "score": 5.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Leiden University Centre for Linguistics"
+      ],
+      "name": "Matthijs Westera"
+    },
+    {
+      "affiliations": [
+        "Leiden University Centre for Linguistics"
+      ],
+      "name": "Ariëlle Reitsema"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "荷兰语缺少高效语调标注工具，ToneSwiper 以方向键编码 ToDI 类别并结合变速延迟实现边听边标，在 4 分 15 秒高难度对话试点中以约 40 倍时长完成转录但一致性仅中等且高度依赖讨论复核。",
+  "originalTitle": "ToneSwiper: Facilitating Manual ToDI-annotation of Dutch Prosody",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.464",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.464.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "为荷兰语语调标注减负：ToneSwiper 的键盘式转录流程与小规模试点",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.464/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d1b7d6123a098bfc0d65f6787c2c17e1255a62deb8775c5978997a8acb555b42"
+}

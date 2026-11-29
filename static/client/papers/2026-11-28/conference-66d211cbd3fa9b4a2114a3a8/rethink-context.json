@@ -1,0 +1,40 @@
+{
+  "abstract": "Slovak remains a low-resource language for automatic speech recognition (ASR), with fewer than 100 hours of publicly available training data. We present SloPal, a comprehensive Slovak parliamentary corpus comprising 330,000 speaker-segmented transcripts (66 million words, 220 million tokens) spanning 2001–2024, with rich metadata including speaker names, roles, and session information. From this collection, we derive SloPalSpeech, a 2,806-hour aligned speech dataset with segments up to 30 seconds, constructed using a language-agnostic anchor-based alignment pipeline and optimized for Whisper-based ASR training. Fine-tuning Whisper on SloPalSpeech reduces Word Error Rate (WER) by up to 70%, with the fine-tuned small model (244M parameters) approaching base large-v3 (1.5B parameters) performance at 6× fewer parameters. We publicly release the SloPal text corpus, SloPalSpeech aligned audio, and four fine-tuned Whisper models at https://huggingface.co/collections/NaiveNeuron/slopal, providing the most comprehensive open Slovak parliamentary language resource to date.",
+  "abstractSha256": "fce23e6802006b3f38f92e0b0899dc491c22256cb369cfce990c0fdd9971d3ad",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "VÚB Banka, Bratislava, Slovakia",
+        "NaiveNeuron"
+      ],
+      "name": "Erik Božík"
+    },
+    {
+      "affiliations": [
+        "Faculty of Mathematics, Physics and Informatics, Comenius University in Bratislava",
+        "Cisco Systems, Inc.",
+        "NaiveNeuron"
+      ],
+      "name": "Marek Suppa"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对斯洛伐克语公开训练不足 100 小时的问题，SloPal 以锚点对齐流程构建 330,000 段文本与 2,806 小时 30 秒语音并微调 Whisper，使 small 模型字错率相对下降约 70% 并逼近大模型，代价是议会域偏、幻觉增多与多语言能力弱化。",
+  "originalTitle": "SloPal: A 60-Million-Word Slovak Parliamentary Corpus with Aligned Speech and Fine-Tuned ASR Models",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.282",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.282.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "议会长录音如何变为斯洛伐克语识别的 2,806 小时训练数据",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.282/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "9ae7d731eda971179cb50892932e3888075f06d91ebfbfdf8b8e42fc9b0e11c9"
+}

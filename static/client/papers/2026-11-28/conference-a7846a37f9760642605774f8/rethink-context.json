@@ -1,0 +1,61 @@
+{
+  "abstract": "There are not enough established benchmarks for the task fo speech summarization. Creating new benchmarks demands human annotation, as LLMs could embed systemic errors and bias into datasets. We test ten annotation workflows varying input modality (audio, transcript, or both) and the inclusion of editing (self or peer-editing) to investigate potential quality tradeoffs from using human annotators to summarize audio. We compare human audio-based summaries to human transcript-based summaries to track the impact of the different information modalities on summary quality. We also compare the human outputs against four LLM benchmarks (three text, one audio) to examine whether human-written summaries are less informative than highly fluent automated outputs. We find that audio-based summaries are less informative and more compressed than transcript summaries. However, iterative peer-editing with audio mitigates this difference, enabling audio-based summaries to be as informative as their transcript counterparts and LLM summaries. These findings validate iterative peer-editing among human annotators for the creation of benchmarks informed by both lexical and prosodic information. This enables crucial dataset collection even in setting where transcripts are unavailable.",
+  "abstractSha256": "281ee0425c633cfafac2504f5c2f4883c048e81ec67f83054b91ed0f38b2d95b",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "数据标注",
+    "primaryTask": "语音摘要",
+    "rankBucket": "前50%",
+    "score": 6.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Johns Hopkins University"
+      ],
+      "name": "Kaavya Chaparala"
+    },
+    {
+      "affiliations": [
+        "Johns Hopkins University"
+      ],
+      "name": "Thomas Thebaud"
+    },
+    {
+      "affiliations": [
+        "Johns Hopkins University"
+      ],
+      "name": "Jesus Villalba Lopez"
+    },
+    {
+      "affiliations": [
+        "Johns Hopkins University"
+      ],
+      "name": "Laureano Moro-Velazquez"
+    },
+    {
+      "affiliations": [
+        "Johns Hopkins University"
+      ],
+      "name": "Peter Viechnicki"
+    },
+    {
+      "affiliations": [
+        "Johns Hopkins University"
+      ],
+      "name": "Najim Dehak"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对非正式电话对话缺少可靠摘要基线的问题，论文比较 10 种人工标注流程与 4 种大语言模型对照，发现纯音频初稿信息量更低而单模态迭代同行编辑可使其与转写摘要及大语言模型相当，代价是多轮人力投入与仅 13 段对话的小样本限制。",
+  "originalTitle": "Beyond Transcripts: Iterative Peer-Editing with Audio Unlocks High-Quality Human Summaries of Conversational Speech",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.544",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.544.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "迭代同行编辑让纯音频人工摘要追平转写与大语言模型",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.544/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "1a450f319ac61c8a38ad783bf688614e7f659d953846f4f90b3c28c94ac2bda0"
+}

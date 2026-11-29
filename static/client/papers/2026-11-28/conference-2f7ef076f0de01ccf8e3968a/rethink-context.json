@@ -1,0 +1,31 @@
+{
+  "abstract": "Ramsa is a developing 41-hour speech corpus of Emirati Arabic designed to support sociolinguistic research and low-resource language technologies. It contains recordings from structured interviews with native speakers and episodes from national television shows. The corpus features 157 speakers (59 female, 98 male), spans subdialects such as Urban, Bedouin, and Mountain/Shihhi, and covers topics such as cultural heritage, agriculture and sustainability, daily life, professional trajectories, and architecture. It consists of 91 monologic and 79 dialogic recordings, varying in length and recording conditions. A 10% subset was used to evaluate commercial and open-source models for automatic speech recognition (ASR) and text-to-speech (TTS) in a zero-shot setting to establish initial baselines. Whisper-large-v3-turbo achieved the best ASR performance, with average word and character error rates of 0.268 and 0.144, respectively. MMS-TTS-Ara reported the best mean word and character rates of 0.285 and 0.081, respectively, for TTS. These baselines are competitive but leave substantial room for improvement. The paper highlights the challenges encountered and provides directions for future work.",
+  "abstractSha256": "93bb81df64db214a8235fa9833c35656eb0a1204b301a5e97e4cc2896da1268a",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Foreign Languages, University of Sharjah, UAE"
+      ],
+      "name": "Rania Al-Sabbagh"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对阿联酋阿拉伯语语料规模小且女性与次方言代表性不足的问题，Ramsa 以 41 hours 访谈与电视双源汇成 157 位说话人语料并以方言正字法转写 246 minutes 子集，零样本下 Whisper-large-v3-turbo 以 WER 0.268 与 CER 0.144 取得识别最优、MMS-TTS-Ara 以 WER 0.285 与 CER 0.081 取得合成可懂度最优，代价是仅约 10% 转写、城市变体主导且广播部分因版权无法分发。",
+  "originalTitle": "Ramsa: A Large Sociolinguistically Rich Emirati Arabic Speech Corpus for ASR and TTS",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.250",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.250.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "Ramsa 阿联酋阿拉伯语语音语料的构建与零样本识别合成基线",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.250/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "7ee074b9a59c1652900013a8e34b32430fe7bbc375209a7077f05028642eaa5e"
+}

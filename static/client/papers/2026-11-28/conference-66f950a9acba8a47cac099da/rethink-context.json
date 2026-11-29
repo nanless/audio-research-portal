@@ -1,0 +1,49 @@
+{
+  "abstract": "Pre-trained speech models like Whisper demonstrate impressive performance under ideal conditions but still face robustness challenges in low-resource language scenarios. We introduce Meta Curriculum Optimization for Robust ASR (MetaCORA), a novel meta-curriculum adaptive framework that improves speech recognition for low-resource Hong Kong Cantonese by integrating adversarial training with feature contrastive learning. Our approach dynamically adjusts three critical hyperparameters: adversarial perturbation magnitude, optimization step size, and contrastive learning temperature, allowing the model to adapt to varying training difficulties throughout the learning process. Unlike traditional meta-learning approaches, our framework does not rely on end-to-end differentiability but instead utilizes validation performance as a signal to guide hyperparameter adjustments. Experimental results demonstrate that our approach achieves lower WER than standard Whisper fine-tuning, commercial speech recognition systems, and LLM-based methods. Ablation studies confirm the necessity of each component, as removing any single element leads to a measurable drop in performance. The model also exhibits robustness under noisy conditions, achieving consistently lower WER than baseline systems. Further analysis shows that MetaCORA effectively compresses the distance between adversarial feature representations while maintaining well-separated class boundaries in the embedding space, providing a mechanistic explanation for its improvement.",
+  "abstractSha256": "54a487c02b76bbd2e4a5823b3b555a78010fdea7c07a101b2f30ff8f067717ef",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "元学习",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Logistics and Supply Chain MultiTech R&D Centre"
+      ],
+      "name": "Yuqian Dai"
+    },
+    {
+      "affiliations": [
+        "Logistics and Supply Chain MultiTech R&D Centre"
+      ],
+      "name": "Chun Fai Chan"
+    },
+    {
+      "affiliations": [
+        "Logistics and Supply Chain MultiTech R&D Centre"
+      ],
+      "name": "Ying Ki Wong"
+    },
+    {
+      "affiliations": [
+        "Logistics and Supply Chain MultiTech R&D Centre"
+      ],
+      "name": "Tsz Ho Pun"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对低资源香港粤语在扰动下易错的问题，MetaCORA 以验证信号动态调度对抗幅度、步长与对比温度，在 452 小时语料上使大型模型词错误率降至 14.43% 并在白噪声下保持优势，代价是多步对抗与对比的额外开销及仅限白噪声与单一语言的验证范围。",
+  "originalTitle": "MetaCORA: A Meta-Learned Curriculum for Adversarial and Contrastive Robustness in Speech Recognition",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.784",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.784.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "元课程调度如何提升低资源粤语识别的稳健性",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.784/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e87b3fb502c20b058a91a345941c669cef40d253bb12c9f26467423a1d1192fe"
+}

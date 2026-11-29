@@ -1,0 +1,50 @@
+{
+  "abstract": "Phonetic reduction is very common in casual speech, where it is associated with several important pragmatic functions. However these phenomena have been little studied. To support investigations and applications, we present tools that automatically estimate the level of perceived phonetic reduction. Trained on annotated dialog data and exploiting HuBert features, these handle American English and Northern Mexican Spanish. For English, word-level predictions correlate up to 0.55 with average human judgments. This is adequate at least for statistical studies of reduction in corpora, as seen in explorations of turn-yielding and prominence-marking behaviors. The tools are open-source and publicly available",
+  "abstractSha256": "a6ff987233b0dfa6a3c255739ab55c38116df7153dec9ccb165aac1797733f6c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "发音评估",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Texas at El Paso, El Paso, Texas, USA",
+        "University of Southern Denmark, Sønderborg, Denmark"
+      ],
+      "name": "Nigel Ward"
+    },
+    {
+      "affiliations": [
+        "University of Texas at El Paso, El Paso, Texas, USA"
+      ],
+      "name": "Javier Vazquez"
+    },
+    {
+      "affiliations": [
+        "University of Texas at El Paso, El Paso, Texas, USA"
+      ],
+      "name": "Emma (Danny) R. Boushka"
+    },
+    {
+      "affiliations": [
+        "University of Southern Denmark, Sønderborg, Denmark"
+      ],
+      "name": "Oliver Niebuhr"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对日常对话中感知语音弱化难以自动量化的问题，论文以冻结 HuBERT 第 12 层特征加线性回归实现逐帧到逐词的弱化估计，在英语多人平均判断上相关达到 0.55，代价是单样本不可靠且跨说话人与场景稳定性有限。",
+  "originalTitle": "Tools for Estimating the Perceived Level of Phonetic Reduction",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.434",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.434.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "感知语音弱化程度的自动估计：冻结预训练特征加线性头的工具与语料发现",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.434/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "cdb40f732d8d95ac64139e3efee75883bf1b0411c69cf2c66a2ef0682b343814"
+}

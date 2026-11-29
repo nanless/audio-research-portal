@@ -1,0 +1,37 @@
+{
+  "abstract": "Text-to-Speech (TTS) system for the Urdu language presents significant challenges, primarily due to the scarcity of high-quality datasets and an insufficient focus on modeling pronunciation. Urdu is spoken by 250 million people worldwide, but its research on computational linguistics remains underrepresented. In this paper, we introduce URDUTTS, a comprehensive and publicly available Urdu TTS dataset containing 89 hours of studio-quality speech, with accompanying transcriptions in three formats: Urdu Script, Phonemized Script, and Romanized Script. The dataset includes both mono-speaker and multi-speaker configurations. As Urdu relies heavily on phonetic features, accurate pronunciation is highly essential for the language. Therefore, we benchmark our dataset using VITS and GlowTTS models to compare the widely used Romanized script format with the Phonemized representation. To make the evaluation highly comprehensive, we combined both objective and subjective evaluation strategies. For objective evaluation, Mel-Cepstral Distortion (MCD with Plain, Dynamic Time-Warping, and Slope-Limitation variants), Signal-to-Noise Ratio (SNR), Word Error Rate (WER), and Character Error Rate (CER) were taken. Subjective evaluation was governed by Mean Opinion Score (MOS) ratings from 40 native speakers. Results show that using VITS and GlowTTS with Phonemized transcriptions performs significantly better than Romanized ones, with an improvement of 9.6% and 26.5% in MOS. The data and code are available at github.com/KAABSHAHID/URDUTTS.",
+  "abstractSha256": "b97b146533207ebb868a9f3e34cb3436334e5014f5d88be32c0a29ad59eab2fe",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Stuttgart, Germany"
+      ],
+      "name": "M Kaab Bin Shahid"
+    },
+    {
+      "affiliations": [
+        "Aligarh Muslim University, India"
+      ],
+      "name": "Muhammed Izharuddin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用 89 小时三路转写数据集对照音素化与罗马化输入，证明 VITS 与 Glow-TTS 下音素化在 MOS 与客观指标上一致占优，代价是依赖音素工具与单说话人男性训练条件。",
+  "originalTitle": "A Benchmark Dataset and Comparative Evaluation of Phonemized and Romanized Urdu for Text-to-Speech",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.859",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.859.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "音素化还是罗马化：乌尔都语语音合成的数据集与输入表示对照",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.859/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ef2547864d04d13c104f4596782a102ce285668feb303ac29374f1d17282144c"
+}

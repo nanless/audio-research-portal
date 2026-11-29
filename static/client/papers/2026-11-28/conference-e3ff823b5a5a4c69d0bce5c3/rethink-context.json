@@ -1,0 +1,44 @@
+{
+  "abstract": "Remarkable progress has been made recently in the speech processing of Arabic dialects. This is primarily due to the availability of large multilingual pre-trained models as well as the development of multiple well-annotated datasets that support training, fine-tuning, and evaluation of various speech models. However, most existing research on Arabic speech processing did not consider Automatic Speech Translation (AST) and focused mainly on Dialect Identification (DI) and Automatic Speech Recognition (ASR) tasks. To address this gap, we introduce WhiteHouse, the first multi-dialectal Arabic-English Speech Translation Corpus. WhiteHouse supplements the recently created Casablanca dataset with English translation for each utterance in the transcripts. This results in a three-way parallel speech-transcription-translation multi-dialectal Arabic dataset. WhiteHouse dataset is used to evaluate various SoTA speech translation models. Our experiments show that SoTA speech translation models performs poorly when evaluated on Arabic dialectal conditions. All the data used during training and testing are released for public use and further improvements",
+  "abstractSha256": "3d5f634779c5ede5ab0e47bed3e3d94356a3b6b7b87c3236c05c936689685470",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音翻译",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "ELYADATA",
+        "Laboratoire Informatique d’Avignon, Avignon, France"
+      ],
+      "name": "Fethi Bougares"
+    },
+    {
+      "affiliations": [
+        "Laboratoire Informatique d’Avignon, Avignon, France"
+      ],
+      "name": "Salima Mdhaffar"
+    },
+    {
+      "affiliations": [
+        "Laboratoire Informatique d’Avignon, Avignon, France"
+      ],
+      "name": "Yannick Estève"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对阿拉伯方言缺乏多方言端到端语音翻译评测资源的问题，论文在 Casablanca 转写基础上为 8 个方言逐句补充英文翻译构成三路平行语料 WhiteHouse，并在零样本与每方言约 45 分钟微调条件下评测 5 个主流模型配置，报告整体 BLEU 与 chrF++ 得分偏低且提升有限，而结论成立依赖特定划分与自动指标口径并受原文内部数值归属出入限制。",
+  "originalTitle": "WhiteHouse: Translation of the Casablanca Corpus for Multi-dialectal Arabic Speech Translation",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.463",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.463.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "WhiteHouse：覆盖 8 个阿拉伯方言的首个语音翻译语料与基准评测",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.463/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2471d353223c5702a864179908ceb5ca0bfdbb37bdcd9d9241e7fd6a61e26aec"
+}

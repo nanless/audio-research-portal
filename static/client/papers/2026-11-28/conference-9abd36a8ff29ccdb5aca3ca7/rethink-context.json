@@ -1,0 +1,85 @@
+{
+  "abstract": "Spontaneous Arabic speech is scarce in current corpora, and it is not well represented. This poses a limitation invisibility of spontaneous Arabic to automatic speech recognition (ASR), speaker diarization, and sociolinguistic research. The Saudi ASWAT project fills a major gap by creating the first nationwide corpus of natural Saudi speech, where data has been recorded and transcribed under a systematic methodology and ecologically valid conditions. The corpus aims to collect 2,500 hours of natural conversations from a diverse range of participants. These has been selected from five major Saudi regional varieties, Najdi (Central), Eastern, Hijazi (Western), Northern, and Southern, covering more than fifty five local varieties. Speech has been recorded by trained fieldworkers using participants own devices to reflect real-life variation. The annotated data incorporate a variety of speaker demographics, regional vocabularies which differ from the standard lexicon, and structured metadata. TF–IDF profiling shows regional differences in a range of performing words. Data also represent balanced age and gender sampling to support studies of intergenerational and sociophonetic variation. Saudi ASWAT provides the most linguistically diverse resources of Saudi Arabia to date. Additionally, it establishes an ethical governed framework for Arabic speech data creation to enable advances in both computational modeling and linguistic research.",
+  "abstractSha256": "cfd11e9637d31c8550ed5bb81781e741c479ba40851de846e1ce041f76f8dec3",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "King Salman Global Academy for Arabic Language"
+      ],
+      "name": "Abdullah I. Alharbi"
+    },
+    {
+      "affiliations": [
+        "King Salman Global Academy for Arabic Language"
+      ],
+      "name": "Afrah A. Altamimi"
+    },
+    {
+      "affiliations": [
+        "King Salman Global Academy for Arabic Language"
+      ],
+      "name": "Muneera Alhoshan"
+    },
+    {
+      "affiliations": [
+        "King Salman Global Academy for Arabic Language"
+      ],
+      "name": "Amal Almazrua"
+    },
+    {
+      "affiliations": [
+        "King Salman Global Academy for Arabic Language"
+      ],
+      "name": "Halah Munif Alharbi"
+    },
+    {
+      "affiliations": [
+        "King Salman Global Academy for Arabic Language"
+      ],
+      "name": "Bayan M. Almuqhim"
+    },
+    {
+      "affiliations": [
+        "King Salman Global Academy for Arabic Language"
+      ],
+      "name": "Hawra Aljasim"
+    },
+    {
+      "affiliations": [
+        "King Salman Global Academy for Arabic Language"
+      ],
+      "name": "Abdulrahman Alosaimy"
+    },
+    {
+      "affiliations": [
+        "King Salman Global Academy for Arabic Language"
+      ],
+      "name": "Yahya A. Asiri"
+    },
+    {
+      "affiliations": [
+        "King Salman Global Academy for Arabic Language"
+      ],
+      "name": "Abdullah Alfaifi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对自发沙特阿拉伯语稀缺且方言多样的问题，沙特之声以 2,500 小时日常设备录音覆盖 5 大区约 55 个地方变体，地域与 TF-IDF 词云证实了方言信号，代价是巴哈与哈伊勒等地区不足 1% 且仅受控开放样本。",
+  "originalTitle": "Saudi ASWAT: A Large-Scale Corpus of Spontaneous Saudi Arabic Speech",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.124",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.124.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "沙特自发语音语料如何覆盖五大方言区的日常对话",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.124/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "bf21ff1546b63d47a128f72be3c8ee99951ca9c2437333bf4ad578112698c1bd"
+}

@@ -1,0 +1,51 @@
+{
+  "abstract": "Excessive sleepiness is a significant public health issue and a critical personal health indicator associated with various disorders. Given its high prevalence in the general population, clinicians need tools to regularly measure patients’ sleepiness levels in natural settings, such as automatic speech analysis. In this article, we introduce the SOMVOICE corpus, the first French corpus containing read-speech recordings from the same participants either after a normal night or after a night of total sleep deprivation. Participants were included according to strict inclusion and exclusion criteria based on both medical characteristics and reading proficiency. The recordings were labelled with both objective and subjective measures of sleepiness, as well as fatigue and anxiety. After introducing the data-collection methodology, we use linear mixed models to conduct a preliminary investigation of the effect of total sleep deprivation on the collected sleepiness-related measures and on participants’ reading behaviour. Doing so, we found that sleep deprivation strongly influences objective and subjective sleepiness measurements as well as fatigue self-reports, but has a lesser effect on anxiety. Regarding reading behaviour, sleep deprivation is associated with a lower speech rate (duration of the recordings and phoneme rate) and more pauses (number of pauses and pause ratio)",
+  "abstractSha256": "6d6b587a757fbd63093d1867ca94dcc8efbec2c2bb4b2cca80d7ab7bb17d4c87",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "后50%",
+    "score": 5.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Univ. Lorraine CNRS, Inria, LORIA, F-54000 Nancy, France"
+      ],
+      "name": "Vincent P. Martin"
+    },
+    {
+      "affiliations": [
+        "LaBRI CNRS UMR 5800, Univ. Bordeaux, Bordeaux INP, F-33405 Talence, France"
+      ],
+      "name": "Jean-Luc Rouas"
+    },
+    {
+      "affiliations": [
+        "LaBRI CNRS UMR 5800, Univ. Bordeaux, Bordeaux INP, F-33405 Talence, France",
+        "SANPSY CNRS UMR 6033, Univ. Bordeaux, F-33000 Bordeaux, France"
+      ],
+      "name": "Colleen Beaumard"
+    },
+    {
+      "affiliations": [
+        "SANPSY CNRS UMR 6033, Univ. Bordeaux, F-33000 Bordeaux, France",
+        "CHU Bordeaux, University Department of Sleep Medicine, F-33000 Bordeaux, France"
+      ],
+      "name": "Pierre Philip"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "为实现居家反复测量困倦，论文采集 28 人在正常夜晚与整夜不睡下的朗读语料并以线性混合模型验证剥夺使睡眠潜伏期缩短 9.3 分、主观困倦升高 3.48 分且朗读变慢停顿增多，代价是小样本实验室朗读且文本与个体差异远大于剥夺效应本身。",
+  "originalTitle": "SOMVOICE: A First Dataset to Study the Effects of Sleep Deprivation on Voice Characteristics of Healthy French Speakers",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.438",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.438.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "整夜不睡如何改变法语朗读与困倦标签的首个语料研究",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.438/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "13abe3e23fd04a0f75e3c008929ee623f234f5e6a7c411a86f329af693483987"
+}

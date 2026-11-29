@@ -1,0 +1,43 @@
+{
+  "abstract": "Low-resource tonal languages present significant challenges to speech processing technologies, due to limited training data and the critical role of pitch variation in expressing meaning. This paper applies established weighted layer combination methods to tone recognition in such languages, with a specific focus on Yoruba and Yemba. Building on our previous work with Wav2vec 2.0 representations and the weighted-sum methodology from Yang et al. (2024), we investigate layer specialisation in the SSA-HuBERT self-supervised speech model for tonal tasks. Our systematic analysis reveals significant performance differences between different layers, with middle layers generally outperforming both lower and upper layers for tonal recognition tasks. While typical approaches only use the output of the last layer, our experiments show that weighted layer combination outperforms the last layer by 20.4% and 15.8% relative improvement in tone error rate (TER) for Yoruba and Yemba, respectively. In addition to performance improvements, our approach provides dramatic computational efficiency gains, reducing the resources required by over 90% compared to evaluating each layer separately. Analysis of the learned layer weights reveals language-specific patterns, with Yoruba favouring middle layers and Yemba giving more weight to early layers. These results provide valuable insights into how tonal information is encoded in self-supervised speech models, and demonstrate a practical application of established layer combination methods in low-resource language contexts.",
+  "abstractSha256": "2864779a5e98272667c6cae2c0de319b3039f21c03d85b218283a8d381832afd",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Saint Germes B. BENGONO OBIANG"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Norbert TSOPZE"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Paulin MELATAGIA YONTA"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对低资源声调语言只用末层表示会丢失韵律信息的问题，论文用 13 层可学习加权组合接入双向循环 CTC 解码，在 Yoruba 语和 Yemba 语上相对末层基线分别降低 20.4% 与 15.8% 的声调错误率，同时将 13 次独立训练的耗时与存储均节省 90% 以上，代价是仍需端到端微调整个编码器且结论仅在两语离线条件下验证。",
+  "originalTitle": "Dynamic Layer Selection for Efficient Tone Recognition in Self-Supervised Speech Models",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.792",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.792.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "动态层选择如何提升低资源声调识别效率与精度",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.792/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "3b6e138f9bf4e7e60a138725a4e7bbc9b3ff8b462cddbf45e7da8af52cb9a27b"
+}

@@ -1,0 +1,37 @@
+{
+  "abstract": "This paper contributes to the evaluation of natural language parsing models applied to colloquial speech in lesser studied varieties of a language. We are reporting on the performance of speech recognition and of universal dependency (UD) parsing models in a radio corpus of colloquial French spoken in Guadaloupe (GuaFr), which is in contact with a typologically distant language, French-based Guadaloupean Creole (GuaCr). The corpus poses specific challenges due to phonetic and syntactic specifics of GuaFr, as well as the occurrence of code switching to GuaCr. We show weakening the ASR decoder’s language-model (LM) in various parameters avoids hallucination of null objects, which have been described as typical for spoken GuaFr, but not of non-standard object clitic positioning. For UD parsing, we investigate utterance segmentation as the primary lever to affect model performance and compare different segmentation sources (ASR punctuation, manual chunking, UD parser tokenization) and their combination. We highlight both strengths and pitfalls of the models, again focussing on the expression of syntactic objects.",
+  "abstractSha256": "415eb91f924f2e53ccd82df1897f2d011192f4473bbefd36e36a6792367f475c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Amalia Canes Nápoles"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Sophie Repp"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对与克里奥尔语接触的瓜德罗普法语来电口语，论文用 Whisper 字面解码与 Stanza 切分八条件评测宾语表达，发现平均词错误率相近但时长与说话人放大差异，而切分决定句法错分落点且空宾语被系统性漏检，代价是小样本与无领域训练下的不稳定估计。",
+  "originalTitle": "Object Realisation in Spoken Guadeloupan French: Evaluating NLP Models for an Under-Resourced Variety",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.180",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.180.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "瓜德罗普法语口语中宾语实现的识别与句法评测",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.180/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "66dba1787e1a2d94c534145984ea947d8d831650ecf5a167779232b4801f42b4"
+}

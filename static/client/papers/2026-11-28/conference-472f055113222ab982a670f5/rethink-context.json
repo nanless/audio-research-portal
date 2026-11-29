@@ -1,0 +1,55 @@
+{
+  "abstract": "Low-resource automatic speech recognition (ASR) is challenging due to a scarcity of annotated data. While synthetic data from text-to-speech (TTS) systems can augment ASR training, its efficacy for low-resource languages remains unclear. In this study, we investigate under which conditions TTS-based data augmentation is most effective for low-resource languages. Experiments on six low-resource languages in Common Voice show that synthetic data is most beneficial under extremely low-resource ASR conditions (i.e., less than one hour of available real speech data), or for languages with larger amounts of TTS data (i.e., more than 10 hours). Additionally, increasing the amount and diversity of synthetic data while keeping an appropriate ratio of synthetic-to-real data can further improve ASR performance.",
+  "abstractSha256": "e3f5576b06c9cb476d719f33b8fb05d2a3e63931a3b7f99169f472c6a3d9624b",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "数据增强",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Center for Language and Cognition Groningen (CLCG), University of Groningen, Groningen, The Netherlands"
+      ],
+      "name": "Yun Hao"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Cognition Groningen (CLCG), University of Groningen, Groningen, The Netherlands"
+      ],
+      "name": "Reihaneh Amooie"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Cognition Groningen (CLCG), University of Groningen, Groningen, The Netherlands"
+      ],
+      "name": "Wietse de Vries"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Cognition Groningen (CLCG), University of Groningen, Groningen, The Netherlands"
+      ],
+      "name": "Rik van Noord"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Cognition Groningen (CLCG), University of Groningen, Groningen, The Netherlands"
+      ],
+      "name": "Martijn Wieling"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对真实低资源语种标注语音不足问题，用微调多语零样本 XTTS-v2 生成的合成语音与真实语音混合微调 XLS-R ，发现在 30 分钟真实数据时 6 种语言全部获益且维吾尔语在 5 小时仍改善 0.5 个百分点，但合成质量差时增益随真实数据增加快速反转为变差且过高合成比例会淹没真实信号。",
+  "originalTitle": "Investigating the Role of Synthetic Data Augmentation and Training Strategies on Improving Low-Resource Language ASR",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.442",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.442.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "合成语音何时能改善低资源语音识别的六语种系统评估",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.442/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "25c61b896b89e8424b16596187ba8d15aa8668cf911625be2887808f1e29254f"
+}

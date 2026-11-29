@@ -1,0 +1,43 @@
+{
+  "abstract": "This paper presents a comparative study of context management strategies for end-to-end Spoken Dialog State Tracking using Speech-LLMs. We systematically evaluate traditional multimodal context (combining text history and spoken current turn), full spoken history, and compressed spoken history approaches. Our experiments on the SpokenWOZ corpus demonstrate that providing the full spoken conversation as input yields the highest performance among models of similar size, significantly surpassing prior methods. Furthermore, we show that attention-pooling-based compression of the spoken history offers a strong trade-off, maintaining competitive accuracy with reduced context size. Detailed analysis confirms that improvements stem from more effective context utilization.",
+  "abstractSha256": "c82293fddd6329d1564fd8d689f24db1084c78493ca8202925f7b4113e736108",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "口语理解",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Orange Research"
+      ],
+      "name": "Nizar El Ghazal"
+    },
+    {
+      "affiliations": [
+        "Orange Research"
+      ],
+      "name": "Antoine Caubrière"
+    },
+    {
+      "affiliations": [
+        "Orange Research"
+      ],
+      "name": "Valentin Vielzeuf"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对级联转写误差传播与历史文本依赖，本文对比多模态、完整语音与压缩语音三种上下文管理，证明完整语音历史在 SpokenWOZ 上精度最高而 10 个查询压缩以更小上下文保持可比精度，代价是注意力二次方开销与长对话显存压力。",
+  "originalTitle": "The Speech-LLM Takes It All: A Truly Fully End-to-End Spoken Dialog State Tracking Approach",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.206",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.206.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "完整语音历史为何能提升口语对话状态跟踪",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.206/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d425ba1226f6c202655339a20710ba596840cd941dd12ec77494d1e682f3b216"
+}

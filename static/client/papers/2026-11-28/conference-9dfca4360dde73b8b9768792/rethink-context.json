@@ -1,0 +1,49 @@
+{
+  "abstract": "ParlaSpeech is a collection of spoken parliamentary corpora currently spanning four Slavic languages – Croatian, Czech, Polish and Serbian – with a total size of more than 6 thousand hours. The corpora were built in an automatic fashion from the ParlaMint transcripts and their corresponding metadata, which were aligned to the speech recordings of each corresponding parliament. In this release of the dataset, each of the corpora has been significantly enriched with several automatic annotation layers. The textual modality of all four corpora has been enriched with linguistic annotations and sentiment predictions. Similarly, their spoken modality has been automatically enriched with occurrences of filled pauses, the most frequent type of disfluency in typical speech. Two languages have been additionally enriched with detailed word- and grapheme-level alignments, and the automatic annotation of the position of primary stress in multisyllabic words. With these enrichments, the usefulness of the corpora has been greatly increased for downstream research across multiple disciplines, which we showcase through an analysis of acoustic correlates of sentiment. All the corpora are made available for download in JSONL and TextGrid formats, as well as for search through a concordancer.",
+  "abstractSha256": "e5d6d49c50cb1de1380949d8ac6b0a1011ab33b68d79a43d6a60c2d4c5e86df9",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "强制对齐",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Nikola Ljubešić"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Peter Rupnik"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Ivan Porupski"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Taja Kuzman Pungeršek"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对议会口语资源稀缺且多止于转写对齐的问题，ParlaSpeech 3.0 以自动流程为四国议会 6,233 小时语音叠加语言学、情感、填充停顿、对齐与重音五层标注，并以同说话人配对统计显示负向语句在基频与强度上一致更高，而结论受限于领域狭窄、代表性不平衡与自动标注误差。",
+  "originalTitle": "ParlaSpeech 3.0: Richly Annotated Spoken Parliamentary Corpora of Croatian, Czech, Polish, and Serbian",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.447",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.447.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "议会录音如何变为可比多层语料：ParlaSpeech 3.0 解读",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.447/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "87c766cd708732e69fdc29f8bc91bf9843ffddada36347b45b6c6311b570d5fe"
+}

@@ -1,0 +1,37 @@
+{
+  "abstract": "Natural Language Processing (NLP) applications require morphological data with precise grammatical attributes, while speech technology requires abundant phonemic and phonetic data. This presents a challenge for Arabic due to its abundant morphological, orthographic, and phonemic ambiguity in both MSA and its various dialects. Existing systems struggle with incomplete and unstructured web data, leading to suboptimal performance in both morphological analysis and speech applications. This paper presents ArabLEX, a full-form lexicon (includes all wordforms, i.e., fully inflected/cliticized members of a lexeme class) that addresses these issues by providing a large-scale database designed to enhance NLP accuracy. It comprises approximately 570 million entries with fully inflected forms and detailed morphological, phonetic, and orthographic attributes. ArabLEX serves as a foundational framework for developing comprehensive Arabic lexical resources for NLP, particularly for speech technology, as well as dialect databases.",
+  "abstractSha256": "fc3f91e42ec36092763bda409c274e21899fff24eb81527934969f7e93b3621f",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "文本到语音",
+    "rankBucket": "后50%",
+    "score": 5.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yannis Haralambous"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jack Halpern"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对阿拉伯语模板形态与欠表示正字形导致的分析与发音模糊，ArabLEX 以约 570,000,000 条预编译全形词形与多层语法音系标注提供静态查询基础，在内容词与专名规模上超出对照资源的数量口径，代价是 59 GB 量级体积、规则更新重建成本与缺乏受控评测支撑。",
+  "originalTitle": "A Comprehensive Full-Form Lexicon for Arabic NLP and Speech Technology",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.108",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.108.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "阿拉伯语全形词库 ArabLEX 如何支撑形态分析与语音技术",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.108/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e344057949db73c9b9a76153cddd9ae726fd8736d0fa27c13d1b6a09ae4703fa"
+}

@@ -1,0 +1,64 @@
+{
+  "abstract": "The advancement of automatic speech recognition (ASR) has been largely enhanced by extensive datasets in high-resource languages, while languages such as Hungarian remain underrepresented due to limited spontaneous and conversational corpora. To address this gap, we introduce two new datasets – BEA-Large and BEA-Dialogue – constructed from the previously unprocessed portions of the Hungarian speech corpus named BEA. BEA-Large extends BEA-Base with 255 hours of spontaneous speech from 433 speakers, enriched with detailed segment-level metadata. BEA-Dialogue, comprising 85 hours of spontaneous conversations, is a Hungarian speech corpus featuring natural dialogues partitioned into speaker-independent subsets, supporting research in conversational ASR and speaker diarization. We establish reproducible baselines on these datasets using publicly available ASR models, with the fine-tuned Fast Conformer model achieving word error rates as low as 14.18% on spontaneous and 4.8% on repeated speech. Diarization experiments yield diarization error rates between 12.46% and 17.40%, providing reference points for future improvements. The results highlight the persistent difficulty of conversational ASR, particularly due to disfluencies, overlaps, and informal speech patterns. By releasing these datasets and baselines, we aim to advance Hungarian speech technology and offer a methodological framework for developing spontaneous and conversational benchmarks in other languages.",
+  "abstractSha256": "da0b8f250699ec6e77c22a73f8e4f5e3922f5fbb75b8f4a86e0319cf81627114",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Telecommunications and Artificial Intelligence",
+        "SpeechTex Ltd."
+      ],
+      "name": "Máté Gedeon"
+    },
+    {
+      "affiliations": [
+        "Department of Telecommunications and Artificial Intelligence",
+        "SpeechTex Ltd."
+      ],
+      "name": "Piroska Zsófia Barta"
+    },
+    {
+      "affiliations": [
+        "Department of Telecommunications and Artificial Intelligence",
+        "ELTE Research Centre for Linguistics, Hungary"
+      ],
+      "name": "Peter Mihajlik"
+    },
+    {
+      "affiliations": [
+        "ELTE Research Centre for Linguistics, Hungary"
+      ],
+      "name": "Tekla Etelka Graczi"
+    },
+    {
+      "affiliations": [
+        "ELTE Research Centre for Linguistics, Hungary"
+      ],
+      "name": "Anna Kohári"
+    },
+    {
+      "affiliations": [
+        "ELTE Research Centre for Linguistics, Hungary"
+      ],
+      "name": "Katalin Mády"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对匈牙利语缺少自发与对话语音基准的问题，构建 255 小时单句自发的 BEA-Large 与 85 小时多说话人对话的 BEA-Dialogue，并用公开模型给出可复现基线，其中合并训练的 Fast Conformer 在自发评测集上达到 14.18% 词错误率，在重复朗读评测集上达到 4.8% 词错误率，而对话开发集与评测集区间的日记误差率为 12.46% 至 17.40%，代价是实验者语音过表示与重叠轮替仍难处理。",
+  "originalTitle": "Toward Conversational Hungarian Speech Recognition: Introducing the BEA-Large and BEA-Dialogue Datasets",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.121",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.121.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "面向会话匈牙利语识别的双数据集：BEA-Large 与 BEA-Dialogue",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.121/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "52fd32082dbb6103abe50bc3d0bfc4a65116146fd494c795aeb9b8b4ade77e27"
+}

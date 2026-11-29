@@ -1,0 +1,62 @@
+{
+  "abstract": "We present the first large-scale corpus of spoken Haitian Creole (Kreyòl), namely Radio Haiti-Inter. The corpus was constructed using automatic speech recognition (ASR) with a state-of-the-art model specifically dedicated to Kreyòl. In addition to transcriptions, we provide part-of-speech (POS) tags, as well as time-aligned transcripts and confidence scores, enabling users to select the most reliable segments for their research. We conduct a manual evaluation of both the transcription quality and POS tagging accuracy to assess the reliability of the resource we present. To enable high-quality research with the resource we introduce, we are releasing 50 hours, comprising both the audios and attached annotations, drawn from the highest-quality segments. This corpus represents an invaluable resource for advancing the study of Kreyòl, with potential applications in phonetics, phonology, morphology, syntax, as well as the study of code-switching and code-mixing. As the recordings cover a large span of years, the corpus we introduce is also suited to micro-diachronic studies of Kreyòl.",
+  "abstractSha256": "c9d8a83a02fb8fb20cb3c6954f5140a300f62b734191110ee72c5e8ef57b60c7",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "LLL, Université d’Orléans, CNRS, F-45000 Orléans, France",
+        "LIG, Université Grenoble Alpes, CNRS, Grenoble INP, F-38000 Grenoble, France"
+      ],
+      "name": "William N. Havard"
+    },
+    {
+      "affiliations": [
+        "LLL, Université d’Orléans, CNRS, F-45000 Orléans, France"
+      ],
+      "name": "Rayan Ziane"
+    },
+    {
+      "affiliations": [
+        "LLL, Université d’Orléans, CNRS, F-45000 Orléans, France"
+      ],
+      "name": "Mélissa Menclé"
+    },
+    {
+      "affiliations": [
+        "LIG, Université Grenoble Alpes, CNRS, Grenoble INP, F-38000 Grenoble, France"
+      ],
+      "name": "Maximin Coavoux"
+    },
+    {
+      "affiliations": [
+        "LIG, Université Grenoble Alpes, CNRS, Grenoble INP, F-38000 Grenoble, France"
+      ],
+      "name": "Benjamin Lecouteux"
+    },
+    {
+      "affiliations": [
+        "LLL, Université d’Orléans, CNRS, F-45000 Orléans, France"
+      ],
+      "name": "Emmanuel Schang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对海地克里奥尔语口语大规模转写资源匮乏问题，本文用 Kreyòl 专用 data2vec 转写加熵置信度筛选与通用依存词性标注构建逾千小时语料并抽取高质量子集公开，人工抽检字错误率为 7% 且词性准确率为 82.5% ，代价是评估仅覆盖高置信片段并存在显著男性偏态与单标注者局限。",
+  "originalTitle": "Radio Haiti-Inter: A Large-Scale Annotated Corpus of Spoken Haitian Creole",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.241",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.241.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "从广播档案到可检索语料 海地克里奥尔语大规模口语库的构建与验证",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.241/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b50c1052232d0bdfa31fade91efb8228ec4794e5899a16594f6c97afd656d495"
+}

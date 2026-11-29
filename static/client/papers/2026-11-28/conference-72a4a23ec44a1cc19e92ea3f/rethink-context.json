@@ -1,0 +1,57 @@
+{
+  "abstract": "Building comprehensive datasets that support a variety of NLP tasks and cover a diversity of languages and domains is vital for NLP evaluation purposes. In this paper, we present ZAEBUC*, a dataset that builds upon and enriches prior corpora with new annotations and benchmarking experiments. ZAEBUC* serves as a benchmark for a range of NLP tasks, including grammatical error correction, automated essay scoring, automatic speech recognition, and morphological tagging, which includes tokenization, part-of-speech tagging, and lemmatization. The dataset covers Arabic and English in both written and spoken forms, offering a bilingual and bimodal resource. Furthermore, the corpus brings together a collection of resources gathered from a similar population, enabling cross-linguistic and cross-modal comparisons. We provide benchmarking results, demonstrating the performance of NLP models, including LLMs, across various tasks, languages, and modalities.",
+  "abstractSha256": "765ba21e08b438d67424c80aa90cfd755bff6114efeaa996923427ffa0fc669c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Mohamed bin Zayed University of Artificial Intelligence"
+      ],
+      "name": "Bashar Alhafni"
+    },
+    {
+      "affiliations": [
+        "Mohamed bin Zayed University of Artificial Intelligence"
+      ],
+      "name": "Injy Hamed"
+    },
+    {
+      "affiliations": [
+        "University of Tübengen",
+        "New York University Abu Dhabi"
+      ],
+      "name": "Fadhl Eryani"
+    },
+    {
+      "affiliations": [
+        "United Arab Emirates University"
+      ],
+      "name": "David Palfreyman"
+    },
+    {
+      "affiliations": [
+        "Mohamed bin Zayed University of Artificial Intelligence",
+        "New York University Abu Dhabi"
+      ],
+      "name": "Nizar Habash"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以同一大学生人群的阿拉伯语与英语书面和口语为对象，构建覆盖语法纠错、作文评分、形态标注与语音识别的统一基准 ZAEBUC*，英文书面形态标注中大模型多数领先而口语与阿拉伯语识别仍明显落后，代价是规模偏小且依赖商用大模型而影响长期复现",
+  "originalTitle": "A Bilingual Bimodal Benchmark for Arabic-English NLP across Grammatical Correction, Essay Scoring, Morphological Tagging, and Speech Recognition",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.137",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.137.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "同一人群双语双模态基准如何统一语法纠错、作文评分、形态标注与语音识别",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.137/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "421dae99211476e2837a222bc18c01f6c16cba6d23cc84f67d24b6c17444b189"
+}

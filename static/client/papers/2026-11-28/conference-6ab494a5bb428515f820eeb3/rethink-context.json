@@ -1,0 +1,64 @@
+{
+  "abstract": "Excessive Daytime Sleepiness (EDS) is associated with several diseases and therefore negatively affects the daily life of impacted people. Its diagnosis and follow-up are difficult because they require testing at the hospital for one full day. Monitoring patients regularly in ecological conditions may be done through speech analysis. Although several corpora containing speech from sleepy subjects exist, they do not suit ecological requirements regarding either the device used for recording or the speech elicitation tasks. In this paper, we introduce the Medispeech corpus containing reading, daily-life semi-spontaneous, and medically-oriented spontaneous tasks. Fifty-nine French subjects were recorded with both a professional-quality microphone and a smartphone using a dedicated application, resulting in 1,729 recordings for a total duration of 21 hours. Their EDS diagnosis was assessed by both a physiological objective measurement (mean sleep latency measured during a clinical test) and a subjective questionnaire (Karolinska Sleepiness Scale). Phenotyping of subjects is assured by collecting socio-demographic and medical data related to diverse dimensions of sleepiness, comorbidities, and addictions. Finally, we analyse the validity of our data collection protocol by measuring the effective duration of speech (after discarding pauses) and assessing its links with the collected subjects’ characteristics.",
+  "abstractSha256": "f08f8e27eb96fc4be2cacbd9bc230f151e2a1fbf06d86a463b53ffe694fff3d1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "病理语音评估",
+    "rankBucket": "后50%",
+    "score": 5.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "LaBRI CNRS UMR 5800, Univ. Bordeaux, Bordeaux INP, F-33405 Talence, France",
+        "SANPSY CNRS UMR 6033, Univ. Bordeaux, F-33000 Bordeaux, France"
+      ],
+      "name": "Colleen Beaumard"
+    },
+    {
+      "affiliations": [
+        "Univ. Lorraine CNRS, Inria, LORIA, F-54000 Nancy, France"
+      ],
+      "name": "Vincent P. Martin"
+    },
+    {
+      "affiliations": [
+        "LaBRI CNRS UMR 5800, Univ. Bordeaux, Bordeaux INP, F-33405 Talence, France"
+      ],
+      "name": "Charles Brazier"
+    },
+    {
+      "affiliations": [
+        "SANPSY CNRS UMR 6033, Univ. Bordeaux, F-33000 Bordeaux, France",
+        "CHU Bordeaux, University Department of Sleep Medicine, F-33000 Bordeaux, France"
+      ],
+      "name": "Julien Coelho"
+    },
+    {
+      "affiliations": [
+        "LaBRI CNRS UMR 5800, Univ. Bordeaux, Bordeaux INP, F-33405 Talence, France"
+      ],
+      "name": "Jean-Luc Rouas"
+    },
+    {
+      "affiliations": [
+        "SANPSY CNRS UMR 6033, Univ. Bordeaux, F-33000 Bordeaux, France",
+        "CHU Bordeaux, University Department of Sleep Medicine, F-33000 Bordeaux, France"
+      ],
+      "name": "Pierre Philip"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对医院整日检查难以覆盖日常日间过度嗜睡评估的问题，Medispeech 以 59 名法语母语受试者在多次睡眠潜伏期测试前后同步采集专业麦克风与智能手机朗读、半自发与自发语音并以客观平均睡眠潜伏期与主观量表定标，验证了朗读与半自发中位有效时长稳定超过 20 秒而无计时器的自发多落于阈值之下，代价是数据因敏感无法公开且自发时长变异大、设备对比尚未完成。",
+  "originalTitle": "Medispeech: A French Reading and Spontaneous Speech Corpus for Sleepiness Estimation",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.452",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.452.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "法语嗜睡语音语料库 Medispeech：朗读与自发语音的生态采集与时长验证",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.452/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "7397ff8ffd62dd0e58eea88b2e2dea6988169828ed3d99792c29bd5503725dd0"
+}

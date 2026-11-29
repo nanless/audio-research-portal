@@ -1,0 +1,43 @@
+{
+  "abstract": "While the visual dimension of film has been widely explored in digital humanities through methods such as “distant viewing”, the audio layer has received less attention despite its crucial role in meaning-making. We address this gap with a four-step pipeline combining speaker diarization, audio gender classification, automatic speech recognition (ASR), and LLM-based psycholinguistic analysis to infer character traits from film dialogues. Applying this method to a set of Nazi propaganda films, we find that despite challenges in speaker diarization due to noisy historical film audio, modern ASR and GPT-based analyses produce character profiles consistent with existing filmic research. Our proposed pipeline advances distant reading of film dialogue, complementing visual analyses and enabling scalable study of ideology in historical cinema. A case study of female characters in NS films identifies three recurring types, centered on the ideological figure of the mother in National Socialism.",
+  "abstractSha256": "e4a8a9921744046c049dc039340f0d9a9c892572c476ba77ba942775e63da124",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "案例研究与实践报告",
+    "primaryTask": "口语理解",
+    "rankBucket": "后50%",
+    "score": 4.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Computational Humanities Group, Institute for Computer Science, Leipzig University"
+      ],
+      "name": "Nicolas Ruth"
+    },
+    {
+      "affiliations": [
+        "Computational Humanities Group, Institute for Computer Science, Leipzig University"
+      ],
+      "name": "Manuel Burghardt"
+    },
+    {
+      "affiliations": [
+        "Computational Humanities Group, Institute for Computer Science, Leipzig University"
+      ],
+      "name": "Andreas Niekler"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对历史纳粹宣传片音频退化导致人物话语难以规模化解读的问题，论文提出说话人日志、性别分类、自动转录与大语言模型画像的四步流水线，在 3 部限制级影片上验证了转录与人物画像与电影学解读基本一致，但说话人日志最佳平均误差仍达 58.84% 而成为全链瓶颈。",
+  "originalTitle": "Listening for Ideology: Automatic Analysis of Character Speech in Historical Nazi Propaganda Films",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.461",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.461.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "纳粹宣传片人物话语的自动分析：四步音频流水线",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.461/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2786fb06e0d9acaeb75d4338c0ae691c6c93a0689e81763d14520de0cc250a79"
+}

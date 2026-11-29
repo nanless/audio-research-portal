@@ -1,0 +1,55 @@
+{
+  "abstract": "We present ROG, the first manually annotated spoken corpus of Slovenian to integrate morphosyntactic, prosodic, and interactional layers in a unified framework. Building on the pre-existing Spoken Slovenian Treebank (SST) and newly available recordings from the GOS 2 reference corpus, the resource combines over 75,000 words (10 hours) of annotated speech. The entire corpus features lemmatization, MULTEXT-East morphosyntax, and Universal Dependencies annotations, while approximately half includes additional layers for prosodic units, disfluencies, and dialogue acts. All annotation layers are systematically aligned and cross-referenced, enabling detailed multi-dimensional analyses of spoken language. We describe the corpus design, annotation workflow, data release, and baseline modeling results, showcasing the resource’s value for both linguistic analysis and speech-aware NLP model development. All ROG transcriptions and annotations, along with half of the audio recordings, are freely available under CC-BY via (anonymized) repository.",
+  "abstractSha256": "a4ccc86fb3f4973ee9bc707f41b43a2795e1cf04888b80134f40ca39b21267a4",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "韵律边界检测",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Kaja Dobrovoljc Zor"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Darinka Verdonik"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jaka Čibej"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Peter Rupnik"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Nikola Ljubešić"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对斯洛文尼亚口语缺少统一多层实证基础的问题，ROG 以双部件整合形态句法与韵律、不流利、对话行为并实现逐词对齐，文本与语音基线显示形态接近高位而句法与韵律召回明显偏低，代价是新层仅覆盖约一半数据且一致性与部署开销尚未验证。",
+  "originalTitle": "ROG: A Multi-Layer Manually Annotated Corpus of Spoken Slovenian",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.449",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.449.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多层对齐的斯洛文尼亚口语语料库 ROG：设计、标注与基线验证",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.449/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4f91b431e1d1f3d592f5f3bd8a1d3dc9ac05e9e8387f24a06acaf02f0b0add62"
+}

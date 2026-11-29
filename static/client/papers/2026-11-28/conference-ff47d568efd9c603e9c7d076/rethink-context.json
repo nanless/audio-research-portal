@@ -1,0 +1,43 @@
+{
+  "abstract": "We present WikIPA, a new multilingual benchmark designed for automatic speech-to-IPA (STIPA) transcription. By integrating human-curated IPA transcriptions from WikiPron with spoken recordings and metadata from Lingua Libre, WikIPA connects textual phonetic representations with real speech across 78 languages. This open resource supports both broad (phonemic) and narrow (phonetic) transcription tasks, enabling fine-grained evaluation of multilingual phonetic transcription systems. WikIPA provides over 289,000 paired entries and serves as a large-scale foundation for STIPA. We benchmark several state-of-the-art STIPA systems, including MultIPA, (Lo)WhIPA, and ZIPA. Results show that ZIPA achieves the lowest mean error rates across most languages, outperforming Whisper- and Wav2Vec-based baselines. Error analyses reveal that remaining discrepancies largely stem from minor phonetic confusions rather than complete transcription failures, emphasizing the challenge of modeling fine-grained articulatory variation. WikIPA thus establishes the first systematic, multilingual evaluation framework for speech-to-IPA transcription and highlights the potential of combining open, community-driven resources to advance STIPA evaluation.",
+  "abstractSha256": "9c8e03854a7127e5f6c49b39b8255a6647e2e8311a6e062546dac703fb535aad",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Gothenburg"
+      ],
+      "name": "Pierluigi Cassotti"
+    },
+    {
+      "affiliations": [
+        "Leipzig University & ScaDS.AI Dresden/Leipzig"
+      ],
+      "name": "Jacob Lee Suchardt"
+    },
+    {
+      "affiliations": [
+        "Free University of Bozen"
+      ],
+      "name": "Domenico De Cristofaro"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对字形映射无法刻画真实发音细节的问题，WikIPA 按词形连接 WikiPron 人工音标与 Lingua Libre 真人朗读形成 78 种语言 289,694 条基准，评测显示 ZIPA 小变体平均误差最低，但窄式转写系统性更难且参考与录音并未逐一对齐。",
+  "originalTitle": "WikIPA: Integrating WikiPron and Lingua Libre for Multilingual IPA Transcription",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.668",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.668.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "从词典音标到真实语音：WikIPA 多语言语音转国际音标基准解读",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.668/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "381521fede7eeffc83d045f9db4ada16f0fdcf28437df07bd184995a3f0eb2f5"
+}

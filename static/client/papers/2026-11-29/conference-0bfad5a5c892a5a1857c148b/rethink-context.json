@@ -1,0 +1,52 @@
+{
+  "abstract": "Sarcasm is a specific type of irony which involves discerning what is said from what is meant. Detecting sarcasm depends not only on the literal content of an utterance but also on non-verbal cues such as speaker’s tonality, facial expressions and conversational context. However, current multimodal models struggle with complex tasks like sarcasm detection, which require identifying relevant cues across modalities and pragmatically reasoning over them to infer the speaker’s intention. To explore these limitations in VideoLMs, we introduce MUStReason, a diagnostic benchmark enriched with annotations of modality-specific relevant cues and underlying reasoning steps to identify sarcastic intent. In addition to benchmarking sarcasm classification performance in VideoLMs, using MUStReason we quantitatively and qualitatively evaluate the generated reasoning by disentangling the problem into perception and reasoning and aim to pinpoint the current gaps in these VideoLMs. Furthermore, to facilitate structured pragmatic reasoning, we propose PragCoT, a framework that steers VideoLMs to focus on implied intentions over literal meaning, a property core to detecting sarcasm. Code and dataset are available at https://github.com/anisha0325/MUStReason",
+  "abstractSha256": "196d780ee37182f9217fe8e3857ecd289f908192972acc2d0daa4adefdc1d838",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "提示学习",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Max Planck Institute for Informatics, Saarland Informatics Campus",
+        "Saarland University"
+      ],
+      "name": "Anisha Saha"
+    },
+    {
+      "affiliations": [
+        "Saarland University"
+      ],
+      "name": "Varsha Suresh"
+    },
+    {
+      "affiliations": [
+        "The University of Edinburgh",
+        "Samsung AI Center, Cambridge"
+      ],
+      "name": "Timothy Hospedales"
+    },
+    {
+      "affiliations": [
+        "Max Planck Institute for Informatics, Saarland Informatics Campus",
+        "Saarland University"
+      ],
+      "name": "Vera Demberg"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对视频讽刺检测中意图与字面错位且线索分散的问题，构建带模态线索与推理标注的 MUStReason 并提出三步 PragCoT，在 7 个视频语言模型上以最高 20% 的 F1 提升验证结构化解码的价值，代价是整体准确率仍在 60% 上下且依赖多步提示与人工核验。",
+  "originalTitle": "MUStReason: A Benchmark for Diagnosing Pragmatic Reasoning in VideoLMs for Multimodal Sarcasm Detection.",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.769",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.769.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "MUStReason 诊断视频语言模型的多模态讽刺语用推理",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.769/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "1f537723acea35b339adbd5f629fe6e5b0e4e760b691ef02b9f14961e417b3cf"
+}

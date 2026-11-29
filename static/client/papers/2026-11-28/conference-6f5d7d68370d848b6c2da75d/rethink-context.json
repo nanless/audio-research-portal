@@ -1,0 +1,61 @@
+{
+  "abstract": "Early and accessible detection of Alzheimer’s disease (AD) remains a major challenge, as current diagnostic methods often rely on costly and invasive biomarkers. Speech and language analysis has emerged as a promising non-invasive and scalable approach to detecting cognitive impairment, but research in this area is hindered by the lack of publicly available datasets, especially for languages other than English. This paper introduces the PARLO Dementia Corpus (PDC), a new multi-center, clinically validated German resource for AD collected across nine academic memory clinics in Germany. The dataset comprises speech recordings from individuals with AD-related mild cognitive impairment and mild to moderate dementia, as well as cognitively healthy controls. Speech was elicited using a standardized test battery of eight neuropsychological tasks, including confrontation naming, verbal fluency, word repetition, picture description, story reading, and recall tasks. In addition to audio recordings, the dataset includes manually verified transcriptions and detailed demographic, clinical, and biomarker metadata. Baseline experiments on ASR benchmarking, automated test evaluation, and LLM-based classification illustrate the feasibility of automatic, speech-based cognitive assessment and highlight the diagnostic value of recall-driven speech production. The PDC thus establishes the first publicly available German benchmark for multi-modal and cross-lingual research on neurodegenerative diseases.",
+  "abstractSha256": "878c7cce95558ed9c04066c137f6c1b3adaf711ec68f22263150585a45c104ad",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "病理语音评估",
+    "rankBucket": "前50%",
+    "score": 6.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Technische Hochschule Nürnberg, Germany"
+      ],
+      "name": "Franziska Braun"
+    },
+    {
+      "affiliations": [
+        "Technische Hochschule Nürnberg, Germany"
+      ],
+      "name": "Christopher Witzl"
+    },
+    {
+      "affiliations": [
+        "KST Institut GmbH Bad Emstal, Germany"
+      ],
+      "name": "Florian Hönig"
+    },
+    {
+      "affiliations": [
+        "Friedrich-Alexander-Universität Erlangen, Germany"
+      ],
+      "name": "Elmar Nöth"
+    },
+    {
+      "affiliations": [
+        "Technische Hochschule Nürnberg, Germany"
+      ],
+      "name": "Tobias Bocklet"
+    },
+    {
+      "affiliations": [
+        "Technische Hochschule Nürnberg, Germany"
+      ],
+      "name": "Korbinian Riedhammer"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对德语阿尔茨海默语音资源稀缺问题，论文在 9 个记忆门诊采集 208 位受试者 8 项任务语料并配套转录与临床元数据，基线显示加入回忆转录后零样本三分类非加权平均召回率达 59.3% 与 66.0% ，代价是语料需申请许可且识别与分类性能仍受任务与认知程度制约。",
+  "originalTitle": "The PARLO Dementia Corpus: A German Multi-Center Resource for Alzheimer’s Disease",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.753",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.753.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "德语多中心阿尔茨海默语音语料库 PARLO 解读：采集、基准与回忆增益",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.753/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "07cd7ad5963166ec744c8bd862f6478cf76be4eee28383b76d72b437a3cd60b0"
+}

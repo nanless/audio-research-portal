@@ -1,0 +1,44 @@
+{
+  "abstract": "We investigate high-accuracy and speaker-robust automatic speech recognition (ASR) models by leveraging pretrained models for endangered languages in Japan — Ryukyuan (Shuri dialect) and Ainu (Saru dialect) — to support language and cultural preservation. In particular, this study presents the first experimental study on building and evaluating an ASR model for the Ryukyuan language. Specifically, we compare existing multilingual pretrained models, Whisper and XLS-R, with our in-house Japanese-focused model (JP-90k) pretrained solely on a large-scale weakly-supervised Japanese dataset. These models were fine-tuned on up to 10 and 32 hours of Ryukyuan and Ainu data, respectively. As a result, JP-90k consistently outperformed other models of the similar size in both languages. In addition, it demonstrated a remarkable advantage when training data was very limited, i.e., an hour or less. These findings suggest that large-scale pretraining on a language closely related to the target ones can yield robust low-resource ASR, including for unseen speakers and out-of-domain conditions. Furthermore, we found that all pretrained models achieved convergence in ASR accuracy with as little as 3-5 hours of fine-tuning data for both languages.",
+  "abstractSha256": "e846135756c104166b338c4cedfd07553ed7f8b7399a65dce986868e4559790e",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "NTT Human Informatics Laboratories",
+        "Kyoto University"
+      ],
+      "name": "Kohei Matsuura"
+    },
+    {
+      "affiliations": [
+        "NTT Human Informatics Laboratories"
+      ],
+      "name": "Takanori Ashihara"
+    },
+    {
+      "affiliations": [
+        "Kyoto University"
+      ],
+      "name": "Tatsuya Kawahara"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对琉球语首里方言与阿伊努语沙鲁方言的低资源识别难题，研究对比多语言预训练与仅用 90,251 小时日语预训练的 JP-90k，发现后者在同尺寸下四组评测均最优并在 1 小时以下优势最显著、3 到 5 小时即收敛，代价是仍需大规模日语预训练且跨领域绝对错误仍高达 9.2% 与 19.0%。",
+  "originalTitle": "Adapting Pretrained Models to Endangered Languages in Japan: A Comparative Study on Ryukyuan and Ainu Speech Recognition",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.112",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.112.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "日语大规模预训练如何支撑琉球语与阿伊努语低资源识别",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.112/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "31bcdf59fc4662c1f421ac7765cdad7ce8c45761f101b6116796e6596cb404f8"
+}

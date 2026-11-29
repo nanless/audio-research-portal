@@ -1,0 +1,73 @@
+{
+  "abstract": "LLMs and speech assistants are increasingly used for task-oriented interactions, yet their evaluation often relies on controlled scenarios that fail to capture the variability and complexity of real user requests. Drink ordering, for example, involves diverse named entities, drink types, sizes, customizations, and brand-specific terminology, as well as spontaneous speech phenomena such as hesitations and self-corrections. To address this gap, we introduce StarDrinks, a test set in English and Korean containing speech utterances features, transcriptions, and annotated slots. Our dataset supports speech-to-slots SLU, transcription-to-slots NLU, and speech-to-transcription ASR evaluation, providing a realistic benchmark for model robustness and generalization in a linguistically rich, real-world task.",
+  "abstractSha256": "dbccae247169f70df6be6f8e47f4594ef33b767452d141ca116d5b0aafc55bee",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "口语理解",
+    "rankBucket": "前50%",
+    "score": 6.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "NAVER LABS Europe, France"
+      ],
+      "name": "Marcely Zanon Boito"
+    },
+    {
+      "affiliations": [
+        "NAVER LABS Europe, France"
+      ],
+      "name": "Caroline Brun"
+    },
+    {
+      "affiliations": [
+        "NAVER LABS Europe, France"
+      ],
+      "name": "Inyoung Kim"
+    },
+    {
+      "affiliations": [
+        "NAVER LABS Europe, France"
+      ],
+      "name": "Denys M. PROUX"
+    },
+    {
+      "affiliations": [
+        "NAVER LABS Europe, France"
+      ],
+      "name": "Salah Ait-Mokhtar"
+    },
+    {
+      "affiliations": [
+        "NAVER LABS Europe, France"
+      ],
+      "name": "Nikolaos Lagos"
+    },
+    {
+      "affiliations": [
+        "NAVER LABS Europe, France"
+      ],
+      "name": "Jean-Luc Meunier"
+    },
+    {
+      "affiliations": [
+        "NAVER LABS Europe, France"
+      ],
+      "name": "Ioan Calapodescu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对受控评测难以反映真实点单中品牌新词与自发迟疑的问题， StarDrinks 以 2,500 份真实收据经结构扩增、自发录音与人工校对构建英语 255 条与韩语 295 条的双语测试集， GPT-4o 在人工转写加 3 示例下达到英语 87.06% 与韩语 89.83% 的无序完全匹配率，而自动识别与 0 示例链路仍损失超过 10 个百分点，最高分距离实用所需的近乎完美仍有差距。",
+  "originalTitle": "StarDrinks: An English and Korean Test Set for SLU Evaluation in a Drink Ordering Scenario",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.453",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.453.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "真实收据驱动的英韩双语饮品点单理解测试集",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.453/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "39440cc66655be10b622ef1ffbfeaf63fa753fee3b12714507279fa0f3933e91"
+}

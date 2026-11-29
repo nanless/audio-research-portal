@@ -1,0 +1,37 @@
+{
+  "abstract": "This study investigates how large-scale, self-supervised acoustic models (like XLSR and MMS) represent linguistic similarity and whether this can optimize Automatic Speech Recognition (ASR) for low-resource and dialectally diverse languages. While these models excel at cross-lingual transfer learning, their internal representations of fine-grained dialectal variation remain opaque. We focus on Yiddish, a language with a complex dialect continuum, to test if a model’s internal acoustic similarity metric—Acoustic Token Distribution Similarity (ATDS)—predicts ASR performance. Our methodology involved fine-tuning models on Yiddish dialects and measuring ATDS between Yiddish and related languages. Results confirm that ATDS is a meaningful predictor: higher acoustic similarity in the model’s latent space correlates with lower character error rates (CER) after fine-tuning. This relationship is strongest in mid-to-upper layers of the MMS model and for in-domain data. Crucially, ATDS captures model-dependent acoustic similarity, which does not always align with genealogical linguistic relationships but remains a practical indicator of transfer learning potential. We conclude that ATDS is a valuable tool for selecting donor languages to develop more efficient, dialect-sensitive ASR systems for language documentation, even if its absolute values require careful interpretation against linguistic knowledge.",
+  "abstractSha256": "29e510c71415b3e94e49429884f9ad044a071bf6da918c7b52589c372735efef",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "ERTIM (INALCO), LACITO (CNRS)"
+      ],
+      "name": "Valentina Fedchenko"
+    },
+    {
+      "affiliations": [
+        "ERTIM (INALCO), LACITO (CNRS)"
+      ],
+      "name": "Eric Jordan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对意第绪语方言转写数据稀缺问题，研究以 CTC 微调加逐层 ATDS 筛选施援语言，最强证据为 MMS 域内 ATDS 与 CER 呈 -0.83 等级相关，代价是绝对相似度与谱系亲缘相悖且超参数与体裁覆盖均受限。",
+  "originalTitle": "Leveraging Linguistic Similarity for Low-Resource Speech Transcription",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.288",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.288.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "模型听到的亲近性能否预测低资源方言转写精度",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.288/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "dff614d8c33ac5bbc803aec473a233e41b08c668145ef1a1dce937bef5d89288"
+}

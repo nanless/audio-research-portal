@@ -1,0 +1,43 @@
+{
+  "abstract": "This study investigates the stability and convergence of vowel formants (F1, F2, F3) in read speech through an extensive corpus of audiobook recordings. While most formant studies rely on brief, isolated utterances recorded in laboratory settings, this analysis draws on 3,384 chapters (about 942 hours) of continuous, stylistically varied speech from publicly available audiobooks. The data was processed using an automated pipeline that comprised transcription, phoneme alignment, and formant extraction. Several statistical techniques – First Token Within (FTW), Cumulative Sum (CUSUM), Two-Sample t-Test, Confidence Interval (CI) Shrinkage, Piecewise Linear Fitting (PWLF), and Binary Segmentation (BinSeg) – were compared for their effectiveness in identifying stabilization points. Findings indicate that formant means generally stabilize within 60 to 230 vowel tokens per phoneme, dependent on vowel type and speaker gender. Of the methods that were evaluated, CUSUM yielded the most consistent and informative results. The results provide practical guidelines for determining the quantity of non-laboratory speech required to obtain reliable vowel formant averages.",
+  "abstractSha256": "13ca4263d0aa80714cd0f43b2cec9122bfdf2c3001cb0962b1d35cf2bb936165",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "后50%",
+    "score": 5.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Linguistics and Philology, Uppsala University, Centre for Cultural Evolution, Department of Psychology, Stockholm University"
+      ],
+      "name": "Kayla Sward"
+    },
+    {
+      "affiliations": [
+        "Department of Linguistics and Philology, Uppsala University, Centre for Cultural Evolution, Department of Psychology, Stockholm University"
+      ],
+      "name": "Johan Sjons"
+    },
+    {
+      "affiliations": [
+        "Department of Linguistics and Philology, Uppsala University, Centre for Cultural Evolution, Department of Psychology, Stockholm University"
+      ],
+      "name": "Axel G. Ekstrom"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本研究以 3,384 个章节约 942 小时有声书追踪元音共振峰累积均值并比较 6 种稳定判定方法，发现每音素 60 至 230 个样例约 1,050 词或 7 分钟语音可使稳定点均值与终值平均差异仅 0.53%，其中阈值 0.001 加窗口比 0.05 的累积和最稳健，代价是结论限于英语单人朗读章节内稳定且男性平均多需 16.2% 样例。",
+  "originalTitle": "How Much Data for Stable Formant Values? Pipeline for Convergence Detection Based on Read Speech",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.470",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.470.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "朗读语音中稳定共振峰均值需要多少数据",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.470/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0ac520271d84584c4cde28abb58ab71e2d7916ad6859bdb53f3c91777372f714"
+}

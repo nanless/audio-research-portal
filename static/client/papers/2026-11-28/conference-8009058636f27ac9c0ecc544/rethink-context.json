@@ -1,0 +1,55 @@
+{
+  "abstract": "This paper analyses the implementation of Automatic Speech Recognition (ASR) into the transcription workflow of the KIParla corpus, a resource of spoken Italian. Through a two-phase experiment, 11 expert and novice transcribers produced both manual and ASR-assisted transcriptions of identical audio segments across three different types of conversation, which were subsequently analyzed through a combination of statistical modeling, word-level alignment and a series of annotation-based metrics. Results show that ASR-assisted workflows can increase transcription speed but do not systemically improve accuracy or prosodic annotation quality. Improvements appear to depend on multiple factors, including workflow configuration, conversation type and annotator experience. These findings are therefore yet not generalizable and highlight the complex interplay between transcription expertise, data type and workflow design. Despite current limitations, ASR-assisted transcription, potentially when supported by task-specific fine-tuning, could be integrated into the KIParla transcription workflow to accelerate corpus creation without compromising linguistic and annotation quality. More broadly, this work underscores the potential of semi-automatic transcription for corpus building, especially in complex settings involving multiple speakers and spontaneous, conversational data.",
+  "abstractSha256": "244770a37ed49db73be2190450358c9fe175ae3cb242f8d913471cad603241b2",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Bologna, Bologna - Italy"
+      ],
+      "name": "Martina Simonotti"
+    },
+    {
+      "affiliations": [
+        "University of Bologna, Bologna - Italy"
+      ],
+      "name": "Ludovica Pannitto"
+    },
+    {
+      "affiliations": [
+        "Masaryk University, Brno - Czech Republic"
+      ],
+      "name": "Eleonora Zucchini"
+    },
+    {
+      "affiliations": [
+        "University of Bologna, Bologna - Italy"
+      ],
+      "name": "Silvia Ballarè"
+    },
+    {
+      "affiliations": [
+        "University of Bologna, Bologna - Italy"
+      ],
+      "name": "Caterina Mauri"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本研究针对意大利语自发对话人工转写耗时大且一致性难监控的问题，以 11 名转写员对照人工与 Whisper 辅助两套流程，结合词错误率、对齐统计与混合模型发现辅助流程显著提升转写进度并在新手中降低错误，但效果随会话类型与个人策略波动且需承担切分变粗与误接受风险。",
+  "originalTitle": "Is Semi-Automatic Transcription Useful in Corpus Creation? Preliminary Considerations on the KIParla Corpus",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.520",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.520.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "半自动转写能否加速意大利语口语语料建设",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.520/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "5251187d6b27a470703e1668281e375831d1aa059e00b717bf445316900dcb07"
+}

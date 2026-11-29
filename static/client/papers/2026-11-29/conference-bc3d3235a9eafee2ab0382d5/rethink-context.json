@@ -1,0 +1,49 @@
+{
+  "abstract": "Speech recognition for Japanese dialects is challenging, and recognition accuracy tends to be lower compared to standard Japanese. Previous research proposed a three-step learning method based on the self-supervised learning (SSL) model XLS-R as the base model, incorporating three multi-task learning tasks: SSL, ASR, and dialect identification (DID). While this achieved improved recognition performance for dialect speech, it faced the issue of degraded recognition performance for standard Japanese. This study proposes an adaptation method to construct a single speech recognition model, based on the prior model, that is suitable for both Japanese dialects and standard Japanese. We explored the use of diverse speech corpora, including ReazonSpeech based on TV broadcast audio and CEJC based on everyday conversational speech, in addition to the standard Japanese speech corpus CSJ and the dialect speech corpus COJADS used in prior research, aiming for knowledge sharing between dialects and standard Japanese. As a result, we confirmed improved recognition performance for both dialects and standard Japanese by including both in the final step of a three-step learning method. We also examined the impact of differences in corpus type and domain on recognition performance.",
+  "abstractSha256": "76da2b2c6de200e2631887907b61752cf2a6a005a956501bb299bcd9afa15e94",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Adapter",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shizuoka University, Hamamatsu, Shizuoka, Japan"
+      ],
+      "name": "Naoru Asakawa"
+    },
+    {
+      "affiliations": [
+        "Shizuoka University, Hamamatsu, Shizuoka, Japan"
+      ],
+      "name": "Naoki Takahashi"
+    },
+    {
+      "affiliations": [
+        "Shizuoka University, Hamamatsu, Shizuoka, Japan"
+      ],
+      "name": "Atsuhiko Kai"
+    },
+    {
+      "affiliations": [
+        "Shizuoka University, Hamamatsu, Shizuoka, Japan"
+      ],
+      "name": "Seiichi Nakagawa"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对方言适配后标准语识别下降的问题，本文在 XLS-R 三阶段多任务微调的最终步同时混入标准语与方言数据，以 3.7 小时标准语加 62 小时方言取得方言字符错误率 28.5% 与标准语 5.5% 的兼顾效果，代价是标准语比例提高会轻微回升方言误差且电视与日常会话语料因标签与预处理问题未能超越讲座语料。",
+  "originalTitle": "Adaptive Method for Self-Supervised Learning Models on Automatic Dialect Speech Recognition Based on Shared Knowledge of Japanese Dialects and Standard Japanese",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.285",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.285.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "方言与标准语兼顾的日语音频识别：三阶段微调的最终步混合策略",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.285/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "3e52676305530b08468371781bde938573394fb406f4b4285ca6d81fd098d5fd"
+}

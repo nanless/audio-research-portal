@@ -1,0 +1,55 @@
+{
+  "abstract": "We report on the extensive preliminary work of a collaborative science project aimed at developing Automatic Speech Recognition (ASR) for a minoritized European language: Breton. Hoping to help similar initiatives for other languages and communities, we present the methodology we developed for this specific ecosystem, with an estimate of the material and immaterial resources we used. Our approach is grounded in the needs and resources of the community formed by the end-users of digital development. Our multidisciplinary scientific collaboration involves linguists and speakers embedded in the academic and linguistic community, and computer scientists.",
+  "abstractSha256": "baa4bce293f60fca67b83b4cf821b552d05a697548bf4c2d6607c8eb7189fef1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Morgan Grobol"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Alice Millour"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Wassim Zemouri"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yuna Drapier"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Mélanie Jouitteau"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对布列塔尼语方言碎片与录音权利受限导致识别难以落地的问题，YAR 项目以权利澄清、Kerneveg 自发语转写规范与多方言评测为前置工作，并在约 7 h 新转写语料上继续微调 Whisper，在 KT 测试上取得相对最优的同时在标准朗读集上出现退化，且除 20 h 外商业使用仍被拒绝。",
+  "originalTitle": "Prerequisites for Advancing Automatic Speech Recognition in Breton",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.113",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.113.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "布列塔尼语语音识别的前置工作：权利澄清、方言转写与多域评测",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.113/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "03cd842d34527ce56bfa4bd0cc00c4cdcbb2c276fce011dd415a81c400c19e12"
+}

@@ -1,0 +1,61 @@
+{
+  "abstract": "Low-resource automatic speech recognition remains a critical challenge due to the scarcity of transcribed data for many languages.Taiwanese Hokkien exemplifies this problem as, although extensive speech content exists in television dramas and online videos, transcriptions are scarce and most available subtitles are in Mandarin.To address this gap, this paper presents TG-ASR for Taiwanese drama speech recognition, a translation-guided ASR framework that leverages multilingual translation embeddings to enhance recognition in low-resource conditions.The framework centers on the parallel gated cross-attention (PGCA) mechanism, which adaptively integrates embeddings from multiple auxiliary languages into the ASR decoder.This mechanism enables robust cross-linguistic semantic guidance while maintaining stable optimization and avoiding interference between languages.To support future research, we release YT-THDC, a 30-hour corpus of Taiwanese drama speech with aligned Mandarin subtitles and manually verified Taiwanese transcriptions.Extensive experiments and analysis identify which auxiliary languages most effectively improve Taiwanese ASR, achieving a 13.51% relative reduction in character error rate and demonstrating the potential of translation-guided learning for underrepresented languages in real-world scenarios.",
+  "abstractSha256": "7590011e9a20898968d65d658bb65cd9a5f36757bd465dbe22f5096596b80ef5",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Dept. Computer Science and Information Engineering, National Taiwan Normal University, Taiwan"
+      ],
+      "name": "ChengYeh Yang"
+    },
+    {
+      "affiliations": [
+        "Dept. Computer Science and Information Engineering, National Taiwan Normal University, Taiwan"
+      ],
+      "name": "Chien-Chun Wang"
+    },
+    {
+      "affiliations": [
+        "United Link Co., Ltd., Taiwan"
+      ],
+      "name": "Li-Wei Chen"
+    },
+    {
+      "affiliations": [
+        "United Link Co., Ltd., Taiwan"
+      ],
+      "name": "Hung-Shin Lee"
+    },
+    {
+      "affiliations": [
+        "Institute of Computer Science, Academia Sinica, Taiwan"
+      ],
+      "name": "Hsin-Min Wang"
+    },
+    {
+      "affiliations": [
+        "Dept. Computer Science and Information Engineering, National Taiwan Normal University, Taiwan"
+      ],
+      "name": "Berlin Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对台语戏剧语音有音无转写而多仅配华语字幕的问题，TG-ASR 以冻结的多语翻译嵌入经并行门控跨注意力注入 Whisper 解码器，在自建 30.30 小时语料上把字错误率从 13.40% 降至 11.42%，相对降低 14.77%，代价是推理仍需辅助译文且仅在台语戏剧域内验证。",
+  "originalTitle": "TG-ASR: Translation-Guided Learning with Parallel Gated Cross Attention for Low-Resource Automatic Speech Recognition",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.790",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.790.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "以译文引导台语戏剧语音识别：并行门控跨注意力的多语辅助学习",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.790/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "fa764c8eba02bb022063f2781412bc56d79e59c98482c5581b748bb4f266e884"
+}

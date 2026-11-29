@@ -1,0 +1,67 @@
+{
+  "abstract": "Demographic bias in the performance of speech and language technology has been an active area of recent research. A lot of studies have shown the existence of demographic biases in Automatic Speech Recognition (ASR) systems. In this work, we propose a novel model-agnostic and demographic label-agnostic approach, called DARe, to mitigate any existing bias in an ASR system towards certain speaker groups. We built a debiasing module that goes between the feature extractor of an ASR and the rest of that ASR. The module includes content-group disentanglers to separate content and group, a demographic classifier, and adversarial reweighting. To eliminate the need for demographic labels, we generated pseudo-group labels by extracting speaker embeddings and clustering them. We worked with three ASR systems–Wav2Vec2 base, SEW tiny, and Whisper small. We used the FAI dataset, which contains naturalistic conversations with speakers who self-identify their demographic attributes. We used Word Error Rate (WER) as a metric of ASR performance and a Poisson regression-based approach to evaluate the racial fairness of the models. We compared the racial bias of the models before and after applying our proposed approach and observed a significant improvement in fairness.",
+  "abstractSha256": "6c15f7c5253b02c3cc03234c216d62c84e200ee089e545109afcd8ee96b61fd5",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对抗训练",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing, Johns Hopkins University, Baltimore, MD, USA"
+      ],
+      "name": "Maliha Jahan"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing, Johns Hopkins University, Baltimore, MD, USA"
+      ],
+      "name": "Thomas Thebaud"
+    },
+    {
+      "affiliations": [
+        "University of Illinois Urbana-Champaign, Champaign, IL, USA"
+      ],
+      "name": "Zsuzsanna Fagyal"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing, Johns Hopkins University, Baltimore, MD, USA"
+      ],
+      "name": "Jesus Villalba"
+    },
+    {
+      "affiliations": [
+        "University of Illinois Urbana-Champaign, Champaign, IL, USA"
+      ],
+      "name": "Mark Hasegawa-Johnson"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing, Johns Hopkins University, Baltimore, MD, USA"
+      ],
+      "name": "Laureano Moro Velazquez"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing, Johns Hopkins University, Baltimore, MD, USA"
+      ],
+      "name": "Najim Dehak"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对端到端语音识别中的种族偏差，DARe 在特征提取器后插入解耦分类与对抗重加权模块并用聚类伪标签替代人口统计标签，在三款主干上将公平性 p 值推至组内最高，而平均 WER 仍以全量微调最低为代价。",
+  "originalTitle": "Towards Fair Speech Recognition: Mitigating Demographic Bias in End-to-End ASR Systems",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.325",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.325.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "去偏模块 DARe 如何在不依赖人口统计标签下改善语音识别公平性",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.325/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6b84894db213356e0e91a2da87686d21d8ce85fbbda3630f8153151c3ccc4f78"
+}

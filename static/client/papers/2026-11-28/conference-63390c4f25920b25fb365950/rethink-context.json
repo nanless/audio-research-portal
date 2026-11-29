@@ -1,0 +1,57 @@
+{
+  "abstract": "This paper introduces Nos_Brais-GL, a new open-access high-quality Galician speech corpus designed for the development of neural Text-to-Speech (TTS) systems. Nos_Brais-GL contains approximately 18 hours of professionally recorded male speech and a carefully curated set of utterances selected to ensure linguistic variation and phonetic and prosodic richness. Beyond its immediate application in synthetic speech generation, Nos_Brais-GL exemplifies good practices in TTS corpus design for lesser-resourced languages, emphasizing methodological transparency, open licensing, and interoperability.",
+  "abstractSha256": "24ddca7e6e43c67bae3ab4f0c740642e18d5ddb42cd5a8170871a472489c7eeb",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音合成",
+    "rankBucket": "前50%",
+    "score": 6.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Instituto da Lingua Galega"
+      ],
+      "name": "Adina Ioana Vladu"
+    },
+    {
+      "affiliations": [
+        "Instituto da Lingua Galega",
+        "Centro Singular de Investigación en Tecnoloxías Intelixentes Universidade de Santiago de Compostela"
+      ],
+      "name": "Antonio Moscoso Sánchez"
+    },
+    {
+      "affiliations": [
+        "Instituto da Lingua Galega",
+        "Departamento de Electrónica e Computación"
+      ],
+      "name": "Carmen Magariños"
+    },
+    {
+      "affiliations": [
+        "Instituto da Lingua Galega"
+      ],
+      "name": "María Perez Lago"
+    },
+    {
+      "affiliations": [
+        "Instituto da Lingua Galega"
+      ],
+      "name": "Elisa Fernández Rei"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对加利西亚语高质量合成语料稀缺问题，论文构建约 18 小时单男声开放语料 Nos_Brais-GL 并以 VITS 与 Matcha-TTS 验证，主观听测显示 VITS 自然度达 3.74 分接近既有女声库最佳水平，代价是合成与真音差距扩大且 UTMOSv2 客观排序与人耳判断倒挂。",
+  "originalTitle": "Nos_Brais-GL: A FAIR Galician TTS Corpus for Neural Speech Synthesis",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.771",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.771.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "加利西亚语男声开放语料 Nos_Brais-GL 的设计改进与双模型验证",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.771/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "118ee1e1d3000d86364254b5dce11d0f272937e92afa6c09c8d618e03b93df3f"
+}

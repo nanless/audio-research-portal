@@ -1,0 +1,55 @@
+{
+  "abstract": "We introduce SALAN, a large-scale speech dataset covering eight of the major indigenous languages of Niger: Zarma, Hausa, Buduma, Gourmantchema, Tubu, Tamasheq, Fulfulde, and Kanuri. The final dataset exceeds 2,000 hours of audio, largely sourced from radio broadcasts and community recordings. We transcribed portions of the audio using the MMS model and conducted manual verification for 110 hours across Zarma and Hausa. We then used active learning to expand annotation to an additional 5 hours of high-uncertainty Zarma segments. To evaluate SALAN’s utility for ASR, We fine-tuned both Wav2vec2 XLS-R and Whisper on Zarma subsets and carried out additional pre-training with multilingual unlabeled data. Our best model achieved a word error rate of 25.3% and a character error rate of 6.2%. SALAN and the trained models will be made publicly available for use by researchers and speakers, with the potential to impact over 20 million individuals in Niger and neighboring countries.",
+  "abstractSha256": "6de871aad05b10c9258bf20ca42a1a088ceaed5799d6792a85d164106259b576",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Rochester Institute of Technology"
+      ],
+      "name": "Mamadou K. Keita"
+    },
+    {
+      "affiliations": [
+        "Rochester Institute of Technology"
+      ],
+      "name": "Christopher M. Homan"
+    },
+    {
+      "affiliations": [
+        "Boston College"
+      ],
+      "name": "Emily Prud’hommeaux"
+    },
+    {
+      "affiliations": [
+        "ESEO"
+      ],
+      "name": "Abdoulaye Sako"
+    },
+    {
+      "affiliations": [
+        "DAUST"
+      ],
+      "name": "Seydou Diallo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对尼日尔本土语言标注稀缺导致语音识别不可用的问题，构建了超过 2,000 小时音频与 110 小时人工核对的 SALAN 语料，并以扎尔马语上 25.3% WER 与 6.2% CER 证明主动学习最有效，代价是其余六种语言仍为未校验机器输出且结论仅限离线小数据条件。",
+  "originalTitle": "SALAN: A Massive ASR Dataset for the Languages of Niger",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.460",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.460.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "SALA N 尼日尔八种语言大规模语音数据集解读",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.460/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4949077cd8994ff1e5f8d5d70aa8a8f5dd2cf54f8a22c0aa12697b2554e30ffe"
+}

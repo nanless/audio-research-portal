@@ -1,0 +1,205 @@
+{
+  "abstract": "We release Pantagruel models, a new family of self-supervised encoder models for French text and speech. Instead of predicting modality-tailored targets such as textual tokens or speech units, Pantagruel learns contextualized target representations in the feature space, allowing modality-specific encoders to capture linguistic and acoustic regularities more effectively. Separate models are pre-trained on large-scale French corpora, including Wikipedia, OSCAR and CroissantLLM for text, together with MultilingualLibriSpeech, LeBenchmark, and INA-100k for speech. INA-100k is a newly introduced 100,000-hour corpus of French audio derived from the archives of the Institut National de l’Audiovisuel (INA), the national repository of French radio and television broadcasts, providing highly diverse audio data. We evaluate Pantagruel across a broad range of downstream tasks spanning both modalities, including those from the standard French benchmarks such as FLUE or LeBenchmark. Across these tasks, Pantagruel models show competitive or superior performance compared to strong French baselines such as CamemBERT, FlauBERT, and LeBenchmark2.0, while maintaining a shared architecture that can seamlessly handle either speech or text inputs. These results confirm the effectiveness of feature-space self-supervised objectives for French representation learning and highlight Pantagruel as a robust foundation for multimodal speech-text understanding.",
+  "abstractSha256": "5155f04ce65c1aeb08d7cd718dd0bbe6a9343d20201fd2bd7b4294096439b200",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "音频特征提取",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, CNRS, Grenoble INP, LIG, 38000 Grenoble, France"
+      ],
+      "name": "Phuong-Hang Le"
+    },
+    {
+      "affiliations": [
+        "INA (Institut National de l’Audiovisuel), 4 Avenue de l’Europe, 94366 Bry-sur-Marne, France"
+      ],
+      "name": "Valentin Pelloin"
+    },
+    {
+      "affiliations": [
+        "CREST (École Polytechnique, ENSAE, CNRS), 5 avenue Le Chatelier, 91120 Palaiseau, France"
+      ],
+      "name": "Arnault Chatelain"
+    },
+    {
+      "affiliations": [
+        "Avignon Université, LIA, France"
+      ],
+      "name": "Maryem Bouziane"
+    },
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, CNRS, Grenoble INP, LIG, 38000 Grenoble, France"
+      ],
+      "name": "Mohammed Ghennai"
+    },
+    {
+      "affiliations": [
+        "LLF (Université Paris Cité and CNRS), UFRL Olympe de Gouges"
+      ],
+      "name": "Qianwen Guan"
+    },
+    {
+      "affiliations": [
+        "INA (Institut National de l’Audiovisuel), 4 Avenue de l’Europe, 94366 Bry-sur-Marne, France"
+      ],
+      "name": "Kirill Milintsevich"
+    },
+    {
+      "affiliations": [
+        "Avignon Université, LIA, France"
+      ],
+      "name": "Salima Mdhaffar"
+    },
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, CNRS, Grenoble INP, LIG, 38000 Grenoble, France"
+      ],
+      "name": "Aidan Mannion"
+    },
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, EFELIA-MIAI, IUT2 Grenoble, LIG, 38000 Grenoble, France"
+      ],
+      "name": "Nils Defauw"
+    },
+    {
+      "affiliations": [
+        "LLF (Université Paris Cité and CNRS), UFRL Olympe de Gouges"
+      ],
+      "name": "Shuyue Gu"
+    },
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, CNRS, Grenoble INP, LIG, 38000 Grenoble, France"
+      ],
+      "name": "Alexandre Daniel Audibert"
+    },
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, CNRS, Grenoble INP, LIG, 38000 Grenoble, France"
+      ],
+      "name": "Marco Dinarelli"
+    },
+    {
+      "affiliations": [
+        "Avignon Université, LIA, France"
+      ],
+      "name": "Yannick Estève"
+    },
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, CNRS, Grenoble INP, LIG, 38000 Grenoble, France"
+      ],
+      "name": "Lorraine Goeuriot"
+    },
+    {
+      "affiliations": [
+        "INA (Institut National de l’Audiovisuel), 4 Avenue de l’Europe, 94366 Bry-sur-Marne, France"
+      ],
+      "name": "Steffen Lalande"
+    },
+    {
+      "affiliations": [
+        "INA (Institut National de l’Audiovisuel), 4 Avenue de l’Europe, 94366 Bry-sur-Marne, France"
+      ],
+      "name": "Nicolas Hervé"
+    },
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, CNRS, Grenoble INP, LIG, 38000 Grenoble, France"
+      ],
+      "name": "Maximin Coavoux"
+    },
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, CNRS, Grenoble INP, LIG, 38000 Grenoble, France"
+      ],
+      "name": "François Portet"
+    },
+    {
+      "affiliations": [
+        "CREST (École Polytechnique, ENSAE, CNRS), 5 avenue Le Chatelier, 91120 Palaiseau, France"
+      ],
+      "name": "Étienne Ollion"
+    },
+    {
+      "affiliations": [
+        "LLF (Université Paris Cité and CNRS), UFRL Olympe de Gouges"
+      ],
+      "name": "Marie Candito"
+    },
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, CNRS, Grenoble INP, LIG, 38000 Grenoble, France"
+      ],
+      "name": "Maxime Peyrard"
+    },
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, CNRS, Grenoble INP, LIG, 38000 Grenoble, France"
+      ],
+      "name": "Solange Rossato"
+    },
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, CNRS, Grenoble INP, LIG, 38000 Grenoble, France"
+      ],
+      "name": "Benjamin Lecouteux"
+    },
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, Lidilem, 38000 Grenoble, France"
+      ],
+      "name": "Aurélie Nardy"
+    },
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, CNRS, Grenoble INP, LIG, 38000 Grenoble, France"
+      ],
+      "name": "Gilles Sérasset"
+    },
+    {
+      "affiliations": [
+        "Université Bretagne Sud, CNRS, IRISA, France"
+      ],
+      "name": "Vincent Segonne"
+    },
+    {
+      "affiliations": [
+        "IRIT, Université de Toulouse, CNRS, Toulouse INP, UT3, Toulouse, France"
+      ],
+      "name": "Solène Evain"
+    },
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, CNRS, Grenoble INP, LIG, 38000 Grenoble, France"
+      ],
+      "name": "Diandra Fabre"
+    },
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, CNRS, Grenoble INP, LIG, 38000 Grenoble, France"
+      ],
+      "name": "Didier Schwab"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对法语文本与语音长期分用词元重建目标而难以统一建模的问题， Pantagruel 以 data2vec 2.0 师生框架分别预训练模态特定编码器并在文本端叠加掩码语言建模，语音大模型在多项广播与儿童语音识别上优于同规模基线，但文本句法敏感任务仍落后且大语料增益伴随洁净朗读小幅回退的代价。",
+  "originalTitle": "Pantagruel: Unified Self-Supervised Encoders for French Text and Speech",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.799",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.799.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "统一特征空间预测支撑法语文本与语音编码器",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.799/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f5375f8663a30dbc4e7bca2a1574350e2d43cb526de285a57529b833b0dbf40e"
+}

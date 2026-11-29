@@ -1,0 +1,63 @@
+{
+  "abstract": "Unlike text, speech conveys information about the speaker, such as gender, through acoustic cues like pitch. This gives rise to modality-specific bias concerns. For example, in speech translation (ST), when translating from languages with notional gender, such as English, into languages where gender-ambiguous terms referring to the speaker are assigned grammatical gender, the speaker’s vocal characteristics may play a role in gender assignment. This risks misgendering speakers—whether through masculine defaults or vocal-based assumptions—yet how ST models make these decisions remains poorly understood. We investigate the mechanisms ST models use to assign gender to speaker-referring terms across three language pairs (en→es/fr/it). To do so, we examine how training data patterns, internal language model (ILM) biases, and acoustic information interact. We find that models do not simply replicate term-specific gender associations from training data, but learn broader patterns of masculine prevalence. While the ILM exhibits strong masculine bias, models can override these preferences based on acoustic input. Using contrastive feature attribution on spectrograms, we reveal that the model with higher gender accuracy relies on a previously unknown mechanism: using first-person pronouns to link gendered terms back to the speaker, accessing gender information distributed across the frequency spectrum rather than concentrated in pitch.",
+  "abstractSha256": "4c908d38f4254f610e0bd0c740c61fa780970eac8ea159ad5639741ddde29509",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "激活因果干预",
+    "primaryTask": "语音翻译",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Fondazione Bruno Kessler, Italy",
+        "University of Trento, Italy"
+      ],
+      "name": "Lina Conti"
+    },
+    {
+      "affiliations": [
+        "Fondazione Bruno Kessler, Italy",
+        "University of Trento, Italy"
+      ],
+      "name": "Dennis Fucci"
+    },
+    {
+      "affiliations": [
+        "Fondazione Bruno Kessler, Italy"
+      ],
+      "name": "Marco Gaido"
+    },
+    {
+      "affiliations": [
+        "Fondazione Bruno Kessler, Italy"
+      ],
+      "name": "Matteo Negri"
+    },
+    {
+      "affiliations": [
+        "Laboratoire de Linguistique Formelle, Université Paris Cité, CNRS, Paris, France"
+      ],
+      "name": "Guillaume Wisniewski"
+    },
+    {
+      "affiliations": [
+        "Fondazione Bruno Kessler, Italy"
+      ],
+      "name": "Luisa Bentivogli"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对英语到西班牙语、法语与意大利语的说话人指代性别误标问题，研究以训练流行度对比、零向量内部语言模型与对比语谱图归因三路分离统计、先验与声学证据，发现共振峰与第一人称代词共指而非基频主导决策且 Transformer 能覆盖阳性先验，代价是结论仅在二元框架、小样本 MuST-SHE 与 MuST-C 单语料模型上成立且仅调基频或均衡文本难以奏效。",
+  "originalTitle": "Voice, Bias, and Coreference: An Interpretability Study of Gender in Speech Translation",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.175",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.175.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "声音如何决定译文性别：语音翻译中统计先验与声学线索的分离研究",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.175/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d70fc5223571432de00a303715a11a5691e98d40a7852f098a13c5200dd311ca"
+}

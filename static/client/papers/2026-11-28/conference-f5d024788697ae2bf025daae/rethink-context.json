@@ -1,0 +1,62 @@
+{
+  "abstract": "Spoken dialogue is essential for human-AI interactions, providing expressive capabilities beyond text. Developing effective spoken dialogue systems (SDSs) requires large-scale, high-quality, and diverse spoken dialogue corpora. However, existing datasets are often limited in size, spontaneity, or linguistic coherence. To address these limitations, we introduce J-CHAT, a 76,000-hour open-source Japanese spoken dialogue corpus. Constructed using an automated, language-independent methodology, J-CHAT ensures acoustic cleanliness, diversity, and natural spontaneity. The corpus is built from YouTube and podcast data, with extensive filtering and denoising to enhance quality. Experimental results with generative spoken dialogue language models trained on J-CHAT demonstrate its effectiveness for SDS development. By providing a robust foundation for training advanced dialogue models, we anticipate that J-CHAT will drive progress in human-AI dialogue research and applications.",
+  "abstractSha256": "7d9d8d4c8071c19d6bb76ec4c642f85fb15b2fe18542e40ea06dbc500a030d0a",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "后50%",
+    "score": 5.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The University of Tokyo, Japan"
+      ],
+      "name": "Wataru Nakata"
+    },
+    {
+      "affiliations": [
+        "The University of Tokyo, Japan"
+      ],
+      "name": "Kentaro Seki"
+    },
+    {
+      "affiliations": [
+        "The University of Tokyo, Japan"
+      ],
+      "name": "Hitomi Yanaka"
+    },
+    {
+      "affiliations": [
+        "The University of Tokyo, Japan"
+      ],
+      "name": "Yuki Saito"
+    },
+    {
+      "affiliations": [
+        "The University of Tokyo, Japan",
+        "Keio University, Japan"
+      ],
+      "name": "Shinnosuke Takamichi"
+    },
+    {
+      "affiliations": [
+        "The University of Tokyo, Japan"
+      ],
+      "name": "Hiroshi Saruwatari"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对端到端对话语音系统缺乏大规模自发干净对话数据的问题，J-CHAT 以全自动语言无关流程从 YouTube 与播客收集 76,036 小时对话并经去噪与转写，话题与发音多样性及 dGSLM 主观评测显示全量数据最优，但生成自然度仍明显低于重合成且音质不及录音室数据。",
+  "originalTitle": "J-CHAT: Japanese Large-scale Spoken Dialogue Corpus for Spoken Dialogue Language Modeling",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.444",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.444.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "J-CHAT 如何以全自动流程构建 76,036 小时日语对话语音",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.444/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "cf50bb69d04a0ba2ff6d59b97a20a7bb3e754b94ea3ab6bbfa45d1fec93e2209"
+}

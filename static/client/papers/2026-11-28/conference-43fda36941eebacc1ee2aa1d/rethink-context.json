@@ -1,0 +1,43 @@
+{
+  "abstract": "This paper presents the methodology and outcomes of building collaborative speech corpora in Mozilla Common Voice (MCV), focusing on the Galician case within Proxecto Nós. We describe the organization of voice collection campaigns –on-site events, student participation, Validatón marathons, and corporate collaboration– and analyze the results in MCV v22.0. While the dataset has achieved a modest scale, major gaps remain in metadata completeness and dialectal tagging, with implications for ASR performance. Drawing on our experience, we highlight effective strategies for engagement, such as transparent communication, cultural identification, and user-friendly tools. We conclude with lessons learnt for improving data representativeness, participant retention, and ethical governance. The observations are specific to the Galician case study but may inform similar efforts in other lesser-resourced languages.",
+  "abstractSha256": "44d4766daa0388c03619bcd0f72ab3763db7f5201045b48251e33f4bd7369cc4",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Adina Ioana Vladu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Elisa Fernández Rei"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "María Pérez Lago"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对加利西亚语开放语音数据稀缺且代表性不足的问题，本文以 Mozilla Common Voice 为平台通过批量 CC0 文本治理与多通道采集把录制推至 364.54 小时并使文本达 696,448 句，但已校验仅约 37% 且性别年龄缺失高达六成左右，揭示规模可快速拉升而代表性仍受校验产能与元数据稀疏制约。",
+  "originalTitle": "Building Collaborative Speech Corpora for Low-Resource Languages: The Galician Dataset in Mozilla Common Voice",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.135",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.135.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "协作众包如何为加利西亚语建成开放语音语料",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.135/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "9c2a1787764db060bd4d7975c7a5118a4c57583c549da7900c50bab2e57ea677"
+}

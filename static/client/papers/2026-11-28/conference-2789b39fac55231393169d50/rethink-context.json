@@ -1,0 +1,49 @@
+{
+  "abstract": "Creating a task-specific speech recognition dataset is essential for developing speech recognition applications in low-resource languages. Such applications have uses in agriculture, finance, healthcare, and others, and benefit individuals with low literacy. However, a significant challenge is the high cost of data creation. While there is some work around cost-effective dataset selection, there is little to no work on building a cost-effective dataset for a task from scratch. Our work contributes to the latter. We created a speech recognition dataset from scratch and conducted two major sets of experiments. The first aimed to observe the effect of different datasets of the same size on model performance. Our results confirmed that the same amount spent collecting data can have vastly different results. The second experiment analyzed the effect of token sequence overlap between target and training data since a natural and intuitive approach to building a dataset from scratch for task would be having the task tokens occur in the training data. Our experiments showed that token sequence overlap was not the primary factor influencing model performance. Our work provides a counter-intuitive insight into building speech recognition datasets from scratch in low-resource settings and shows the need for further investigation.",
+  "abstractSha256": "6b5506947b46907404a44e41fa21df46d2935e9f52a76cef46ee6450b0a4264d",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Ashesi University, Ghana"
+      ],
+      "name": "Adwoa Asantewaa Bremang"
+    },
+    {
+      "affiliations": [
+        "Ashesi University, Ghana"
+      ],
+      "name": "Dennis Asamoah Owusu"
+    },
+    {
+      "affiliations": [
+        "Ashesi University, Ghana"
+      ],
+      "name": "Victor Kow Quagraine"
+    },
+    {
+      "affiliations": [
+        "Ashesi University, Ghana"
+      ],
+      "name": "Leanne M.M. Annor-Adjaye"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以 Twi 语与 Lingala 语各 45 组同尺寸微调对比证明同样录音投入可带来数个百分点的 WER 差距，并以词与字符片段四种情形计数证明重叠度并非主要决定因素，代价是结论仅限小规模离线评测且未验证音素与更大数据规律。",
+  "originalTitle": "Creating Task-Specific Speech Recognition Datasets from Scratch for Low-Resource Languages: Assessing the Impact of Token Sequence Overlap",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.240",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.240.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "同样录几小时，为何效果差出一截：低资源任务语音数据集的重叠度检验",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.240/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0d7f6f8118075dcf1dac99d8654733902f8f9d7c28f2cf47c81ffb3a9086a426"
+}

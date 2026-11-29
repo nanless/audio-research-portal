@@ -1,0 +1,37 @@
+{
+  "abstract": "Large language models (LLMs) excel at modeling relationships between strings in natural language and have shown promise in extending to other symbolic domains like coding or mathematics. However, the extent to which they implicitly model symbolic music remains underexplored. This paper investigates how LLMs represent musical concepts by generating symbolic music data from textual prompts describing combinations of genres and styles, and evaluating their utility through recognition and generation tasks. We produce a dataset of LLM-generated MIDI files without relying on explicit musical training. We then train neural networks entirely on this LLM-generated MIDI dataset and perform genre and style classification as well as melody completion, benchmarking their performance against established models. Our results demonstrate that LLMs can infer rudimentary musical structures and temporal relationships from text, highlighting both their potential to implicitly encode musical patterns and their limitations due to a lack of explicit musical context, shedding light on their generative capabilities for symbolic music.",
+  "abstractSha256": "a6aa2b8012744b32f0c911a70fc15253b0cf2316ad721dc02d554ff57b7c6162",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "符号音乐生成",
+    "rankBucket": "后50%",
+    "score": 5.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Keio University"
+      ],
+      "name": "Andrew Shin"
+    },
+    {
+      "affiliations": [
+        "Keio University"
+      ],
+      "name": "Kunitake Kaneko"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文检验只经文本预训练的大模型能否从流派风格提示直接生成结构化符号音乐，通过合成 16,250 个 MIDI 文件并只用合成数据训练分类与补全模型，发现合成训练的流派 F1 达 0.453 与风格 F1 达 0.352 显著高于随机，但仍大幅落后于在真实数据上训练的 MusicBERT 的 0.784 与 0.645。",
+  "originalTitle": "Large Language Models’ Internal Perception of Symbolic Music",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.733",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.733.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "只用文本训练的大模型能感知符号音乐吗",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.733/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "3e1a2df9e8a2a9ca5c8bf0a3321e68dfd0643540b1c90fb66ce4f6ef5c1d2867"
+}

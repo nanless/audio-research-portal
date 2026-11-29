@@ -1,0 +1,32 @@
+{
+  "abstract": "This paper introduces DASS2019_NLP, a newly cleaned and curated version of the Digital Archive of Southern Speech, a major historical resource for the study of Southern American English, together with six Whisper ASR models fine-tuned on the data. The 344 hours of conversational speech were recorded by fieldworkers between 1969 and 1983 across the Southern United States. Each Whisper model was fine-tuned on DASS2019_NLP, then evaluated on held-out DASS2019_NLP data, a subset of the Corpus of Regional African American Language (CORAAL), and a subset of Common Voice. The fine-tuned models show consistent learning trajectories and achieve an average 37% reduction in WER on in-domain data relative to baseline models. Notably, they also improve transcription accuracy on CORAAL, suggesting enhanced robustness to African American English. As expected under read vs. conversational style mismatch, accuracy on CV generally favors the OpenAI baselines. Both the DASS2019_NLP dataset and the best-performing fine-tuned model (whisper-large-v3-DASS-ct2) have been publicly released. These resources provide new tools for quantitative research in historical sociolinguistics, facilitating large-scale analyses of phonological, lexical, and grammatical change in Southern and African American English.",
+  "abstractSha256": "9f39400b6df218e5f16870d678633aa06ed9f43892427e9866c9fc2133df5bca",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "SFT",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "English, Faculty of Humanities, University of Oulu",
+        "90014 University of Oulu, Finland"
+      ],
+      "name": "Steven Coats"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对 1969 年至 1983 年美国南部 344.04 小时自发方言录音难以转写的问题，论文清洗得到 DASS2019_NLP 并微调六个 Whisper 规模，域内 WER 平均下降约 37% ，近域非洲裔英语小幅改善而南部朗读集多数回退，代价是重叠语音丢弃与金标噪声未消解。",
+  "originalTitle": "A Fine-tuned ASR Model for Historical American Dialect Recordings",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.107",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.107.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "历史南方口音如何被转写：DASS 方言录音的清洗与 Whisper 微调",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.107/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b77fd8a60a17303e3a4cfd4ebb6c73be8f81bd7e45d9a0d0b0ae016fb153bfdc"
+}

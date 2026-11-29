@@ -1,0 +1,89 @@
+{
+  "abstract": "State-of-the-art performance for Automatic Speech Recognition (ASR) largely depends on the availability of large-scale labeled corpora. This creates a demand for increased data collection efforts, particularly for under-represented languages and dialectal varieties. Due to having considerably fewer speakers (around 11 million), European Portuguese (EP) is overshadowed by Brazilian Portuguese (BP) (around 200 million speakers) in currently available large-scale speech data resources, resulting in under-performing speech-based systems for EP users. To address this gap, and following similar data collection efforts for other languages, we present FalAR, a large-scale, speaker-annotated speech corpus of European Portuguese parliamentary sessions. Spanning approximately 20 years, FalAR comprises 5,800 hours of speech data. In addition, 4,850 hours have speaker identity annotations, for a total of 1,180 speakers with associated metadata including age, gender, political affiliation, and parliamentary role. The corpus was built using a state-of-the-art EP CAMÕES ASR model for transcription-reference alignment. In this paper, we describe the data collection process, together with the main characteristics of the FalAR corpus. Furthermore, we evaluate the trade-off between data quantity and alignment accuracy on ASR performance, with our experiments demonstrating that incorporating FalAR as pre-training data yields up to 14% relative WER improvement over baseline models.",
+  "abstractSha256": "ab4b5673f6e3a82097c07f73215a1c2b5cf5526603e04502d89ac179207d1e68",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "INESC-ID, Lisbon, Portugal"
+      ],
+      "name": "Francisco Teixeira"
+    },
+    {
+      "affiliations": [
+        "INESC-ID, Lisbon, Portugal",
+        "Instituto Superior Técnico, Universidade de Lisboa, Portugal"
+      ],
+      "name": "Carlos Carvalho"
+    },
+    {
+      "affiliations": [
+        "INESC-ID, Lisbon, Portugal",
+        "Instituto Superior Técnico, Universidade de Lisboa, Portugal"
+      ],
+      "name": "Mariana Julião"
+    },
+    {
+      "affiliations": [
+        "INESC-ID, Lisbon, Portugal"
+      ],
+      "name": "Catarina Botelho"
+    },
+    {
+      "affiliations": [
+        "INESC-ID, Lisbon, Portugal"
+      ],
+      "name": "Rubén Solera-Ureña"
+    },
+    {
+      "affiliations": [
+        "INESC-ID, Lisbon, Portugal"
+      ],
+      "name": "Sérgio Paulo"
+    },
+    {
+      "affiliations": [
+        "INESC-ID, Lisbon, Portugal"
+      ],
+      "name": "Thomas Rolland"
+    },
+    {
+      "affiliations": [
+        "INESC-ID, Lisbon, Portugal"
+      ],
+      "name": "Ben Peters"
+    },
+    {
+      "affiliations": [
+        "INESC-ID, Lisbon, Portugal",
+        "Instituto Superior Técnico, Universidade de Lisboa, Portugal"
+      ],
+      "name": "Isabel Trancoso"
+    },
+    {
+      "affiliations": [
+        "INESC-ID, Lisbon, Portugal",
+        "Instituto Superior Técnico, Universidade de Lisboa, Portugal"
+      ],
+      "name": "Alberto Abad"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对欧洲葡萄牙语标注数据稀缺而被巴西品种淹没的问题，FalAR 以约 20 年议会视频与公报构建约 5,799 小时对齐语料并补充 1,180 位说话人标注，预训练加微调在 CAMOES 基准上实现最高约 14% 相对 WER（词错误率）改善，代价是中等误差区间性价比不稳且严格说话人无关结论尚未验证。",
+  "originalTitle": "FalAR: A Large-scale Speaker-Annotated European Portuguese Speech Corpus of Parliamentary Sessions",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.435",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.435.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "议会发言如何补足欧洲葡萄牙语的大规模标注语料",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.435/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "377f85957d07200e68c78499e68c06b8cc970306603081c7f7ceb73c542c759b"
+}

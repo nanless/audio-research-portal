@@ -1,0 +1,49 @@
+{
+  "abstract": "Automatic speaking assessment (ASA) manages to quantify the language competence of second language (L2) learners by providing a proficiency score based on their spoken responses. Existing efforts typically employ a neural grader coupled with a set of handcrafted features to gauge the competence of language in L2 learners from multiple facets. Despite their decent efficacy, these methods are limited by a laborious feature engineering process and largely overlook the utilization of scoring rubrics that are presented to human raters in speaking assessment. In light of this, we put forward a novel Multimodal foundation model for ASA, termed MASA, for use in picture-description scenarios. Our approach effectively streamlines the feature engineering process by leveraging the pre-trained encoders of a multimodal foundation model, and emulates the nuanced scoring behaviors of human raters by incorporating scoring rubrics directly into the modeling process. Furthermore, a simple, training-free method is introduced to alleviate the scoring bias in MASA by contrasting the output distributions derived from the multimodal and single-modal inputs. A series of experiments conducted on a picture-description task of the General English Proficiency Test (GEPT) dataset validates the feasibility and superiority of our method in comparison to several cutting-edge baselines.",
+  "abstractSha256": "929d0d33b42a5d82f24560ded5cd42e45b33f06c3a99ebe8ebd88aef09248fdc",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "National Taiwan Normal University, Taipei, Taiwan"
+      ],
+      "name": "Bi-Cheng Yan"
+    },
+    {
+      "affiliations": [
+        "National Taiwan Normal University, Taipei, Taiwan"
+      ],
+      "name": "Fu-An Chao"
+    },
+    {
+      "affiliations": [
+        "National Taiwan Normal University, Taipei, Taiwan"
+      ],
+      "name": "Hong-Yun H.Y. Lin"
+    },
+    {
+      "affiliations": [
+        "National Taiwan Normal University, Taipei, Taiwan"
+      ],
+      "name": "Berlin Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对看图说话评分中手工特征繁琐且忽视评分标准的问题，MASA 用 Phi4 多模态基座统一编码语音图像与评分标准并以轻量分类器打分，再用免训练单模态对比校准减弱语言先验偏置，在 GEPT 上优于所列基线并在已知题面明显改善过预测，但结论依赖分数集中分布与单一基座且未知题面校准增益有限。",
+  "originalTitle": "MASA: A Novel Multimodal Foundation Model for L2 Speaking Assessment in Picture-description Scenarios",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.433",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.433.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多模态基座模型如何对照评分标准给看图说话打分",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.433/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "23abac7cd7b578f7ce4d16c6a82288f5ef02f2d689912e518182d8e083955ed1"
+}

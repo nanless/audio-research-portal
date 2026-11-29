@@ -1,0 +1,43 @@
+{
+  "abstract": "When evaluating second language (L2) learners’ speech, human raters pay significant attention to its content, and diagnostic feedback on content helps improve learners’ speaking ability. Since human scoring and feedback are time-consuming and costly, automatic models aiming to provide such feedback have been developed, specifically models that detect whether certain content, i.e., key points, is included in learner’s speech. However, previous studies target only integrated test items where learners speak based on listened or read materials, and the data used are not publicly available. In this study, we construct a speech corpus for key point detection. We extend the target to test items where learners speak based on their own experiences and opinions, which show greater content diversity than integrated test items, using an approach that annotates content along with its connections. Analysis of the constructed data demonstrated that the annotated elements are associated with the speech content scores. We also found that large language models are generally successful at locating content element spans, although their predicted spans are often broader than human-annotated ones. The corpus and annotation guidelines are available at https://language.sakura.ne.jp/icnale/download.html.",
+  "abstractSha256": "14286245d60bcd9f73d644c3890f0b44e0d17daf4dcf291808e0112eed8feb8a",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "口语理解",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Seikei University"
+      ],
+      "name": "Kosuke Doi"
+    },
+    {
+      "affiliations": [
+        "Nara Institute of Science and Technology"
+      ],
+      "name": "Justin Vasselli"
+    },
+    {
+      "affiliations": [
+        "Nara Institute of Science and Technology"
+      ],
+      "name": "Taro Watanabe"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对独立与交互口语题内容多样难以预定义关键点的问题，该研究在 140 段角色扮演转写上构建立场与支撑加清晰度的基准标注，验证了每个主张平均被支撑数随内容分显著上升的关联，并发现大语言模型能粗定位区间但预测偏宽的代价。",
+  "originalTitle": "A Benchmark Corpus for the Diagnostic Assessment of Content in L2 English Speech",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.146",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.146.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "从预定义关键点到立场与支撑：第二语言英语口语内容诊断基准语料解读",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.146/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f8234d16258fb4c177c07f6a83a8562a5b4026d57d90d6e403558befb713c2e8"
+}

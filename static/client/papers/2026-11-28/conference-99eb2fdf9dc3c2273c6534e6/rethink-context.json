@@ -1,0 +1,62 @@
+{
+  "abstract": "In Text-to-Speech synthesis (TTS), the prediction of prosodic information from text is a difficult challenge, since it requires information related to the context that may not be present in the text. Previous studies have shown that prosodic annotations from an oracle benefit TTS models and improve their prosodic rendering as well as their controllability. In this paper, we investigate different strategies to automatically predict prominence and boundary strength from text. We compare three prediction strategies on a French audiobook dataset: dedicated predictors jointly trained in a TTS model, a BERT-informed Prosody Predictor (BIPP) and its auto-regressive counterpart, both benefiting from semantic text embeddings. BIPP exhibits the best performance in our experiments, indicating that using phonetized syllables as complementary information to the semantic embedding provided by a BERT-like model is the best strategy to predict prosodic events.",
+  "abstractSha256": "e8904d46d7773091c23a5114deefa21ae541f00fc0059e7e858e3433d54b6135",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Transformer",
+    "primaryTask": "韵律与风格控制",
+    "rankBucket": "前50%",
+    "score": 6.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Voxygen, Pleumeur-Bodou, France",
+        "University of Rennes, IRISA, CNRS, France"
+      ],
+      "name": "Pauline Mas"
+    },
+    {
+      "affiliations": [
+        "Voxygen, Pleumeur-Bodou, France"
+      ],
+      "name": "Kévin Vythelingum"
+    },
+    {
+      "affiliations": [
+        "University of Rennes, IRISA, CNRS, France"
+      ],
+      "name": "Jonathan Chevelu"
+    },
+    {
+      "affiliations": [
+        "Voxygen, Pleumeur-Bodou, France"
+      ],
+      "name": "Marion Ouédraogo"
+    },
+    {
+      "affiliations": [
+        "University of South Brittany, IRISA, CNRS, France"
+      ],
+      "name": "Damien Lolive"
+    },
+    {
+      "affiliations": [
+        "Voxygen, Pleumeur-Bodou, France"
+      ],
+      "name": "Olivier Rosec"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文解决仅从法语文本预测音节级连续显著度与边界强度的问题，对比联合训练基线与标准及自回归两种语义增强预测器，发现标准 BIPP 在全局拟合与边界峰值上最优，代价是对极显著显著度峰的位置召回仍不及基线且未验证合成听感。",
+  "originalTitle": "Automatic Prediction of Prominence and Boundary Strength from Text",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.437",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.437.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "仅从文本预测显著度与边界强度：音节查询语义优于联合训练",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.437/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "1977dabd784bf15a8a8e285e0718c5be16c1e583b5a955f1d1bb189f1d4d80b6"
+}

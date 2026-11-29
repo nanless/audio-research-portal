@@ -1,0 +1,49 @@
+{
+  "abstract": "This paper presents a systematic evaluation of racial bias in four major commercial automatic speech recognition (ASR) systems using the Pacific Northwest English (PNWE) corpus. We analyze transcription accuracy across speakers from four ethnic backgrounds (African American, Caucasian American, ChicanX, and Yakama) and examine how sociophonetic variation contributes to differential system performance. We introduce a heuristically-determined Phonetic Error Rate (PER) metric that links recognition errors to specific linguistically motivated variables derived from sociophonetic annotation. Our analysis of eleven sociophonetic features reveals that vowel quality variation, particularly resistance to the low-back merger and pre-nasal merger patterns, is systematically associated with differential error rates across ethnic groups, with the most pronounced effects for African American speakers across all evaluated systems. These findings demonstrate that acoustic modeling of dialectal phonetic variation, rather than lexical or syntactic factors, remains a primary source of bias in commercial ASR systems. The study establishes the PNWE corpus as a valuable resource for bias evaluation in speech technologies and provides actionable guidance for improving ASR performance through targeted representation of sociophonetic diversity in training data.",
+  "abstractSha256": "a19d45a72ab34808a2305bae16ea2dc314a42f29597f6eff18a5f27c23cf9acc",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Linguistics, University of Washington"
+      ],
+      "name": "Michael Scott"
+    },
+    {
+      "affiliations": [
+        "Department of Linguistics, University of Washington"
+      ],
+      "name": "Siyu Liang"
+    },
+    {
+      "affiliations": [
+        "Department of Linguistics, University of Washington"
+      ],
+      "name": "Alicia Wassink"
+    },
+    {
+      "affiliations": [
+        "Department of Linguistics, University of Washington"
+      ],
+      "name": "Gina-Anne Levow"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以太平洋西北英语语料词表任务对照评测 4 套商用系统，发现非洲裔美国人、奇卡诺与雅卡玛说话人词错误率持续高于白人，其中低后合并抵抗与鼻音前合并等元音变异与错误交叠最集中，而结论受限于 16 位说话人词表快照与闭源系统版本漂移。",
+  "originalTitle": "A Sociophonetic Analysis of Racial Bias in Commercial ASR Systems Using the Pacific Northwest English Corpus",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.376",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.376.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "商用语音识别种族偏差的社会语音学解释",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.376/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0eab5dfb9358c0df17ea927e48be5c29e745a3b3899f5bdf82d1d314702f9b3c"
+}

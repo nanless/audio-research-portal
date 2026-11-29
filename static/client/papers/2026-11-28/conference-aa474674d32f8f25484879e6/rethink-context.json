@@ -1,0 +1,85 @@
+{
+  "abstract": "The rise of large language models has boosted speech and language technologies; however, where transcripts of audio data are limited, the performance of current technology is not yet satisfactory. One common strategy to tackle data scarcity is leveraging pseudo-labels, for example automatically transcribing data with a pre-trained ASR. One critical issue of this approach is assessing the quality of the automatic transcriptions, that may be rather bad for low-resourced languages. While several filtering approaches exist in literature, they typically work with decent pre-trained ASR models but may fail otherwise. In this work we propose a phonetic-based ranking, enabling an effective selection with controllable computational resources; the resulting subset of pseudo-labels serves as additional material for fine-tuning the source ASR models. Experiments on common benchmarks in three low-resource languages demonstrate the effectiveness of the proposed approach, yielding up to a 3-point reduction in WER.",
+  "abstractSha256": "a00423fb68e3b923bde3478f7f4aad6c17d552f0c758ac6ece7c6c1044b1f4c0",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "弱监督学习",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Marco Matassoni"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Roberto Gretter"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Falavigna Daniele"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Mohamed Nabih Ali Mohamed Nawar"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Alessio Brutti"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Matteo Negri"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Mauro Cettolo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Marco Gaido"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Sara Papi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Luisa Bentivogli"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对低资源语言伪标签错误率高难以直接训练的问题，论文用独立语音到国际音标与词转写音素化的编辑距离排序筛选弱标签，在马耳他语跨域测试上以约 64 小时新增数据将词错误率从 45.2% 降至 33.0%，代价是最优阈值随语言变化且放宽阈值会引入噪声导致性能回升。",
+  "originalTitle": "Phonetic-based Ranking for Improved Pseudo-Labeling in Low-Resource ASR",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.795",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.795.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语音排序筛选弱标签提升低资源语音识别",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.795/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4f59c8ae2a1c2ca47a06b9ba6146bf81b2553858540cff79b7bceace873947f2"
+}

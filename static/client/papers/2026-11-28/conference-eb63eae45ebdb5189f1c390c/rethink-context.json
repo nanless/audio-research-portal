@@ -1,0 +1,46 @@
+{
+  "abstract": "Automatic speech recognition (ASR) has benefited from advances in pretrained speech and language models, yet most systems remain constrained to monolingual settings and short, isolated utterances. While recent efforts in context-aware ASR show promise, two key challenges persist: limited multilingual support and the absence of principled alignment between speech and contextual representations. In this paper, we introduce a context-aware multilingual ASR framework that supports diverse languages and accents while preserving the modularity of pretrained models. Our approach combines a frozen speech encoder and a decoder-only language model via a lightweight projection module, allowing structured context prompts, including dialogue history and biasing words, to guide transcription. To improve interaction between speech and context, we employ a contrastive learning objective that aligns their representations in a shared embedding space. Evaluations on over 1,500 hours of real-world conversational speech across 11 languages and 5 English dialects show that contextual input consistently improves recognition quality. Contrastive alignment provides additional gains when applied to different context types, with an overall performance gain of over 5%. These results highlight the importance of both contextual modeling and cross-modal alignment in multilingual ASR.",
+  "abstractSha256": "f5592b5dd23b0b92c3f6b18ed892f0d6c9dfc77fde2eaa783d91c61a478e1078",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute for Analytics and Data Science, University of Essex",
+        "School of Computer Science and Electronic Engineering, University of Essex"
+      ],
+      "name": "Yuchen Zhang"
+    },
+    {
+      "affiliations": [
+        "Institute for Analytics and Data Science, University of Essex",
+        "School of Computer Science and Electronic Engineering, University of Essex"
+      ],
+      "name": "Haralambos Mouratidis"
+    },
+    {
+      "affiliations": [
+        "Institute for Analytics and Data Science, University of Essex",
+        "School of Computer Science and Electronic Engineering, University of Essex"
+      ],
+      "name": "Ravi Shekhar"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多语言对话中孤立解码易错的问题，论文以冻结双主干加轻量投影承接对话历史与偏置词，并以对比目标拉近语音与上下文表示，在约 1,571 小时 11 种语言数据上把平均错误率从 21.03% 降至 15.42%，代价是推理依赖粗转写且多源混合时存在干扰。",
+  "originalTitle": "Speak in Context: Multilingual ASR with Speech–Context Alignment via Contrastive Learning",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.466",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.466.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "上下文与对比对齐如何提升多语言对话语音识别",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.466/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "26166ac6551be11573b0c142a1bd50589ffafa1229fffa3e8838a8995efaefd0"
+}

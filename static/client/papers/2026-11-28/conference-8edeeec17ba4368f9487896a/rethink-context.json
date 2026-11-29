@@ -1,0 +1,62 @@
+{
+  "abstract": "The goal of multilingual speech technology is to facilitate seamless communication between individuals speaking different languages, creating the experience as though everyone were a multilingual speaker. To create this experience, speech technology needs to address several challenges: Handling mixed multilingual input, specific vocabulary, and code-switching. However, there is currently no dataset benchmarking this situation. We propose a new benchmark to evaluate current Automatic Speech Recognition (ASR) systems, whether they are able to handle these challenges. The benchmark consists of bilingual discussions on scientific papers between multiple speakers, each conversing in a different language. We provide a standard evaluation framework, beyond Word Error Rate (WER) enabling consistent comparison of ASR performance across languages. Experimental results demonstrate that the proposed dataset is still an open challenge for state-of-the-art ASR systems. The dataset is available in https://huggingface.co/datasets/goodpiku/muscat-eval",
+  "abstractSha256": "ab4153fb4f650ea58eccb469a4a7d22e0e22b94c54a5d042018195bae950b72c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Karlsruhe Institute of Technology"
+      ],
+      "name": "Supriti Sinhamahapatra"
+    },
+    {
+      "affiliations": [
+        "Karlsruhe Institute of Technology"
+      ],
+      "name": "Thai-Binh Nguyen"
+    },
+    {
+      "affiliations": [
+        "Karlsruhe Institute of Technology"
+      ],
+      "name": "Yiğit Oğuz"
+    },
+    {
+      "affiliations": [
+        "Karlsruhe Institute of Technology"
+      ],
+      "name": "Enes Yavuz Ugan"
+    },
+    {
+      "affiliations": [
+        "Karlsruhe Institute of Technology"
+      ],
+      "name": "Jan Niehues"
+    },
+    {
+      "affiliations": [
+        "Karlsruhe Institute of Technology",
+        "Carnegie Mellon University"
+      ],
+      "name": "Alexander Waibel"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对双人各说一种语言的科学讨论缺少评测的问题，论文构建三设备同步的 64.22 分钟双语基准并用冻结模型验证，发现人工切分下词错误率可低至 12.12，而静音切分高达 31.16，代价是规模小且英语偏斜。",
+  "originalTitle": "MUSCAT: MUltilingual, SCientific ConversATion Benchmark",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.471",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.471.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "双人各说一种语言时识别系统为何失效",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.471/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2b1db2457466d06fd70d50af164f1a38d682e878ba33c4e2cd44469b590f81e6"
+}

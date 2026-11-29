@@ -1,0 +1,79 @@
+{
+  "abstract": "Aligning song lyrics with sung audio is challenging, especially for languages and music styles where annotated datasets are scarce. We address this gap by presenting the first dataset of Italian opera arias annotated with lyrics and time-stamps per word. The dataset comprises of 24 arias drawn from well-known operas of the 18th to 20th centuries with a total audio duration of nearly two hours. We benchmark both music alignment models and speech forced alignment models and show that existing methods face significant challenges on this dataset, with performance dropping by 45% compared to other datasets. Multilingual and speech-based models exhibit relatively better performance on this dataset. We also evaluate few-shot fine-tuning of these models on the new dataset and find that, while it yields only marginal overall improvement, it produces localized gains on specific arias, suggesting that limited exposure helps the model adapt to some patterns but cannot fully overcome differences in language or musical style.",
+  "abstractSha256": "9113a50331c23800c3224924f3d87fca7cde0b27a2de7402c00fbcf85b06761b",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "强制对齐",
+    "rankBucket": "后50%",
+    "score": 5.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Saarland University, Germany"
+      ],
+      "name": "Pushkar Jajoria"
+    },
+    {
+      "affiliations": [
+        "University of Groningen, The Netherlands"
+      ],
+      "name": "Arianna Graciotti"
+    },
+    {
+      "affiliations": [
+        "University of Bologna, Italy"
+      ],
+      "name": "Giovanna Casali"
+    },
+    {
+      "affiliations": [
+        "Saarland University, Germany"
+      ],
+      "name": "Jesujoba Alabi"
+    },
+    {
+      "affiliations": [
+        "Ca’ Foscari University of Venice, Italy"
+      ],
+      "name": "Rodolfo Delmonte"
+    },
+    {
+      "affiliations": [
+        "University of Bologna, Italy"
+      ],
+      "name": "Angelo Pompilio"
+    },
+    {
+      "affiliations": [
+        "Ca’ Foscari University of Venice, Italy"
+      ],
+      "name": "Rocco Tripodi"
+    },
+    {
+      "affiliations": [
+        "University of Galway, Ireland"
+      ],
+      "name": "James McDermott"
+    },
+    {
+      "affiliations": [
+        "Saarland University, Germany"
+      ],
+      "name": "Dietrich Klakow"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对意大利歌剧咏叹调缺少词级对齐资源的问题，论文构建 24 首近 2 小时人工标注数据集并评测五种现有模型，发现多语言音乐模型 LA-JPD 平均误差最低而语音模型 MMS-FA-SV 在 300 ms 容差命中率最高达 56.02%，但整体较流行音乐基准下降约 44% 且少样本微调仅带来局部改善。",
+  "originalTitle": "Audio-Lyrics Alignment Dataset for Italian Arias",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.454",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.454.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "意大利咏叹调歌词对齐数据集与跨风格泛化检验",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.454/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "dfbdac580315ca8a7ad63991a1f353ce37e6644395d969c8d33aa270b231cdd1"
+}

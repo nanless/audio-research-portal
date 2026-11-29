@@ -1,0 +1,51 @@
+{
+  "abstract": "Spoken Language Understanding (SLU) aims to extract the semantic information from the speech utterance of user queries. It is a core component in a task-oriented dialog system. With the spectacular progress of deep neural network models and the evolution of pre-trained language models, SLU has obtained significant breakthroughs. However, only a few high-resource languages have taken advantage of this progress due to the absence of SLU resources. In this paper, we seek to mitigate this obstacle by introducing SLURP-TN. This dataset was created by recording 55 native speakers uttering sentences in Tunisian dialect, manually translated from six SLURP domains. The result is an SLU Tunisian dialect dataset that comprises 4165 sentences recorded into around 5 hours of acoustic material. We also develop a number of Automatic Speech Recognition and SLU models exploiting SLUTP-TN. The Dataset and baseline models are available at: https://huggingface.co/datasets/Elyadata/SLURP-TN.",
+  "abstractSha256": "9032b9a5dfcc1119b60806d0d15acddd55b500121d9d571c8178dfe823578d6a",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "口语意图与槽位识别",
+    "rankBucket": "前50%",
+    "score": 6.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "ELYADATA, Paris, France",
+        "Laboratoire Informatique d’Avignon, Avignon Universite, Avignon, France"
+      ],
+      "name": "Haroun Elleuch"
+    },
+    {
+      "affiliations": [
+        "Laboratoire Informatique d’Avignon, Avignon Universite, Avignon, France"
+      ],
+      "name": "Salima Mdhaffar"
+    },
+    {
+      "affiliations": [
+        "Laboratoire Informatique d’Avignon, Avignon Universite, Avignon, France"
+      ],
+      "name": "Yannick Estève"
+    },
+    {
+      "affiliations": [
+        "ELYADATA, Paris, France",
+        "Laboratoire Informatique d’Avignon, Avignon Universite, Avignon, France"
+      ],
+      "name": "Fethi Bougares"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对突尼斯方言缺少多领域口语理解资源的问题，论文通过本地化翻译、多地域多条件录制与统一标签迁移构建 SLURP-TN 并以多模型评测验证，微调后最优识别词错误率降至 30.4% 与 33.6%，代价是语义增强带来转写损失且噪声与未覆盖领域仍具挑战。",
+  "originalTitle": "SLURP-TN : Resource for Tunisian Dialect Spoken Language Understanding",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.119",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.119.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "突尼斯方言口语理解资源 SLURP-TN 的构建与评测",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.119/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "9fdac8d0e896dcab5786d39c1d00f7da4d82f1818c792f8593af1e80fe8c7be1"
+}

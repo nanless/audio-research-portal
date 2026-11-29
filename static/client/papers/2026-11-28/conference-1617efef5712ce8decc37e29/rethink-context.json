@@ -1,0 +1,31 @@
+{
+  "abstract": "Developing automatic speech recognition (ASR) systems for low-resource languages is hindered by the scarcity of transcribed corpora. This proof-of-concept study explores songs as an unconventional yet promising data source for Kazakh ASR. We curate a dataset of 3,013 audio-text pairs (about 4.5 hours) from 195 songs by 36 artists, segmented at the lyric-line level. Using Whisper as the base recogniser, we fine-tune models under seven training scenarios involving Songs, Common Voice Corpus (CVC), and FLEURS, and evaluate them on three benchmarks: CVC, FLEURS, and Kazakh Speech Corpus 2 (KSC2). Results show that song-based fine-tuning improves performance over zero-shot baselines. For instance, Whisper Large-V3 Turbo trained on a mixture of Songs, CVC, and FLEURS achieves 27.6% normalised WER on CVC and 11.8% on FLEURS, while halving the error on KSC2 (39.3% vs. 81.2%) relative to the zero-shot model. Although these gains remain below those of models trained on the 1,100-hour KSC2 corpus, they demonstrate that even modest song-speech mixtures can yield meaningful adaptation improvements in low-resource ASR. The dataset is released on Hugging Face for research purposes under a gated, non-commercial licence.",
+  "abstractSha256": "6389789ddcd59e1d40e5b12e9a6366fdda7ee6f686ceceda4eac615b0e44d56b",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "SFT",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Independent Researcher, Astana, Kazakhstan"
+      ],
+      "name": "Rustem Yeshpanov"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对哈萨克语转写语料稀缺问题，论文以 Whisper 为基座比较七种歌曲与小语音语料组合，证明三混合将 CVC 归一化词错误率降至 27.6 且 KSC2 错误接近减半，但仍远逊于 1,128 小时大语料上限且受版权与规模限制。",
+  "originalTitle": "Using Songs to Improve Kazakh Automatic Speech Recognition",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.431",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.431.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "歌曲能否帮助哈萨克语识别：小规模歌词混合微调的实证解读",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.431/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4b44232e96fb79d073bfe32183cd0b6ed6507d5ceeb21125f935c3a79a3936e6"
+}

@@ -1,0 +1,49 @@
+{
+  "abstract": "This work addresses the lack of large-scale, natural speech data for Faroese automatic speech recognition. Existing resources, such as the 100-hour Ravnursson corpus, consist of read speech and do not capture the spontaneous variation, sociolinguistic aspects and prosody of real dialogue, limiting model performance. To overcome this, we present the Faroese Parliament Speech Corpus (FPSC)—a 1,600-hour collection of parliamentary recordings comprising 89,000 speeches with detailed speaker and linguistic metadata. The corpus includes weakly supervised transcriptions generated using an ensemble of four Faroese-adapted ASR models combined through a ROVER-based voting procedure. In creating FPSC, we trained several new state-of-the-art ASR models for Faroese—some built on large-scale pretrained backbones and others leveraging multilingual transfer—all outperforming previously published Faroese ASR systems. FPSC represents the first corpus of natural spoken Faroese and a major step toward realistic ASR modeling for Faroese, offering an open, reproducible, and scalable resource for future speech and language research.",
+  "abstractSha256": "1fd3fa078e8a942c5d687e02a47bc68905714c7e1b88c146a2a901c42d85b01c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "模型集成",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Dávid í Lág"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Barbara Scalvini"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Carlos Daniel Hernandez Mena"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jon Gudnason"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对法罗语缺少自然口语转写的问题，本文建成 1,582 小时议会语料并用四个模型 ROVER 投票生成弱监督转写，在议会评测上多语言模型词错率为 18.59% 而持续预训练模型字错率为 10.44%，代价是转写仍含噪声且人口覆盖偏态。",
+  "originalTitle": "FPSC: A Sustainable Pipeline for Building a Faroese Parliamentary Speech Corpus",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.490",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.490.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "议会录音如何补足法罗语自然口语语料",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.490/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b1c64fea79e25ee3a06474a76f49e7d8185b1bef130d611112bd26fa28a86674"
+}

@@ -1,0 +1,37 @@
+{
+  "abstract": "Conversational grunts (minimal vocalizations like oh, mm-hm, and uh-huh) ground information and coordinate understanding in human dialogue, yet computational systems typically treat them as noise rather than meaningful communicative acts. We present a systematic annotation and analysis of 497 grunts across 3 hours of multimodal collaborative tasks, introducing an annotation scheme that captures grunts, their antecedents, and dialogue act functions. Our analysis reveals that grunts respond to speech and observable events at nearly equal rates, demonstrating that non-verbal events function as conversational contributions requiring acknowledgment. Tokens exhibit functional specialization: mm-hm predominantly acknowledges speech, while oh preferentially acknowledges events. Prosodic analysis shows speakers systematically modulate duration and pitch based on antecedent type, with event responses typically longer and having greater range. These findings have implications for dialogue state tracking, multimodal grounding, and turn-taking in conversational AI systems.",
+  "abstractSha256": "4d1814d956ecc93334310ebe295d6de7b0c8fcd8e5817af022d82ff5e1f53a60",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据标注",
+    "primaryTask": "口语理解",
+    "rankBucket": "后50%",
+    "score": 5.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Brandeis University"
+      ],
+      "name": "Richard A. Brutti"
+    },
+    {
+      "affiliations": [
+        "Brandeis University"
+      ],
+      "name": "James Pustejovsky"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对对话系统把 oh 等极简发声当噪声而漏掉可见事件确认的问题，论文以 497 个叹词的多模态协作语料与共同基础形式模型证明言语与事件触发接近均等且标记与韵律呈现系统分工，代价是标注一致性中等且触发源判定困难、结论限于小规模共处协作任务。",
+  "originalTitle": "More than \"Oh\": Grounding Observable Events with Grunts in Multimodal Dialogue",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.132",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.132.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "不止是 oh ：可见事件如何被极简叹词确认",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.132/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ea51bce2cb2e146d7efa58027ed0cd506d26f1d68e3972961d2cbb64a8619ecb"
+}

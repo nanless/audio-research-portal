@@ -1,0 +1,50 @@
+{
+  "abstract": "Audio and speech self-supervised encoder models are now widely used for a lot of different tasks. Many of these models are often trained on clean segmented speech content such as LibriSpeech. In this paper, we look into how the pretraining datasets of such SSL (Self-Supervised Learning) models impact their downstream results. We build a large pretraining corpus of highly diverse TV and Radio broadcast audio content, which we describe with automatic tools. We use these annotations to build smaller subsets, which we use to train audio SSL models. Then, we evaluate the models on multiple downstream tasks such as automatic speech recognition, voice activity and music detection, or speaker recognition. The results show the potential of pretraining SSL models on diverse audio content without restricting it to speech. We also perform a membership inference attack to evaluate the encoder ability to memorize their training datasets, which highlight the importance of data deduplication. This unified training could bridge speech and music machine learning communities.",
+  "abstractSha256": "ed682c914bfc7df0deea64c8912c643b89259eacfc87691072f68d40ac577c36",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institut National de l’Audiovisuel (INA), France"
+      ],
+      "name": "Valentin Pelloin"
+    },
+    {
+      "affiliations": [
+        "Institut National de l’Audiovisuel (INA), France",
+        "École nationale des ponts et chaussées (ENPC), France"
+      ],
+      "name": "Lina Bekkali"
+    },
+    {
+      "affiliations": [
+        "EPITA Research Laboratory (LRE), France"
+      ],
+      "name": "Reda Dehak"
+    },
+    {
+      "affiliations": [
+        "Institut National de l’Audiovisuel (INA), France"
+      ],
+      "name": "David Doukhan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以 100,000 hours 法语电视广播为母库构建 6 组 1,000h 受控子集并训练同构 data2vec2 编码器，发现语音识别上去音乐子集更优而音乐检测上含音乐子集更优且重复使成员推断面积从接近随机升至 61.2% ，代价是自动标注噪声与版权限制下数据不公开。",
+  "originalTitle": "Data Selection Effects on Self-Supervised Learning of Audio Representations for French Audiovisual Broadcasts",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.802",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.802.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "数据选择如何塑造法语广播音频自监督表示",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.802/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d26c8e8283786659cb67b6fd88850006ae454ebe7d4f9f6b01a59575663e837b"
+}

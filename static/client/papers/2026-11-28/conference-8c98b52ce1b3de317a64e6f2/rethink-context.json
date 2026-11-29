@@ -1,0 +1,49 @@
+{
+  "abstract": "Audio data archived in radio broadcast stations represent a rich source for various research purposes from phonetic questions up to training and test data for speech modelling. We present an efficient semi-automatic workflow for pre-processing, transcribing and analysing large linguistic-phonetic audio corpora. As a pilot study, we process radio broadcast news from a German public radio station containing recordings from 1956 until 2017. The workflow consists of basic preprocessing, automatic speech recognition, manual word correction, automatic generation of pairs of audio chunks and transcripts, plus an automatic word-, syllable- and phoneme-level segmentation of these chunks. The workflow is organised using the Octra Backend management tool, manual validation and correction of transcripts and chunking are performed using the Octra editor, and the BAS web services perform the segmentation. In an example analysis we show with our specific radio corpus how to use it for comparative longitudinal structure analyses of broadcast news, and for text- and signal-based studies on changes of speech and articulation rate.",
+  "abstractSha256": "e18f351c9e60f364034668224dbd4f7b2c727de4ff468c96d0492d5f8eeb598b",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "数据标注",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Christoph Draxler"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Sven Grawunder"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jürgen Trouvain"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Felicitas Kleber"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对未转写广播档案难以检索的问题，提出预处理加识别加人工校对加切分加多层级标注的半自动链路，在 49 条德语新闻上建成 953 个单元并以双路测量发现语速渐升而构音速率平稳，但结论受单说话人年份与停顿检测未验的限制。",
+  "originalTitle": "A Semi-Automatic Workflow for Transcribing and Annotating Broadcast News",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.508",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.508.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "半自动流程盘活广播新闻档案：转写校对切分与六十年语速分析",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.508/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "c0ff5afdbfdcbbde9b8f95771da09a4b991ddfdad280be15f22896a8b34cf115"
+}

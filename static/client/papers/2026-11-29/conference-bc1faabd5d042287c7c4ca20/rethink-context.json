@@ -1,0 +1,49 @@
+{
+  "abstract": "Creating conversational agents that can both understand and respond appropriately to users’ engagement remains a major challenge, as conversation is one of the most universal yet complex human behaviors. Modeling conversational engagement requires a fine-grained understanding of how engagement unfolds dynamically in interaction. This paper introduces a novel turn-based annotation scheme for conversational engagement, together with the CONVERSE dataset that contains annotations of 25 hours of unscripted human–human and human–robot conversations with 48 native Swedish speakers. This dataset uniquely utilizes such an annotation scheme for both human and robot agents within the same study, allowing for direct comparison. Notably, this dataset builds upon our previous multimodal corpus, which includes brain imaging (fMRI), eye-tracking, and speech data, as well as personality and stance measures. This dataset opens a new perspective on conversational engagement through these behavioral annotations and the existing neural data at the intersection of multimodal machine learning, human-robot interaction, and cognitive neuroscience.",
+  "abstractSha256": "e1a045ea68ef5878b720ae17205656a652f07066e1272de1882764e16000b630",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据标注",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "KTH Royal Institute of Technology, Stockholm, Sweden"
+      ],
+      "name": "Ekaterina Torubarova"
+    },
+    {
+      "affiliations": [
+        "Stockholm University, Stockholm, Sweden"
+      ],
+      "name": "Oskar Ljung"
+    },
+    {
+      "affiliations": [
+        "Stockholm University, Stockholm, Sweden"
+      ],
+      "name": "Julia Uddén"
+    },
+    {
+      "affiliations": [
+        "KTH Royal Institute of Technology, Stockholm, Sweden"
+      ],
+      "name": "André Pereira"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对会话投入定义模糊与缺乏同研究跨智能体细粒度真值的问题，本文在同一伦理困境范式下采集人与机器人对话并提出逐轮五级标注方案，以 2,589 轮中等一致性标注与预设跟随行为验证操纵有效，代价是扫描仪噪声下纯音频标注导致极端标签稀疏与长话轮内变化未解。",
+  "originalTitle": "CONVERSE: Annotation Scheme and Dataset for Multimodal Conversational Engagement Analysis in Human-Human and Human-Robot Interaction",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.218",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.218.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "会话投入的逐轮标注方案与人与机器人对话数据集",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.218/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "efc968d11a3f26b013f205ba457f064bd2c8b783d0906626445437bf498fb752"
+}

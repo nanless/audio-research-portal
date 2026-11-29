@@ -1,0 +1,103 @@
+{
+  "abstract": "We present CS-YODAS, a Creative Commons dataset of in-the-wild code-switched speech mined from multilingual YouTube data. Code-switching, or the alternation between languages within an utterance or conversation, is common in multilingual settings but remains underrepresented in existing CS speech resources, which are typically small, domain-specific, or artificially constructed. Building on the YODAS corpus, we develop a scalable, human-in-the-loop pipeline for identifying and validating naturally occurring code-switching. The resulting dataset, which totals 313 hrs and spans 7 matrix languages, provides diverse, real-world examples of spontaneous code-switched speech. We further analyze the distribution and characteristics of code-switching in the wild, examining language-pair frequencies and switching patterns, and report baseline results for spoken language identification. We hope that CS-YODAS will encourage broader and more comprehensive research on code-switched speech. Dataset link: https://huggingface.co/datasets/byan/cs-yodas.",
+  "abstractSha256": "9b9f2751552727972f08ef50ceb6ecac8f6686235a98564e3988d172e92e2f4c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语言识别",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Brian Yan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Qingzheng Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Matthew Wiesner"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Anuj Diwan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Olga Iakovenko"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Alex Polok"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Injy Hamed"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Shuichiro Shimizu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Iris Emerman"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Thomas Hain"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "David R. Mortensen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Peter Viechnicki"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Shinji Watanabe"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对大规模单语语料容不下自然语码切换的问题，作者用两阶段人机协同流程从约 166,000 小时中筛出 313 小时、覆盖 7 种矩阵语言的 CS-YODAS ，使挖掘精度从 18.0% 升至 70.0% ，并让法语切换标识从 0% 升至 51.1% ，代价是约三成残留噪声与有限语言覆盖。",
+  "originalTitle": "CS-YODAS: A Mined Dataset of In-the-Wild Code-Switched Speech",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.456",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.456.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "从野外视频中挖掘自然语码切换语音",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.456/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "7b1cbcffe18b02f60f2d3016e5a66056a45997a5287dbb494e4e3de9006d530b"
+}

@@ -1,0 +1,79 @@
+{
+  "abstract": "Slovenian is a less-resourced South Slavic language. Existing Slovenian spoken language resources mainly cover the standard language in everyday communication. However, Slovenian encompasses a wide range of dialects, most of which are not represented in available spoken language resources. This paper presents the development of Zila, a Slovenian spoken language resource for the Gail Valley dialect. This dialect is one of the most endangered varieties of Slovenian and is spoken in the extreme north-western periphery of the Slovenian language area. The goal of the project was to build a language resource comprising 100 hours of speech with manually produced transcriptions. The spoken material was collected from members of the Slovenian minority in Carinthia, Austria, with the local community playing a key role in the data acquisition process. A dedicated set of transcription rules was created to capture the full range of acoustic and linguistic features of the Gail Valley dialect, which differs significantly from standard Slovenian. A preliminary speech recognition experiment was conducted to analyze these differences further. The Zila project demonstrates how spoken language technologies can help to preserve the cultural and linguistic heritage of an endangered dialect.",
+  "abstractSha256": "60aefa503f5c743b0fdec1b6dc27a11aef19510ed93e5dfaf8b054e3fdf98496",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Andrej Zgank"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Gregor Donaj"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Urh Kolaric"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Usi Sereinig"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Tatjana Koren-Zwitter"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Sanja Boto"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Sabina Zwitter-Grilc"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jasna Vidinic"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Darinka Verdonik"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对标准斯洛文尼亚语资源无法覆盖极濒危盖尔谷方言的问题，Zila 通过社区协作采集 100.5 小时人工转写语料并制定专用转写规则，以冻结标准模型直接解码量化出 WER 从 5.75% 升至 80.78% 的严重失配，代价是老年偏置取样与尚无方言微调验证。",
+  "originalTitle": "Developing Zila: A Spoken Language Resource for the Endangered Slovenian Gail Valley Dialect",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.262",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.262.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "Zila 濒危盖尔谷方言语音资源的构建与标准模型失效验证",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.262/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "084925f2a7e7c99aec3cc18922161d0aa2b0e2de997cbbd7922f599f62332050"
+}

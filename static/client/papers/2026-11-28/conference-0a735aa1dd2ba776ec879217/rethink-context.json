@@ -1,0 +1,43 @@
+{
+  "abstract": "We present a pipeline for deep neural network assisted modeling and analysis of the behavior of an acoustic tube. The vocal tract is represented as a series of cylindrical tube segments, each characterized by fixed length and variable cross-sectional area. A large synthetic dataset of such tube configurations is generated, and a circuit theory–based algorithm predicts corresponding formant frequencies. To explore mapping between vocal tract shapes and formant values, the pipeline integrates both linear regression and nonlinear machine learning models - including multilayer perceptrons. Model interpretability is measured using Shapley Additive Explanations (SHAP), which quantifies the contribution of each segment to predicted formant frequencies. The proposed framework enables detailed exploration of the articulatory-acoustic relationships inherent to an acoustic tube and vocal tract simulacrum. We present and describe the pipeline in the context of modeling effects of perturbations on the first three formants for a 16-cm tube, divided into 1 cm segments. Our pipeline can be applied to any method that models predictions of behavior of an acoustic tube, where the tube is conceived as a series of segmented units.",
+  "abstractSha256": "9c75e0ca180c59b54eb7ddbc702e5a2948094414b28506dc960b69633b181e16",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "声学响应预测",
+    "rankBucket": "后50%",
+    "score": 5.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Linguistics and Philology, Uppsala University, Centre for Cultural Evolution, Department of Psychology, Stockholm University"
+      ],
+      "name": "Runhui Song"
+    },
+    {
+      "affiliations": [
+        "Department of Linguistics and Philology, Uppsala University, Centre for Cultural Evolution, Department of Psychology, Stockholm University"
+      ],
+      "name": "Johan Sjons"
+    },
+    {
+      "affiliations": [
+        "Department of Linguistics and Philology, Uppsala University, Centre for Cultural Evolution, Department of Psychology, Stockholm University"
+      ],
+      "name": "Axel G. Ekstrom"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对声管形状到共振峰的非线性映射难以逐段解释的问题，DeepVocalTube 以声学仿真生成真值、用浅层多层感知机拟合再以沙普利值归因，在 80,000 个样本下对 F1、F2 与 F3 分别达到 0.9849、0.9768 与 0.9521 的决定系数，代价是线性模型完全失效且数据生成与归因耗时随规模快速增长。",
+  "originalTitle": "Neural Network-assisted Analysis of Tube Vocal Tract Models",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.47",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.47.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "神经网络辅助的声管声道模型分析：从随机管形到共振峰归因",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.47/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "cb0976d5e04fffadcb6e7dee64929936144f6bf7c54bda6ba7099e249e6d244b"
+}

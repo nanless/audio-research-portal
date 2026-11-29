@@ -1,0 +1,43 @@
+{
+  "abstract": "Language endangerment poses a major challenge to linguistic diversity worldwide, and technological advances have opened new avenues for documentation and revitalization. Among these, automatic speech recognition (ASR) has shown increasing potential to assist in the transcription of endangered language data. This study focuses on Ikema, a severely endangered Ryukyuan language spoken in Okinawa, Japan, with approximately 1,300 remaining speakers, most of whom are over 60 years old. We present an ongoing effort to develop an ASR system for Ikema based on field recordings. Specifically, we (1) construct a 6.33-hour speech corpus from field recordings, (2) train an ASR model that achieves a character error rate as low as 15%, and (3) evaluate the impact of ASR-assisted transcription on annotation efficiency. Our results demonstrate that ASR integration can substantially reduce transcription time and cognitive load, offering a practical pathway toward scalable, technology-supported documentation of endangered languages.",
+  "abstractSha256": "c86264e37086dd55b611ac970342e7597b536319a0b8ea93207c83c1246888dd",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "SFT",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Notre Dame"
+      ],
+      "name": "Chihiro Taguchi"
+    },
+    {
+      "affiliations": [
+        "National Institute for Japanese Language and Linguistics"
+      ],
+      "name": "Yukinori Takubo"
+    },
+    {
+      "affiliations": [
+        "University of Notre Dame"
+      ],
+      "name": "David Chiang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对仅剩约 1,300 名高龄使用者的池间宫古语，论文建成 6.33 小时三源语料并微调多语预训练模型取得最低 14.80% 字符错误率，在 121 个片段的人工对比中为两类标注人分别带来 19.38% 与 23.27% 的转写加速，但高词错误率与小规模评测限定了结论外推范围。",
+  "originalTitle": "Automatic Speech Recognition for Documenting Endangered Languages: Case Study of Ikema Miyakoan",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.284",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.284.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "池间宫古语识别如何缓解濒危语言转写瓶颈",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.284/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6b7e40433e4deb3fe18cee932b2b37bf3acb5c3dc625c3cd4e283d3446d450c8"
+}

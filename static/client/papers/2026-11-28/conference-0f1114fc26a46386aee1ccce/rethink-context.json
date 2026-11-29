@@ -1,0 +1,43 @@
+{
+  "abstract": "Sarcasm is a complex form of figurative language in which the intended meaning contradicts the literal one. Its prevalence in social media and popular culture poses persistent challenges for natural language understanding, sentiment analysis, and content moderation. With the emergence of multimodal large language models, sarcasm detection extends beyond text and requires integrating cues from audio and vision. We present MuSaG, the first German multimodal sarcasm detection dataset, consisting of 33 minutes of manually selected and human-annotated statements from German television shows. Each instance provides aligned text, audio, and video modalities, annotated separately by humans, enabling evaluation in unimodal and multimodal settings. We benchmark nine open-source and commercial models, spanning text, audio, vision, and multimodal architectures, and compare their performance to human annotations. Our results show that while humans rely heavily on audio in conversational settings, models perform best on text. This highlights a gap in current multimodal models and motivates the use of MuSaG for developing models better suited to realistic scenarios. We release MuSaG publicly to support future research on multimodal sarcasm detection and human–model alignment.",
+  "abstractSha256": "8abee547fc6554221a6a33963d98d9a80c7ea92654d3929a0b42199d075aa60e",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Karlsruhe Institute of Technology, Germany"
+      ],
+      "name": "Aaron Robert Scott"
+    },
+    {
+      "affiliations": [
+        "Karlsruhe Institute of Technology, Germany"
+      ],
+      "name": "Maike Züfle"
+    },
+    {
+      "affiliations": [
+        "Karlsruhe Institute of Technology, Germany"
+      ],
+      "name": "Jan Niehues"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对德语尚无分模态可比讽刺基准的问题，论文构建 214 条人工挑选与独立标注的三模态数据集并评测 9 个模型，发现人类最依赖音频而模型最依赖文本，最强文本音频组合 F1 达 86.91 ，但增加 15 秒上下文使性能跌至随机水平，代价是小样本电视域与脆弱的上下文利用。",
+  "originalTitle": "MuSaG: A Multimodal German Sarcasm Dataset with Full-Modal Annotations",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.25",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.25.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "德语多模态讽刺检测：人类靠声音，模型靠文字",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.25/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "65b33cf00faa1ce3a84bedf9011747ddbb35d8fabf4f573162d0ff88f1101cc4"
+}

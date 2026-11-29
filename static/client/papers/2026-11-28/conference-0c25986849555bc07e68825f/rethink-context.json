@@ -1,0 +1,37 @@
+{
+  "abstract": "The scarcity of publicly available aphasic speech data, driven largely by privacy concerns, poses a significant barrier for fine-tuning Automatic Speech Recognition (ASR) systems in this domain. This study investigates the privacy–utility trade-off of speech anonymization as a strategy to increase data availability. A signal-based McAdams anonymization method is applied to a subset of the AphasiaBank corpus comprising approximately 132 hours of speech from 425 individuals. Privacy is evaluated using an ECAPA-TDNN based Automatic Speaker Verification system and the Equal Error Rate metric. Linguistic utility is assessed by the Word Error Rate using wav2vec2.0 ASR model, tested in multiple conditions, both pretrained and fine-tuned on unprotected and anonymized audio. Our results show that fine-tuning on anonymized aphasic speech data improves ASR performance by +18 % compared to the performance of generic models on non-anonymized speech. Crucially, this gain in utility is achieved alongside substantial privacy protection, with anonymization increasing the privacy by +440 % compared to sharing unprotected speech. This work thus provides a proof-of-concept, demonstrating that speech anonymization mitigates privacy risks to tackle data scarcity and support the development of more effective ASR systems for people with aphasia.",
+  "abstractSha256": "5cc0928a9cda3343e2ab0b8f29d3512a8143efd77d3170a4ab429f196f3b6eb1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Faculty of Computer Science and Mathematics, OTH Regensburg, Germany"
+      ],
+      "name": "Sebastian Hofstetter"
+    },
+    {
+      "affiliations": [
+        "Faculty of Computer Science and Mathematics, OTH Regensburg, Germany"
+      ],
+      "name": "Timo Baumann"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对失语症语音稀缺与隐私顾虑，本研究用 McAdams 信号匿名化 AphasiaBank 约 132 小时语音后微调 wav2vec2.0，在等错误率提升 +440% 至 +640% 的同时实现匿名微调相对原始预训练 +18.0% 的词错误率改善，但强匿名带来加速非线性损失。",
+  "originalTitle": "Towards Privacy-Preserving Fine-Tuning: Anonymization of Aphasic Speech for Effective ASR",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.446",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.446.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "匿名化失语症语音能否兼顾隐私与识别改进",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.446/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "1ec26e9dc491183353bf19cb273fd8bb66551f582ac922db4e5ce8d96ac4ed5f"
+}

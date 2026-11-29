@@ -1,0 +1,49 @@
+{
+  "abstract": "In the field of universal automatic phonetic transcription (APT), clean and diverse training transcriptions are required. However, such high-quality data is limited. We propose the bootstrapping approach Selective Augmentation to improve the available training transcriptions by selectively transferring distinctions between languages. Based on the model MultIPA, we exemplarily show that we could increase the accuracy of an existing feature (plosive voicing) and add a new feature (plosive aspiration) by augmenting the existing training data using information from a separate helper language (Hindi). We describe intrinsic challenges of the evaluation and develop objective metrics to determine the success: Voicing accuracy was increased by 17.6% by reducing the number of false positives. Additionally, aspiration recognition was introduced: While the baseline transcribed 0% of German /p, t, k/ as aspirated, our approach transcribed them as aspirated in 61.2% of the cases. Introducing aspiration recognition to APT models allowed for the tenuis class to be successfully reduced by 32.2%, which also reduces the conflations between the test language’s plosives.",
+  "abstractSha256": "6a3e104f5ec4de2549125e1d5473f8b688eb482c661053119ea50c15dcaf5bcc",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "数据增强",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Tobias Bystrich"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Julia Maria Pritzen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Christoph Andreas Schmidt"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Claudia Wich-Reif"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "通用语音转写因发音词典转写不准而稀释罕见区分，本文用印地语辅助模型选择性改写参考模型预测的发音类型来训练目标模型，德语词首检验显示浊音准确率相对提升 17.6% 且送气识别从 0.0% 升至 61.2% ，代价是双唇送气仅 25.8% 且混淆类仍有重叠。",
+  "originalTitle": "Selective Augmentation: Improving Universal Automatic Phonetic Transcription via G2P Bootstrapping",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.440",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.440.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "选择性增强如何借助印地语改进通用语音转写",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.440/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "dfa5facbe04475594493fce9dbee5bfdc43f3f5b7d23e5e5d701cf1378fed256"
+}

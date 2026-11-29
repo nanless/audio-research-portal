@@ -1,0 +1,49 @@
+{
+  "abstract": "The Chulalongkorn Corpus of Spoken Thai (CCOST) is a phonetically annotated corpus of Standard Thai. The corpus comprises approximately 7 hours of interview-style spontaneous speech from 49 speakers (19 male, 30 female) ranging in age from 18 to 83 years old. Speakers represent diverse regional backgrounds across Thailand but were instructed to speak in Standard Thai. Each speaker also read a 206-item monosyllabic word list twice and a set of 25 sentences three times. The annotation pipeline combines automatic speech recognition (ASR) and forced alignment using CLARIN-D’s OCTRA and Munich Automatic Segmentation System (MAUS) tools with manual correction by phonetically trained native Thai speakers. Transcriptions include orthographic, word-level, syllable-level, and phone-level annotations including toneme labels. The corpus serves as a resource in the sociophonetic investigation of segmental and tonal variation in spontaneous and controlled speech, enabling examination of individual characteristics as well as group differences across age groups, genders, and regional backgrounds. Hand-corrected annotations will additionally serve to improve forced alignment accuracy for Standard Thai.",
+  "abstractSha256": "487ac9d8028356dea62cf66c5775a011fa48c77f1d03459c958b89b1d2a5bf6b",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "后50%",
+    "score": 5.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Chulalongkorn University"
+      ],
+      "name": "Pittayawat Pittayaporn"
+    },
+    {
+      "affiliations": [
+        "SIL and Payap University"
+      ],
+      "name": "Cathryn Yang"
+    },
+    {
+      "affiliations": [
+        "Chulalongkorn University"
+      ],
+      "name": "Sujinat Jitwiriyanont"
+    },
+    {
+      "affiliations": [
+        "Ludwig Maximilian University of Munich"
+      ],
+      "name": "James Kirby"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对自然泰语声调变异缺乏可检验语料的问题，作者建设 49 人 12 小时多层级手校语料库，以 A 级与 B 级基频轨迹定性一致验证偶发噪声可用性，代价是地域与顺序不均且仅验证中年女性朗读单音节。",
+  "originalTitle": "The Chulalongkorn Corpus of Spoken Thai (CCOST)",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.247",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.247.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "七小时自然访谈加控制朗读 标准泰语社会语音学语料库的建设与验证",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.247/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "97dfe07d77b4f867a0b70f24f5a6dcc5acb04469301d8db5541d87375dcf8ba4"
+}

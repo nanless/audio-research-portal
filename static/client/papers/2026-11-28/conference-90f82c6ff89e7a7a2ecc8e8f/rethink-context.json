@@ -1,0 +1,43 @@
+{
+  "abstract": "Current evaluation practices in speech processing systems often overlook the diversity of spoken accents, leading to significant performance disparities across speaker groups. This issue largely comes from biases and imbalances in training corpora, and is further compounded by the scarcity of open-source datasets suitable for evaluating accent variability in French. To address this gap, we extend the CFPR dataset with explicit accent labels, providing a new benchmark for assessing the robustness of speech technology systems across diverse French accents. We additionally conduct a perceptual study with 87 human participants to evaluate the reliability and interpretability of these labels. Using this resource, we evaluated an eight-class French accent classifier trained on Common Voice data. The first results highlight both the complexity of automatic French accent recognition in low-resource settings, and the difficulty for French-speakers to perceive all the linguistic variabilities in French-speaking countries.",
+  "abstractSha256": "a58e8728a03a32027ed2714a36e1bac547c3e305537e16d4548e3ad0014ae3b5",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "SFT",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "后50%",
+    "score": 5.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, CNRS, Grenoble INP, LIG, 38000 Grenoble, France"
+      ],
+      "name": "Diandra Fabre"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Mathieu Avanzi"
+    },
+    {
+      "affiliations": [
+        "Univ. Grenoble Alpes, CNRS, Grenoble INP, LIG, 38000 Grenoble, France"
+      ],
+      "name": "François Portet"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以 186 位说话人的 CFPR 为基础构建八类法语口音评测基准，结合 87 人感知实验与 MMS-LID-256 微调分类器，证明细粒度口音区分对人与模型均困难，而小规模增强能改善稀有类但拉低全局准确率。",
+  "originalTitle": "Building a Dataset for French Accent Classification Evaluation: Are We There Yet?",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.450",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.450.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "法语口音分类评测数据集的构建与人类感知的难度",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.450/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d438d2b9f99f23397c6d99a6a837e051b95c27b8cdd8a22ac8b1cc4aa2fde8d8"
+}

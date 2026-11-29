@@ -1,0 +1,69 @@
+{
+  "abstract": "Guidelines are required for accurate and consistent transcription of speech corpora, especially when they contain more challenging, e.g. spontaneous or under-resourced speech. This paper presents a workflow and guidelines for transcribing spontaneous and under-resourced child speech in AusKidTalk, the first Australian English child corpus. Speech samples were elicited using a story-telling task and are 3.5 minutes long per child on average. Orthographic transcriptions were generated using automatic speech recognition (ASR) tools and corrected manually. A novel hand-correction protocol consisting of guidelines, hand-correction interface, and ground truth transcriptions together with consistency metrics were developed. Nine annotators submitted hand-corrections for 261 children’s story-telling task, and 25 ground truth tasks. Manual correction was 11-fold of speech time with a 3.5-minute-long story-telling task corrected in approximately 40 minutes. Efficiency is attributed to the quality of automatic transcription with 23% word error rate. Manual correction was accurate with annotators achieving consistent results on 15/25 ground truth submissions. Most inconsistent ground truth submissions were caused by a single, challenging ground truth task. These results show that our workflow yields efficient and accurate transcriptions, although transcriptions of potentially more challenging narrative tasks (e.g., elicited from younger children) might require further corrections.",
+  "abstractSha256": "85f6eb3716b6fb45b4b9a4df917bb8e76de74ff5eac8ca1495063ca0661983fb",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据标注",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The University of Sydney",
+        "University of New South Wales"
+      ],
+      "name": "Tuende Szalay"
+    },
+    {
+      "affiliations": [
+        "University of New South Wales"
+      ],
+      "name": "Zheng Nan"
+    },
+    {
+      "affiliations": [
+        "The University of Sydney",
+        "Macquarie University"
+      ],
+      "name": "Renata Huang"
+    },
+    {
+      "affiliations": [
+        "University of New South Wales"
+      ],
+      "name": "Mostafa Shahin"
+    },
+    {
+      "affiliations": [
+        "University of New South Wales"
+      ],
+      "name": "Sirojan Tharmakulasingam"
+    },
+    {
+      "affiliations": [
+        "The University of Sydney"
+      ],
+      "name": "Kirrie Ballard"
+    },
+    {
+      "affiliations": [
+        "University of New South Wales"
+      ],
+      "name": "Beena Ahmed"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对澳大利亚英语儿童半自发叙事转写成本高且现有识别模型失配的问题，作者复用提示音切分加 NeMo 分离加 UNSW 识别生成初稿并以五步手册加定制界面加标准答案检查完成校对，在一对一轮次上取得 23% WER （词错误率）与 11 倍时长的效率，但年幼儿童误差更高且困难样本一致性明显下降。",
+  "originalTitle": "AusKidTalk: Developing Transcription Guidelines for Continuous Australian English Child Speech",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.458",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.458.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "澳大利亚儿童讲故事语音的自动辅助转写与人工校对规范",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.458/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d30b4aa9713e756893455dfaeeed2bb50b49591d959c3cf690aab2b6f1772053"
+}

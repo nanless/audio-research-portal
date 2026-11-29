@@ -1,0 +1,61 @@
+{
+  "abstract": "The recently published Loquacious dataset aims to be a replacement for established English automatic speech recognition (ASR) datasets such as LibriSpeech or TED-Lium. The main goal of Loquacious dataset is to provide properly defined training and test partitions across many acoustic and language domains, with an open license suitable for both academia and industry. To further promote the benchmarking and usability of this new dataset, we present additional resources in the form of n-gram language models (LMs), a grapheme-to-phoneme (G2P) model and pronunciation lexica, with open and public access. Utilizing those additional resources we show experimental results across a wide range of ASR architectures with different label units and topologies. Our initial experimental results indicate that the Loquacious dataset offers a valuable study case for a variety of common challenges in ASR.",
+  "abstractSha256": "a02a869ddbe98eb42bc713098da53d3406ded144da00d3f4da6055615fe5cfc0",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "RWTH Aachen University"
+      ],
+      "name": "Nick Rossenbach"
+    },
+    {
+      "affiliations": [
+        "RWTH Aachen University"
+      ],
+      "name": "Robin Schmitt"
+    },
+    {
+      "affiliations": [
+        "RWTH Aachen University"
+      ],
+      "name": "Tina Raissi"
+    },
+    {
+      "affiliations": [
+        "RWTH Aachen University"
+      ],
+      "name": "Simon Berger"
+    },
+    {
+      "affiliations": [
+        "RWTH Aachen University"
+      ],
+      "name": "Larissa Kleppel"
+    },
+    {
+      "affiliations": [
+        "RWTH Aachen University"
+      ],
+      "name": "Ralf Schlüter"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对英语识别基准陈旧与许可受限问题，本文构建 216,000 词词汇表、发音词典与计数语言模型并在 250 小时与 2,500 小时子集上验证多种结构，显示词典约束搜索与 4 元语法明显降低 WER，代价是未覆盖 25,000 小时且高度依赖数据增强与尺度调优。",
+  "originalTitle": "Supplementary Resources and Analysis for Automatic Speech Recognition Systems Trained on the Loquacious Dataset",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.462",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.462.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "Loquacious 数据集的补充资源与多结构识别基线",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.462/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "7650dc46d45f02d281e8c568f54f1681158c062b904e3ceb609a1d20f895032d"
+}

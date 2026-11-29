@@ -1,0 +1,49 @@
+{
+  "abstract": "Dialogic reading, which involves interactive exchanges between a parent and a child during picture book reading, has been shown to effectively promote children’s language development. While many support systems for picture book reading have been developed to reduce the burden on parents, existing systems are not yet capable of handling dialogic reading, which requires dynamic parent-child interaction. To develop conversational agents capable of dialogic reading, we constructed a multimodal corpus of parent-child picture-book reading dialogues. The corpus comprises recordings from 36 Japanese parent-child pairs taken during actual picture book reading sessions. In this study, we annotated the corpus with dialogue acts relevant to parent-child communication and categorized the types of quizzes and questions used in the sessions, analyzing the linguistic aspects of parent-child interaction during dialogic reading. After dividing the dialogues into two groups based on the proportion of the child’s utterances, our analyses revealed that dialogue systems should adapt their interaction strategies according to individual child characteristics.",
+  "abstractSha256": "93f80ce10ea23ca2f70350b1301ceffc890af03ca06637f9e5c2141ec3960770",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "后50%",
+    "score": 5.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yuko Nakagi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yuya Chiba"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Sanae Fujita"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Shoko Araki"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "为让会话代理学会对话式共读中的动态支架策略，本文构建 36 个亲子对、70 段对话、共 10.7 小时的日语多模态语料并按儿童话语占比中位数 0.23 分组建模，发现高组多出家长倾听回应的自转移状态而低组由家长朗读主导，代价是样本限于日语且性别不平衡并仅做语言层面描述性分析。",
+  "originalTitle": "Construction and Analysis of Japanese Parent-Child Dialogic Reading Corpus for Conversational Agents",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.213",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.213.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "日语亲子对话式共读语料的构建与互动策略分析",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.213/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0964fc8ea2704ae006bf4785ccedc563a1c077b3524abadd63b472ad668a53fc"
+}

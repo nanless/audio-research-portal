@@ -1,0 +1,83 @@
+{
+  "abstract": "Code-switching (CS), which is when Vietnamese speech uses English words like drug names or procedures, is a common phenomenon in Vietnamese medical communication. This creates challenges for Automatic Speech Recognition (ASR) systems, especially in low-resource languages like Vietnamese. Current most ASR systems struggle to recognize correctly English medical terms within Vietnamese sentences, and no benchmark addresses this challenge. In this paper, we construct a 34-hour Vietnamese Medical Code-Switching Speech dataset (ViMedCSS) containing 16,576 utterances. Each utterance includes at least one English medical term drawn from a curated bilingual lexicon covering five medical topics. Using this dataset, we evaluate several state-of-the-art ASR models and examine different specific fine-tuning strategies for improving medical term recognition to investigate the best approach to solve in the dataset. Experimental results show that Vietnamese-optimized models perform better on general segments, while multilingual pretraining helps capture English insertions. The combination of both approaches yields the best balance between overall and code-switched accuracy. This work provides the first benchmark for Vietnamese medical code-switching and offers insights into effective domain adaptation for low-resource, multilingual ASR systems.",
+  "abstractSha256": "c2c5babbed30a0985ec481227b29373493ca62e2a5930f4a9ed248ffb8123bd8",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "College of Engineering and Computer Science, VinUniversity, Vietnam",
+        "Center for AI Research, VinUniversity, Vietnam"
+      ],
+      "name": "Tung X. Nguyen"
+    },
+    {
+      "affiliations": [
+        "College of Engineering and Computer Science, VinUniversity, Vietnam",
+        "University of Technology Sydney, Australia"
+      ],
+      "name": "Nhu Vo"
+    },
+    {
+      "affiliations": [
+        "College of Engineering and Computer Science, VinUniversity, Vietnam",
+        "Center for AI Research, VinUniversity, Vietnam"
+      ],
+      "name": "Giang-Son Nguyen"
+    },
+    {
+      "affiliations": [
+        "College of Health Sciences, VinUniversity, Vietnam"
+      ],
+      "name": "Duy Mai Hoang"
+    },
+    {
+      "affiliations": [
+        "College of Health Sciences, VinUniversity, Vietnam"
+      ],
+      "name": "Chien Dinh Huynh"
+    },
+    {
+      "affiliations": [
+        "University of Technology Sydney, Australia"
+      ],
+      "name": "Iñigo Jauregi Unanue"
+    },
+    {
+      "affiliations": [
+        "University of Technology Sydney, Australia"
+      ],
+      "name": "Massimo Piccardi"
+    },
+    {
+      "affiliations": [
+        "College of Engineering and Computer Science, VinUniversity, Vietnam"
+      ],
+      "name": "Wray Buntine"
+    },
+    {
+      "affiliations": [
+        "College of Engineering and Computer Science, VinUniversity, Vietnam",
+        "Center for AI Research, VinUniversity, Vietnam"
+      ],
+      "name": "Dung D. Le"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对越南语句中嵌入英语医学术语导致错误集中的问题，论文构建每句至少含一处混码的 34.57 小时语料 ViMedCSS 并系统比较解码偏置与参数适配，发现语言标识引导的注意力引导在 PhoWhisper-small 上整体与混码指标最优，但困难集混码错误率仍超 57 % 且依赖已知词表。",
+  "originalTitle": "ViMedCSS: A Vietnamese Medical Code-Switching Speech Dataset & Benchmark",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.445",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.445.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "越南语医疗混码语音识别的基准构建与适配策略比较",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.445/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2761826ccce9d3b1cbe828361d16d32e15581d5e690833d1b554f23c6990606c"
+}

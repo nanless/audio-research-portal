@@ -1,0 +1,55 @@
+{
+  "abstract": "Modern text-to-speech (TTS) systems use deep learning to synthesize speech increasingly approaching human quality, but they require a database of high-quality audio-text sentence pairs for training. Malayalam, the official language of the Indian state of Kerala and spoken by 35+ million people, is a low-resource language in terms of available corpora for TTS systems. In this paper, we present IMaSC, a Malayalam text and speech corpora containing 49 hours and 37 minutes of recorded speech. With 8 speakers and a total of 34,473 text-audio pairs, IMaSC is larger than every other publicly available alternative. We evaluated the database by using it to train TTS models for each speaker based on a modern deep learning architecture. With an average mean opinion score of 4.50, we find that the synthesized speech of our model is close to human quality.",
+  "abstractSha256": "3f73209479146ec93000931d51514d4f322cd726de4b21271427880d3925b71f",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "文本到语音",
+    "rankBucket": "后50%",
+    "score": 5.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Deepa P. Gopinath"
+    },
+    {
+      "affiliations": [
+        "Language Technology Group, University of Hamburg"
+      ],
+      "name": "Thennal D K"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Vrinda V. Nair"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Swaraj K. S"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Sachin G"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对马拉雅拉姆语高质量合成语料稀缺与黏着语词汇覆盖难题，作者构建 49.63 小时 8 发音人 34,473 对棚内语料并以分发音人 VITS 验证平均 MOS 达到 4.50、接近真实录音 4.68，代价是百科朗读域局限、F4 数据不均衡且仅依赖小规模人工听测。",
+  "originalTitle": "IMaSC: A Malayalam Speech Corpus for High-Quality Text-to-Speech Synthesis",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.465",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.465.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "IMaSC 棚内多发音人马拉雅拉姆语合成语料的构建与验证",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.465/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "55466a88034f93642d80e3ebc3ddb0f23c860e1be68110d0ed97807143d3a418"
+}

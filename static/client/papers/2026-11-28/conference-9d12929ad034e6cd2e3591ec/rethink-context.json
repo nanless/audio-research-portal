@@ -1,0 +1,55 @@
+{
+  "abstract": "Same-language subtitles enhance consumers’ experience for audiovisual content for both hearing impaired population. However, while high-resource languages can benefit from automatic subtitling, subtitles are seldom available for content creators in regional languages. This limits audience engagement on their content, which often is independently produced. This paper presents Project Saurakhi, a platform for generating same-language subtitles in regional languages. To achieve this, we first extract community-generated YouTube videos serve as the primary data source for this project. The current dataset comprises 63 hours of Bundelkhandi speech sourced from 207 YouTube videos across 19 content creators. And second, the technical workflow integrates automated stages with manual refinement via a mobile annotation platform. As regional language content grows both in independent productions, and in over-the-top platforms, Project Saurakhi aims to train women participants in rural India to become proficient in providing subtitles in their native languages.",
+  "abstractSha256": "dfde0ca354c7815affa7fcd472928d222735b30d8fb21481bc84a1e143cfc0bb",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据标注",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 4.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Karya, Bengaluru, Karnataka, India"
+      ],
+      "name": "Anirudh Pradhan"
+    },
+    {
+      "affiliations": [
+        "Karya, Bengaluru, Karnataka, India"
+      ],
+      "name": "Ayushi Pandey"
+    },
+    {
+      "affiliations": [
+        "Karya, Bengaluru, Karnataka, India"
+      ],
+      "name": "Divyansh Kushwaha"
+    },
+    {
+      "affiliations": [
+        "Karya, Bengaluru, Karnataka, India"
+      ],
+      "name": "Akshita Tiwary"
+    },
+    {
+      "affiliations": [
+        "Karya, Bengaluru, Karnataka, India"
+      ],
+      "name": "Vivek Seshadri"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对低资源语言视频长期缺少同语字幕的问题，Saurakhi 以三段预处理加手机人工精修搭建完整链路，已整理 207 个视频共 63 小时邦德尔坎德语内容，代价是标注与创作者同意流程尚未完成且无识别质量评测。",
+  "originalTitle": "Same-Language Subtitles for Low-resource Languages: A Case of Bundelkhandi",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.246",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.246.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "为邦德尔坎德语补同语字幕：移动标注与三段预处理的语料路线",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.246/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8e89d5389e5e9c207b323a88f6b1c8ef86fe547712a76b063306ca0190f54926"
+}

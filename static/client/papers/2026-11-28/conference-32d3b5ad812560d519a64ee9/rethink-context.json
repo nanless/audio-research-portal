@@ -1,0 +1,43 @@
+{
+  "abstract": "In this study, we show how from available resources develop high-quality TTS models for low-resource scenarios that according to our extensive evaluation surpass the models trained on dedicated TTS data recorded in the studio. We develop three Text-to-Speech (TTS) models for Central Kurdish as a low-resource language using F5-TTS architecture. The models are trained on Central Kurdish TTS datasets in which two of them are curated from audiobooks during this study and the third one is evaluated for the first time. We also demonstrate the potential of TTS models for developing other speech technologies in low-resource languages by proposing a speech synthesis framework used in a speech-to-text translation application, achieving promising results on standard speech translation benchmarks. The curated TTS resources and models will be publicly available under CC BY-NC-ND 4.0 license",
+  "abstractSha256": "266b98b5983e578b69e937038590cbce889b574024b5073bfae930e1ecb14a2d",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "语音合成",
+    "rankBucket": "前50%",
+    "score": 6.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "LIUM, Le Mans University"
+      ],
+      "name": "Mohammad Mohammadamini"
+    },
+    {
+      "affiliations": [
+        "LIUM, Le Mans University"
+      ],
+      "name": "Meysam Shamsi"
+    },
+    {
+      "affiliations": [
+        "LIUM, Le Mans University"
+      ],
+      "name": "Marie Tahon"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用三套单说话人微调的中库尔德语语音合成解决低资源下无专用录音时的高质量合成与翻译数据增强问题，有声书模型主观平均意见分达到 4.01 至 4.08 而 340k 条合成数据将翻译 BLEU 从 2.31 提升到 27.23，代价是韵律多样性不足与提示带来的说话人多样性有限。",
+  "originalTitle": "Central Kurdish Text-to-Speech and Its Application in Speech-to-Text Translation",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.48",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.48.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "有声书数据能否训练出接近录音棚质量的中库尔德语语音合成并支撑语音翻译",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.48/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "7264ff04769d82abbd263aaa029977d9c4f8247a91e3c6838150d7e4447bee3f"
+}

@@ -1,0 +1,49 @@
+{
+  "abstract": "This paper explores the use of an annotated speech corpus to assess multiple dimensions of speech quality—particularly phonetic, fluency and prosody—in individuals with Down syndrome, with the aim of informing the development of automated assessment tools. We conducted a series of experiments using the GOPT model, together with representations extracted from fine-tuning Wav2Vec models focused on phoneme classification. Model predictions were compared against expert annotations from a speech-language pathologist using Pearson correlation. Results demonstrate significant improvements over prior work, with correlations up to 0.49 in certain aspects, particularly for phonetic and fluency dimensions, while prosody remained more challenging to model. The study highlights the potential of Transformer-based architectures for atypical speech assessment and underscores the challenges inherent in assessing atypical speech, particularly due to variability linked to specific disfluency types.",
+  "abstractSha256": "f924f17db66a85d794d79aad2bbc0c08066be29f102eb2fdf569bfda3b89daf1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "Transformer",
+    "primaryTask": "发音评估",
+    "rankBucket": "后50%",
+    "score": 5.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "ECA-SIMM Research Group, Universidad de Valladolid, Spain"
+      ],
+      "name": "David Fernández-García"
+    },
+    {
+      "affiliations": [
+        "ECA-SIMM Research Group, Universidad de Valladolid, Spain"
+      ],
+      "name": "César González-Ferreras"
+    },
+    {
+      "affiliations": [
+        "ECA-SIMM Research Group, Universidad de Valladolid, Spain"
+      ],
+      "name": "Valentín Cardeñoso-Payo"
+    },
+    {
+      "affiliations": [
+        "ECA-SIMM Research Group, Universidad de Valladolid, Spain"
+      ],
+      "name": "Mario Corrales-Astorgano"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对唐氏综合征西班牙语朗读语音的语音、流畅性与韵律共 11 个维度自动评分问题，论文用 GOPT 结合微调 Wav2Vec 的音素级表征做整句回归，以与专家标注的皮尔逊相关系数为指标在 PRAUTOCAL 上平均最高达到 0.279 并把总体语音维度从先前 0.198 提升到 0.425，代价是韵律与部分细粒度维度接近零相关且完整 GoP 特征反而引入噪声。",
+  "originalTitle": "Deep Learning-Based Multi-Aspect Pronunciation Assessment for Individuals with Down Syndrome",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.667",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.667.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "面向唐氏综合征语音的多维度发音自动评估",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.667/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "9fbdf5002d0819c550ba225f83516a27a5bf30466c3db4a6664d20c011e7d674"
+}

@@ -1,0 +1,55 @@
+{
+  "abstract": "We present the Korean Multimodal INteraction Data (K-MIND), a large-scale corpus of dyadic Korean dialogue that is designed to capture the multimodal richness of social interaction. The dataset includes 292 participants and 200 sets (935 clips) spanning 115 hours and 30 minutes, all aligned across verbal, paraverbal, and nonverbal modalities such as transcripts, acoustic features, and visual signals. For these modalities, we propose a comprehensive annotation scheme that enables nuanced yet consistent labeling of complex communicative behaviors, balancing theoretical soundness with practical feasibility. We further report analysis results of the corpus, including label distributions, within- and cross-layer analyses. These analyses illuminate the key properties of dyadic K-MIND and demonstrate its utility for advancing research in human–computer interaction as well as in interdisciplinary domains. To ensure continuous refinement, the corpus and framework are being validated in complementary studies and have been extended to triadic interactions (K-MIND Triadic) that model group dynamics, which will be included in upcoming releases.",
+  "abstractSha256": "fc647d521b38380ab5083ce5a2ded33f98a40ec5c3730f650271f76b5b6f7ed5",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "多模态情感极性分析",
+    "rankBucket": "后50%",
+    "score": 5.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Korea Electronics Technology Institute Seongnam-si, Gyeonggi-do, South Korea"
+      ],
+      "name": "Jae Hee Yang"
+    },
+    {
+      "affiliations": [
+        "MaumAI Seongnam-si, Gyeonggi-do, South Korea"
+      ],
+      "name": "Yuha Shin"
+    },
+    {
+      "affiliations": [
+        "Korea Electronics Technology Institute Seongnam-si, Gyeonggi-do, South Korea"
+      ],
+      "name": "Saim Shin"
+    },
+    {
+      "affiliations": [
+        "Korea Electronics Technology Institute Seongnam-si, Gyeonggi-do, South Korea"
+      ],
+      "name": "Je Woo Kim"
+    },
+    {
+      "affiliations": [
+        "Korea Electronics Technology Institute Seongnam-si, Gyeonggi-do, South Korea"
+      ],
+      "name": "Jin Yea Jang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对韩语自然二人互动多模态数据稀缺问题，K-MIND 以 292 位、200 场、935 个片段、115 小时量级的同步视听文本与三层加整体情感标注揭示了主观分享主导、说话人强调与听众表现分工及情感通道互补规律，代价是仅覆盖二人日常中性偏态情境且未做全量双重标注。",
+  "originalTitle": "K-MIND: Korean Multimodal INteraction Data for Dyadic Conversation Analysis",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.715",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.715.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "韩语二人日常对话多模态语料的构建与交互分析",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.715/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "dad8a4ddba7f4b3a9113cc3b9a4a414ff578a4363965ca05dfbb8d96acdeb6ac"
+}

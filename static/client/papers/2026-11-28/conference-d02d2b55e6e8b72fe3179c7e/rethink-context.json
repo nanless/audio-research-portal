@@ -1,0 +1,49 @@
+{
+  "abstract": "This study investigates efficient speech-to-intent recognition for human–robot interaction in elderly-care environments in German, targeting deployment on resource-constrained platforms such as the Jetson AGX Orin. To benchmark performance, we created a domain-specific German dataset with two sub-datasets (PaSID and PaSynTex) that simulate specific nursing home communication scenarios. Two alternative speech-to-intent pipelines were developed and evaluated: a two-stage system combining automatic speech recognition (ASR) with a large language model (LLM), and an end-to-end large audio–language model (LALM) architecture. The performance of Whisper-based ASR systems was evaluated across a wide variety of LLMs and several LALMs, comparing intent-classification accuracy, latency, and resource efficiency. The results indicate that optimized ASR + LLM configurations, particularly Whisper Turbo coupled with Phi-3.5-mini or Qwen 2.5-7B, outperform unified LALM approaches while maintaining substantially lower memory and inference costs. Also, the analysis shows that, the unified LALM models outperform the two-step integration of ASR + LLM in the same configuration, but at the cost of higher resource utilization, likely due to limited optimization for edge deployment. Overall, the findings provide initial evidence that modular ASR + LLM pipelines provide a more practical solution for real-time, on-device intent recognition in assistive robotics in German, offering an effective trade-off between performance and deployability on resource-constrained platforms.",
+  "abstractSha256": "bf39010ab00ff833f4d515bc76a91d8b6dd62ee11bedb3a15c108ad0b0b651b3",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "基准设计",
+    "primaryTask": "口语意图与槽位识别",
+    "rankBucket": "后50%",
+    "score": 5.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Cognitive Systems, Otto-von-Guericke-University, Magdeburg, Germany"
+      ],
+      "name": "Behnam Ensan"
+    },
+    {
+      "affiliations": [
+        "Neuro-Information Technology, Otto-von-Guericke-University, Magdeburg, Germany"
+      ],
+      "name": "Magnus Jung"
+    },
+    {
+      "affiliations": [
+        "Mobile Dialog Systems, Otto-von-Guericke-University, Magdeburg, Germany"
+      ],
+      "name": "Matthias Busch"
+    },
+    {
+      "affiliations": [
+        "Cognitive Systems, Otto-von-Guericke-University, Magdeburg, Germany"
+      ],
+      "name": "Andreas Wendemuth"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对德国养老院德语口语实时交互需求，研究对比保留中间文本的模块化语音识别加语言模型与省去转写的一体式音频大模型，发现 Whisper Turbo 搭配中小语言模型在相近精度下延迟与显存更低，而一体式方案虽具竞争力却需多约 60% 显存且德语适配不足。",
+  "originalTitle": "Intent Recognition in Speech-to-Text Processing in the Context of Natural Interaction with Cognitive Assistive Systems",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.793",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.793.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "德语养老陪护场景的语音到意图识别与边缘部署权衡",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.793/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "7c159a09770e626f459d3623b4471c7fc17a0fb704f6e1c6bdc02a58d05f5a8e"
+}

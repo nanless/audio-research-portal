@@ -1,0 +1,55 @@
+{
+  "abstract": "Motivated by a growing research interest into automatic speech recognition (ASR), and the growing body of work for languages in which code-switching (CS) often occurs, we present a systematic literature review of code-switching in end-to-end ASR models. We collect and manually annotate papers published in peer reviewed venues. We document the languages considered, datasets, metrics, model choices, and performance, and present a discussion of challenges in end-to-end ASR for code-switching. Our analysis thus provides insights on current research efforts and available resources as well as opportunities and gaps to guide future research.",
+  "abstractSha256": "7bd990a9a6f0161cf3123d00ef379c2a3f561c1d61e6c110dd96cca844a0abb5",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "综述",
+    "primaryMethod": "系统综述",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Mohamed bin Zayed University of Artificial Intelligence, UAE"
+      ],
+      "name": "Maha Tufail Agro"
+    },
+    {
+      "affiliations": [
+        "Mohamed bin Zayed University of Artificial Intelligence, UAE"
+      ],
+      "name": "Atharva A. Kulkarni"
+    },
+    {
+      "affiliations": [
+        "Mohamed bin Zayed University of Artificial Intelligence, UAE"
+      ],
+      "name": "Karima Kadaoui"
+    },
+    {
+      "affiliations": [
+        "University of Edinburgh, UK"
+      ],
+      "name": "Zeerak Talat"
+    },
+    {
+      "affiliations": [
+        "Mohamed bin Zayed University of Artificial Intelligence, UAE"
+      ],
+      "name": "Hanan Aldarmaki"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文系统综述 127 篇端到端语码切换识别论文，发现研究高度集中于普通话-英语等三对语言且方法零散缺乏一致基准，各数据集最优成绩仅在特定划分与指标下成立而通用部署仍需专用切换训练与方言复测。",
+  "originalTitle": "Code-Switching in End-to-End Automatic Speech Recognition: A Systematic Literature Review",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.768",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.768.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "端到端语码切换识别的系统性综述与偏斜证据",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.768/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "00005381fb2e661f88350a6223912ef593944a001e6fefc14105657681ce08c6"
+}

@@ -1,0 +1,37 @@
+{
+  "abstract": "This paper outlines the conceptual and computational foundations of the AURORA (Acoustic Understanding and Real-time Observation of Resonant Articulations) model. AURORA predicts tongue displacement and shape in vowel sounds based on the first two formant values. It is intended as a didactic aid helping to explain the relationship between formants and the underlying articulation, as well as a foundation for biofeedback applications. The model is informed by ultrasound tongue imaging and acoustic data from 40 native speakers of English. In this paper we discuss the motivation for the model, the modelling objectives as well as the model architecture. We provide a qualitative evaluation of the model, focusing on selected tongue features. We then present two tools developed to make the model more accessible to a wider audience, a Shiny app and a prototype software for real-time tongue biofeedback. Potential users include students of phonetics, linguists in fields adjacent to phonetics, as well as speech and language therapy practitioners and clients.",
+  "abstractSha256": "e6ba71d5f2aadc57ac1aa6873725f1b3ad5175370f5f16bc94f8561186c32cfb",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "声学到构音反演",
+    "rankBucket": "后50%",
+    "score": 5.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Patrycja Strycharczuk"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Sam Kirkham"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对非专业受众难以直观理解共振峰与舌动作非线性关系的问题，AURORA 以 F1 、F2 及其交互项线性预测六维舌位形参数并经逆投影重建轮廓，定性对照显示除圆唇元音外预测与平均真实轮廓高度吻合，代价是仅建模舌体且使用未经归一化的偏女性混合数据。",
+  "originalTitle": "AURORA Model of Formant-to-tongue Inversion for Didactic and Clinical Applications",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.441",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.441.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "用两个共振峰画出舌头：AURORA 舌反演模型的教学与临床逻辑",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.441/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "cef6b28370edfef821306a4035e06ff4543d9cc0775a4cb186cbd06b93a3f995"
+}

@@ -1,0 +1,61 @@
+{
+  "abstract": "This paper presents a framework for systematic probing of discrete speech token representations in spoken language models (SLMs). We propose three complementary components: a distributional divergence analysis testing whether an attribute is reflected in token usage, token-based classifiers to quantify recoverability and an attribute-conditioned representation analysis revealing phonetic attribute realizations. As a demonstration we apply these probes to tokenizer outputs and model generations from CosyVoice2 and SparkTTS on LibriTTS-R and VCTK. We find that gender is encoded in their respective tokens but in different forms - the signal is more stable across stages and datasets in CosyVoice2, whereas SparkTTS shows weaker cross-stage consistency and stronger pause/prosody-related effects. Exploratory probes of valence, arousal, and dominance are weaker and less consistent. These results show that discrete speech tokens retain speaker-related information in different ways across architectures and that the proposed framework provides an interpretable basis for comparing token representations across spoken language modeling pipelines.",
+  "abstractSha256": "a5023abd821c464ab6a32e64b11486c29e2b562de8bfd7977aa875e82d62ab9e",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute for Natural Language Processing (IMS) University of Stuttgart, Germany"
+      ],
+      "name": "Sven Naber"
+    },
+    {
+      "affiliations": [
+        "Institute for Natural Language Processing (IMS) University of Stuttgart, Germany"
+      ],
+      "name": "Julia Koch"
+    },
+    {
+      "affiliations": [
+        "Institute for Natural Language Processing (IMS) University of Stuttgart, Germany"
+      ],
+      "name": "Pranav Singh"
+    },
+    {
+      "affiliations": [
+        "Institute for Natural Language Processing (IMS) University of Stuttgart, Germany"
+      ],
+      "name": "Alberto Saponaro"
+    },
+    {
+      "affiliations": [
+        "Institute for Natural Language Processing (IMS) University of Stuttgart, Germany"
+      ],
+      "name": "Ioanna Karagianni"
+    },
+    {
+      "affiliations": [
+        "Institute for Natural Language Processing (IMS) University of Stuttgart, Germany"
+      ],
+      "name": "Ngoc Thang Vu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文提出分布差异、可恢复性与音素实现三重探测，在 CosyVoice2 与 SparkTTS 上证明性别在分词器与参考条件 token 中高度可恢复而纯文本接近随机，且 CosyVoice2 编码更稳定而 SparkTTS 更依赖停顿韵律，代价是证据均为相关性且情感维度信号微弱。",
+  "originalTitle": "Probing Discrete Speech Tokens of Spoken Language Models",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.184",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.184.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "离散语音 token 如何以不同形式保留性别信息",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.184/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "52dbf8f39775f03ef4168b0dbb580bdbbe13708d972ec3733a3d3e56c51d2188"
+}

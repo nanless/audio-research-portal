@@ -1,0 +1,67 @@
+{
+  "abstract": "Automated Rapid Prosody Transcription (AutoRPT) is a tool for bootstrapping manual annotation of prosodic events in either corpora or standalone audio files using the Rapid Prosody Transcription (RPT) scheme. It functions by utilizing two Long-Short Term Memory (LSTM) models, trained on measures of pitch/F0 and intensity. In addition to discrete, slightly over-generated predictions of prominence and boundary, AutoRPT produces continuous predictions between 0 and 1, similar to crowd-sourced RPT annotations averaged over listeners. Marginal predictions above a given threshold are also indicated discretely by question marks, as in the PoLaR Annotation Guidelines. Annotators achieved a statistically significant increase in annotation speed by modifying AutoRPT-generated annotations over creating annotations without assistance. In contrast with older tools such as AuToBI (Rosenberg, 2010), AutoRPT generates more theory-agnostic annotations which can support the work of non-expert annotators, and which we expect will offer greater flexibility in the prosodic annotation of other English language varieties.",
+  "abstractSha256": "1288f2e479d9f5a4b4144f265e1ac03f75e6dcc65e57767b063996238f94cfa4",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "RNN",
+    "primaryTask": "韵律边界检测",
+    "rankBucket": "前50%",
+    "score": 6.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Seth Heiney"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Thomas Hicks"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Sally Little"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Fernanda Lourenco"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Kai Retana"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Eliana Stevens"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jonathan Howell"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "AutoRPT 以基音与强度双长短期记忆分支平均输出连续与离散韵律标注来启动人工标注，在约 2 小时电台新闻训练与 5 位标注者对照中将标注速度从平均 10.22 词每分钟提升至 15.16 词每分钟，代价是边界精确率偏低且仅验证单一口音与小规模人工提速。",
+  "originalTitle": "AutoRPT: A Tool for Bootstrapping Prosodic Annotation",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.443",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.443.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "AutoRPT 如何以高召回初版标注加速韵律人工标注",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.443/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b7d6cc7eb4d1f5e4d6e5cbabe419ad3d970f42beccd82dd2be740771832d1d02"
+}

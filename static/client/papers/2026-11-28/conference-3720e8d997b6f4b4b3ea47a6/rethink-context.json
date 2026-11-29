@@ -1,0 +1,61 @@
+{
+  "abstract": "This paper presents two case studies that highlight both the challenges and benefits of working with large-scale, naturalistic phonetic data. Our aim is to encourage researchers not to shy away from phonetic data found “in the wild”, even when such data are messy, noisy, or incomplete – because they can yield robust, novel insights beyond the reach of controlled laboratory studies. We focus on challenges that are endemic to large corpora, including degraded audio quality, sparse or inconsistent annotations, and missing speaker metadata. By comparing two corpus-based studies that diverge in methodology and statistical design, we show how different approaches can mitigate these limitations while still extracting meaningful patterns.",
+  "abstractSha256": "5036177a1cf6c1c25c15621a7a7b0d2eaf5dd932ba8bf2b84398d2760c3f0a26",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Anisia Popescu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Johanna Cronenberg"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Ioana Vasilescu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Ioana Chitoran"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Lori Lamel"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Martine Adda-Decker"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以葡萄牙语 /ia/ 时长缩减与法语词尾塞音后 /r/ 删除两项广播语料研究为例，说明在复用已有切分与识别输出的基础上通过语速归一、说话人区分与语言标注增补使野外数据可用于混合效应回归，其中词性使法语边际 R2 升至 29% 而人工边界使葡萄牙语条件拟合达到最高，但代价是剔除约三成词例、过滤近八成说话人数并投入大量人工听辨与核对。",
+  "originalTitle": "The Added Value of Metadata and Annotations: Evidence from Two Large-Scale, Naturalistic Corpus Studies",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.455",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.455.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "元数据与标注如何让野外广播语料可用于语音研究",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.455/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "dde665b4fc7b27afcad7dfe6c152d05cd359ae92930f87ffb5c06ef86af883ab"
+}

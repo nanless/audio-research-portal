@@ -1,0 +1,37 @@
+{
+  "abstract": "This article introduces a dedicated speech recognition dataset for Southern Kurdish, which is a threatened variant of Kurdish macrolanguage. We present 30 hours of validated read speech for training and an evaluation benchmark for Southern Kurdish Automatic Speech Recognition (ASR). Both the training data and evaluation benchmark are read speech recorded by crowdsourcing campaigns. Besides a detailed description of the provided resources, we provide the ASR baselines using Whisper-turbo and wav2vec-bert CTC architectures. We achieved a 4.09 CER and 24.26 WER on our benchmark using wav2vec-bert model. We also provide a categorization of errors to support further improvements in future studies.The resources and trained models are released under the CC BY-NC-ND 4.0 license and are publicly available at https://huggingface.co/datasets/aranemini/southern-kurdish-asr",
+  "abstractSha256": "c775bbdad1753be21cc4bace281a1585ba88a2a6144f6a3a7a2a924d2f807727",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "LIUM, Le Mans University"
+      ],
+      "name": "Mohammad Mohammadamini"
+    },
+    {
+      "affiliations": [
+        "LIUM, Le Mans University"
+      ],
+      "name": "Marie Tahon"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对南库尔德语缺乏专用识别资源且中库尔德语系统完全失效的问题，本文构建 30 小时朗读训练集与 8 人多域基准并微调两类模型，其中 wav2vec-bert2 以 CER 4.09 与 WER 24.26% 最优，但词错率仍明显偏高且数据为朗读、性别失衡、部署代价未验证。",
+  "originalTitle": "Southern Kurdish Speech Recognition Resources and Benchmarking",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.432",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.432.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "南库尔德语语音识别的专用语料与基准",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.432/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2c8d682d01450b37413f3ef1f76a9bddb0ca069e65b1dbfa5a37272d699710bd"
+}

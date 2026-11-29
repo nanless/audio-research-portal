@@ -1,0 +1,99 @@
+{
+  "abstract": "Evaluating the ability of Automatic Speech Recognition (ASR) models to transcribe specialized vocabulary remains a persistent challenge, as standard datasets predominantly feature common words and thus obscure weaknesses on rare or out-of-vocabulary (OOV) terms. To address this limitation, we introduce a linguistically curated bilingual dataset (English and Portuguese) comprising 13,846 utterances (18.7 hours) distributed across synthetic and literature-derived subsets, with OOV rates reaching up to 100%. We further propose a diagnostic evaluation framework that partitions recognition performance into Biased Word Error Rate (B-WER), targeting domain-specific jargon, and Unbiased Word Error Rate (U-WER), focusing on general vocabulary. Baseline evaluations using Whisper models (medium, large-v3, and large-v3-turbo) confirm the necessity of this framework. On the most challenging datasets, B-WER reaches 0.88–0.90, whereas U-WER remains as low as 0.06–0.19, demonstrating that conventional WER masks critical failure modes in jargon recognition. Additionally, an oracle upper bound experiment shows that providing correct jargon via prompting reduces B-WER by 0.50–0.70 absolute, quantifying the considerable potential for contextual biasing. We release the datasets and evaluation scripts as a reproducible benchmark to foster research on domain-aware contextual biasing and OOV handling in ASR systems.",
+  "abstractSha256": "4bd58e63e6ca7cf767e78ca4ade944a6f3fb7991567888c8854fdf4c258b9279",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "UNISINOS, Brazil"
+      ],
+      "name": "Emily Haubert Klering"
+    },
+    {
+      "affiliations": [
+        "UNISINOS, Brazil",
+        "SAP SE, Brazil"
+      ],
+      "name": "Eduardo Gabriel Cortes"
+    },
+    {
+      "affiliations": [
+        "SAP SE, Germany"
+      ],
+      "name": "Tatjana Chernenko"
+    },
+    {
+      "affiliations": [
+        "UNISINOS, Brazil"
+      ],
+      "name": "Mariana Vargas Trarbach"
+    },
+    {
+      "affiliations": [
+        "UNISINOS, Brazil"
+      ],
+      "name": "Gabriel de Oliveira Ramos"
+    },
+    {
+      "affiliations": [
+        "UNISINOS, Brazil"
+      ],
+      "name": "Sandro José Rigo"
+    },
+    {
+      "affiliations": [
+        "SAP SE, Ireland"
+      ],
+      "name": "Maitê Dupont"
+    },
+    {
+      "affiliations": [
+        "SAP SE, Brazil"
+      ],
+      "name": "Ana Luiza Treichel Vianna"
+    },
+    {
+      "affiliations": [
+        "UNISINOS, Brazil"
+      ],
+      "name": "Gabriela Krause dos Santos"
+    },
+    {
+      "affiliations": [
+        "SAP SE, Brazil"
+      ],
+      "name": "Vinicius Meirelles Pereira"
+    },
+    {
+      "affiliations": [
+        "UNISINOS, Brazil"
+      ],
+      "name": "Denis Andrei de Araujo"
+    },
+    {
+      "affiliations": [
+        "UNISINOS, Brazil",
+        "SAP SE, Brazil"
+      ],
+      "name": "Rafael Kunst"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对通用评测掩盖行话失效的问题构建英文与葡萄牙文双语行话评测套件，用行话与通用词错率拆分证明最难子集上行话误差高达 0.88 至 0.90 而通用词仅 0.06 至 0.19 ，并以已知答案提示给出 0.50 至 0.70 的绝对降幅上界，代价是合成声学失真、筛选偏置与小样本示意性结论的限定。",
+  "originalTitle": "A Dataset for Evaluating ASR on Specialized Vocabulary",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.32",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.32.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "行话密集语音评测如何暴露通用转写的短板",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.32/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f0e174ad020c735e67d3e56cc2c4ef28fe899e3d09c226bad6b97a3aab9db26c"
+}

@@ -1,0 +1,85 @@
+{
+  "abstract": "We present spINAch, a large diachronic corpus of French speech from radio and television archives, balanced by speakers’ gender, age (20-95 years old), and spanning 60 years from 1955 to 2015. The dataset includes over 320 hours of recordings from more than two thousand speakers. The methodology for building the corpus is described, focusing on the quality of collected samples in acoustic terms. The data were automatically transcribed and phonetically aligned to allow studies at a phonemic level. More than 3 million oral vowels have been analyzed to propose their fundamental frequency and formants. The corpus, available to the community for research purposes, is valuable for describing the evolution of Parisian French through the representation of gender and age. The presented analyses also demonstrate that the diachronic nature of the corpus allows the observation of various phonetic phenomena, such as the evolution of voice pitch over time (which does not differ by gender in our data) and the neutralization of the /a/-/ɑ/ opposition in Parisian French during this period.",
+  "abstractSha256": "f0e84b8a246e46fa5ab73550c0f5187e865c731fc4aa654499bb17cbaa57b879",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Simon Devauchelle"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "David Doukhan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Remi Uro"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Lucas Ondel"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Valentin Pelloin"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Olympia Imbert-Brégégère"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Véronique Lefort"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Kévin Picard"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Emeline Seignobos"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Albert Rilliard"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对法语历时研究缺少性别年龄可比大语料的问题，论文构建覆盖 1955 年至 2015 年 2,109 位说话人共 329.96 小时的 spINAch 并给出转写对齐与基频共振峰测量，历时分析显示基频无整体时期漂移而开元音 /a/ 与 /A/ 在第二共振峰上随出生年代收敛，代价是早期女性与高低年龄格仍不均衡且依赖全自动转写带来的系统性删增误差。",
+  "originalTitle": "spINAch: A Diachronic Corpus of French Broadcast Speech Controlled for Speakers’ Age and Gender",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.459",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.459.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "六十年法语广播语音如何按性别年龄分层构建与验证",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.459/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "5512c4fc663255beada6a495c1d9f7926f94f34eb95da1e04678f7e0e94eca31"
+}

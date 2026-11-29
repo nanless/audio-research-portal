@@ -1,0 +1,49 @@
+{
+  "abstract": "Many Automatic Speech Recognition (ASR) applications require streaming processing of the audio data. In streaming mode, ASR systems need to start transcribing the input stream before it is complete, i.e., the systems have to process a stream of inputs with a limited (or no) future context. Compared to offline mode, this reduction of the future context degrades the performance of Streaming-ASR systems, especially while working with low-latency constraint. In this work, we present SENS-ASR, an approach to enhance the transcription quality of Streaming-ASR by reinforcing the acoustic information with semantic information. This semantic information is extracted from the available past frame-embeddings by a context module. This module is trained using knowledge distillation from a sentence embedding Language Model fine-tuned on the training dataset transcriptions. Experiments on standard datasets show that SENS-ASR significantly improves the Word Error Rate on small-chunk streaming scenarios.",
+  "abstractSha256": "dd0a1c692f12838bfbd730ca66be1f94e772931e68e3cfca6a72135664be79b0",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Youness Dkhissi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Valentin Vielzeuf"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Elys Allesiardo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Anthony Larcher"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对小分块流式识别缺少未来上下文导致的连贯性下降，SENS-ASR 用历史帧蒸馏的语义向量增强帧表示，在 160 ms 分块上将 LibriSpeech 与 TEDLIUM-2 的词错误率降低 0.34 至 0.92 个百分点，代价是大分块与全上下文增益消失且定向训练成本倍增。",
+  "originalTitle": "SENS-ASR: Semantic Embedding Injection in Neural-transducer for Streaming Automatic Speech Recognition",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.803",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.803.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "小分块流式识别如何用历史语义补齐缺失的未来",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.803/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "660083ab6ae5f1a72dc83bb0aa78696d4d574955e1ddf720d47b61386afac5f1"
+}

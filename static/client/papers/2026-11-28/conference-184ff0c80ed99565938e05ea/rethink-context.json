@@ -1,0 +1,32 @@
+{
+  "abstract": "This paper presents a multimodal diachronic corpus of German parliamentary debates spanning 1949 – 2025. The dataset focuses on speakers with exceptionally long political careers in the Bundestag, covering at least six parliamentary terms for female and eight for male members, comprising 75 individuals (43 men/32 female) and 2,136 speeches. The corpus integrates audio, video (when available), and official transcripts, enriched with metadata on date, party affiliation, and legislative term. Transcripts were temporally aligned with parliamentary media recordings, and non-speech segments were automatically removed. The corpus enables research on voice aging, intra-speaker variability, and longitudinal political language, and supports benchmarking of ASR and speaker recognition across decades. Thus, this corpus bridges the gap between short-term speech corpora and single-speaker longitudinal datasets, offering a unique foundation for studying change in voice, style, and rhetoric over more than seventy years of German parliamentary history.",
+  "abstractSha256": "672bb4ba98eb07738db666194ffbb3139063c4ef61f61c1bc2c4e0594c37451b",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音质量评估",
+    "rankBucket": "后50%",
+    "score": 5.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Mobile Dialog Systems, Otto von Guericke University Magdeburg, Germany",
+        "Intelligent Assistive Systems for Psychotherapy, University Hospital Magdeburg, Germany"
+      ],
+      "name": "Ingo Siegert"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对数十年嗓音与风格变化缺乏连续多模态观察的问题，GerParlDia-MM 以 75 位长期议员共 2,136 条跨越 1949 年至 2025 年的对齐音视频与转写搭建纵向基准，词汇多样性仅轻微下降与媒体质量非线性演变的量化分析支撑其可用性，代价是精英偏向与技术异质性使结论限于建制话语且早期声学分析受限。",
+  "originalTitle": "Voices across Decades: A Multimodal Diachronic Corpus of German Bundestag Debates (GerParlDia-MM)",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.498",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.498.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "跨越七十年的议会声音：德国联邦议院多模态纵向语料解读",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.498/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "9fa3beccadeef9b45d7e929e8fdd793a71e60f80693e26df99648f48c3f61c57"
+}

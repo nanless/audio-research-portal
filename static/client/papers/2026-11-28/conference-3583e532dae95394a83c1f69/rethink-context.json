@@ -1,0 +1,44 @@
+{
+  "abstract": "This paper introduces an approach to automatically predict the speech fluency of preschool children as part of Language Proficiency Assessments. We use spontaneous speech data from children with German as native and second language aged 4–6 years, collected via a game–based elicitation method. The recordings were mainly annotated manually on various fluency-related phenomena. The resulting feature values were compared to human fluency ratings of the same data. The human ratings and the fluency-related acoustic features were used to build Cumulative Link Mixed Models (CLMMs) with and without splines to test their ability to predict the human ratings with multiple metrics (Spearman’s ρ, MAE, quadratic weighted κ). Results show that a parsimonious linear model already reaches near-human agreement (quadratic weighted kappa κ = 0.65) and that incorporating non-linear spline effects does not improve predictive accuracy. These findings suggest that relatively simple CLMMs can substitute additional human raters in fine-grained fluency assessment of preschool children, which is a task that is already challenging for trained listeners.",
+  "abstractSha256": "c2785f13b7a099017e386b87b1121cd787272b3057d763ded7eac511e57966c2",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "发音评估",
+    "rankBucket": "后50%",
+    "score": 4.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Language Science and Technology",
+        "German Studies"
+      ],
+      "name": "Valentin Kany"
+    },
+    {
+      "affiliations": [
+        "Language Science and Technology"
+      ],
+      "name": "Bernd Möbius"
+    },
+    {
+      "affiliations": [
+        "Language Science and Technology"
+      ],
+      "name": "Jürgen Trouvain"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对德国学龄前儿童游戏诱发短自发语音难以客观评估流利度的问题，研究用手工标注的 7 个特征构建累积链接混合模型，以 0.72 的排序相关与 0.65 的二次加权卡帕接近人类一致性，但样条非线性未提升预测且结论依赖手工标注与稀疏低分数据。",
+  "originalTitle": "Automatic Prediction of Child Speech Fluency with Game-Based Data from German Preschoolers",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.439",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.439.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "游戏采集的幼儿语音如何用简单有序模型预测人类流利度评分",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.439/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f5e8b76c6c6cf9b4ff090515bb8402c9f22605e33facba94cdb986c82ef65695"
+}

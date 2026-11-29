@@ -1,0 +1,43 @@
+{
+  "abstract": "We present a shoal of voices in Storspigg–TBI, a legally cleared, professionally recorded Swedish speech corpus derived from talking-book production at the Swedish Agency for Accessible Media (MTM). The corpus contains 1 000 information messages read by 99 narrators under controlled studio conditions. The material has undergone full legal assessment and a three-sweep adoption process ensuring provenance, FAIR/FACT compliance, and reproducibility in collaboration with the national research infrastructure Språkbanken Tal. The paper describes the legal framework, data-selection and curation pipeline, as well as initial automatic transcription using Swedish Whisper and wav2vec 2.0 models. The resulting corpus provides a high-quality reference resource for speech science and technology, supporting research on inter-speaker variation, prosody, and evaluation under consistent acoustic and linguistic conditions.",
+  "abstractSha256": "891f1050bfae3993f661a49f6985066058215c9fde7b62259e5da6506b1fe9d5",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Swedish Agency for Accessible Media (MTM), KTH Royal Institute of Technology"
+      ],
+      "name": "Christina Tånnander"
+    },
+    {
+      "affiliations": [
+        "Swedish Agency for Accessible Media (MTM), KTH Royal Institute of Technology"
+      ],
+      "name": "Jim O’Regan"
+    },
+    {
+      "affiliations": [
+        "Swedish Agency for Accessible Media (MTM), KTH Royal Institute of Technology"
+      ],
+      "name": "Jens Edlund"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对内容平行且合法可用的语音参考语料稀缺问题，本文以瑞典无障碍媒体局有声书引导信息为源，经法律评估、级联筛选与三轮收录构建千条量级近百人平行语料并以双系统转写验证高度对应，代价是领域限于模板化信息、仅瑞典语且人工校对转写尚未公开。",
+  "originalTitle": "A Shoal of Voices: Parallel Read Speech from Professional Swedish Narrators",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.666",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.666.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "同一模板百人朗读：瑞典语平行语料如何做到合法可复现",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.666/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a39e4820eafe04330d36da7ea9e2bc1ed71d9eacc4ee8855e40ab7bbe6bb0c1d"
+}

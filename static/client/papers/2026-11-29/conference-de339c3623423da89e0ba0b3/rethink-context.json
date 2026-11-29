@@ -1,0 +1,61 @@
+{
+  "abstract": "While the Internet and social media have fundamentally transformed our lives, they can also rapidly spread hate speech, i.e., derogatory statements targeting individuals or groups based on their immutable characteristics. Automatic detection systems could help limit this harmful phenomenon. However, the lack of large-scale annotated datasets remains a major bottleneck for developing better algorithms. In this work, we employ semi-supervised learning (SSL) to leverage the advantages of limited labeled data alongside large amounts of unlabeled data. We apply three SSL approaches, Fix-match, Full-match, and All-match learning, to enhance the performance of end-to-end pre-trained speech and text models for hate speech detection. Our findings indicate that SSL methods enhance the performance, achieving F1 scores of 0.851 on speech, 0.957 on text, and 0.959 with multimodal fusion. Furthermore, we analyze the impact of different weak augmentation strategies on labeled data and assess the quality of generated pseudo-labels to evaluate their potential use in data annotation.",
+  "abstractSha256": "2e07c9925fbfe180063598de30a638caa513bbb01482ea4adac5ae5f956615fe",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "半监督学习",
+    "primaryTask": "音频分类",
+    "rankBucket": "后50%",
+    "score": 5.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Cognitive Systems Lab, University of Bremen, Germany"
+      ],
+      "name": "Rathi Adarshi Rammohan"
+    },
+    {
+      "affiliations": [
+        "Cognitive Systems Lab, University of Bremen, Germany"
+      ],
+      "name": "Zhao Ren"
+    },
+    {
+      "affiliations": [
+        "Faculty of Psychology, University of Warsaw, Poland"
+      ],
+      "name": "Dominik Puchała"
+    },
+    {
+      "affiliations": [
+        "Faculty of Psychology, University of Warsaw, Poland"
+      ],
+      "name": "Aleksandra Świderska"
+    },
+    {
+      "affiliations": [
+        "Cognitive Systems Lab, University of Bremen, Germany"
+      ],
+      "name": "Dennis Küster"
+    },
+    {
+      "affiliations": [
+        "Cognitive Systems Lab, University of Bremen, Germany"
+      ],
+      "name": "Tanja Schultz"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对波兰语标注稀缺制约仇恨言论检测的问题，该工作以 Wav2Vec2.0-XLSR 与 XLM-RoBERTa 为底座比较 Fix-match、Full-match 与 All-match 三种半监督策略并做概率平均融合，在测试集上取得语音 \\(F1\\) 0.851、文本 0.957 与融合 0.959 的提升，代价是伪标签对仇恨类召回偏低且高置信仍存误判因而仍需人工复核。",
+  "originalTitle": "Leveraging Semi-Supervised Learning for Multimodal Hate Speech Data Annotation and Detection",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.806",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.806.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "半监督学习如何利用未标注语音文本检测仇恨言论",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.806/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "7bf3f5fba396ddfb0c3aa9735b04761bad531e1d2ec00d86dc91fe60b02a314f"
+}

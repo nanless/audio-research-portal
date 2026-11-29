@@ -1,0 +1,43 @@
+{
+  "abstract": "The rising demand for inclusive speech technologies amplifies the need for multilingual datasets for Natural Language Processing (NLP) research. However, limited awareness of existing task-specific resources in low-resource languages hinders research. This challenge is especially acute in linguistically diverse countries, such as India. Cross-task profiling of existing Indian speech datasets can alleviate the data scarcity challenge. This involves investigating the utility of datasets across multiple downstream tasks rather than focusing on a single task. Prior surveys typically catalogue datasets for a single task, leaving comprehensive cross-task profiling as an open opportunity. Therefore, we propose Task-Lens, a cross-task survey that assesses the readiness of 50 Indian speech datasets spanning 26 languages for nine downstream speech tasks. First, we analyze which datasets contain metadata and properties suitable for specific tasks. Next, we propose task-aligned enhancements to unlock datasets to their full downstream potential. Finally, we identify tasks and Indian languages that are critically underserved by current resources. Our findings reveal that many Indian speech datasets contain untapped metadata that can support multiple downstream tasks. By uncovering cross-task linkages and gaps, Task-Lens enables researchers to explore the broader applicability of existing datasets and to prioritize dataset creation for underserved tasks and languages.",
+  "abstractSha256": "3742c2b05f0d8b8306fb8317f4df0459d23bfc40af17edd0da55e6fb8d8bb3b2",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "综述",
+    "primaryMethod": "系统综述",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "SBILab, Indraprastha Institute of Information Technology Delhi (IIIT-Delhi)"
+      ],
+      "name": "Swati Sharma"
+    },
+    {
+      "affiliations": [
+        "SBILab, Indraprastha Institute of Information Technology Delhi (IIIT-Delhi)"
+      ],
+      "name": "Divya V. Sharma"
+    },
+    {
+      "affiliations": [
+        "SBILab, Indraprastha Institute of Information Technology Delhi (IIIT-Delhi)"
+      ],
+      "name": "Anubha Gupta"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对印度低资源语音资源分散且多按单任务编目而难以复用的问题，本文以 Task-Lens 四个阶段流程对 50 个数据集、26 种语言、91,257 小时音频按 10 个特征与 9 项任务做就绪判定，发现语言识别与性别识别覆盖近 9 万小时而情感识别仅 785 小时，代价是二值特征判断忽略信号与标注质量且未验证下游性能。",
+  "originalTitle": "Task-Lens: Cross-Task Utility Based Speech Dataset Profiling for Low-Resource Indian Languages",
+  "paperId": "conference:lrec:2026:conference-paper-id:2026.lrec-1.467",
+  "pdfUrl": "https://aclanthology.org/2026.lrec-1.467.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "跨任务视角下的印度语音数据集画像：哪些语料可复用，哪些任务与语言仍缺数据",
+  "recordUrl": "https://aclanthology.org/2026.lrec-1.467/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "cbab24901afc543e50eb5a795e566d7502cfea2471e11f3fa7c856d8a510fd9f"
+}
