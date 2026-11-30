@@ -1,0 +1,75 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.37197v1",
+  "abstract": "Text-to-speech (TTS) models learn pronunciation from transcribed speech but must read written text, whose vocabulary is often rare in speech. This gap is especially severe in Japanese, where many written kanji words are rarely spoken and hard to read from their characters. We quantify this gap and bridge it with large-scale synthetic speech. Comparing 247k hours of podcast transcripts with written text, we find nearly twice as many distinct kanji words in writing at equal size, and 9.4% of written sentences with kanji contain a word seen fewer than ten times in podcasts. Our pilot experiment shows that difficult readings require hundreds of exposures per word. We therefore build the HardToRead (HTR) Dataset: 139k hours (59M verified utterances) covering 126k speech-rare, writing-frequent word-reading pairs misread by the base model, synthesized by a ruby-guided teacher given each reading. On SpeechFreq-Yomi, our 15,150-sentence pronunciation benchmark stratified by transcript frequency, adding the HTR Dataset to podcast fine-tuning raises plain-text TTS accuracy on targeted sentences from 52.9% to 92.3% and matches the ruby-guided teacher on words absent from the transcripts.",
+  "abstractSha256": "5c141bfa1dfe8417e1d6137b6f7f93434c83c5eab94fc06360a9123ccb754f7e",
+  "arxivId": "2611.37197",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.37197v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The University of Tokyo",
+        "Sakana AI"
+      ],
+      "name": "Hikaru Asano"
+    },
+    {
+      "affiliations": [
+        "Sakana AI"
+      ],
+      "name": "Yotaro Kubo"
+    },
+    {
+      "affiliations": [
+        "Sakana AI"
+      ],
+      "name": "So Kuroki"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "日语书面汉字词在口语转写中严重缺席导致纯文本朗读在缺席词上仅 50.0%，注音引导教师合成 139,368 小时难读数据集使混合学生在定向句上从 52.9% 升至 92.3% 并在缺席词上追平教师的 89.3%，代价是每对需约 512 次曝光与大规模合成验证且无人工听测佐证自然度。",
+  "originalTitle": "Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis",
+  "pdfUrl": "https://arxiv.org/pdf/2611.37197v1.pdf",
+  "readerTitle": "口语少见但书面常用的汉字词如何被学会：注音引导的大规模合成语音",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

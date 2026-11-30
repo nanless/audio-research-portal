@@ -1,0 +1,82 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.36054v1",
+  "abstract": "Factorizing multimodal representations into shared and private (i.e., modality-specific) information requires capturing all and only cross-modal invariant information in the shared component, while preserving the remainder in private components. We introduce FAnchor, an end-to-end framework that achieves this factorization using lightweight adapters on pretrained embeddings and two complementary objectives. First, AnchorNCE aligns shared representations to a common anchor defined by their arithmetic mean, scaling linearly with the number of modalities. Importantly, it formally guarantees block-identifiability of the shared information, and allows for a fine-grained control of private-to-shared leakage with a single hyperparameter. Second, the private representations are optimized using a Matryoshka-like reconstruction loss with two terms: one that prioritizes reconstruction from the shared anchor alone, and another that refines the reconstruction by capturing modality-specific information in the private representations. Across controlled and real-world benchmarks, FAnchor achieves competitive or superior information preservation--leakage trade-offs over state-of-the-art methods, while improving robustness by nearly halving the retrieval rate of adversarial samples on RoCOCO.",
+  "abstractSha256": "8b477c9ab76008f5752bb23795eb18c8cccc8aec7d1a56f9a12a14b2d660f888",
+  "arxivId": "2611.36054",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.36054v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前25%",
+    "score": 7.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-understanding",
+          "label": "音视频理解"
+        },
+        {
+          "facet": "task",
+          "id": "task.text-video-retrieval",
+          "label": "文本查询视频检索"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对比学习",
+      "primaryMethodId": "method.contrastive",
+      "primaryTask": "音视频理解",
+      "primaryTaskId": "task.av-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science, Saarland University, Germany",
+        "Max Planck Institute for Software Systems, Saarland Informatics Campus, Germany"
+      ],
+      "name": "Huyen Vo"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, Saarland University, Germany"
+      ],
+      "name": "María Martínez-García"
+    },
+    {
+      "affiliations": [
+        "Max Planck Institute for Informatics, Saarland Informatics Campus, Germany"
+      ],
+      "name": "Jonas Fischer"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, Saarland University, Germany",
+        "Max Planck Institute for Software Systems, Saarland Informatics Campus, Germany"
+      ],
+      "name": "Isabel Valera"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对多模态共享与私有信息的可扩展分离问题，提出以均值锚点对比学习共享分支与品字形加法重建学习私有分支的 FAnchor 框架并证明块可识别性，在 Clevr-4 与 VGGSounder 上实现相当保持下更低泄漏，在 RoCOCO 上将对抗命中率降至 12% 以下且在三模态上保持线性扩展，代价是干净精度略低于微调对比基线且纠缠场景仍存权衡。",
+  "originalTitle": "Aligned, yet distinct: Shared--Private Factorization of Multimodal Representations with Formal Guarantees",
+  "pdfUrl": "https://arxiv.org/pdf/2611.36054v1.pdf",
+  "readerTitle": "均值锚点对比与品字形重建实现可证明的多模态共享私有分解",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

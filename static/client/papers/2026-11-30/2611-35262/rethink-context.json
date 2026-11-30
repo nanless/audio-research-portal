@@ -1,0 +1,116 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.35262v1",
+  "abstract": "Making substantial structural changes while preserving subject identity and surrounding content remains challenging in text-guided editing. We analyze this trade-off through two aspects of flow-based editing: the editing start time, and the source reference path with its associated target update. Through theoretical analysis and controlled experiments, we examine how these choices affect structural editing and source preservation, and how their effects differ across regions. These findings motivate UltraEdit, a training-free, inversion-free editor combining spatially adaptive coupling with source anchoring. Inside an attention-selected region, we initialize the source and target inputs as pure noise and use an SDE reference path with a matching posterior update. Outside, we start later and use fresh reference noise with Euler updates. On SPRITE, our benchmark of 491 mostly structural edits, UltraEdit achieves 78.0% edit success, compared with 50.1% for FlowEdit. It also achieves 53.05% video editing accuracy on FiVE-Bench, exceeding the results reported by the benchmark for other editors. Beyond images and video, we present that the same update rule enables audio, speech, and 3D editing without retraining.",
+  "abstractSha256": "8dbcbc8c552d90859dd070b57ff6cb621a3de9a3058c7c8288ccfdfb5c6feb6e",
+  "arxivId": "2611.35262",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.35262v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "音频编辑",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-editing",
+          "label": "音频编辑"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-editing",
+          "label": "语音编辑"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "音频编辑",
+      "primaryTaskId": "task.audio-editing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Xinru Jiang"
+    },
+    {
+      "affiliations": [
+        "Google"
+      ],
+      "name": "Armand Comas"
+    },
+    {
+      "affiliations": [
+        "Amazon"
+      ],
+      "name": "Lei Lu"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University"
+      ],
+      "name": "Yizhou Zhao"
+    },
+    {
+      "affiliations": [
+        "University of Alabama at Birmingham"
+      ],
+      "name": "Xi Xiao"
+    },
+    {
+      "affiliations": [
+        "University of Virginia"
+      ],
+      "name": "Chenrui Ma"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Xiaomeng Yang"
+    },
+    {
+      "affiliations": [
+        "Oak Ridge National Laboratory"
+      ],
+      "name": "Xiao Wang"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Octavia Camps"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Lin Zhao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对大幅结构改动与背景保持难以兼顾的问题，UltraEdit 按注意力区域分配起始时刻与参考路径，在 Sprite 上达 78.0% 成功率并保持背景，代价是依赖基座生成能力与多步采样成本。",
+  "originalTitle": "UltraEdit: Text-Guided Editing with Adaptive Coupling",
+  "pdfUrl": "https://arxiv.org/pdf/2611.35262v1.pdf",
+  "readerTitle": "分区耦合如何实现大幅结构编辑与背景保持",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.35366v1",
+  "abstract": "Airport-specific automatic speech recognition (ASR) depends on verified local recordings, which are costly to transcribe. An eight-layer framework generates synthetic air traffic control speech by linking each operational scenario and reference transcript to its speech-synthesis settings and radio-channel treatment. Using 963 verified transmissions from Daytona Beach International Airport (KDAB), this study evaluates Whisper Large-v3 on 145 real test transmissions and measures preservation of nine operational fields. In the original single-run comparison, adaptation on 673 real transmissions reduced word error rate (WER) from 66.84% to 26.09%. Adding 288 synthetic examples (30% of the training mixture) yielded 21.88% WER, the lowest of the tested mixtures. In a separate five-seed comparison on the same test set, the 30% mixture lowered mean WER by 0.875 percentage points and outperformed real-only training in three of five pairs. In the original comparison, full callsign preservation fell from 79 to 76 of 133 evaluable transmissions, and the overall change in segment-level operational-field preservation was not statistically significant. These findings support reporting both transcript accuracy and recovery of operationally critical information when evaluating synthetic augmentation.",
+  "abstractSha256": "2609d2595718a2ee5bf1857ea96d6e16fa68d13294681cfd65e4e3bcf19c3955",
+  "arxivId": "2611.35366",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.35366v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "数据增强",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.augmentation",
+          "label": "数据增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据增强",
+      "primaryMethodId": "method.augmentation",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Embry-Riddle Aeronautical University, Daytona Beach, Florida, USA"
+      ],
+      "name": "Juin Park"
+    },
+    {
+      "affiliations": [
+        "Embry-Riddle Aeronautical University, Daytona Beach, Florida, USA"
+      ],
+      "name": "Chuyang Yang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对代托纳比奇机场核验录音有限的问题，八层框架生成结构化合成语音并与 673 个真实传输混合适配 Whisper Large-v3 ，原始单轮中 30% 合成将 WER 从 26.09% 降至 21.88% ，但完整呼号保留从 79 个降至 76 个且五种子平均增益仅 0.875 个百分点。",
+  "originalTitle": "An Eight-Layer Framework for Synthetic ATC Speech Generation: Real-First ASR Adaptation and Operational Information Preservation at KDAB",
+  "pdfUrl": "https://arxiv.org/pdf/2611.35366v1.pdf",
+  "readerTitle": "有限机场录音下合成语音如何补充塔台识别",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

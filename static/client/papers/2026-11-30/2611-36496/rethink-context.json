@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.36496v1",
+  "abstract": "Business schools record nearly every class, yet attendance is still taken on paper and class participation is graded from memory. We ask how much of both can be recovered automatically from recordings that already exist. Using five two-hour sessions of one section (58 students) of a required MBA leadership course, captured by the school's Panopto lecture-capture system, we built an open pipeline that (i) finds when the moving room camera shows students, (ii) recognises faces against seating-chart photographs, (iii) transcribes speech with the class list as hints, (iv) separates the instructor's voice, and (v) names student voices by pairing the instructor's name calls with the voice that answers, then carrying those voiceprints across classes. Matching every face against all four sections of the course lets us count identification errors without hand labels. At 1080p, 0 of 1,393 named faces were certainly wrong; at the more common 576p, a 3-second presence rule held certain errors to 3 across five classes (approximately 2% estimated). Across the five classes 55 of 58 students were recognised at least once, but the camera showed the class only 11-33% of the time, so the system establishes who was present, not who was absent. Reading three frames per student shot found 79-86% of the students a full scan finds, in 44-61 s. Voiceprints seeded by name calls separated speakers well (median similarity 0.70 for the same student, 0.09 for different students) and named the right student in every held-out test (4 of 4 with a face check, 6 of 6 without); no visual cue (gaze, mouth motion, centrality, size) could pick the speaker among a median of 16 faces. The core steps take about 10 minutes per class on one laptop, most of it transcription. We also document data-quality problems in production lecture capture and the infrastructure that would close the remaining gaps.",
+  "abstractSha256": "02563d60e21baa0e670294a8ede662613014815de23c774b50ab108b903d7fcb",
+  "arxivId": "2611.36496",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.36496v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "聚类与类别匹配",
+    "primaryTask": "说话人识别",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speaker-identification",
+          "label": "说话人识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.clustering",
+          "label": "聚类与类别匹配"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "application",
+          "id": "application.education",
+          "label": "教育"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "聚类与类别匹配",
+      "primaryMethodId": "method.clustering",
+      "primaryTask": "说话人识别",
+      "primaryTaskId": "task.speaker-identification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "UC Berkeley"
+      ],
+      "name": "Abhinav Gupta"
+    },
+    {
+      "affiliations": [
+        "UC Berkeley"
+      ],
+      "name": "Tess Rubin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对一门 58 人必修课的 5 节各约 120 分钟已有录像，论文构建课后单机双路流程做人脸点名与声纹归属，在 1080p 下 1,393 张命名人脸零确定错误但相机仅对准学生 11% 至 33% 时间，只能证明到场不能证明缺席，语音靠教师点名播种实现小样本跨课堂命名。",
+  "originalTitle": "Lecture Capture as a Classroom Sensor: Automated Attendance and Participation from Existing Recordings in an MBA Course",
+  "pdfUrl": "https://arxiv.org/pdf/2611.36496v1.pdf",
+  "readerTitle": "已有课堂录像能恢复多少考勤与发言归属",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

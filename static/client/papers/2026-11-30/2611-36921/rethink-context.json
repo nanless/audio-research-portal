@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.36921v1",
+  "abstract": "Residual Vector Quantization (RVQ) is widely used in neural codecs to improve quantization accuracy through multi-stage residual quantization in the latent space. We propose WaveRVQ, which recursively reconstructs waveforms by computing residuals in the waveform domain rather than the latent space. At each iteration, the residual between the input and reconstructed waveforms is processed by the encoder, quantizer, and decoder, and the final waveform is obtained by summing the outputs from all iterations. By recursively reconstructing waveforms and directly optimizing the reconstruction at each iteration, WaveRVQ achieves more accurate reconstruction than conventional RVQ. Experiments show improvements in most evaluation metrics over conventional RVQ. For joint speech coding and enhancement under noisy conditions, WaveRVQ improves the mean opinion score from 3.23 to 3.51 compared with RVQ. Furthermore, it also enhances speech language model (SpeechLM)-based text-to-speech synthesis, reducing the word error rate from 15.1\\% to 10.8\\%.",
+  "abstractSha256": "34a0f21eea8c3ec82767290c4b02f49fb8c0baa30b9a0c57ab0ccb3996a7ca9d",
+  "arxivId": "2611.36921",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.36921v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "向量量化",
+    "primaryTask": "语音编码",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-coding",
+          "label": "语音编码"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-enhancement",
+          "label": "语音增强"
+        },
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.vector-quantization",
+          "label": "向量量化"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "向量量化",
+      "primaryMethodId": "method.vector-quantization",
+      "primaryTask": "语音编码",
+      "primaryTaskId": "task.speech-coding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "LY Corporation, Tokyo, Japan"
+      ],
+      "name": "Jin Sakuma"
+    },
+    {
+      "affiliations": [
+        "LY Corporation, Tokyo, Japan"
+      ],
+      "name": "Takashi Maekaku"
+    },
+    {
+      "affiliations": [
+        "LY Corporation, Tokyo, Japan"
+      ],
+      "name": "Keita Goto"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University, PA, USA"
+      ],
+      "name": "Jinchuan Tian"
+    },
+    {
+      "affiliations": [
+        "LY Corporation, Tokyo, Japan"
+      ],
+      "name": "Yusuke Shinohara"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University, PA, USA"
+      ],
+      "name": "Shinji Watanabe"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对潜空间残差量化难以直接优化波形的问题， WaveRVQ 把编码量化解码流程搬到波形域迭代执行并累加各轮重建，在 LRAC 与 LibriSpeech 上多数客观指标与人工听测占优，而代价是编码计算量随迭代数近似线性增长。",
+  "originalTitle": "WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding",
+  "pdfUrl": "https://arxiv.org/pdf/2611.36921v1.pdf",
+  "readerTitle": "波形域迭代残差量化如何改善神经音频编码重建",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

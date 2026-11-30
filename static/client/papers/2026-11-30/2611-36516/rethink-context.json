@@ -1,0 +1,75 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.36516v1",
+  "abstract": "Text-to-speech (TTS) quality is conventionally assessed at the utterance level, which does not localise where synthetic speech departs from human speech. Earlier work on one speaker and older systems implicated fricatives, and we test whether this generalises. We compare human speech with 11 TTS systems, three of which clone a voice, on two corpora (VCTK with 30 speakers, and LJSpeech) and five phoneme classes: fricatives, stops, affricates, nasals and approximants. Paired statistics and one classifier per speaker and system quantify the differences. Six acoustic features (five spectral or energy features and duration) give a mean area under the ROC curve (AUC) of 0.95 for fricatives, against 0.85 for affricates, 0.83 for stops, 0.76 for approximants and 0.71 for nasals. With these features, fricatives lead in every context and voicing category and in 15 of 16 system configurations. The lead persists for the voice-cloning systems (0.95) and without root-mean-square (RMS) amplitude (0.94). Class-neutral features raise the separability of the other classes: fricatives stay first under linear-frequency cepstral coefficients (LFCC; 0.98, against 0.92 to 0.96) and tie with nasals under mel-frequency cepstral coefficients (MFCC; 0.91 and 0.88). Fricative cues also generalise to unseen speakers better than those of other classes (0.86, against 0.55 to 0.77). Cues do not transfer between corpora: obstruent classifiers score below chance on the other corpus, and sonorant classifiers at chance. Fricatives are therefore the most discriminative consonant class under the class-specific and LFCC representations, but the cues must be learned in the target domain.",
+  "abstractSha256": "516c6e6598017299bb4bcafe85e60fd81c615400e1efcf3b60b8ff0822fcb436",
+  "arxivId": "2611.36516",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.36516v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "前50%",
+    "score": 6.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "统计分析",
+      "primaryMethodId": "method.statistical-analysis",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Mahindra University, India"
+      ],
+      "name": "Sriyugesh Bhyravajjula"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Ayushi Pandey"
+    },
+    {
+      "affiliations": [
+        "Department of English Language and Linguistics, Institute of English and American Studies, Faculty of Arts and Humanities, Heinrich Heine University Düsseldorf, Germany",
+        "Department of Linguistics, University of Florida, United States of America"
+      ],
+      "name": "Kevin Tang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以 31 位发音人与 16 组系统配置检验五类辅音的可分性，发现擦音在六维频谱特征下以平均 AUC 0.95 领先且在新说话人上保持 0.86，但线索跨语料库失效，结论仅在手工频谱与倒谱表示及目标域内成立。",
+  "originalTitle": "An evaluation study of consonants in synthetic speech: fricatives stand out",
+  "pdfUrl": "https://arxiv.org/pdf/2611.36516v1.pdf",
+  "readerTitle": "擦音为何成为合成语音中最易区分的辅音类别",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

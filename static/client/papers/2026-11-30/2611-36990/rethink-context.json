@@ -1,0 +1,111 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.36990v1",
+  "abstract": "Video captioning directly reflects a Video Large Language Model's perception, making caption fidelity a strong proxy for audio-visual grounding. Existing approaches often rely on costly annotations or stronger external teachers, limiting scalability. In this paper, we instead explore whether a VideoLLM can improve its own captions by exploiting structure already present within the model through self-supervision. Our exploration builds on two asymmetries we observe in current VideoLLMs. The first is a task asymmetry: captioning requires broad open-ended perception, whereas question answering narrows reasoning to specific dimensions. The second is an information asymmetry: the same model reasons more reliably with richer context or higher-fidelity audio-visual inputs. Motivated by these observations, we propose SODA (Self-Supervised On-Policy Distillation via Dual-Stream Auditing), a framework that enables a VideoLLM to critique and refine its own captions. A student first produces an initial caption from a low-budget video view, followed by a dual-stream audit: a Caption QA Stream identifies factual errors, and a Video QA Stream detects omitted content. Conditioned on this Revision QA Bank, a teacher using a larger input budget rewrites the caption, and the refined outputs are distilled back into the student. Experiments suggest that, despite training only on the captioning objective, SODA improves caption fidelity, reduces hallucination, and remains competitive on general video understanding.",
+  "abstractSha256": "36b534bba2f4bf25e583c636663de1d8836e7cd6749bf7aede5c2c00fc0a2ff4",
+  "arxivId": "2611.36990",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.36990v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-understanding",
+          "label": "音视频理解"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-captioning",
+          "label": "音频字幕生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.self-supervised",
+          "label": "自监督学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "音视频理解",
+      "primaryTaskId": "task.av-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Western Australia",
+        "Tencent Hunyuan"
+      ],
+      "name": "Zinuo Li"
+    },
+    {
+      "affiliations": [
+        "Chinese University of Hong Kong (SZ)"
+      ],
+      "name": "Yongxin Guo"
+    },
+    {
+      "affiliations": [
+        "Tencent Hunyuan"
+      ],
+      "name": "Xin Li"
+    },
+    {
+      "affiliations": [
+        "Tencent Hunyuan"
+      ],
+      "name": "Hao Tan"
+    },
+    {
+      "affiliations": [
+        "Tencent Hunyuan"
+      ],
+      "name": "Zhao Zhong"
+    },
+    {
+      "affiliations": [
+        "Tencent Hunyuan"
+      ],
+      "name": "Liefeng Bo"
+    },
+    {
+      "affiliations": [
+        "University of Western Australia"
+      ],
+      "name": "Mohammed Bennamoun"
+    },
+    {
+      "affiliations": [
+        "University of Western Australia"
+      ],
+      "name": "Farid Boussaid"
+    },
+    {
+      "affiliations": [
+        "Monash University"
+      ],
+      "name": "Qiuhong Ke"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对视频大语言模型字幕遗漏多而标注与外部教师成本高的问题，SODA 让同一模型以高预算教师重写低预算学生的初稿并用逐词分布差距蒸馏回参数，在 2,000 个无标注视频上提升音频与细节保真度且推理开销不变，代价是视觉子分与不一致率等个别指标未同步改善且缺乏人工听测佐证。",
+  "originalTitle": "Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning",
+  "pdfUrl": "https://arxiv.org/pdf/2611.36990v1.pdf",
+  "readerTitle": "同一模型如何靠自问自答把字幕写得更忠实",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

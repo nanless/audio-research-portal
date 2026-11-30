@@ -1,0 +1,208 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.36942v1",
+  "abstract": "Connecting a new input modality or a new language model normally requires training a connector for each pair. If the input-embedding spaces of independently trained models are linearly related, connectors could be computed in closed form or reused. We test this hypothesis across three experiments with all encoders and language models frozen: (1) transplanting vocabulary embeddings across model families, tokenizers, and widths into a frozen target via closed-form least squares plus one radius scalar retains up to 77.48% PIQA (vs. 78.73% unmodified) with zero gradient steps; (2) a single normalized linear layer from a frozen speech encoder into a frozen language model, with no frame stacking and no hidden nonlinearity, trained on LibriSpeech, reaches 2.98% / 7.31% word error rate (clean / other) from Whisper-Small into Gemma-3-4B-IT, below Whisper-Small's own decoder used zero-shot (4.05% / 8.36%); (3) chaining a speech adapter with a linear bridge into a second language model succeeds when the bridge is fit on that adapter's soft-prompt outputs (3.22% / 7.53% composed WER) but fails when fit on vocabulary tokens or text (0.00% of 628,167 decoded utterances below 50% WER, over all 113 configurations that never saw audio) and does not generalize to another speech encoder's adapter (14 of 16 cells fail completely) unless the bridge is fit on both adapters' outputs. Each linear map works on the inputs and the task it was fit on, and not on the others.",
+  "abstractSha256": "fa80bb72aa947337dce26bcda9280ed42af6d4160205849c34a0a2956cd40fa0",
+  "arxivId": "2611.36942",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.36942v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型融合",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-combination",
+          "label": "模型融合"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型融合",
+      "primaryMethodId": "method.model-combination",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Google"
+      ],
+      "name": "Gregory Kielian"
+    },
+    {
+      "affiliations": [
+        "Google"
+      ],
+      "name": "Shenil Dodhia"
+    },
+    {
+      "affiliations": [
+        "VeriSilicon"
+      ],
+      "name": "Phan Douangphachanh"
+    },
+    {
+      "affiliations": [
+        "Google"
+      ],
+      "name": "Umberto Ravaioli"
+    },
+    {
+      "affiliations": [
+        "Google"
+      ],
+      "name": "Anand Patel"
+    },
+    {
+      "affiliations": [
+        "Google"
+      ],
+      "name": "Kahye Song"
+    },
+    {
+      "affiliations": [
+        "Google"
+      ],
+      "name": "Alec Go"
+    },
+    {
+      "affiliations": [
+        "Google"
+      ],
+      "name": "Andrew Yeung"
+    },
+    {
+      "affiliations": [
+        "Google"
+      ],
+      "name": "Jiageng Zhang"
+    },
+    {
+      "affiliations": [
+        "Google"
+      ],
+      "name": "Alex May Ramirez"
+    },
+    {
+      "affiliations": [
+        "Google"
+      ],
+      "name": "Priyanka Gupta-Martinez"
+    },
+    {
+      "affiliations": [
+        "Google"
+      ],
+      "name": "Naveen Dodda"
+    },
+    {
+      "affiliations": [
+        "Google"
+      ],
+      "name": "Aaditya Kandibanda"
+    },
+    {
+      "affiliations": [
+        "Google"
+      ],
+      "name": "Matthew Wilson"
+    },
+    {
+      "affiliations": [
+        "Google"
+      ],
+      "name": "Julian Mullings-Black"
+    },
+    {
+      "affiliations": [
+        "Brown University"
+      ],
+      "name": "Xinting Jiang"
+    },
+    {
+      "affiliations": [
+        "Kyushu University"
+      ],
+      "name": "Yuting Zhao"
+    },
+    {
+      "affiliations": [
+        "Institut Teknologi Bandung"
+      ],
+      "name": "Ayu Purwarianti"
+    },
+    {
+      "affiliations": [
+        "Brown University"
+      ],
+      "name": "Junyi Luo"
+    },
+    {
+      "affiliations": [
+        "UCLA"
+      ],
+      "name": "Kauna Lei"
+    },
+    {
+      "affiliations": [
+        "De La Salle University"
+      ],
+      "name": "Charibeth Cheng"
+    },
+    {
+      "affiliations": [
+        "Seoul National University"
+      ],
+      "name": "Dohyeong Kim"
+    },
+    {
+      "affiliations": [
+        "De La Salle University"
+      ],
+      "name": "Ann Franchesca Laguna"
+    },
+    {
+      "affiliations": [
+        "University of Michigan"
+      ],
+      "name": "Xinyi Xu"
+    },
+    {
+      "affiliations": [
+        "Google"
+      ],
+      "name": "Ben Laurie"
+    },
+    {
+      "affiliations": [
+        "Google",
+        "Brown University"
+      ],
+      "name": "Mehdi Saligane"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文检验冻结模型间线性映射能否搬运能力，以闭式最小二乘加半径移植词表、单矩阵语音适配与跨模型桥接三条冻结流程证明同分布内可达 77.48% PIQA 与 2.98% / 7.31% WER 但换分布即失效，代价是仍需成对数据与目标反向传播且仅覆盖拟合过的子空间。",
+  "originalTitle": "Are All Models Multimodal? Linear Bridges Connect Frozen Models Within, Not Outside, Their Training Subspaces",
+  "pdfUrl": "https://arxiv.org/pdf/2611.36942v1.pdf",
+  "readerTitle": "冻结模型之间线性桥接的适用边界",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

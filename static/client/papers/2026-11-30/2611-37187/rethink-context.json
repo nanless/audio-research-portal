@@ -1,0 +1,75 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.37187v1",
+  "abstract": "Spoof diarization aims to jointly localize spoofed regions and determine which spoofing method generated each segment within a partially spoofed utterance. Existing approaches are modular pipelines that separate localization and clustering. This separation causes a training-inference mismatch, and the clustering uses the true number of spoofing classes at inference. We propose E2E-SD, to our knowledge the first clustering-free end-to-end framework for spoof diarization, which reformulates the task as variable-cardinality temporal set prediction. E2E-SD jointly learns localization and class assignment using encoder-decoder attractors with Hungarian-matched training, eliminating the need for post-hoc clustering and oracle class counts. Our framework dynamically generates class-specific attractors through an LSTM decoder and estimates the number of active spoofing classes via attractor existence probabilities. On the PartialSpoof benchmark, E2E-SD achieves a spoof Jaccard error rate ($JER_{spoof}$) of $16.01 \\pm 0.95\\%$ over three runs without oracle class counts. This is 34.3% lower than the previous best result (24.38%), and the number of classes is estimated with 88.4% accuracy. The largest gain is observed on unknown attacks, where $JER_{spoof}$ drops from 36.78% to 22.33% (39.3% relative improvement), suggesting that end-to-end optimization with dynamic attractors enables more attack-agnostic generalization than modular clustering pipelines. Code available at: https://github.com/Bongsujung/E2E-SD",
+  "abstractSha256": "ebf45cc912431589903b81044f95ad76b84116222bb6ec27ed4a875256992f29",
+  "arxivId": "2611.37187",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.37187v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "端到端学习",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "前50%",
+    "score": 7.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.end-to-end-learning",
+          "label": "端到端学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.self-supervised",
+          "label": "自监督学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "端到端学习",
+      "primaryMethodId": "method.end-to-end-learning",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Incheon National University"
+      ],
+      "name": "Bongsu Jung"
+    },
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, Incheon National University"
+      ],
+      "name": "Donghee Kim"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Incheon National University",
+        "Department of Artificial Intelligence, Incheon National University"
+      ],
+      "name": "Wooil Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对部分伪造音频需同时定位伪造段并按合成方法分组的问题，E2E-SD 以编码器解码器吸引子加匈牙利匹配与存在概率去掉聚类与 oracle 类别数，在 PartialSpoof 上以估计类别数取得 16.01% 的伪造误差且未知攻击增益最大，代价是拼接段标注在检测与跨语料计数之间权衡且多方法归因在域外未验证。",
+  "originalTitle": "Clustering-Free End-to-End Spoof Diarization with Encoder-Decoder Attractors",
+  "pdfUrl": "https://arxiv.org/pdf/2611.37187v1.pdf",
+  "readerTitle": "无聚类端到端伪造日记以动态吸引子同时定位与归因",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

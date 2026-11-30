@@ -1,0 +1,105 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.36094v1",
+  "abstract": "Many modern state-of-the-art speech synthesis systems are based on two independently-trained components: 1) a neural codec, 2) an LLM-like model which predicts codec codes given the text to be generated. Whilst effective on lower fidelity speech, to achieve highly natural high fidelity speech we need to scale the approach to output high fidelity waveforms. The standard approach is to provide the target waveform at the input to the codec model during training, relying on the model to learn codes that reconstruct speech well and are predictable by downstream models. Instead, we propose a codec approach which trains on lower fidelity speech at the input and outputs high fidelity speech. This requires the model to implicitly learn the task of bandwidth extension (BWE). The proposed approach is demonstrated to outperform the standard approach for speech synthesis and achieves state-of-the-art BWE performance without requiring additional components.",
+  "abstractSha256": "5ac888f93a0b2df81af54b932377ef58c1a8ed8facb6646dab913a81858fe5ca",
+  "arxivId": "2611.36094",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.36094v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "神经编解码与离散单元",
+    "primaryTask": "语音合成",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-synthesis",
+          "label": "语音合成"
+        },
+        {
+          "facet": "task",
+          "id": "task.bandwidth-extension",
+          "label": "带宽扩展"
+        },
+        {
+          "facet": "method",
+          "id": "method.neural-codec",
+          "label": "神经编解码与离散单元"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "神经编解码与离散单元",
+      "primaryMethodId": "method.neural-codec",
+      "primaryTask": "语音合成",
+      "primaryTaskId": "task.speech-synthesis",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Spotify"
+      ],
+      "name": "Thomas Merritt"
+    },
+    {
+      "affiliations": [
+        "Spotify"
+      ],
+      "name": "Rasmus Dall"
+    },
+    {
+      "affiliations": [
+        "Spotify"
+      ],
+      "name": "Felipe Espic"
+    },
+    {
+      "affiliations": [
+        "Spotify"
+      ],
+      "name": "Vivian Hu"
+    },
+    {
+      "affiliations": [
+        "Spotify"
+      ],
+      "name": "Felix Vaughan"
+    },
+    {
+      "affiliations": [
+        "Spotify"
+      ],
+      "name": "Ger Carney"
+    },
+    {
+      "affiliations": [
+        "Spotify"
+      ],
+      "name": "Marco Marchini"
+    },
+    {
+      "affiliations": [
+        "Spotify"
+      ],
+      "name": "Erik Henriksson"
+    },
+    {
+      "affiliations": [
+        "Spotify"
+      ],
+      "name": "Moritz Haller"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对直接以 48 kHz 训练编解码器导致编码难被下游预测的问题，论文提出编码器吃低采样率语音而解码器输出 48 kHz 波形的隐式带宽扩展，并以先收敛再冻结编码器仅训解码器的两阶段方式在 16 kHz 输入下取得与最强外置扩展器相当且显著优于标准 48 kHz 的合成自然度，代价是输入降到 8 kHz 会丢失说话人线索且客观距离与人工听感出现背离。",
+  "originalTitle": "Codec training with implicit bandwidth extension for high fidelity speech synthesis",
+  "pdfUrl": "https://arxiv.org/pdf/2611.36094v1.pdf",
+  "readerTitle": "低采样率编码加高采样率解码的隐式带宽扩展",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

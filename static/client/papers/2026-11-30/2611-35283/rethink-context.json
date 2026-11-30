@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.35283v1",
+  "abstract": "Synthetic speech poses growing security risks, yet most audio deepfake detectors make utterance-level decisions that reveal little about where spoofing cues lie or whether they transfer to unseen languages. We investigate phonetic-category representations for cross-language deepfake detection. We group language-specific phones into eight broad categories and compare two systems: segmented phoneme encoding, which encodes each cropped phone independently, and contextual phoneme encoding, which encodes the full utterance before pooling within phone boundaries. Using the MLAAD dataset, we train on three languages and evaluate on five unseen languages. Contextual encoding substantially outperforms segmented encoding across all fusion strategies and target languages. Monophthongs and silence provide the strongest standalone cues under contextual encoding. Silence-removal experiments show that segmented encoding depends heavily on silence, whereas contextual encoding remains largely robust. These findings highlight the importance of phonetic context for analyzing synthetic-speech cues across languages.",
+  "abstractSha256": "912b983a54f928ffdb38d785b86348e6fd0378fea93bcf0d6f5db92b177f9fcf",
+  "arxivId": "2611.35283",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.35283v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.cross-lingual",
+          "label": "跨语言"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Wichita State University, USA"
+      ],
+      "name": "Vamshi Nallaguntla"
+    },
+    {
+      "affiliations": [
+        "Wichita State University, USA"
+      ],
+      "name": "Aishwarya Fursule"
+    },
+    {
+      "affiliations": [
+        "The University of Texas at Austin, USA"
+      ],
+      "name": "Yuan Tseng"
+    },
+    {
+      "affiliations": [
+        "The University of Texas at Austin, USA"
+      ],
+      "name": "David Harwath"
+    },
+    {
+      "affiliations": [
+        "Institut national de la recherche scientifique (INRS-EMT), Canada"
+      ],
+      "name": "Anderson Avila"
+    },
+    {
+      "affiliations": [
+        "Wichita State University, USA"
+      ],
+      "name": "Shruti Kshirsagar"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对整句检测难以定位伪造痕迹且难跨语言迁移的问题，本文对比切分与上下文两种音素编码并以 8 类融合检测，在 5 种未见语言上上下文编码将 EER 从 13% 以上降至 3% 至 6% ，代价是依赖转录与强制对齐且过滤后仅保留 63.6% 话语。",
+  "originalTitle": "Segmented vs. Contextual Phoneme Encoding for Cross-Language Audio Deepfake Detection",
+  "pdfUrl": "https://arxiv.org/pdf/2611.35283v1.pdf",
+  "readerTitle": "上下文语境为何决定跨语言音频伪造检测的成败",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

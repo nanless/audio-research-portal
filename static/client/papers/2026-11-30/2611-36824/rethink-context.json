@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.36824v1",
+  "abstract": "Human-centered content production needs to reuse recognizable characters and voices while changing dialogue, actions, and scenes. This requires models to selectively control appearance, performance, and speech, bind changes to the intended actors, and preserve specified source content. Existing benchmarks do not comprehensively assess human controllability across reference-conditioned generation and source-video editing, particularly attribute transfer, actor binding, and source preservation. We introduce HumanCtrl-Bench, covering eight generation and editing families with 606 cases: 298 single-subject and 308 multi-subject instances with explicit reference roles, dialogue assignments, and editing scopes. We evaluate 3,030 outputs from five models through task-condition measurements, multimodal large language model (MLLM) evaluations, and quality estimators. Wan 3.0 ranks first by overall mean rank in both task-condition measurements and MiMo-based MLLM assessment on their respective comparable subsets. Kling 4.0 leads several visual quality and audio production quality estimators.",
+  "abstractSha256": "37aaa6e9e52c3ddb3c29b10352f8d6e0904cc1087a853d1e0391867222a0f3c9",
+  "arxivId": "2611.36824",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.36824v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "task",
+          "id": "task.voice-cloning",
+          "label": "语音克隆"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "JD Technology, JD"
+      ],
+      "name": "Xiyang Li"
+    },
+    {
+      "affiliations": [
+        "JD Technology, JD"
+      ],
+      "name": "Tengjie Li"
+    },
+    {
+      "affiliations": [
+        "JD Technology, JD"
+      ],
+      "name": "Tao Liu"
+    },
+    {
+      "affiliations": [
+        "JD Technology, JD"
+      ],
+      "name": "Rong Qin"
+    },
+    {
+      "affiliations": [
+        "JD Technology, JD"
+      ],
+      "name": "Ke Lin"
+    },
+    {
+      "affiliations": [
+        "JD Technology, JD"
+      ],
+      "name": "Youzheng Wu"
+    },
+    {
+      "affiliations": [
+        "JD Technology, JD"
+      ],
+      "name": "Xiaodong He"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对可辨认人物与嗓音在新对白新动作与选择性编辑中的控制问题，HumanCtrl-Bench 用 606 个单多人实例与 3,030 个输出建立属性转移与演员绑定及源保留的统一评测，发现 Wan 3.0 在任务条件与 MiMo 清单的总体平均名次上居首而 Kling 4.0 在多项视觉与音频制作质量估计量上居首，代价是各结论仅在其各自可比子集与原生量纲下成立且小样本与缺测限制推广。",
+  "originalTitle": "HumanCtrl-Bench: Evaluating Controllability in Human-Centric Audiovisual Generation and Editing",
+  "pdfUrl": "https://arxiv.org/pdf/2611.36824v1.pdf",
+  "readerTitle": "以人为中心的声音画面生成与编辑可控性评测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

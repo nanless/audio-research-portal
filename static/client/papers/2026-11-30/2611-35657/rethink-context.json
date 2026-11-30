@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.35657v1",
+  "abstract": "Features from self-supervised speech models such as WavLM degrade when applied to speech from unseen domains or languages, and common adaptation methods require transcriptions or backpropagation through large models. We instead keep the backbone model frozen and train a lightweight network on top of it, using pairs of spoken terms discovered without supervision. We compare two lightweight models: the correspondence autoencoder (cAE), which tries to reconstruct a frame from one term given a frame from another as input, and a noise contrastive estimation (NCE) model, which maximises the frame similarity of paired terms relative to negatives. On English, Xitsonga, and French data, both models improve phone ABX error and word same-different average precision (AP) over the WavLM baseline, with AP gains coming mainly from different-speaker comparisons. The cAE gives better ABX scores on English and Xitsonga, while the NCE model gives better AP on Xitsonga and French. Compared to SpidR-Adapt, a recent method that fine-tunes the model itself, our approach performs better on English and competitively on Xitsonga, but has worse ABX on French.",
+  "abstractSha256": "f88d6ec37b024d0a25344e39f336485bbb9896b1b8bb0fc3e513a2877f76723f",
+  "arxivId": "2611.35657",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.35657v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "领域适应",
+    "primaryTask": "无监督口语单元发现",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.spoken-unit-discovery",
+          "label": "无监督口语单元发现"
+        },
+        {
+          "facet": "method",
+          "id": "method.domain-adaptation",
+          "label": "领域适应"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "领域适应",
+      "primaryMethodId": "method.domain-adaptation",
+      "primaryTask": "无监督口语单元发现",
+      "primaryTaskId": "task.spoken-unit-discovery",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electrical and Electronic Engineering, Stellenbosch University, South Africa"
+      ],
+      "name": "Camryn Abrahamson"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Electronic Engineering, Stellenbosch University, South Africa"
+      ],
+      "name": "Nicol Visser"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Electronic Engineering, Stellenbosch University, South Africa"
+      ],
+      "name": "Herman Kamper"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对冻结自监督特征在新语言上退化且微调代价高的问题，论文在冻结 WavLM 上用无监督发现词对训练对应自编码器与噪声对比模型，在 Xitsonga 语上将平均精度提升 18.0 个百分点并在英语上超越微调式方法，代价是法语音素误差仍落后且小数据下需谨慎调参。",
+  "originalTitle": "Lightweight Adaptation of Self-Supervised Features using Discovered Spoken-Term Pairs",
+  "pdfUrl": "https://arxiv.org/pdf/2611.35657v1.pdf",
+  "readerTitle": "冻结大模型下用发现词对做轻量语音适配",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

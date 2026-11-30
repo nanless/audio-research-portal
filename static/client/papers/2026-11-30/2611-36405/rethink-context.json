@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.36405v1",
+  "abstract": "Mobile speech recognition presents a persistent dilemma: rely on complex and expensive domain-specifically tuned cloud infrastructure or deploy generic on-device models that suf- fer from poor domain adaptation. The evolution of edge devices in terms of computational capabilities opens new avenues to bridge this gap. Achieving the high accuracy of resource- intensive cloud systems on constrained edge hardware drives the demand for algorithmic optimization, particularly through modern techniques that fine-tune foundational models for offline, on-device inference. In this work, we propose a novel pipeline for the domain-specific fine-tuning of foundational speech models for offline, on-device inference. Specifically, we apply Low-Rank Adaptation to the Whisper architecture, deploying and evaluating the optimized model on portable, resource-constrained hardware against real-world audio data. To prove the methodology robustness, datasets across various domains, languages and audio qualities were used. Results highlight that this on-device adaptation significantly improves speech recognition accuracy against baseline models. This research has a major impact mainly in high-stakes edge scenarios, offering critical advantages in strict data privacy, offline availability, reduced operational costs, and increased portability using commodity devices.",
+  "abstractSha256": "650604989abd4b4bd0909c814024c91218a2164217ea2fdbf652eb1cf73f9e12",
+  "arxivId": "2611.36405",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.36405v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "LoRA",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "method",
+          "id": "method.domain-adaptation",
+          "label": "领域适应"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.on-device",
+          "label": "端侧运行"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "LoRA",
+      "primaryMethodId": "method.lora",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Piraeus, Karaoli ke Dimitriou 80, Piraeus, 18534, Attica, Greece"
+      ],
+      "name": "Dionysios Koulouris"
+    },
+    {
+      "affiliations": [
+        "University of Piraeus, Karaoli ke Dimitriou 80, Piraeus, 18534, Attica, Greece"
+      ],
+      "name": "Ilias Maglogiannis"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对移动端通用语音模型在航空与医疗等专业术语上幻觉严重而云端部署又受隐私与联网制约的问题，本文提出在高性能环境以秩 32 低秩适配调优 Whisper 并经混合编译离线部署的流程，在 1,000 条空中交通管制语料上把词错误率 (WER) 从 77.66% 降至 15.87%，代价是德语对照组 WER 微升 0.34 个百分点且部分组延迟小幅上升。",
+  "originalTitle": "Efficient domain-adaptation of Whisper on resource constrained devices",
+  "pdfUrl": "https://arxiv.org/pdf/2611.36405v1.pdf",
+  "readerTitle": "资源受限设备上 Whisper 领域适配的高效流程",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

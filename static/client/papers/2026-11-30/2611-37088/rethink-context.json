@@ -1,0 +1,93 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.37088v1",
+  "abstract": "Simultaneous speech translation requires deciding both when to translate and what to output from an incomplete speech input. We present Babelfish, an open end-to-end model for English-to-Chinese and Chinese-to-English simultaneous speech-to-text translation, fine-tuned from Qwen3-Omni-30B-A3B-Instruct. Our key idea is to derive streaming supervision from an offline model: Qwen3-Omni scores teacher-generated translations conditioned on progressively longer audio prefixes, and changes in these scores indicate when target content is likely to be supported by the observed speech. We use these signals to construct prefix-to-prefix (P2P) training data without external alignment tools, using pseudo-labels for both translations and emission times. At inference time, Babelfish processes speech in 320 ms chunks and either emits translation tokens or waits after each chunk, without voice activity detection or a separate read/write policy. A bounded audio window and text context enable translation of unsegmented streams of arbitrary length. Across 11 sentence-level and long-form test sets, Babelfish achieves the highest COMET scores on 10 sets and the highest CometKiwi scores on 9 among the evaluated systems, including Hy-SimulMT and four commercial simultaneous interpretation services. It outperforms Hy-SimulMT in COMET on all 11 sets, with average gains of 2.9 points for English-to-Chinese and 2.3 points for Chinese-to-English. Average LAAL is 1.74 s and 2.08 s for the two directions, respectively. Latency is lower than Hy-SimulMT on 7 sets. Babelfish also achieves lower reported latency than the commercial services, although their wall-clock measurements include network and server-side processing delays. These results demonstrate a strong translation quality-latency trade-off among the evaluated systems. We release the model weights and inference code.",
+  "abstractSha256": "193e75ae5e0f1a79c3c3bace7c0b68ab749f804f2b53666d8785bb0402bc8346",
+  "arxivId": "2611.37088",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.37088v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "语音翻译",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-translation",
+          "label": "语音翻译"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.audio-language",
+          "label": "音频大模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "语音翻译",
+      "primaryTaskId": "task.speech-translation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Timekettle",
+        "Xinjiang University"
+      ],
+      "name": "Shiyang Deng"
+    },
+    {
+      "affiliations": [
+        "Timekettle",
+        "Xinjiang University"
+      ],
+      "name": "Nanjie Li"
+    },
+    {
+      "affiliations": [
+        "Timekettle"
+      ],
+      "name": "Haihua Xu"
+    },
+    {
+      "affiliations": [
+        "Timekettle"
+      ],
+      "name": "Wei Shi"
+    },
+    {
+      "affiliations": [
+        "Xinjiang University"
+      ],
+      "name": "Hao Huang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "Babelfish 针对同时翻译在没听完时何时可说不清的问题，用冻结离线模型对渐长语音前缀的打分变化造出前缀到前缀监督并只训适配器、以结束符控制等待，在 11 个测试集上 10 个 COMET 最高且 7 个延迟低于开放基线，代价是词面分偏低、长语音中英仍有缺口且无人工听测。",
+  "originalTitle": "Babelfish: Balancing Quality and Latency in SimulST",
+  "pdfUrl": "https://arxiv.org/pdf/2611.37088v1.pdf",
+  "readerTitle": "Babelfish：用离线自打分平衡同时语音翻译的质量与延迟",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

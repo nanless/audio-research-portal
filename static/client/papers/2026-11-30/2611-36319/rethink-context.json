@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.36319v1",
+  "abstract": "Behavioral and neural evidence suggests that human expectations in language and music are not driven by surface statistics alone: readers and listeners also anticipate how open goals will be completed, as a subject awaits its verb and a chord progression awaits its return to the home chord. We present Grammar-Weighted Futures, a model in which such anticipation constrains the probability of the next event. A fixed surface sequence model, which predicts events well without exposing open goals, samples continuations; a probabilistic grammar, which represents open goals explicitly but predicts events poorly, scores how well each continuation completes the goals of the observed prefix; and these scores reweight the surface prediction of the next event. Tested against listeners' surprise ratings for chord progressions with Transformer, LSTM and variable-order surface models, our proposed grammar weighting improves the prediction of held-out ratings with all three. In language, an exploratory implementation improves the prediction of word-predictability ratings over GPT-2 alone. These results indicate that expectations about how open goals will be completed shape human expectation in abstract cognitive domains such as language and music beyond surface statistics.",
+  "abstractSha256": "3b2974964ef2bdf3d9b53e76875d845dc68bf0ff5b85641ef944f4c851232ac1",
+  "arxivId": "2611.36319",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.36319v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型融合",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-understanding",
+          "label": "音乐分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-combination",
+          "label": "模型融合"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.llm",
+          "label": "大语言模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型融合",
+      "primaryMethodId": "method.model-combination",
+      "primaryTask": "音乐分析",
+      "primaryTaskId": "task.music-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "École polytechnique fédérale de Lausanne"
+      ],
+      "name": "Xiaoxuan Wang"
+    },
+    {
+      "affiliations": [
+        "Sony Computer Science Laboratories"
+      ],
+      "name": "Vincent K. M. Cheung"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对开放目标是否约束下一事件概率的问题，本文用固定序列模型采样未来并以概率语法按补全好坏加权混合，在 30 首歌曲上提升惊讶度预测但降低实际和弦似然，增益依赖分数配对且迁移有限。",
+  "originalTitle": "Grammar-Weighted Futures: Modeling Human Expectation with Open Goals",
+  "pdfUrl": "https://arxiv.org/pdf/2611.36319v1.pdf",
+  "readerTitle": "语法加权未来如何改善人类期待建模",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

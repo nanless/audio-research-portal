@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.36848v1",
+  "abstract": "Token-and-duration transducer (TDT) models enable accurate speech transcription, but translating their model-level efficiency into high-performance GPU serving requires execution strategies tailored to the distinct demands of encoding and decoding. We present an optimized inference engine for Parakeet TDT 0.6B on an NVIDIA H100 GPU. Our stage-specific engine combines row-packed FP8 encoding, shape-specialized fusion and persistent megakernel decoding without per-step launches or host synchronization. It overlaps front-end processing with encoding and applies accuracy-gated frame merging with sequence-length restoration and selective pruning without end-to-end fine-tuning. Evaluated on Parakeet TDT 0.6B at 1,024 utterances per batch, the engine transcribes 50,058 seconds of audio per second, 14 times the throughput of the evaluated TensorRT baseline, with a lower mean word error rate (WER) and an 8.9-fold reduction in GPU energy per audio second.",
+  "abstractSha256": "8c0e5bb894bc05c0435ae15bb6c56a92fe1885a3e0d06910e0b89508f02abbb5",
+  "arxivId": "2611.36848",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.36848v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "模型量化",
+    "primaryTask": "语音识别",
+    "rankBucket": "前25%",
+    "score": 7.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.quantization",
+          "label": "模型量化"
+        },
+        {
+          "facet": "method",
+          "id": "method.pruning",
+          "label": "模型剪枝"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型量化",
+      "primaryMethodId": "method.quantization",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "NVIDIA, Bangalore, India"
+      ],
+      "name": "Aditya Chatterjee"
+    },
+    {
+      "affiliations": [
+        "NVIDIA, Pune, India"
+      ],
+      "name": "Sanjay Singh Chauhan"
+    },
+    {
+      "affiliations": [
+        "NVIDIA, Bangalore, India"
+      ],
+      "name": "Prabhsimran Singh"
+    },
+    {
+      "affiliations": [
+        "NVIDIA, Pune, India"
+      ],
+      "name": "Arushi Dhingra"
+    },
+    {
+      "affiliations": [
+        "NVIDIA, Pune, India"
+      ],
+      "name": "Mayank Jain"
+    },
+    {
+      "affiliations": [
+        "NVIDIA, Pune, India"
+      ],
+      "name": "Rahul Mittal"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对整句批量转写中编码计算密集而解码序列依赖的矛盾，以行堆叠 8 位浮点编码加持久化解码巨内核在单张 H100 上实现每调用 1,024 个话语时约 14 至 17 倍吞吐与更低平均词错误率，代价是更高瞬时功率与显存占用且结论限于离线大批量与贪心解码。",
+  "originalTitle": "Accelerating Token-and-Duration Transducer ASR Inference: A Production Case Study of Parakeet TDT 0.6B",
+  "pdfUrl": "https://arxiv.org/pdf/2611.36848v1.pdf",
+  "readerTitle": "批量离线转写的推理加速：Parakeet TDT 0.6B 生产级优化解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

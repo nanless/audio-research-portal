@@ -1,0 +1,123 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.35660v1",
+  "abstract": "An inline vocalization tag specifies both where a sound should occur and which sound it should be. In VoxCPM2, adding a tag brings non-verbal vocalization (NV) placement close to that in real recordings, yet the requested class occurs about 20 percentage points less often. Likelihood fine-tuning strengthens the model's preference for the correct tag under teacher forcing but yields little improvement in sampled class realization. We introduce tag-contrastive guidance (TCG), which compares predictions for two texts differing only at the tag. Distilling the contrast into the flow-matching target lets the student use ordinary decoding. The distilled model raises class realization from 40.6% to 50.5% under an NV-aware recognizer and from 36.5% to 52.1% under an audio LLM judge. Character and word error rates rise by 0.9 and 0.3 points. In blind comparisons of NV accuracy, ten listeners preferred the distilled model in 48% of judgments and the baseline in 15%. Audio samples are available at https://coding-sharks.github.io/TCG-VoxCPM2-demo/.",
+  "abstractSha256": "c5678e161e400496c06ca66f18ce9e0b0a166dac5c303fd9c799ba0c48a9747b",
+  "arxivId": "2611.35660",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.35660v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前25%",
+    "score": 7.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.subjective-evaluation",
+          "label": "主观评测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Guoqiang Hu"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore",
+        "Alibaba-NTU Global e-Sustainability CorpLab, Nanyang Technological University, Singapore"
+      ],
+      "name": "Yizhou Peng"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore",
+        "Alibaba-NTU Global e-Sustainability CorpLab, Nanyang Technological University, Singapore"
+      ],
+      "name": "Changsong Liu"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Yi-Wen Chao"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Yuxi Wang"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Yihao Wu"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Mengjun Wu"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Qianen Zhang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group, China"
+      ],
+      "name": "Chenyang Lyu"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Eng Siong Chng"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对内联标签控制非言语发声时位置准确而类别实现低约 20 个百分点的问题，论文用固定词与音频历史下仅改变标签的对比构造推理引导，并将其蒸馏进流匹配目标，使类别实现从 40.6% 提升至 50.5% 与从 36.5% 提升至 52.1%，代价是字符错误率与词错误率分别上升 0.9 与 0.3 个百分点。",
+  "originalTitle": "Where More Than Which: Distilling Tag-Contrastive Guidance for Non-Verbal Vocalizations",
+  "pdfUrl": "https://arxiv.org/pdf/2611.35660v1.pdf",
+  "readerTitle": "位置易得类别难求：标签对比引导改善非言语发声的类别实现",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

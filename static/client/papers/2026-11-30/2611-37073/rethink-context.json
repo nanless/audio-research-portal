@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.37073v1",
+  "abstract": "Synthetic speech can now imitate a person closely enough for a cloned recording to be presented as evidence that the person spoke in a criminal case. When this claim is disputed, a forensic voice examiner compares the recording with a genuine reference and reports a likelihood ratio (LR) for the same-speaker versus different-speaker propositions. Yet the LR does not test whether the speech is human or synthetic. We tested this gap with two practicing forensic voice examiners. Both completed protocol-matched English and Czech listening tasks, and Examiner A performed a casework-style workup on the Czech set. Each recording contained four sentences and was genuine, fully synthetic, or partially synthetic with one synthetic sentence. The examiners detected 94 percent of YourTTS full-spoof sentences in English and 84 percent in Czech, compared with 65 and 63 percent for ElevenLabs v1. The similar decline across languages makes second-language difficulty alone an unlikely explanation. In the forensic workup, two of four ElevenLabs full spoofs received LRs that overlapped those of the four genuine recordings and were not flagged for synthesis in the final conclusion; three of four ElevenLabs partial spoofs were also not flagged. Synthetic speech can therefore receive same-speaker support even when synthesis is explicitly considered. Deepfake-detector scores should enter forensic opinions only when the detector has been validated and calibrated for conditions representative of the case; otherwise, recording origin should remain inconclusive.",
+  "abstractSha256": "da98f9e766aa7d4ed2391401e849fdf29646132cc43cd389df350b2528bad173",
+  "arxivId": "2611.37073",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.37073v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "案例研究与实践报告",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "task",
+          "id": "task.speaker-verification",
+          "label": "说话人验证"
+        },
+        {
+          "facet": "method",
+          "id": "method.case-study",
+          "label": "案例研究与实践报告"
+        },
+        {
+          "facet": "method",
+          "id": "method.human-evaluation",
+          "label": "人类参与评测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "案例研究与实践报告",
+      "primaryMethodId": "method.case-study",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Kamil Malinka"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Anton Firc"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Milan Šalko"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Martin Perešíni"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Vojtěch Staněk"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本研究让 2 名执业法庭语音鉴定人完成英捷双语听辨并由其中 1 人对 20 个捷克语录音做完整法庭式检验，发现现代商用克隆语音可获得与 4 个真实录音重叠的似然比且最终未被标出合成，代价是仅 2 人单次检验只能证明失效可以发生而不能估计发生率且来源分数须经代表性验证校准否则只能判为不确定。",
+  "originalTitle": "Same Speaker, Not Human: Forensic Voice Examiners and Modern Deepfake Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2611.37073v1.pdf",
+  "readerTitle": "同一说话人却非真人：法庭声音鉴定为何漏检现代合成语音",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

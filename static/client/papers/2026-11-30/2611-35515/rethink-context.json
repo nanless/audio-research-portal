@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.35515v1",
+  "abstract": "In this paper, we introduce query-free attacks that manipulate models across the diverse universe of audio AI by exploiting their common CLAP dependency, without accessing or querying them. Public Contrastive Language-Audio Pretraining (CLAP) models are widely reused as input audio encoders across otherwise independent systems for audio classification, generation, retrieval, captioning, and question answering. We study a query-free threat model where an adversary has white-box access only to the public CLAP checkpoints, but no access or queries to the target model and no knowledge of its task, architecture, parameters, or training data.   We study two classes of attacks, both optimized entirely offline against the public checkpoints. First, we study conventional attacks that apply a small norm-bounded perturbation to the waveform to change CLAP's output using ensemble PGD, then test transfer to the unseen downstream system. Second, we introduce the first concept-based adversarial audio attack. These attacks generate replacement audio that stays within the same semantic concept as the original (e.g., sound of a slightly different gunshot; meow of a slightly different kitten) while being incorrectly encoded by CLAP.   We show that both attacks transfer downstream, and concept attacks in particular transfer even to peripheral CLAP-family-dependent systems that share no public CLAP checkpoint parameters. These attacks can continue to survive under downsampling, low-pass filtering, MP3 compression, and over-the-air playback and re-recording on cheap consumer speakers/microphones outdoors amid heavy ambient noise in Hollywood's recording district.",
+  "abstractSha256": "b75b8ff76b7340258b6e2e9634618c935883202a49ba90dcd20db2563dc1926d",
+  "arxivId": "2611.35515",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.35515v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对抗攻击构造",
+    "primaryTask": "音频系统攻击与防御",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-system-attack-defense",
+          "label": "音频系统攻击与防御"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-retrieval",
+          "label": "音频检索"
+        },
+        {
+          "facet": "method",
+          "id": "method.adversarial-attack",
+          "label": "对抗攻击构造"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对抗攻击构造",
+      "primaryMethodId": "method.adversarial-attack",
+      "primaryTask": "音频系统攻击与防御",
+      "primaryTaskId": "task.audio-system-attack-defense",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Dartmouth College"
+      ],
+      "name": "Rasmus Torp"
+    },
+    {
+      "affiliations": [
+        "Dartmouth College"
+      ],
+      "name": "Manzi Fabrice Niyigaba"
+    },
+    {
+      "affiliations": [
+        "Dartmouth College"
+      ],
+      "name": "Adam Breuer"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文研究仅凭公开 CLAP 检查点免查询操纵未知下游的问题，对比集成扰动与保留源概念的合成攻击，证明后者在独立编码器上以 52.0% 定向检索成功率与户外重录 18% 至 19% 成功率实现更远迁移，代价是更大生成开销与无人工听测验证。",
+  "originalTitle": "Concept-Based Adversarial Audio: Query-Free Attacks via CLAP Dependencies",
+  "pdfUrl": "https://arxiv.org/pdf/2611.35515v1.pdf",
+  "readerTitle": "免查询 CLAP 依赖攻击：扰动与概念合成如何迁移至未知音频系统",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

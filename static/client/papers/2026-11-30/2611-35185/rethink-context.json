@@ -1,0 +1,63 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.35185v1",
+  "abstract": "Published word error rates (WER) for dialectal Arabic speech recognition are hard to compare, because text normalisation, decoding settings and data splits often go unreported. For practitioners who choose a model for real users, this matters. We re-evaluate Whisper on Sudanese Arabic with a fully specified protocol. (1) An independent run of a public fine-tuned checkpoint reproduces its reported score (67.38 vs. 67.7 WER). (2) Arabic orthographic normalisation (alef, ya, ta marbuta and the conjunction wa) lowers cross-corpus WER by 10.8-12.7 points for models fine-tuned on the open Sudanese corpus, against 4.9-7.1 points for zero-shot models. Much of the apparent cross-corpus error is spelling convention, not recognition. (3) Zero-shot Whisper large-v3 matches the fine-tuned small model on WER, though not on CER. (4) On a new speaker-disjoint split, LoRA adaptation helps unseen speakers of the same corpus but brings no significant gain on a second Sudanese test set. (5) A widely used mirror of the corpus pairs audio with the wrong transcripts: only 85 of 3,547 rows are aligned. We release the split, the normaliser, the scoring code and an alignment checker, and we turn these findings into an evaluation checklist for low-resource dialect ASR.",
+  "abstractSha256": "cfe13af26ce9fe38a582f2eb94da34f8517fba2b344c1b35c87bd52c149bab85",
+  "arxivId": "2611.35185",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.35185v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.low-resource",
+          "label": "低资源"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Birtal Lab, Kampala, Uganda",
+        "ORCID:"
+      ],
+      "name": "Saifuddin Ahmed Abdelgadir Hamed"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对苏丹阿拉伯语词错率难以比较的问题，论文以固定解码与三种文本视图复现并剖析 Whisper，发现拼写惯例解释跨语料 10.8 个点至 12.7 个点的差距且零样本大型第三版与微调小模型在词错率上难分高下，代价是同源测试集仅 5 位说话人且适配增益未外推到第二源。",
+  "originalTitle": "What Is in a WER? Reproducible Evaluation of Whisper for Sudanese Arabic",
+  "pdfUrl": "https://arxiv.org/pdf/2611.35185v1.pdf",
+  "readerTitle": "苏丹阿拉伯语识别中词错率数字的含义与可复现评测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

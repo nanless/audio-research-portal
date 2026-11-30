@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.35483v1",
+  "abstract": "Underwater sound propagation depends on sound-speed structure, bathymetry, and seabed properties. Reliable derivatives with respect to these environmental inputs are therefore needed for acoustic inversion and uncertainty assessment. This study presents DART (Differentiable Acoustic Ray Tracing), a differentiable geometric hat- and Gaussian-beam solver for two- and three-dimensional underwater sound propagation implemented in JAX on a graphics processing unit. The formulation computes sensitivities consistent with the forward model by differentiating ray paths, event locations, interface jumps, beam spreading, and receiver contributions, while a sparse adjoint and trajectory recomputation reduce memory use during reverse-mode differentiation. At matched inputs, root-mean-square transmission-loss differences are 0.51 and 1.16 dB from BELLHOP for the Munk and Dickins benchmarks, respectively, and 0.09 to 0.26 dB from BELLHOP3D across three cases. Forward- and reverse-mode derivatives agree closely, and independent centred finite-difference checks verify the selected sensitivities. A gradient with respect to 25,921 bathymetry nodes costs 5.9 forward solves, while larger kernels are computed by dividing the beam fan into azimuthal blocks. Environmental kernels identify the seabed regions and sound-speed depths that influence the acoustic field. Within the tested linear range, these sensitivities predict acoustic responses to environmental changes. Synthetic inversion demonstrates environmental parameter estimation and quantifies local posterior uncertainty. These capabilities can support acoustic digital twins by updating environmental estimates from observations and assessing how changing ocean conditions affect predicted noise exposure.",
+  "abstractSha256": "540ba3de9d63a91f66f9940837fac4b14c36770ef1214c06b85b4a9533a55586",
+  "arxivId": "2611.35483",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.35483v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "声传播场预测",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.acoustic-propagation-prediction",
+          "label": "声传播场预测"
+        },
+        {
+          "facet": "task",
+          "id": "task.acoustic-parameter-estimation",
+          "label": "声学系统参数估计"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "scientific_topic",
+          "id": "scientific_topic.physical-acoustics",
+          "label": "物理声学与声信号机理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "声传播场预测",
+      "primaryTaskId": "task.acoustic-propagation-prediction",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Mechanical Engineering, The University of British Columbia, Vancouver, British Columbia V6T 1Z4, Canada"
+      ],
+      "name": "Indu kant Deo"
+    },
+    {
+      "affiliations": [
+        "Independent researcher, Bangalore, Karnataka 560103, India"
+      ],
+      "name": "Tushar Kant Deo"
+    },
+    {
+      "affiliations": [
+        "Department of Mechanical Engineering, The University of British Columbia, Vancouver, British Columbia V6T 1Z4, Canada"
+      ],
+      "name": "Akash Venkateshwaran"
+    },
+    {
+      "affiliations": [
+        "Department of Mechanical Engineering, The University of British Columbia, Vancouver, British Columbia V6T 1Z4, Canada"
+      ],
+      "name": "Rajeev K. Jaiman"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对水下声场环境导数与正演不一致且逐点扰动代价随网格增长的问题，DART 以 GPU 常驻可微帽形束与高斯束实现二维与三维传播及反向，在匹配输入下与 BELLHOP 系列达到 0.09 dB 至 1.16 dB 均方根差异并以数倍正演代价求解上万节点梯度，但局部线性范围与流体海底等假设限制其外推。",
+  "originalTitle": "DART: Differentiable Acoustic Ray Tracing with Gaussian Beams for Underwater Sound Propagation and Inversion",
+  "pdfUrl": "https://arxiv.org/pdf/2611.35483v1.pdf",
+  "readerTitle": "可微分水下声束追踪与环境灵敏度反演",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

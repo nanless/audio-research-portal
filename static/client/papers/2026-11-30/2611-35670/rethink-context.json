@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.35670v1",
+  "abstract": "This paper describes our system for Track 1 (Understanding) of the NVVSpeech Challenge 2026, which requires transcribing Mandarin and English speech while detecting, classifying, and locating 16 types of non-verbal vocalizations (NVVs), each rendered as an inline tag. We fine-tune the full text decoder of the Mixture-of-Experts (MoE) model Qwen3-Omni-30B-A3B on a large bilingual tagged corpus built by (i) unifying seven public NVV corpora under the official 16-tag scheme, (ii) synthesizing 10k Mandarin and 10k English clips per tag with two commercial TTS APIs and two open-source synthesis models, and (iii) crawling in-the-wild audio, with the synthesized and crawled streams filtered by a quality-control pipeline that combines voice activity detection, forced-alignment duration checks, and---for unlabeled audio---captioner-based label verification. Training is designed to preserve pretrained expert routing: we disable the MoE load-balancing loss and introduce Prior Intervention Routing (PIR), a lightweight, identity-initialized, mode-aware intervention on the frozen pretrained router. On our 20,589-utterance held-out set, the system reaches a Track1Score of 78.5 versus 36.4 for the official baseline evaluated on the same set, and the submitted system obtains a final official Track1Score of 49.82, versus 33.32 for the baseline.",
+  "abstractSha256": "4b4f8f8911b1852d534fe7fd3d862c2760c423d10c7762c753087b41bf76c2a2",
+  "arxivId": "2611.35670",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.35670v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "混合专家模型",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.moe",
+          "label": "混合专家模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "混合专家模型",
+      "primaryMethodId": "method.moe",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Guoqiang Hu"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Civil Engineering and Architecture, China"
+      ],
+      "name": "Chen Geng"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Eng Siong Chng"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对中英丰富转写中稀有非言语事件召回不足，本文以统一公开语料加按标签双语合成与爬取自训练构建双语标签库，并冻结混合专家预训练路由辅以恒等初始化的先验干预路由与关闭均衡损失，在同源留存集上达 78.48 对 36.41、官方隐藏集 49.82 对 33.32，代价是同源乐观估计下落差更大且依赖 30B 量级全量微调。",
+  "originalTitle": "Preserving Pretrained Expert Routing for Paralinguistic-Aware ASR: A System Description for Track 1 of the NVVSpeech Challenge 2026",
+  "pdfUrl": "https://arxiv.org/pdf/2611.35670v1.pdf",
+  "readerTitle": "保留预训练专家分工的副语言感知丰富转写系统",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

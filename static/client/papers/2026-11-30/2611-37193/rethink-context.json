@@ -1,0 +1,69 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.37193v1",
+  "abstract": "Self-conditioned (SC) end-to-end neural diarization (EEND) iteratively refines speaker predictions across layers. However, conventional layer-wise permutation invariant training (PIT) independently determines the optimal speaker permutation at each layer. This layer-specific permutation selection causes hierarchical permutation inconsistency (HPI), propagating permutation noise into the SC path and disrupting training stability. To resolve this, we propose two frameworks: Group-Wise PIT (GW-PIT) and Continuous Influence PIT (CI-PIT). While GW-PIT enforces a global permutation constraint, CI-PIT applies soft regularization by aggregating layer-wise cost matrices using Gaussian weighting. This promotes permutation consistency across the hierarchy while preserving local representation flexibility. Experimental results on CALLHOME demonstrate that the proposed CI-PIT suppresses permutation noise, stabilizes training dynamics, and achieves DER improvements for 2- and 3-speaker scenarios.",
+  "abstractSha256": "dcc5d70ec6c3fdcf91e122380da72a74f3d7c7928b8e2d89ff933288205fda79",
+  "arxivId": "2611.37193",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.37193v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "端到端学习",
+    "primaryTask": "说话人分离标注",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.diarization",
+          "label": "说话人分离标注"
+        },
+        {
+          "facet": "method",
+          "id": "method.end-to-end-learning",
+          "label": "端到端学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "端到端学习",
+      "primaryMethodId": "method.end-to-end-learning",
+      "primaryTask": "说话人分离标注",
+      "primaryTaskId": "task.diarization",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Incheon National University"
+      ],
+      "name": "Bongsu Jung"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Incheon National University",
+        "Human-centered Artificial Intelligence Research Center, Incheon National University, Incheon 22012, Republic of Korea"
+      ],
+      "name": "Wooil Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "自条件端到端日志因各层独立选择排列导致层级不一致污染条件路径，原文以高斯加权代价聚合的连续影响约束实现软对齐，在 CALLHOME 两说话人与三说话人上分别取得 7.52% 与 12.52% 的最低总错误率，代价是需精细选择高斯宽度并依赖自条件配合且未验证更多说话人与流式部署。",
+  "originalTitle": "Hierarchical Permutation Consistency Learning for Self-Conditioned End-to-End Speaker Diarization",
+  "pdfUrl": "https://arxiv.org/pdf/2611.37193v1.pdf",
+  "readerTitle": "层级排列一致学习：让自条件端到端说话人日志稳定精炼",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

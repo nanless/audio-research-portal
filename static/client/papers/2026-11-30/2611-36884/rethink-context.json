@@ -1,0 +1,83 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.36884v1",
+  "abstract": "Speech-based studies of cognitive impairment often distinguish patients from cognitively normal controls. We study cross-sectional staging within mild cognitive impairment (MCI): can a picture description distinguish an early MCI (eMCI) label from a late MCI (lMCI) label at the same assessment? HINT-AD uses marker-specific queries to retrieve acoustic evidence and transcript spans. Four successive stages carry phonological, syntactic, semantic, and cognitive-linguistic evidence forward, so a discourse marker can be interpreted alongside the words and pauses that precede it. We studied 420 English and Mandarin recordings from 218 participants. Because the speech cohorts lack independently adjudicated substages, we transferred labels from the Alzheimer's Disease Neuroimaging Initiative (ADNI) using age, sex, and Mini-Mental State Examination scores. HINT-AD classifies the transferred stage from speech alone. Spanish readings and synthetic Mandarin recordings were used only for training. On real, participant-disjoint holdouts, mean ROC-AUC was 0.77 in each language, compared with 0.67 in English and 0.73 in Mandarin for the strongest speech baselines. For eMCI, average precision was 0.65 and 0.67, respectively, and macro F1 was 0.62 in both. Participant-bootstrap 95% intervals for ROC-AUC were 0.65-0.87 in English and 0.53-0.97 in Mandarin. Masking phonology produced the largest ROC-AUC loss in English, while masking semantics did so in Mandarin. Semantic markers had the strongest positive SHAP attributions in both languages. These findings identify candidate markers of current stage. Their prognostic value requires longitudinal testing against subsequent clinical progression.",
+  "abstractSha256": "1c3d9537aa5e3e91f6700926b446bafc42b4b6d0a88ef206f24d95b9fe1dc0e5",
+  "arxivId": "2611.36884",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.36884v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Transformer",
+    "primaryTask": "病理语音评估",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.pathological-speech",
+          "label": "病理语音评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "Transformer",
+      "primaryMethodId": "method.transformer",
+      "primaryTask": "病理语音评估",
+      "primaryTaskId": "task.pathological-speech",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Hong Kong SAR, China",
+        "ElohaX Ltd."
+      ],
+      "name": "Yang Han"
+    },
+    {
+      "affiliations": [
+        "ElohaX Ltd."
+      ],
+      "name": "Jacqueline CK Lam"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou), China",
+        "ElohaX Ltd."
+      ],
+      "name": "Victor OK Li"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Hong Kong SAR, China",
+        "ElohaX Ltd."
+      ],
+      "name": "Lawrence YL Cheung"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文解决同一次访谈内以图画描述区分早期 MCI 与晚期 MCI 的同期分期问题，提出以标志物为查询的分层可解释 Transformer 逐步整合语音与文本证据，在 43 位受试者构成的留存测试上双语平均 ROC-AUC 达到 0.77 ，代价是标签来自 ADNI 转移而非同期独立分期且中文测试仅 9 人导致区间很宽。",
+  "originalTitle": "HINT-AD: Hierarchical and Interpretable Transformer for Speech-Based Alzheimer's Disease Staging and Marker Discovery",
+  "pdfUrl": "https://arxiv.org/pdf/2611.36884v1.pdf",
+  "readerTitle": "语音如何支撑同期轻度认知障碍分期与标志物发现",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

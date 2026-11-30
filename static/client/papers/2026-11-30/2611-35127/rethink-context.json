@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.35127v1",
+  "abstract": "Prior work has shown that voiceless fricatives exhibit statistically significant acoustic-phonetic deviations from natural speech across several TTS architectures. Whether these deviations generalize across broader paradigms, vary with phonetic context, and surface in perceptual representations remains open. We evaluate voiceless fricatives and stops at CV and VC boundaries across eight TTS systems spanning four architectural classes, using acoustic-phonetic features and RASTA-PLP cepstral coefficients. Deviations are consistent across all systems, confirming the trend is not architecture-specific. CV and VC boundaries produce asymmetric profiles, indicating different boundary-handling failures at each transition direction. Both feature sets recover the same patterns, suggesting the distortions are perceptually salient. Architecture-specific signatures link distinct deviation profiles to alignment strategy and other architectural nuances.",
+  "abstractSha256": "8deb9d94a0afbe4d8ed5cb75c28644c978e4c398e4d87f698a3b899b441bab59",
+  "arxivId": "2611.35127",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.35127v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "文本到语音",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "统计分析",
+      "primaryMethodId": "method.statistical-analysis",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Sriyugesh Bhyravajjula"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Kevin Tang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Ayushi Pandey"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对清塞音与清擦音在辅音元音与元音辅音边界的频谱失真，以基于 LJSpeech 的 8 个系统合成与自身真实语音参照对比声学语音与 RASTA-PLP 两套特征，发现频谱形状与 C3 过集中跨范式一致出现且元音到辅音方向更难建模，代价是结论限于单说话人保留测试句且无听测验证。",
+  "originalTitle": "Spectral Boundary Failures in Voiceless Obstruents Across Modern Neural TTS Architectures",
+  "pdfUrl": "https://arxiv.org/pdf/2611.35127v1.pdf",
+  "readerTitle": "清阻碍音边界频谱失效的跨架构诊断",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

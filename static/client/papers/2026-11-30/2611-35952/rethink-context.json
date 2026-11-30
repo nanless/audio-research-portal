@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.35952v1",
+  "abstract": "While image-based person re-identification (ReID) and text-based person retrieval (TBPR) have achieved remarkable progress, acquiring target images or well-formed textual queries remains impractical in many real-world deployment scenarios. To bridge this gap, we introduce Speech-based Person Retrieval (\\textbf{SPR}), a practical yet underexplored task that retrieves target pedestrians directly from spoken descriptions. First, we construct \\textbf{Speech-PEDES}, the first large-scale benchmark for SPR. Curated through rigorous quality control, it comprises 37,128 images and 74,282 spoken descriptions across 12,003 identities, recorded by 912 speakers from 13 countries and regions. Second, we propose Progressive Speech-Person Alignment (\\textbf{Pro-SPA}), designed to handle acoustic variability and modality discrepancies. Specifically, Pro-SPA integrates Identity-aware Speech Adaptation (ISA) to learn speaker-invariant global semantics, Local Speech-Segment Alignment (LSSA) to associate fine-grained appearance cues without explicit word-level segmentation, and Dual-Granularity Score Calibration (DGSC) to refine retrieval rankings. Extensive experiments validate the effectiveness of our method. Overall, we establish a standardized pipeline across data, modeling, and evaluation to serve as a reproducible baseline for future SPR research. The code and the Speech-PEDES dataset are publicly available.",
+  "abstractSha256": "666ca46f78f74b97fc76ae12f637030550808d5ce3ec60e44e06e35c9933b8b8",
+  "arxivId": "2611.35952",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.35952v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "统一多模态检索",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.unified-multimodal-retrieval",
+          "label": "统一多模态检索"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "统一多模态检索",
+      "primaryTaskId": "task.unified-multimodal-retrieval",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Soochow University, Suzhou, China"
+      ],
+      "name": "Ji Yucheng"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Soochow University, Suzhou, China"
+      ],
+      "name": "Li Yang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Soochow University, Suzhou, China"
+      ],
+      "name": "Tang Yueqiao"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, Wuhan University, Wuhan, China"
+      ],
+      "name": "Bai Yang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Soochow University, Suzhou, China"
+      ],
+      "name": "Zhou Xinyu"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, Wuhan University, Wuhan, China"
+      ],
+      "name": "Ye Mang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Soochow University, Suzhou, China"
+      ],
+      "name": "Cao Min"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文提出口语行人检索任务并构建 Speech-PEDES 数据集与渐进式语音行人对齐方法，在 6,156 条真人语音测试中以 63.42% 的 R-1 领先转写级联与通用模型，代价是两阶段训练与 150 个候选的重排计算且未覆盖自发口语与强噪声远场。",
+  "originalTitle": "Speech-based Person Retrieval",
+  "pdfUrl": "https://arxiv.org/pdf/2611.35952v1.pdf",
+  "readerTitle": "口语描述直接检索行人",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

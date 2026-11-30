@@ -1,0 +1,69 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.36761v1",
+  "abstract": "Pretrained audio foundation models can detect diverse audio events without task-specific fine-tuning, but they suffer from prediction instability and reliability challenges. We present SoundVote, which combines event labels from selected transformations of the same recording using voting and logistic regression. We evaluate pitch shifting, time stretching, gain changes, and time and frequency masking with SenseVoiceSmall and Qwen2-Audio on five human non-speech event classes: breathing, crying, coughing, sneezing, and laughter. On ESC-50, nine-view voting improves SenseVoiceSmall accuracy from 63.5% to 73.0%, increasing mean processing time from 0.18 to 1.92 seconds per clip. Logistic regression using the same nine views achieves 77.5% held-out accuracy. For Qwen2-Audio, accuracy rises from 91.5% with the original view to 95.5% with nine-view logistic regression. Pitch-shifted and time-stretched views contribute to accuracy gains for both models. The accuracy gains also extend to a second dataset, Nonspeech7k, where the fixed nine-view ensemble improves SenseVoiceSmall accuracy by 7.4 % on the same five event classes. SoundVote improves the reliability of existing audio foundation models while keeping them frozen and gives practitioners a clearer understanding of how transformations affect predictions and more control over how those predictions can be leveraged to improve the accuracy of the target task.",
+  "abstractSha256": "784859adbf6ab815e4d0b9dd7fb6cfbe617027f60e5c5ee0c86395dfff3899df",
+  "arxivId": "2611.36761",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.36761v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型集成",
+    "primaryTask": "音频事件检测",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.event-detection",
+          "label": "音频事件检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-ensemble",
+          "label": "模型集成"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型集成",
+      "primaryMethodId": "method.model-ensemble",
+      "primaryTask": "音频事件检测",
+      "primaryTaskId": "task.event-detection",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "UC San Diego, La Jolla, California, USA"
+      ],
+      "name": "Manas Satish Bedmutha"
+    },
+    {
+      "affiliations": [
+        "University of Massachusetts Amherst, Amherst, USA"
+      ],
+      "name": "Tanvi Kandepuneni"
+    },
+    {
+      "affiliations": [
+        "Penn State University, Sate College, USA"
+      ],
+      "name": "Bhawana Chhaglani"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对冻结音频基础模型被细微波形变化左右的问题， SoundVote 用原始加 8 个变换的九视图投票或逻辑回归聚合标签，在 ESC-50 上把 SenseVoiceSmall 从 63.5% 提至 73.0% 投票与 77.5% 留出逻辑回归、 Qwen2-Audio 提至 95.5% ，并在 Nonspeech7k 上提升 7.41 个百分点，代价是顺序执行下每片段耗时从 0.180 秒增至 1.919 秒。",
+  "originalTitle": "SoundVote: Selecting Test-Time Transformations for Reliable Audio Event Detection",
+  "pdfUrl": "https://arxiv.org/pdf/2611.36761v1.pdf",
+  "readerTitle": "冻结模型不动，用变换投票提升音频事件检测可靠性",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

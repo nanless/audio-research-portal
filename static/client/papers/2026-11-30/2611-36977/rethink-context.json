@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.36977v1",
+  "abstract": "Many new image generators are fine-tuned from a small number of base models. While most image forensics methods focus on whether an image is real or generated, they do not tell us which generator produced it or how it relates to other models. Here we study this problem in an open-world setting: given a set of outputs, can we identify the registered generator or model family that produced them, or detect that they came from an unseen generator? We introduce LineagePrint, which projects frozen forensic features onto a subspace that separates registered generators and averages them into one fingerprint per set. We use outputs processed in the same way as the test set to center the fingerprint and calibrate the threshold for flagging unseen generators. On sets of 8 images, LineagePrint separates 29 unseen models from 12 registered generators with an AUROC of 0.89 across ten processing pipelines. The strongest out-of-distribution baseline reaches 0.82 with the same set averaging and centering. LineagePrint also outperforms the baselines on a second image dataset and on speech across codecs, and the false-alarm rate stays close to the target. Light descendants and weight merges are often attributed to their base model, while heavy style fine-tunes rarely are. Using the distance to a base model's fingerprint, we verify family membership for 25 documented relatives with an AUROC of 0.92. Models with the same architecture can have different fingerprints: Playground v2, trained from scratch on the SDXL architecture, is as far from SDXL as from SD1 and SD2. Changing only the decoder switches the attribution from SD1 to SD2. By contrast, SDXL, FLUX.1, and SD3.5 are still attributed to their original families when they use another family's autoencoder.",
+  "abstractSha256": "4632a68a612ef8aabc7b2cbc9e51a602b82ff6a29cc1f4b30f6496e29535e8df",
+  "arxivId": "2611.36977",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.36977v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "图像伪造检测",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.image-forgery-detection",
+          "label": "图像伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "method",
+          "id": "method.clustering",
+          "label": "聚类与类别匹配"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "统计分析",
+      "primaryMethodId": "method.statistical-analysis",
+      "primaryTask": "图像伪造检测",
+      "primaryTaskId": "task.image-forgery-detection",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Boston University"
+      ],
+      "name": "Tianle Chen"
+    },
+    {
+      "affiliations": [
+        "Boston University"
+      ],
+      "name": "Yuwen Tan"
+    },
+    {
+      "affiliations": [
+        "Boston University"
+      ],
+      "name": "Wenqi Wang"
+    },
+    {
+      "affiliations": [
+        "Boston University"
+      ],
+      "name": "Lingxiao Li"
+    },
+    {
+      "affiliations": [
+        "University of Southern California"
+      ],
+      "name": "Jike Zhong"
+    },
+    {
+      "affiliations": [
+        "University of Toronto"
+      ],
+      "name": "Jean Huang"
+    },
+    {
+      "affiliations": [
+        "Google"
+      ],
+      "name": "Pushkar Singh"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文用冻结取证特征上的生成器子空间与集合均值指纹解决开放世界谱系归属，在 8 张图像集合上以 0.89 的 AUROC 分离 29 个未知模型并以 0.92 验证家族成员，代价是必须使用同处理流程的汇集与锚定集合且重风格微调多被判为新分支。",
+  "originalTitle": "Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models",
+  "pdfUrl": "https://arxiv.org/pdf/2611.36977v1.pdf",
+  "readerTitle": "集合指纹如何发现未知生成器并归属模型家族",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
