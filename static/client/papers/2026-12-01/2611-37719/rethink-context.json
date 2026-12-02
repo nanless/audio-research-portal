@@ -1,0 +1,116 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.37719v1",
+  "abstract": "Controllable song generation requires specifying not only a song's overall characteristics, but also how they evolve over time. A single long caption offers a natural way to express this evolution by organizing global characteristics and ordered section-level descriptions into one structured temporal specification. Yet such a description does not by itself ensure reliable temporal control: during autoregressive generation, the model can access conditions from different sections, leading to temporal condition misrouting. Motivated by this observation, we propose MusicSTAR, a structure-aware framework for temporal attention routing from a single long caption. MusicSTAR factorizes section-level conditions and dynamically routes attention to the relevant section while preserving access to acoustic history, with a temporal scheduler adaptively controlling transitions between successive conditions without explicit timestamps or durations. We further introduce local-to-global preference optimization, progressing from section-level controllability to whole-song musicality. Experiments show that MusicSTAR substantially improves fine-grained temporal instruction following while maintaining strong overall song quality, demonstrating that effective temporal control depends not only on what is specified, but also on how that information is accessed during generation.",
+  "abstractSha256": "afe348399bfdf96e5c07d3434c332d76c3d60e68cea62cfb244ce1e878003696",
+  "arxivId": "2611.37719",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.37719v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "歌唱生成",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.singing",
+          "label": "歌唱生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "method",
+          "id": "method.preference-optimization",
+          "label": "偏好优化"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "歌唱生成",
+      "primaryTaskId": "task.singing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, Shenzhen, China"
+      ],
+      "name": "Fan Wang"
+    },
+    {
+      "affiliations": [
+        "WeChat AI, Tencent, China"
+      ],
+      "name": "Yutang Feng"
+    },
+    {
+      "affiliations": [
+        "WeChat AI, Tencent, China"
+      ],
+      "name": "Jiatao Chen"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, Shenzhen, China"
+      ],
+      "name": "Shun Lei"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, Shenzhen, China"
+      ],
+      "name": "Jiehui Luo"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, Shenzhen, China"
+      ],
+      "name": "Mingyu Zhao"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, Shenzhen, China"
+      ],
+      "name": "Dapeng Wu"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, Shenzhen, China"
+      ],
+      "name": "Zijian Lin"
+    },
+    {
+      "affiliations": [
+        "WeChat AI, Tencent, China"
+      ],
+      "name": "Jinchao Zhang"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, Shenzhen, China"
+      ],
+      "name": "Zhiyong Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "MusicSTAR 针对单长文本中时间条件误路由问题，以段隔离前缀加单调调度器与质量守恒注意力再分配实现无时间戳分段控制，并在抽取式 MuLan 相似度与人工听测依从性上取得明显提升，代价是依赖内部约 1,000,000 首数据与多阶段训练且部分整体指标仍非最高。",
+  "originalTitle": "MusicSTAR: Structure-Aware Temporal Attention Routing for Song Generation from a Single Long Caption",
+  "pdfUrl": "https://arxiv.org/pdf/2611.37719v1.pdf",
+  "readerTitle": "单长文本如何实现按段可控的歌曲生成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

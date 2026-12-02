@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.38673v1",
+  "abstract": "Engine Order Enhancement in Active Sound Design and data-driven engine synthesis rely on speed and torque, which recordings without telemetry lack. We recover both: speed with a front end that computes harmonic order energy on a logarithmic speed grid and a decoder, motivated by the drivetrain equation, that charges changes of the relative rate of speed change. As absolute torque is not identifiable from audio alone, we estimate a load intensity between the engine's drag floor and full-load ceiling from order levels and harmonic-to-noise ratio, rescalable to the expected torque range. On three engines, loudness, the usual load proxy, explains 0.18 to 0.52 of the torque variance (R$^2$), an inertial model 0.23 to 0.68, and order band levels with speed 0.86 to 0.95. Our front end and decoder find the speed more often than four pitch trackers given the harmonic order; the load intensity (0 to 1) has a mean absolute error of 0.09 to 0.12, with the torque sign right on 90 to 95 % of frames.",
+  "abstractSha256": "6eb754c96d0fbee1f8afdc1d991b2dd0a769586dc8fb5fe1da92ac7eb8ae344f",
+  "arxivId": "2611.38673",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.38673v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "声学系统参数估计",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.acoustic-parameter-estimation",
+          "label": "声学系统参数估计"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.environmental",
+          "label": "环境声"
+        },
+        {
+          "facet": "method",
+          "id": "method.rnn",
+          "label": "RNN"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "声学系统参数估计",
+      "primaryTaskId": "task.acoustic-parameter-estimation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Audio Research & Development Impulse Audio Lab GmbH Munich, Germany"
+      ],
+      "name": "Robin Doerfler"
+    },
+    {
+      "affiliations": [
+        "Audio Research & Development Impulse Audio Lab GmbH Munich, Germany"
+      ],
+      "name": "Beat Rossmy"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对无遥测录音缺少转速与负荷的问题，该文以对数网格阶次能量加惩罚相对加速度变化的解码器恢复转速，并以解码转速处阶次带轮廓循环估计归一化负荷强度，在验证留出会话平均 R2 达 0.819 与符号正确率 90% 至 95% 的同时，以未见机型与新采集链绝对读数失效为代价。",
+  "originalTitle": "RPM and Torque Estimation from Audio: Recovering Engine Operating Parameters from Harmonic Structure and Rotational Dynamics",
+  "pdfUrl": "https://arxiv.org/pdf/2611.38673v1.pdf",
+  "readerTitle": "从声音恢复发动机转速与负荷强度：对数阶次能量与旋转动力学解码",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

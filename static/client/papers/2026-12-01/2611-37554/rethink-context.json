@@ -1,0 +1,69 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.37554v1",
+  "abstract": "Personalized ASR can reduce errors in dysarthric speech, yet the substitutions, deletions, and insertions that remain after adaptation may still vary across patients. Recent studies have used synthetic data for ASR personalization, but mainly ask whether it improves recognition; whether it reproduces a target patient's post-adaptation error distribution remains unclear. We estimate patient-specific residual-error distributions from reference-hypothesis alignments and use them to generate corrupted text. With clean text, edit counts and locations, randomization, and generation budgets matched, we compare patient-specific and target-excluded population models using residual-error distribution fidelity (the agreement between generated and observed error distributions). Patient-specific generation better matched observed errors for seven of eight patients, showing that post-adaptation errors retain patient-specific structure useful for synthetic error design. In a matched correction diagnostic, training on patient-specific errors produced nearly five times as many exact repairs as training on population errors, but its higher edit rate introduced enough harmful changes to erase the net gain. These results support patient-specific residual-error modeling for synthetic text design while separating distributional fidelity from correction utility: net gains also require better correction candidates and selective edit acceptance.",
+  "abstractSha256": "542533041ff3a1316b103f2f5fe290eb786436fda0536b8027550ed59101db16",
+  "arxivId": "2611.37554",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.37554v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.augmentation",
+          "label": "数据增强"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "统计分析",
+      "primaryMethodId": "method.statistical-analysis",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Southeast University, China"
+      ],
+      "name": "Zhongzhen Ding"
+    },
+    {
+      "affiliations": [
+        "Southeast University, China"
+      ],
+      "name": "Yuxuan Wu"
+    },
+    {
+      "affiliations": [
+        "Southeast University, China"
+      ],
+      "name": "Zhaojie Luo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对个性化后残差是否保留患者特异结构的问题，用匹配生成的分布保真度证明目标分布在 8 位中 7 位更接近真实残差并在主要三位宏观上降低 NLL，而纠错诊断中目标训练虽实现近五倍完全修复却因新增错误抵消净收益。",
+  "originalTitle": "Patient-Specific Residual-Error Modeling in Personalized Mandarin Dysarthric ASR: Distributional Fidelity and Correction Diagnostics",
+  "pdfUrl": "https://arxiv.org/pdf/2611.37554v1.pdf",
+  "readerTitle": "个性化后残差是否保留患者印记的分布保真度检验",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

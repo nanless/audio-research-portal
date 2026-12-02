@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.38645v1",
+  "abstract": "Sound source grounding connects acoustic observations to the physical objects producing them. LiDAR provides precise 3D geometry, wide spatial coverage, and illumination-independent sensing, yet its potential for sound source grounding remains largely unexplored. To address this gap, we introduce AudLiSeg, the first benchmark for audio-prompted LiDAR segmentation, comprising 4,800 indoor observations across 52 HM3D scenes and 1,700 outdoor observations on KITTI/SemanticKITTI, with four-channel spatial audio, multi-pose sensing, and point-level active-source annotations. Consequently, we propose ActListen, an active framework for identifying and segmenting sounding objects without RGB input. At its core, ActListen employs Acoustic Hypothesis Grounding module to construct candidate object masks, emission hypotheses, and initial acoustic states. Building on these hypotheses, Closed-Loop Predictive Listening leverages a geometry-conditioned acoustic world model that combines physical sound propagation with learned representations to predict acoustic observations, select informative listening positions, and update source beliefs from acquired recordings. The final segmentation is produced on the original LiDAR point cloud without additional scans. We evaluate ActListen on AudLiSeg against adapted sound source localization and multimodal grounding baselines. Using five listening positions, ActListen achieves an average mIoU of 45.46% on the unseen AudLiSeg-Indoor test set, corresponding to a 9.75% relative improvement over random pose selection. On the Outdoor set, ActListen achieves 31.76% mIoU. The project page is available at https://empactlab.github.io/ActListen/.",
+  "abstractSha256": "cee9272a899ff69c26c12a8ec0da0173bd1cc2347de0f9f508b0ace170e063b3",
+  "arxivId": "2611.38645",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.38645v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "生成模型",
+    "primaryTask": "音视频发声对象分割",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-sounding-object-segmentation",
+          "label": "音视频发声对象分割"
+        },
+        {
+          "facet": "method",
+          "id": "method.generative",
+          "label": "生成模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "生成模型",
+      "primaryMethodId": "method.generative",
+      "primaryTask": "音视频发声对象分割",
+      "primaryTaskId": "task.av-sounding-object-segmentation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Haozhuang Chi"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Soumyaratna Debnath"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Haoyu Li"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Taorui Wang"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Chen Lv"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Addison Lin Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对单次录音难以区分同类发声实例的问题，ActListen 以固定候选加几何条件声学世界模型与闭环选位在 5 个位置达总体 45.46% 交并比并显著减少漏检，代价是需多次移动采集且性能受候选上限与仿真静态假设约束。",
+  "originalTitle": "ActListen: Acoustic World Models for 3D LiDAR Sound-Source Segmentation",
+  "pdfUrl": "https://arxiv.org/pdf/2611.38645v1.pdf",
+  "readerTitle": "主动倾听如何帮助激光雷达锁定发声物体",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

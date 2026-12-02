@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.39440v1",
+  "abstract": "In real deployments, underwater acoustic target recognition (UATR) models often face acoustic conditions that differ from those seen during training. These differences can arise from changes in hydrophone frequency responses, propagation channels, and ambient noise. In open-set continual test-time adaptation (TTA), the model must adapt to unlabeled audio while recognizing known ship types and rejecting unseen ship types and background noise. A batch of sixteen consecutive 5-s clips often comes from a single ship. Under this recording order, the in-domain closed-set accuracy of TTA methods that rely on current-batch statistics drops from about 72% to 42%. We propose Multi-Spectrogram Test-Time Adaptation (MSTA). MSTA trains two groups of encoders using four spectrogram representations. At test time, the encoders remain frozen, and MSTA computes a score for each clip from concatenated encoder features. The recording-aware encoders are sensitive to background noise, and the jointly trained encoders are sensitive to unseen ship types. MSTA uses the estimated score shift to select an in-domain or cross-domain detector. It adapts the input through spectral equalization, the decision through segment smoothing and an adaptive threshold, and the classifier through an online teacher. MSTA also fuses the predictions of three frozen pretrained audio models (AST, PANNs, and BEATs) solely for ship-type classification. On DeepShip with simulated sea conditions and on a real DeepShip-to-ShipsEar shift, MSTA reaches a mean H-score of 57.2 over three independently generated test streams. On the main stream, it exceeds the strongest improved baseline by 16.6 points. On Paderborn bearing vibration spectrograms, MSTA with an adjusted upper bound on the rejection threshold outperforms the strongest TTA baseline by 15.8 to 25.6 H-score points across three noise conditions.",
+  "abstractSha256": "97ad242ba71621867905352fbcf4cc6e12b4dfc1ebb127d2ce4ee8b7cdf0b6d7",
+  "arxivId": "2611.39440",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.39440v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "测试时自适应",
+    "primaryTask": "音频分类",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "method",
+          "id": "method.test-time-adaptation",
+          "label": "测试时自适应"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-combination",
+          "label": "模型融合"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "测试时自适应",
+      "primaryMethodId": "method.test-time-adaptation",
+      "primaryTask": "音频分类",
+      "primaryTaskId": "task.audio-classification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Southeast University, Nanjing 211189, China"
+      ],
+      "name": "Jinhang Hu"
+    },
+    {
+      "affiliations": [
+        "School of Information Science and Engineering, Fudan University, Shanghai 200433, China"
+      ],
+      "name": "Mubai Ding"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Southeast University, Nanjing 211189, China"
+      ],
+      "name": "Longyu Jiang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对按录音顺序到达的开放集水声流中依赖当前批次统计的方法从约 72% 跌至约 42% 的问题，多频谱测试时适应以冻结拼接检测加谱均衡段平滑自适应阈值与在线教师实现三流平均 H-score 为 57.2% 并在主表四个设置均为最高，代价是检测编码器从 8 个增至 14 个运行约增 70% 且依赖单一种子与模拟海况。",
+  "originalTitle": "Multi-Spectrogram Test-Time Adaptation for Open-Set Underwater Acoustic Target Recognition on Recording-Ordered Streams",
+  "pdfUrl": "https://arxiv.org/pdf/2611.39440v1.pdf",
+  "readerTitle": "录音顺序下开放集水声识别的多频谱测试时适应",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

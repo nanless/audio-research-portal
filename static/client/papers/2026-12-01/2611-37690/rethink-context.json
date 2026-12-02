@@ -1,0 +1,63 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.37690v1",
+  "abstract": "There is growing interest in using automatic speech recognition (ASR) systems to produce transcripts of real-life spoken interactions. ASR systems consistently perform less well with spontaneous speech compared with planned speech. Using a dataset of thirteen adult males of non-standard varieties of British English, we provide a linguistic evaluation of by-speaker ASR performance, analysing disfluency and articulatory imprecision to better understand ASR transcription errors. We observe between-speaker variability across the dataset and a complex interaction of speech features that can explain peripheral performance. The work demonstrates that ASR performance can be better understood by accounting for speech- and speaker-related factors.",
+  "abstractSha256": "8354dd93bbd94a3c3893e161d63fcf2037300c1def4a0b6862513fce5589d5af",
+  "arxivId": "2611.37690",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.37690v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "数据标注",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.data-annotation",
+          "label": "数据标注"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.accent-dialect",
+          "label": "口音与方言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据标注",
+      "primaryMethodId": "method.data-annotation",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Jessica Wormald"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Lauren Harrington"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对自发语音转写错误高于朗读语音的问题，该研究用冻结的 CrisperWhisper 转写 13 位非标准英国英语青年男性的 5 分钟对话并做语言学标注，发现平均 WER 为 9.88% 的水平背后存在 3.06% 到 32.39% 的个体分化且单一特征无法线性预测，边缘失效只能由词级不流畅、松弛声道与前化舌位及较快速率的组合解释，代价是小样本好录音与单系统结论难以泛化。",
+  "originalTitle": "Investigating the effect of spontaneous speech features on by-speaker automatic speech recognition performance",
+  "pdfUrl": "https://arxiv.org/pdf/2611.37690v1.pdf",
+  "readerTitle": "自发语音特征如何塑造按说话人统计的识别误差",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

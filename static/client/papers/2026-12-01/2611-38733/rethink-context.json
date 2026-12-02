@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.38733v1",
+  "abstract": "Keyword spotting (KWS) is a common always-on, machine-learning workload for edge devices. End-to-end models that classify raw waveforms avoid expensive preprocessing, previously shown to be a bottleneck, but lightweight deployment still requires jointly tuning accuracy against both MAC and non-MAC costs. We present Tartar, a raw-waveform KWS model that is 'tunable' with a carefully selected set of architectural parameters, enabling trading accuracy against hardware cost. When evaluating Tartar, we find that non-MAC layers significantly impact the hardware cost. We introduce a lossless compression technique and its hardware implementation that significantly reduces the non-MAC cost. Tartar achieves 95.93% accuracy on the Google Speech Commands Dataset v2 with an implementation of only 4,028 LUTs, 8 DSPs, and 16 BRAMs. Compared against the closest competing KWS model, Tartar uses 7x fewer LUTs and 10x fewer DSPs, while remaining competitive in accuracy.",
+  "abstractSha256": "a7151baefef11f7193e497b675d30778dbfd195960e025ae4dee9936853149c6",
+  "arxivId": "2611.38733",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.38733v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型量化",
+    "primaryTask": "关键词检测",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.keyword-detection",
+          "label": "关键词检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.quantization",
+          "label": "模型量化"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.hardware-system-design",
+          "label": "硬件系统设计与验证"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型量化",
+      "primaryMethodId": "method.quantization",
+      "primaryTask": "关键词检测",
+      "primaryTaskId": "task.keyword-detection",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Charalampos Bezaitis"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Magnus Själander"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Di Liu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Yaman Umuroglu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对常开关键词检测中倒谱前端与非乘加层尾主导开销的问题，Tartar 以可调正弦卷积加深度可分离卷积全量化架构与增量压缩阈值实现，在语音命令数据集第二版上以 95.93% 精度仅用 4,028 个 LUT、8 个 DSP 与 16 个 BRAM，代价是将激活限制在 6 位以内且高吞吐下压缩收益减弱。",
+  "originalTitle": "Tartar: A Lightweight Raw-Waveform Keyword Spotting Model",
+  "pdfUrl": "https://arxiv.org/pdf/2611.38733v1.pdf",
+  "readerTitle": "轻量原始波形关键词检测：可调架构与无损阈值压缩",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

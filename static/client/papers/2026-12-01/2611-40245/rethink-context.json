@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.40245v1",
+  "abstract": "Understanding conversations in video requires tracking who is speaking to whom, who is being referred to, and how participants' roles change over time. We introduce MSIU-Bench (Multimodal Social Interaction Understanding Benchmark), a dataset and benchmark for evaluating and improving these abilities in multimodal large language models (MLLMs). Its 24 tasks span three capability levels: social signal perception and identity grounding, current social interaction and referential reasoning, and dynamic interaction-state reasoning. MSIU-Bench contains 40,417 question-answer pairs across 4,260 video clips, including 28,332 training pairs. We evaluate 21 multimodal models on 8,116 test questions using three complementary components: Core, Binary, and description-based multiple-choice questions (Description-MCQ). Gemini-4-Argon leads the direct-inference baselines with a Core task-macro accuracy of 66.35%. However, it still makes errors in speaker-utterance grounding and often misses addressee shifts from the camera wearer to another participant. Supervised LoRA adaptation on the MSIU-Bench training set improves Core task-macro accuracy by 25.36-30.81 percentage points across four open-weight models. In particular, D-ORCA-8B-0210 improves from 37.59% to 62.95%, within 3.40 percentage points of Gemini-4-Argon. MSIU-Bench provides a foundation for assessing and improving multimodal social interaction understanding toward more socially capable intelligent systems. Our dataset, benchmark, and fine-tuned model checkpoints will be publicly available.",
+  "abstractSha256": "2d4c49e7f668a4e968f2ea6bb4d451b2d692f080131b839cfc7475629f1e40a1",
+  "arxivId": "2611.40245",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.40245v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "视频社会状态推理",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-social-reasoning",
+          "label": "视频社会状态推理"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "视频社会状态推理",
+      "primaryTaskId": "task.video-social-reasoning",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Texas at Dallas"
+      ],
+      "name": "Feiyu Du"
+    },
+    {
+      "affiliations": [
+        "University of Texas at Dallas"
+      ],
+      "name": "Xi He"
+    },
+    {
+      "affiliations": [
+        "University of Texas at Dallas"
+      ],
+      "name": "Xinpeng Li"
+    },
+    {
+      "affiliations": [
+        "University of Texas at Dallas"
+      ],
+      "name": "Shijian Deng"
+    },
+    {
+      "affiliations": [
+        "University of Texas at Dallas"
+      ],
+      "name": "Yapeng Tian"
+    },
+    {
+      "affiliations": [
+        "University of Texas at Dallas"
+      ],
+      "name": "Weili Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多模态大语言模型难以分辨谁对谁说话并跟踪角色变化的问题，MSIU-Bench 以三个层级 24 项任务与三种题型构建 40,417 个问答对的评测，显示 Gemini-4-Argon 以 66.35% 的 Core 任务宏平均准确率领先而 LoRA 适配可让 D-ORCA-8B-0210 达到 62.95% 但说话人对应仍落后超过 30 个百分点。",
+  "originalTitle": "MSIU-Bench: Evaluating and Improving Multimodal Social Interaction Understanding in Multimodal LLMs",
+  "pdfUrl": "https://arxiv.org/pdf/2611.40245v1.pdf",
+  "readerTitle": "多模态社会互动理解的系统评测与适配改进",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

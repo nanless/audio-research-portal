@@ -1,0 +1,109 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.38961v1",
+  "abstract": "Multi-channel speech enhancement based on deep learning has achieved significant progress. While keeping low complexity, lightweight dual-channel models exploit spatial cues to outperform single-channel models on edge devices. However, their performance often degrades for closely-spaced sources due to unconstrained spatial reliance. To mitigate this, we propose a Dynamic Spatial-aware Knowledge Distillation (D-SKD) framework that enhances spatial discrimination. Specifically, D-SKD introduces a dynamic arbitration mechanism into the distillation process with a spatially invariant single-channel teacher, enabling the dual-channel model to adaptively regulate spatial reliance without explicit angular supervision. Experiments on dual-channel GTCRN and other models show that D-SKD consistently improves performance for closely-spaced sources while preserving quality elsewhere. Requiring no additional inference overhead or auxiliary inputs, it is well suited for lightweight deployment.",
+  "abstractSha256": "a917ead55a13d5051febfd56907de65fc64c03d78120abc794cf162e8ad3133c",
+  "arxivId": "2611.38961",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.38961v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "语音增强",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-enhancement",
+          "label": "语音增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multichannel",
+          "label": "多通道"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.on-device",
+          "label": "端侧运行"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "语音增强",
+      "primaryTaskId": "task.speech-enhancement",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, China"
+      ],
+      "name": "Yifei Yang"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, China"
+      ],
+      "name": "Zheng Wang"
+    },
+    {
+      "affiliations": [
+        "R&D Centre, Samsung Electronics (China), China"
+      ],
+      "name": "Yu Sun"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, China"
+      ],
+      "name": "Wentao Hua"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, China"
+      ],
+      "name": "Xiaobin Rong"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, China"
+      ],
+      "name": "Kai Chen"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, China"
+      ],
+      "name": "Jing Lu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对轻量双通道增强在 0°–15° 因空间模糊而弱于单通道的问题，本文提出只在训练生效的动态空间感知蒸馏框架，用空间不变的单通道教师逐样本仲裁蒸馏强度，在 DC-GTCRN 上将小角度 PESQ 从 1.742 提升至 1.793 并基本保持大角度，代价是敏感系数需按规模手工调整且结论仅基于仿真客观指标。",
+  "originalTitle": "A Dynamic Knowledge Distillation Framework for Mitigating Spatial Ambiguity in Lightweight Dual-Channel Speech Enhancement",
+  "pdfUrl": "https://arxiv.org/pdf/2611.38961v1.pdf",
+  "readerTitle": "动态仲裁蒸馏如何让双通道增强在声源靠近时守住频谱线索",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

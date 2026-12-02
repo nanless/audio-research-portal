@@ -1,0 +1,63 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.39824v1",
+  "abstract": "Conditional flow matching (CFM) models speech enhancement via a learned spectral velocity field, usually predicted directly by a neural network. We introduce MaRFlow, a multiplicative-additive velocity factorization framework expressing the instantaneous field in compressed complex spectral coordinates as a reference-dependent complex modulation plus an additive correction. We develop observation-mediated restoration (MaRFlow-O), which modulates the fixed noisy observation, and recursive restoration (MaRFlow-R), which modulates the evolving state including previous additive updates. We derive a regularized terminal-displacement oracle for O and a local instantaneous-velocity oracle for R; both preserve the original conditional probability path and unrestricted population-optimal aggregate velocity, adding only 258 parameters over FlowSE. With matched training and five NFEs, O and locally supervised R achieve 2.62/17.85 and 2.59/17.84 PESQ-WB/SI-SDR (dB) on VoiceBank+DEMAND, versus 2.39/17.41 for FlowSE. On non-reverberant DNS 2020, O achieves 1.97/14.00 and R achieves 2.00/14.11, versus 1.70/12.64 for FlowSE. Local supervision improves recursive SI-SDR by 2.00 dB on DNS over aggregate-only training. Diagnostics show O is additive-dominant, whereas R transitions from early multiplicative modulation to additive correction; local supervision sustains multiplicative modulation in R. Both supervised variants improve predicted background-noise quality and recognition accuracy over FlowSE, though not over the noisy input. A reverberant DNS stress test reveals divergence between predicted perceptual quality and reference fidelity. These results support reference-specific velocity parameterization and supervision as complementary inductive biases for conditional speech restoration.",
+  "abstractSha256": "4dd4384c9d8360f07d45a482f74361fe3870ab7d439c9612e782981916d8f236",
+  "arxivId": "2611.39824",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.39824v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "语音增强",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-enhancement",
+          "label": "语音增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "语音增强",
+      "primaryTaskId": "task.speech-enhancement",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electrical Engineering",
+        "Indian Institute of Technology, Kanpur"
+      ],
+      "name": "Adhiraj Banerjee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对条件流匹配直接回归单一谱速度在有限预算下难学相对校正的问题， MaRFlow 以固定观测与递归状态两种乘性加性分解并配正则化终端与局部监督，在 VoiceBank 与非混响 DNS 上以 5 次求值将宽带 PESQ 与 SI-SDR 提升至 2.62 与 17.85 dB 和 2.00 与 14.11 dB ，代价是新增 258 个参数而混响与识别可恢复性仍显著劣于含噪输入。",
+  "originalTitle": "MaRFlow: Observation-Mediated and Recursive Multiplicative--Additive Velocity Factorization for Flow-Matching Speech Enhancement",
+  "pdfUrl": "https://arxiv.org/pdf/2611.39824v1.pdf",
+  "readerTitle": "MaRFlow 乘性加性速度分解如何组织条件流语音增强",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

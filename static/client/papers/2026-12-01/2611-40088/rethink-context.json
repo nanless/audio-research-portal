@@ -1,0 +1,76 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.40088v1",
+  "abstract": "Generating a coherent reaction to another person's motion requires deciding where to move, how to articulate the body and hands, and, during conversation, how to coordinate facial behavior with motion and speech. Existing approaches address these requirements separately: caption-conditioned methods rely on an explicit interaction description, while text-free reaction models generate only a subset of these components. We propose ModularReactor, an offline framework that addresses both physical and conversational reactions without captions or action labels at inference. Its conditional hierarchy, P --> B --> H,F, generates placement, then body motion, followed by hands and face, according to the available dataset modalities. Each flow-matching module infers its own intent embedding from observed signals, using semantic supervision only during training. On Inter-X, our model achieves competitive FID on the whole test set (0.054 versus 0.061) and lower MPJPE on 400 test clips (27.2 versus 42.2 cm) than the strongest caption-conditioned baseline. It obtains the lowest mean FID among the compared methods on InterHuman (1.66) and generates body, hand, and facial reactions on Seamless Interaction. Ablations demonstrate the benefit of modular generation, while caption-conditioned baselines retain stronger text--motion alignment.",
+  "abstractSha256": "ff754de1bf8d9a585063ca42174a4fa79d18d8ff7d5051b04545fbb6f8e30d3e",
+  "arxivId": "2611.40088",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.40088v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "语音驱动手势生成",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-driven-gesture",
+          "label": "语音驱动手势生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.state-space",
+          "label": "状态空间模型"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "语音驱动手势生成",
+      "primaryTaskId": "task.speech-driven-gesture",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Univ. Lille, CNRS, Centrale Lille, Institut Mines-Télécom, UMR 9189 CRIStAL, F-59000 Lille, France",
+        "IMT Nord Europe, Institut Mines-Télécom, Univ. Lille, Centre for Digital Systems, F-59000 Lille, France"
+      ],
+      "name": "Hajra Anwar Beg"
+    },
+    {
+      "affiliations": [
+        "Univ. Lille, CNRS, Centrale Lille, Institut Mines-Télécom, UMR 9189 CRIStAL, F-59000 Lille, France",
+        "IMT Nord Europe, Institut Mines-Télécom, Univ. Lille, Centre for Digital Systems, F-59000 Lille, France"
+      ],
+      "name": "Mohamed Daoudi"
+    },
+    {
+      "affiliations": [
+        "SCALab, Univ. Lille, CNRS, France"
+      ],
+      "name": "Angela Bartolo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对无交互描述时生成协调全身反应的难题，ModularReactor 以 P→B→{H,F} 分层流匹配与独立意图推断依次生成落位身体手与面部，在 Inter-X 与 InterHuman 上取得相当或最低的 FID 与更低的关节误差，在会话上改善身体手势距离但手部与文本对齐仍落后于专用基线。",
+  "originalTitle": "ModularReactor: Text-Free Whole-Body Human Reaction Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2611.40088v1.pdf",
+  "readerTitle": "无描述全身反应生成：分层流匹配同时支撑肢体交互与会话",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

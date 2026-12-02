@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.37415v1",
+  "abstract": "Automatic speech recognition (ASR) systems are increasingly employed to transcribe real-life spoken interactions. The outputs of these systems are known to contain errors, though developers often report only overall error rates which conceal vital information about the errors and their impacts on the transcript. The current article applies linguistic and phonetic analysis to errors produced by a state-of-the-art open-source ASR system with a dataset of thirteen male speakers with non-standard British English accents. We find that errors account for around 10% of the transcripts and that substitutions are the most common error type. Substitutions often involve content words such as verbs and proper nouns, and most are phonetically similar to the spoken content. The majority of substitutions do not retain the original meaning, and many do not make sense either grammatically or based on nonsense content. The article demonstrates the benefit of linguistic analyses in this domain, and concentrating on the erroneous content in ASR transcripts provides decision-makers with a better understanding of the performance of these systems and the risks that can be expected.",
+  "abstractSha256": "b84d35399f0dde8e28633e17781ff5f41709367d6d2cb3efc4e66348141f575b",
+  "arxivId": "2611.37415",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.37415v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "人类参与评测",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.human-evaluation",
+          "label": "人类参与评测"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.accent-dialect",
+          "label": "口音与方言"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "人类参与评测",
+      "primaryMethodId": "method.human-evaluation",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Language and Linguistic Science, University of York, UK"
+      ],
+      "name": "Lauren Harrington"
+    },
+    {
+      "affiliations": [
+        "Department of Language and Linguistic Science, University of York, UK"
+      ],
+      "name": "Jessica Wormald"
+    },
+    {
+      "affiliations": [
+        "Department of Theoretical and Applied Linguistics, University of Cambridge, UK"
+      ],
+      "name": "Tallulah Buckley"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对非标准英音自发转录只报总分掩盖意义风险的问题，以 13 位青年男性的单人对话评估 CrisperWhisper，发现 1,341 处错误约占 10% 且替换占 59% 多丢原意，其中 26.5% 通顺又语音相近最难核查，代价是样本单一、标注主观且部署细节未披露。",
+  "originalTitle": "A linguistic evaluation of transcription errors produced by an automatic speech recognition system",
+  "pdfUrl": "https://arxiv.org/pdf/2611.37415v1.pdf",
+  "readerTitle": "非标准英音自发语音中替换错误如何改变意义",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,122 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.37711v1",
+  "abstract": "We introduce SANA-Video 2.5, a 16B model that generates 5-15 s 768p videos with synchronised sound in seconds on a single GPU. Linear attention keeps a fixed-size state at any length, suiting long-horizon generation. SANA-Video 2.5 scales the hybrid linear-attention backbone of SANA-Video 2.0 to 16B parameters and 15 s clips with sound. Core designs include: (1) Parallel audio stream: a 2B audio stream exchanges information with every layer of a 14B hybrid video model through time-aligned cross-attention. (2) Staged pre-training: audio is bootstrapped beside the frozen, LoRA-adapted video weights, then all 16B parameters train jointly. (3) Cross-latent few-step distillation: 4- and 8-step students learn from the stronger 33B MiniMax-H3 in its own latent space, and a Gauss-Newton pullback through a learned adapter raises the realised cosine of the teacher's update from 0.33 to 0.88. On one GB200, the 4-step student generates a 5 s 768p clip with audio in 2.9 s, about 45x faster than the 50-step teacher and 6-7x faster than few-step H3 models, yet scores higher than both on HPSv3. The 8-step student generates a 15 s clip in 14.7 s, faster than 8-step LTX-2.5 distilled (20.8 s), and in 9.0 s with Sol-Engine, MXFP8 and a tiny VAE decoder. Fine-tuned with read-only reference banks, the model further generates video and sound from multiple reference images, clips and sounds, following H3, with each asset bound to a subject in the prompt.",
+  "abstractSha256": "489b3942719ac881e728f888de06bcaeb54a08419113ade3d88c1cae2a4c8628",
+  "arxivId": "2611.37711",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.37711v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前25%",
+    "score": 8.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Junsong Chen"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Shuchen Xue"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Yitong Li"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Jincheng Yu"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Haopeng Li"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Haozhe Liu"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Jingyu Xin"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Daquan Zhou"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Ping Luo"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Song Han"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Enze Xie"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长带声片段二次方注意力过慢且同步困难的问题，SANA-Video 2.5 以逐层交叉注意的并行音频流、分阶段联合训练与跨隐空间高斯-牛顿回拉蒸馏，将 15 秒 768p 带声生成压至 14.7 秒并在偏好分上超越 50 步教师，代价是生产质量与相似性仍不及部分对照且长时外推与参考定量基准尚未验证。",
+  "originalTitle": "SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2611.37711v1.pdf",
+  "readerTitle": "混合线性注意力如何实现秒级带声视频生成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

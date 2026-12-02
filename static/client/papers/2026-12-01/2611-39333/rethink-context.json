@@ -1,0 +1,110 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.39333v1",
+  "abstract": "Dense acoustic tokens in automatic speech recognition (ASR) models lead to substantial computational demand. Token merging, widely applied in vision Transformers, is a promising solution that can reduce the number of tokens by merging similar ones while preserving output accuracy. However, applying token merging directly to ASR makes it hard to achieve a good tradeoff between inference efficiency and transcription quality due to ASR's heterogeneous encoder-decoder architecture and distinct acoustic-token similarity patterns. In this paper, we propose MergeASR, a hardware-software co-designed token-merging framework for efficient ASR inference. MergeASR adopts a component-aware merging policy to avoid redundant matching in different ASR components. Then, a cache-based token matching method is applied to efficiently identify similar tokens by exploiting temporally local similarity patterns among acoustic tokens. Finally, we design a lightweight, plug-and-play token-merging engine that hides matching and merging latency during ASR execution with minimal hardware overhead. Experiments demonstrate that, for real-time transcription, MergeASR provides $1.49\\times$ inference speedup, with a slight increase of only 0.38 percentage points in word error rate on challenging speech recordings.",
+  "abstractSha256": "7ad579293e322d7167326560b1e8fac8f363253de78c8c214a3e247f2989ca2d",
+  "arxivId": "2611.39333",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.39333v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "聚类与类别匹配",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.clustering",
+          "label": "聚类与类别匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.hardware-system-design",
+          "label": "硬件系统设计与验证"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "聚类与类别匹配",
+      "primaryMethodId": "method.clustering",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electronic and Computer Engineering, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong"
+      ],
+      "name": "Wenhui Ou"
+    },
+    {
+      "affiliations": [
+        "Department of Electronic and Computer Engineering, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong"
+      ],
+      "name": "Qiawei Zheng"
+    },
+    {
+      "affiliations": [
+        "Department of Electronic and Computer Engineering, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong"
+      ],
+      "name": "Pingcheng Dong"
+    },
+    {
+      "affiliations": [
+        "School of Information Technology, Monash University Malaysia, Jalan Lagoon Selatan, 47500 Bandar Sunway, Selangor Darul Ehsan, Malaysia"
+      ],
+      "name": "Zhuoyu Wu"
+    },
+    {
+      "affiliations": [
+        "Department of Electronic and Computer Engineering, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong"
+      ],
+      "name": "Dongjun Wu"
+    },
+    {
+      "affiliations": [
+        "Department of Electronic and Computer Engineering, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong"
+      ],
+      "name": "Yijian Wu"
+    },
+    {
+      "affiliations": [
+        "Department of Electronic and Computer Engineering, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong"
+      ],
+      "name": "Yu Sen To"
+    },
+    {
+      "affiliations": [
+        "School of Integrated Circuits, Nanjing University, Suzhou, China"
+      ],
+      "name": "Zheng Wang"
+    },
+    {
+      "affiliations": [
+        "Department of Electronic and Computer Engineering, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong"
+      ],
+      "name": "C. Patrick Yue"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对 Whisper 类模型中 1,500 个声学令牌带来的稠密计算与流式重复开销，MergeASR 以编码器逐层匹配加解码器首层复用、两槽缓存在线匹配与轻量合并引擎实现免重训压缩，在自研加速器上取得平均离线 1.32 倍与流式 1.40 倍加速、Medium 流式运算量减少 41.75% 的同时，付出流式平均 0.51 至 1.27 个百分点准确率损失及 Base 离线大幅下降的代价。",
+  "originalTitle": "MergeASR: Efficient Automatic Speech Recognition with Lightweight Cache-Based Token Merging",
+  "pdfUrl": "https://arxiv.org/pdf/2611.39333v1.pdf",
+  "readerTitle": "MergeASR 以缓存合并降低声学令牌计算量的实时转写加速",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

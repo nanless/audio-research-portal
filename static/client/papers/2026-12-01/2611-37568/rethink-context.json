@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.37568v1",
+  "abstract": "Non-invasive neural decoding of perceived speech could enable scalable brain-computer interfaces, but its evaluation often relies on temporal information unavailable during practical decoding. Here we identify three temporal shortcuts in electroencephalography (EEG)- and magnetoencephalography (MEG)-based word retrieval and sentence decoding. Ground-truth word onsets reveal word duration through overlaps between adjacent input windows; variable-length sequences expose sentence word count; and absolute positional encoding reveals sentence duration. With the word-duration shortcut, Gaussian-noise inputs achieved a balanced top-10 accuracy of 63.2%, closely matching the 63.7% obtained from brain recordings. Gaussian-noise inputs likewise matched brain-input performance when sentence word count was available as a shortcut. With the sentence-duration shortcut, Gaussian-noise inputs yielded a phoneme error rate of 0.244, lower than the 0.362 obtained with brain recordings. These findings indicate that high decoding scores can be driven by temporal information embedded in input construction, independently of the recorded brain activity. We therefore introduce a temporal shortcut-free evaluation protocol based on frame-level word windows, fixed numbers of word embeddings and fixed-duration sentence segments, providing a fairer basis for comparing non-invasive decoders and assessing whether their performance reflects mappings between brain activity and language.",
+  "abstractSha256": "2d2c11b399f30d7aa257fc10bece2aed5442cb80bb5fbf4194920caaf1943330",
+  "arxivId": "2611.37568",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.37568v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "言语神经解码",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.neural-speech-decoding",
+          "label": "言语神经解码"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.neural",
+          "label": "脑信号"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "言语神经解码",
+      "primaryTaskId": "task.neural-speech-decoding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Chao Zhang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Baoxiang Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Wen Wu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Chao Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文揭示脑电与脑磁感知语音解码中三类由输入构造泄露的时长信息，通过高斯噪声对照与固定网格评测证明高分可脱离脑活动出现，而去除捷径后脑信号优势仅在部分数据上保留且句子解码仍不可靠。",
+  "originalTitle": "Temporal shortcuts confound non-invasive auditory language decoding and motivate shortcut-free evaluation",
+  "pdfUrl": "https://arxiv.org/pdf/2611.37568v1.pdf",
+  "readerTitle": "时间捷径如何虚高非侵入听觉语言解码分数",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

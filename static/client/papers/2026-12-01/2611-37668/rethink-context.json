@@ -1,0 +1,105 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.37668v1",
+  "abstract": "Recent advances in large language models have substantially improved long-form song generation. However, existing systems predominantly adopt a \\emph{prompt-conditioned} paradigm, where heterogeneous musical control signals across different temporal granularities remain entangled within free-form prompts. Although recent methods improve controllability through temporal or section-level prompting, user intentions are still represented as unstructured textual descriptions, making fine-grained musical decisions difficult to explicitly organize, inspect, and revise before generation. To address this limitation, we propose SongSculpt, a plan-conditioned framework for controllable long-form song generation. Instead of directly conditioning autoregressive generation on free-form prompts, SongSculpt first transforms user instructions into a Structured Temporal Plan, which explicitly disentangles heterogeneous control signals into structured global attributes and temporally evolving segment-level plans before generation. The resulting plan is jointly grounded into autoregressive generation through segment-wise plan grounding, track-factorized realization, and boundary-aware transition modeling, while SAMP-DPO performs segment-aware multi-granularity preference optimization aligned with the hierarchical planning structure. Experiments demonstrate that SongSculpt consistently outperforms state-of-the-art open-source song generation models in both objective evaluations and human preference studies. More importantly, our results suggest that explicitly separating musical planning from musical realization establishes plan-conditioned generation as a more effective conditioning paradigm for fine-grained controllable generation.",
+  "abstractSha256": "8dc5fc5fc6156d76fe8f2e73b2b077d2bbd21a7c494b860e84751b4353e15e08",
+  "arxivId": "2611.37668",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.37668v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自回归模型",
+    "primaryTask": "歌唱生成",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.singing",
+          "label": "歌唱生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.autoregressive",
+          "label": "自回归模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.preference-optimization",
+          "label": "偏好优化"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "自回归模型",
+      "primaryMethodId": "method.autoregressive",
+      "primaryTask": "歌唱生成",
+      "primaryTaskId": "task.singing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, Shenzhen, China"
+      ],
+      "name": "Fan Wang"
+    },
+    {
+      "affiliations": [
+        "WeChat AI, Tencent, China"
+      ],
+      "name": "Yutang Feng"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, Shenzhen, China"
+      ],
+      "name": "Shun Lei"
+    },
+    {
+      "affiliations": [
+        "WeChat AI, Tencent, China"
+      ],
+      "name": "Jiatao Chen"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, Shenzhen, China"
+      ],
+      "name": "Mingyu Zhao"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, Shenzhen, China"
+      ],
+      "name": "Dapeng Wu"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, Shenzhen, China"
+      ],
+      "name": "Zijian Lin"
+    },
+    {
+      "affiliations": [
+        "WeChat AI, Tencent, China"
+      ],
+      "name": "Jinchao Zhang"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, Shenzhen, China"
+      ],
+      "name": "Zhiyong Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对自由文本提示难以解耦多时间粒度音乐控制的问题，SongSculpt 以结构化时间计划统一组织全局属性与分段演化并经分段对齐、音轨分解、边界过渡与分段锚定多粒度偏好优化实现自回归歌曲生成，在 AudioBox 均值 7.70 、SongBench 均值 6.88 、PER 4.5 与人工均值 3.95 上取得开源最优并接近商业系统，代价是依赖约 1,300,000 首内部语料与大规模算力且未披露延迟与复现资源。",
+  "originalTitle": "SongSculpt: Plan-Conditioned Fine-Grained Song Generation via Structured Temporal Planning",
+  "pdfUrl": "https://arxiv.org/pdf/2611.37668v1.pdf",
+  "readerTitle": "从自由提示到结构化计划：SongSculpt 如何实现细粒度歌曲生成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

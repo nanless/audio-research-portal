@@ -1,0 +1,129 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.38714v1",
+  "abstract": "This paper presents a scalable speech foundation model compression approach integrating model pruning and parameter update into one cycle. Highly compact sparsity-aware self-pinching gates (SASPG) each containing a single learnable threshold are layer-level tied. They are jointly learned with uncompressed models using either CTC cost for ASR task-specific model pruning, or distillation loss in task-agnostic pruning. Fine-grained node-level unstructured and coarse-grained channel-level structured pruning adjust the trade-off between performance and hardware-friendly speedup. Experiments on the LibriSpeech-100hr, LibriSpeech-960hr and SUPERB datasets suggest consistent performance improvements over parameter magnitude-based offline pruning, coarse-grained NAS and DPHuBERT-based integrated pruning approaches. Average ASR word error rate (WER) reductions of up to 51.98% and 7.61% absolute (76.32% and 46.04% relative) are obtained using SASPG across the LibriSpeech dataset (dev-clean, dev-other, test-clean, and test-other) over parameter magnitude pruned wav2vec2.0-Base and HuBERT-Large models, respectively. Node-level SASPG achieves statistically lossless 5x (80% sparsity) and 3.3x (70% sparsity) compression ratios on wav2vec2.0-Base and HuBERT-Large, respectively. Channel-level SASPG achieves maximum average WER reductions of 13.50% and 2.47% absolute over its magnitude-based counterparts on wav2vec2.0-Base and HuBERT-Large, respectively. Measured speedups reach up to 1.62$\\times$ and 1.87$\\times$, respectively. SASPG's performance superiority over magnitude-based pruning and DPHuBERT is demonstrated across 9, 8, 9 and 8 SUPERB subtasks out of 10 on wav2vec2.0-Base, HuBERT-Base, WavLM-Base+ and HuBERT-Large models, respectively, while achieving a 2056x reduction in pruning-specific parameter overhead compared to DPHuBERT. Our code is available at https://github.com/hanyxu/SASPG-pruning.",
+  "abstractSha256": "bec27f17a8bb2c8a797e1c883f96b0c3e37113c50f3949f2eabd4faa37267748",
+  "arxivId": "2611.38714",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.38714v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型剪枝",
+    "primaryTask": "语音识别",
+    "rankBucket": "前25%",
+    "score": 7.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.pruning",
+          "label": "模型剪枝"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型剪枝",
+      "primaryMethodId": "method.pruning",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Chinese University of Hong Kong, China"
+      ],
+      "name": "Haoning Xu"
+    },
+    {
+      "affiliations": [
+        "Chinese University of Hong Kong, China"
+      ],
+      "name": "Zhaoqing Li"
+    },
+    {
+      "affiliations": [
+        "Chinese University of Hong Kong, China"
+      ],
+      "name": "Youjun Chen"
+    },
+    {
+      "affiliations": [
+        "Chinese University of Hong Kong, China"
+      ],
+      "name": "Huimeng Wang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, China"
+      ],
+      "name": "Zengrui Jin"
+    },
+    {
+      "affiliations": [
+        "Chinese University of Hong Kong, China"
+      ],
+      "name": "Guinan Li"
+    },
+    {
+      "affiliations": [
+        "Chinese University of Hong Kong, China"
+      ],
+      "name": "Jiajun Deng"
+    },
+    {
+      "affiliations": [
+        "Chinese University of Hong Kong, China"
+      ],
+      "name": "Chengxi Deng"
+    },
+    {
+      "affiliations": [
+        "Chinese University of Hong Kong, China"
+      ],
+      "name": "Tianzi Wang"
+    },
+    {
+      "affiliations": [
+        "Chinese University of Hong Kong, China"
+      ],
+      "name": "Shujie Hu"
+    },
+    {
+      "affiliations": [
+        "Chinese University of Hong Kong, China"
+      ],
+      "name": "Mingyu Cui"
+    },
+    {
+      "affiliations": [
+        "National Research Council Canada, Canada"
+      ],
+      "name": "Mengzhe Geng"
+    },
+    {
+      "affiliations": [
+        "Chinese University of Hong Kong, China and"
+      ],
+      "name": "Xunying Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对语音基础模型剪枝中决策与更新分离及细粒度开销膨胀问题，本文提出每模块单阈值的稀疏感知自收缩门并与权重联合优化，在 LibriSpeech 90% 稀疏下实现最高 51.98 个百分点平均 WER 降低与 5 倍统计无损压缩，代价是通道级仍需在精度保持与实测加速之间权衡且结论依赖特定训练预算与测量条件。",
+  "originalTitle": "Towards High-performance and Fine-grained SSL Speech Foundation Models Pruning Using Sparsity-Aware Self-Pinching Gates",
+  "pdfUrl": "https://arxiv.org/pdf/2611.38714v1.pdf",
+  "readerTitle": "单阈值自收缩门实现语音基础模型的高性能细粒度剪枝",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,67 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.39522v1",
+  "abstract": "Semantic communication (SemCom) shifts the design objective of a communication system from the faithful reproduction of bits to the faithful delivery of meaning, task-relevant information, or actionable intent. Driven by the demands of sixth-generation (6G) networks (immersive extended reality, autonomous machines, digital twins, and massive machine-type intelligence), the field has grown from a handful of deep joint source-channel coding (DeepJSCC) prototypes in 2019 into a broad research area spanning semantic information theory, multimodal coding, knowledge-aware reasoning, generative receivers, large AI models, multi-user networking, security, and standardization. This survey provides a structured and critical account of that evolution. We first formalize a unified three-level system model that maps the three levels of communication identified by Weaver (technical, semantic, and effectiveness) onto modern learning-based architectures, and we organize the literature along six cross-cutting dimensions. We then trace the development lineage from 2019 to 2026, review semantic coding and modality-specific systems, and examine the two most transformative recent threads: knowledge/reasoning-enabled SemCom and generative/foundation-model-empowered SemCom. Network-level design, security and privacy, evaluation, and standardization are treated as first-class topics rather than appendices. The survey is built on 169 bibliographic records whose titles, authors, and dates were individually verified; 142 of them (84.0%) date from 2023 or later, including 74 records from 2025-2026. We conclude with open problems in semantic information theory, trustworthy generative reconstruction, knowledge-base synchronization, coexistence with legacy bit-oriented infrastructure, and measurable standardization.",
+  "abstractSha256": "faee2039ece8c9d9d25e0fde03f0569d753d5744f10287b2d46416f709fe4462",
+  "arxivId": "2611.39522",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.39522v1",
+  "assessment": {
+    "documentType": "综述",
+    "primaryMethod": "文献综述方法",
+    "primaryTask": "多模态语义传输",
+    "rankBucket": "后50%",
+    "score": 5.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.multimodal-semantic-transport",
+          "label": "多模态语义传输"
+        },
+        {
+          "facet": "method",
+          "id": "method.literature-review",
+          "label": "文献综述方法"
+        },
+        {
+          "facet": "method",
+          "id": "method.generative",
+          "label": "生成模型"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.llm",
+          "label": "大语言模型"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "文献综述方法",
+      "primaryMethodId": "method.literature-review",
+      "primaryTask": "多模态语义传输",
+      "primaryTaskId": "task.multimodal-semantic-transport",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Yiheng Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "语义通信为解决 6G 任务数据量与逐比特重建的矛盾，以共享知识库耦合的编码信道解码流程与三波分类统一文献，169 篇引用的年份分布与四层指标佐证加速与评价分裂，代价是生成幻觉与知识同步及边缘算力尚未可信可比。",
+  "originalTitle": "Semantic Communications for 6G: From Deep Joint Source-Channel Coding to Foundation Models and Agentic AI",
+  "pdfUrl": "https://arxiv.org/pdf/2611.39522v1.pdf",
+  "readerTitle": "从比特保真到意图有效：6G 语义通信的三波演进与生成式基础模型",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

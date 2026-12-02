@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.39498v1",
+  "abstract": "E-commerce livestreams present product information through images, video, speech, and text, but these sources may be incomplete or inconsistent. Reliable multimodal product question answering requires assessing whether the available evidence supports an answer: a missing source does not necessarily make a question unanswerable, whereas insufficient evidence or an unresolved, relevant conflict calls for abstention. We introduce EviBench, a benchmark comprising 3,182 examples across five e-commerce question-answering tasks that jointly evaluates answering ability, evidence understanding, and abstention decisions. Evaluations of four open-source and six proprietary models show that selecting the correct answer does not imply accurately understanding the underlying evidence conditions: the model achieving the highest option accuracy of 86.83\\% correctly identifies the evidence state on only 38.50\\% of examples. To address this gap, we propose Evidence Intervention Group Relative Policy Optimization (EI-GRPO). Starting from supervised fine-tuning, EI-GRPO trains on paired inputs that share a question but differ in evidence conditions. It combines individual-response rewards, cross-condition field-correctness rewards, and separately computed advantages for each endpoint to coordinate answer selection with evidence assessment. Across four backbone models, EI-GRPO yields broader improvements in answer selection, evidence understanding, and appropriate abstention over supervised fine-tuning, reducing structured hallucinations without increasing over-refusal. These results demonstrate that EviBench reveals deficiencies in evidence assessment beyond answer correctness, while EI-GRPO helps models make more reliable answering decisions under missing and conflicting multimodal inputs.",
+  "abstractSha256": "0a479230c5dcf90f304de2252e841f394e36eadec2d48eb002f52328595536e4",
+  "arxivId": "2611.39498",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.39498v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "通用多模态问答",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.generic-multimodal-qa",
+          "label": "通用多模态问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.verifiable-reward-rl",
+          "label": "可验证奖励强化学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "可验证奖励强化学习",
+      "primaryMethodId": "method.verifiable-reward-rl",
+      "primaryTask": "通用多模态问答",
+      "primaryTaskId": "task.generic-multimodal-qa",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Kuaishou Technology"
+      ],
+      "name": "Meiqing Shan"
+    },
+    {
+      "affiliations": [
+        "Kuaishou Technology"
+      ],
+      "name": "Aiqing Zhuo"
+    },
+    {
+      "affiliations": [
+        "Kuaishou Technology"
+      ],
+      "name": "Yujia Wu"
+    },
+    {
+      "affiliations": [
+        "Kuaishou Technology"
+      ],
+      "name": "Libin Ma"
+    },
+    {
+      "affiliations": [
+        "Kuaishou Technology"
+      ],
+      "name": "Baokun Pan"
+    },
+    {
+      "affiliations": [
+        "Kuaishou Technology"
+      ],
+      "name": "Xing Gao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对直播商品问答中来源缺失与内容矛盾并存时答对不等于证据成立的问题，EviBench 以 3,182 个样本量化选项正确与证据状态的分离，而证据干预组相对策略优化在四个基座上同步提升作答、引用与冲突检测并降低结构化幻觉，代价是仍未根除过度拒答且结论限于受控编辑与结构化判定。",
+  "originalTitle": "EviBench: Multi-Modal Product Understanding under Missing and Conflicting Evidence",
+  "pdfUrl": "https://arxiv.org/pdf/2611.39498v1.pdf",
+  "readerTitle": "缺失与冲突证据下的多模态商品问答基准与配对训练",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

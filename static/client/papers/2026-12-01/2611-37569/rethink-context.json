@@ -1,0 +1,87 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.37569v1",
+  "abstract": "Audio-visual large language models (AVLLMs) jointly process video, audio, and text to describe multimodal scenes, yet how each source contributes to individual generated tokens remains underexplored. We introduce MALT (Multimodal Attribution via Logit Tracing), to the best of our knowledge the first framework for source-resolved decomposition of generated-token logits in AVLLMs. Conditioning on the observed forward pass, MALT traces each logit backward through the decoder and assigns signed contributions to the positions from which attention reads values. Grouping these contributions by source (video, audio, prompt, or previously generated text) and adding explicit non-source terms reconstructs the logit exactly. Across nine AVLLMs, video positions dominate aggregate contributions, while audio positions contribute relatively more to words describing sound events than to words naming their sources. When audio and video depict different events, words describing the heard event receive larger contributions from audio than from video positions in most models. Modality ablations largely agree with these attributions while revealing compensatory shifts across sources. Code will be released.",
+  "abstractSha256": "e51329a3fab02e6c328bb0ec1cf013fafd3a838573fc5fed2122298a5f9a8374",
+  "arxivId": "2611.37569",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.37569v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "中间层词表透镜",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-understanding",
+          "label": "音视频理解"
+        },
+        {
+          "facet": "method",
+          "id": "method.logit-lens",
+          "label": "中间层词表透镜"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.interpretability",
+          "label": "可解释性"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.multimodal",
+          "label": "多模态模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "中间层词表透镜",
+      "primaryMethodId": "method.logit-lens",
+      "primaryTask": "音视频理解",
+      "primaryTaskId": "task.av-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Lucia Cascone"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Valeria Fraenza"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Michele Nappi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Fabio Narducci"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, University of Salerno",
+        "Via Giovanni Paolo II, 132, 84084, Fisciano, SA, Italy"
+      ],
+      "name": "Benedetto Simone"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音视频大模型逐词证据不清的问题，MALT 在固定前向路由下把每个生成词元的对数几率精确拆为视频、音频、提示词、已生成文本与非来源项，9 个模型上显示视频总量主导而谓词更靠音频且交换实验证实听到词归于音频，代价是非来源偏置占比大、静音替换非中性且贡献只反映读取位置而非总因果效应。",
+  "originalTitle": "How Audio-Visual LLMs Build Their Words: Tracing Generated-Token Logits across Modalities",
+  "pdfUrl": "https://arxiv.org/pdf/2611.37569v1.pdf",
+  "readerTitle": "生成词的对数几率从何而来：音视频大模型的来源可加分解",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

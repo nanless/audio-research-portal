@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.38468v1",
+  "abstract": "Consumer brain-computer interfaces (BCIs) that read the electroencephalogram (EEG) are an emerging class of wireless peripherals for gaming, meditation, and productivity. Once paired, they stream continuous raw neural data to applications with no runtime permission prompt and no recording indicator. We present BrainPhone, an end-to-end passive neuro-attack framework through which a malicious, non-privileged application turns that stream into the numeric digits the wearer speaks or hears (PINs, verification codes, account numbers) and the wearer's gender and identity, without access to any audio. The framework works from the raw stream alone and is defined over an arbitrary electrode set: a lightweight speech-event detector locates the moments of speech, a band-limited representation is built for each of them, and sensor-topology-aware models restricted to the electrodes over the brain's speech areas classify them. We evaluate the framework on a commercial 14-channel headset with 20 participants. Models on four frontal electrodes reach 87.85% accuracy for spoken digits and 86.20% for listened-to digits (chance 10%), and the same signals reveal the wearer's gender and identity with 94.97% and 90.89% accuracy. The detector, evaluated on utterances it was not trained on, separates 1s speech windows from the pauses between utterances with 88.6% accuracy on the full montage (84.6% on the same four electrodes) and recovers 77% of the utterances in unsegmented recordings without any external timing, so the framework does not depend on knowing when a secret is spoken. Headsets with only a few frontal electrodes are not safer than research-grade ones, and the leak sits outside every control that protects the microphone; we derive countermeasures at the operating-system and driver level.",
+  "abstractSha256": "d6eb6f7318e2138d8949b1267be3441f6f86f957383cda62a18df7df097dd326",
+  "arxivId": "2611.38468",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.38468v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "CNN",
+    "primaryTask": "言语神经解码",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.neural-speech-decoding",
+          "label": "言语神经解码"
+        },
+        {
+          "facet": "method",
+          "id": "method.cnn",
+          "label": "CNN"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.neural",
+          "label": "脑信号"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.privacy",
+          "label": "隐私保护"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "CNN",
+      "primaryMethodId": "method.cnn",
+      "primaryTask": "言语神经解码",
+      "primaryTaskId": "task.neural-speech-decoding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Anuradha Mandal"
+    },
+    {
+      "affiliations": [
+        "Texas A&M University, College Station"
+      ],
+      "name": "Cagri Arisoy"
+    },
+    {
+      "affiliations": [
+        "Texas A&M University, College Station"
+      ],
+      "name": "Sonjoy Kumar Paul"
+    },
+    {
+      "affiliations": [
+        "Texas A&M University, College Station"
+      ],
+      "name": "Nitesh Saxena"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文追问无麦克风权限的普通应用能否仅凭消费级脑电头环的原始脑电流被动读出佩戴者说出与听到的数字并识别性别与身份，提出覆盖任意电极集的四阶段 BrainPhone 流程，在 20 名参与者 14 通道 128 Hz 数据上以左额 4 电极取得说数字 87.85% 与听数字 86.20% 等结果，代价是实验室单日单设备十类数字与肌电混杂等边界。",
+  "originalTitle": "BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets",
+  "pdfUrl": "https://arxiv.org/pdf/2611.38468v1.pdf",
+  "readerTitle": "被动脑电侧信道 BrainPhone：用消费级头环读出所说所听数字与身份",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

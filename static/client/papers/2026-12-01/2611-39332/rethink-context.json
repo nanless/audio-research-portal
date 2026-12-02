@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.39332v1",
+  "abstract": "Precise control over expressive dynamics in audio-driven talking face generation remains challenging due to a lack of granular control signals. Existing methods typically rely on coarse categorical emotion labels applied across an entire video, resulting in rigid, unchanging facial poses that lack temporal diversity. To address this, we propose IUFace, a framework that utilizes Action Units (AUs) as a continuous, multimodal conditioning signal for anatomically grounded, frame-level expression control. To ensure these movements translate naturally across diverse subjects, we introduce Identity-Aware AU Conditioning to personalize AU activations based on specific facial structures. Furthermore, our Neutral-Reference Debiasing paradigm explicitly decouples static identity from dynamic expression during training, effectively eliminating expression leakage and reference-pose tethering. Extensive evaluations demonstrate that IUFace achieves state-of-the-art performance in fine-grained expression alignment, temporal coherence, and reliable generation.",
+  "abstractSha256": "3bccda5708ad728edcfec576b033c30ee11d57d828c36f2d682ea5aca8ec253b",
+  "arxivId": "2611.39332",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.39332v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.talking-portrait",
+          "label": "语音驱动人像视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "语音驱动人像视频生成",
+      "primaryTaskId": "task.talking-portrait",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology (KAIST)"
+      ],
+      "name": "Tri Ton"
+    },
+    {
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology (KAIST)"
+      ],
+      "name": "Chang D. Yoo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音频驱动说话人脸表情僵硬与身份表情纠缠问题，IUFace 以连续动作单元结合身份感知调制与中性参考去偏实现逐帧表情控制，在 MEAD 解耦评测中以 F1-AU 为 0.5895 与 E-FID 为 2.0381 领先基线，代价是 81 帧推理需 816.59 秒与 31.44 GB 显存。",
+  "originalTitle": "Expressively Controllable Talking Face Generation via Identity-Aware AU Conditioning and Neutral-Reference Debiasing",
+  "pdfUrl": "https://arxiv.org/pdf/2611.39332v1.pdf",
+  "readerTitle": "用动作单元实现表情可控的说话人脸生成：身份感知调制与中性参考去偏",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.37874v1",
+  "abstract": "Unsupervised audio source separation via Mixture Invariant Training (MixIT) enables training on unlabeled acoustic mixtures, but lacks semantic grounding and is vulnerable to over-separation. Conversely, text-conditional source separation achieves strong semantic control but requires supervised single-source audio-text pairs and manual text prompts at inference. In this work, we propose latent MixIT, a prompt-free, mixture-supervised framework for learning source-specific semantic embeddings directly from audio mixtures. By extending the standard waveform MixIT objective to a pre-trained audio embedding space, our method learns latent source representations without requiring isolated source signals. When combined with an audio-domain separation objective, latent MixIT reduces over-separation and improves separation across multiple architectures. We further introduce the FUSS Retrieval Benchmark for source aware zero-shot audio-text retrieval and show that the learned source embeddings support strong single-pass performance, closing much of the gap to oracle embeddings from ground-truth sources and clearly surpassing unsupervised embeddings on low-energy sources.",
+  "abstractSha256": "38a75cb93d4786cadd0d7b4d0ab6442e999e227e03ad83bf8f8602ef29916fda",
+  "arxivId": "2611.37874",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.37874v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "音频分离",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-separation",
+          "label": "音频分离"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-retrieval",
+          "label": "音频检索"
+        },
+        {
+          "facet": "method",
+          "id": "method.self-supervised",
+          "label": "自监督学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "自监督学习",
+      "primaryMethodId": "method.self-supervised",
+      "primaryTask": "音频分离",
+      "primaryTaskId": "task.audio-separation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Illinois Urbana-Champaign"
+      ],
+      "name": "Dimitrios Bralios"
+    },
+    {
+      "affiliations": [
+        "Google DeepMind"
+      ],
+      "name": "Henry Li"
+    },
+    {
+      "affiliations": [
+        "Google DeepMind"
+      ],
+      "name": "Robin Scheibler"
+    },
+    {
+      "affiliations": [
+        "Google DeepMind"
+      ],
+      "name": "Arnaud Doucet"
+    },
+    {
+      "affiliations": [
+        "Google DeepMind"
+      ],
+      "name": "John R. Hershey"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对无孤立监督下语义纠缠与过度分离问题，潜变量混合不变训练把混合不变目标推广到冻结 CLAP 空间并与波形目标共用同一分配联合优化，在自由通用声音分离上实现非监督直接检索 R@10 达 73.2% 与单源分离大幅提升，代价是欠分离小幅上升且仍落后有监督上限并依赖教师质量。",
+  "originalTitle": "Semantic Sound Separation with Latent Mixture Invariant Training",
+  "pdfUrl": "https://arxiv.org/pdf/2611.37874v1.pdf",
+  "readerTitle": "从混合中学习按声源划分的语义嵌入与波形分离",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

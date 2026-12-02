@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.38537v1",
+  "abstract": "Active noise control (ANC) hearables, such as headphones and earphones, operate under diverse acoustic conditions where noise spectra vary and acoustic paths are influenced by source direction, wearing conditions, and individual ear anatomy. Adaptive ANC can track these variations but requires iterative convergence. Existing learning-based fixed-filter methods rely solely on reference signals, limiting their awareness of acoustic path changes, and are constrained to predefined filter libraries or bases. To address these limitations, this paper proposes Perturbation-Informed Control Filter Generation (PI-CFG). PI-CFG applies a pre-designed control filter and its perturbed version to capture acoustic path information from the reference and error signals while maintaining noise reduction. A deep neural network (DNN) then directly generates a control filter tailored to the current acoustic condition without explicit path modeling. Experiments with measured Hearpiece acoustic paths show that PI-CFG outperforms representative ANC baselines under dynamic path and noise changes and generalizes to unseen human subjects and a KEMAR dummy head. Ablations further confirm the benefit of the perturbation.",
+  "abstractSha256": "61bd767089b80cb2ee761b215b068fe91685f8060e89f2189df6eff591297116",
+  "arxivId": "2611.38537",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.38537v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "端到端学习",
+    "primaryTask": "主动降噪",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.active-noise-control",
+          "label": "主动降噪"
+        },
+        {
+          "facet": "method",
+          "id": "method.end-to-end-learning",
+          "label": "端到端学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.single-channel",
+          "label": "单通道"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "端到端学习",
+      "primaryMethodId": "method.end-to-end-learning",
+      "primaryTask": "主动降噪",
+      "primaryTaskId": "task.active-noise-control",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore"
+      ],
+      "name": "Boxiang Wang"
+    },
+    {
+      "affiliations": [
+        "School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore"
+      ],
+      "name": "Zhengding Luo"
+    },
+    {
+      "affiliations": [
+        "School of Artificial Intelligence, Northwestern Polytechnical University, China"
+      ],
+      "name": "Dongyuan Shi"
+    },
+    {
+      "affiliations": [
+        "School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore"
+      ],
+      "name": "Junwei Ji"
+    },
+    {
+      "affiliations": [
+        "School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore"
+      ],
+      "name": "Woon-Seng Gan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对耳机声路径与噪声谱同时变化时固定滤波器失配而自适应收敛慢的问题，扰动感知生成方法用两个缩放版本的稳健滤波器采集参考误差观测并由网络直接生成 512 抽头滤波器，在实测人耳路径上约 1 秒内恢复到 27 dB 附近，代价是每次变化需 500 ms 采集加一次前向推理且结论仅限 8 kHz 单通道仿真与降噪量指标。",
+  "originalTitle": "Perturbation-Informed Deep Control Filter Generation for Active Noise Control in Hearables",
+  "pdfUrl": "https://arxiv.org/pdf/2611.38537v1.pdf",
+  "readerTitle": "用两次带降噪的扰动观测直接生成耳机降噪滤波器",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

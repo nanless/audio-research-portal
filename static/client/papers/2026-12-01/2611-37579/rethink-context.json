@@ -1,0 +1,154 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.37579v1",
+  "abstract": "Sight and sound provide complementary supervision on a shared time axis. Yet, audio-visual (AV) self-supervised methods commonly encode the two streams separately and align them only per clip, and few benchmarks require integrating them; we address both gaps. We introduce JEP-AV, a joint-embedding predictive architecture whose single transformer encodes video, audio, or both over a shared time axis. It predicts a teacher's assignments to learned prototypes (ProtoLoss) within and across modalities, using token-level and 500 ms chunk-level targets. Building on JEP-AV, we explore world modeling over its representation space: AVJ-WM, an autoregressive world model with modules designed for its features, predicts future AV states and plans through lightweight action adapters, and we compare it with diffusion world models (CDiT) trained on the same features. To evaluate cross-modal integration, we introduce two benchmarks: IntPhys-X, whose intuitive physics tasks can only be solved by combining sight and sound, from matching the two streams to reasoning over sound-action associations in context, and AVNav-Bench, in which the world model itself plans toward image or sound goals. JEP-AV sets the state of the art among frozen self-supervised encoders on audio and AV classification and on sound-prompted segmentation. On AVNav-Bench, AVJ-WM reaches the highest success on distant and sound goals, scoring 39.6% and 19.1% vs. at most 26.9% and 5.1% for diffusion world models. On IntPhys-X, JEP-AV averages 65.5% on the no-context scenarios, ahead of all representation models and on par with Gemini-4 Argon (65.3%). Humans reach 84-99%, whereas the best model in each scenario trails them by over 20 points on average. Cross-modal physical understanding remains an open challenge.",
+  "abstractSha256": "62959bb5e9501eecde1a1ce750285d748f5416a16e5b1a768a76a2ddd4450493",
+  "arxivId": "2611.37579",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.37579v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "视听导航",
+    "rankBucket": "前25%",
+    "score": 7.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-visual-navigation",
+          "label": "视听导航"
+        },
+        {
+          "facet": "task",
+          "id": "task.sound-reasoning",
+          "label": "声音关系与推理"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "method",
+          "id": "method.self-supervised",
+          "label": "自监督学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "自监督学习",
+      "primaryMethodId": "method.self-supervised",
+      "primaryTask": "视听导航",
+      "primaryTaskId": "task.audio-visual-navigation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs"
+      ],
+      "name": "Angel Villar-Corrales"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs"
+      ],
+      "name": "Phillip Rust"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs",
+        "Hebrew University of Jerusalem"
+      ],
+      "name": "Or Tal"
+    },
+    {
+      "affiliations": [
+        "New York University"
+      ],
+      "name": "Revant Teotia"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs"
+      ],
+      "name": "Dongyan Lin"
+    },
+    {
+      "affiliations": [
+        "University of Copenhagen"
+      ],
+      "name": "Jiaang Li"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs"
+      ],
+      "name": "Mahi Luthra"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs"
+      ],
+      "name": "Yosuke Higuchi"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs"
+      ],
+      "name": "Jiayi Shen"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs",
+        "Université Paris Dauphine-PSL"
+      ],
+      "name": "Tom Fizycki"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs"
+      ],
+      "name": "Charles-Éric Saint-James"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs"
+      ],
+      "name": "Surya Parimi"
+    },
+    {
+      "affiliations": [
+        "Doctolib"
+      ],
+      "name": "Balázs Kégl"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs",
+        "École des hautes études en sciences sociales"
+      ],
+      "name": "Emmanuel Dupoux"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs"
+      ],
+      "name": "Juan Pino"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对双流分离与片段级目标丢失时间对齐的问题, 单编码器 JEP-AV 以原型损失在记号与 500 ms 块上预测教师分配, 在音频分类与声音定位上领先并支撑 AVJ-WM 远期导航, 代价是单声道确定性预测与仿真评估且物理推理仍远低于人类.",
+  "originalTitle": "Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics",
+  "pdfUrl": "https://arxiv.org/pdf/2611.37579v1.pdf",
+  "readerTitle": "共享时间轴上的视听联合预测与跨模态物理导航",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

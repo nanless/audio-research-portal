@@ -1,0 +1,67 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.40418v1",
+  "abstract": "Air traffic communication (ATC) is a highly specialized domain where noisy acoustic conditions, rapid speech rates, and domain-specific terminology pose significant challenges for automatic speech recognition. We investigate the use of Speech Large Language Models (Speech LLMs) to address these challenges by combining accurate transcription with structured information extraction. We leverage publicly available ATC datasets and apply data augmentation together with metadata-enriched training, which improves multi-turn dialogue handling and reduces transcription errors. On the test set, our model achieved a word error rate of 16.70% and a role classification accuracy of 96.60%. Furthermore, we propose a system for extracting callsigns, commands, and values, enabling automated readback detection. Case studies show that the system can determine whether pilots correctly repeat critical instructions, thereby supporting safety monitoring. Taken together, these results demonstrate the potential of Speech LLMs to deliver reproducible transcription accuracy, reliable role attribution, and proactive safety monitoring in air traffic communication.",
+  "abstractSha256": "0ecaa3157ee4197ce5fa6b3b593a8ee6afb4088a4311e9e84db5bcf6e59485f4",
+  "arxivId": "2611.40418",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.40418v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "LoRA",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.intent-slot",
+          "label": "口语意图与槽位识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "method",
+          "id": "method.augmentation",
+          "label": "数据增强"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "LoRA",
+      "primaryMethodId": "method.lora",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Logistics and Supply Chain MultiTech R&D Centre Hong Kong, China"
+      ],
+      "name": "Raymond Chung"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对噪声空管通话中转写易错与角色混淆问题，本文用 Qwen2.5-Omni-7B 统一完成转写、角色标注与呼号指令数值抽取，在 UWB-ATCC 上达到 WER 16.70% 与角色准确率 96.60%，并以两个复诵案例展示检出能力，代价是三调用约 2.4 秒延迟与严格词匹配下指令数值 F1 仅约 0.67 的局限。",
+  "originalTitle": "Towards Proactive Air Traffic Safety with Speech LLMs: Transcription, Attribute Tagging, and Readback Detection",
+  "pdfUrl": "https://arxiv.org/pdf/2611.40418v1.pdf",
+  "readerTitle": "语音大模型如何一体完成空管转写、角色标注与复诵核验",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

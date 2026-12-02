@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.39158v1",
+  "abstract": "Domain adaptation is a well-studied problem in machine learning. This topic is less studied for audio data. In this paper, we evaluate well-known domain adaptation methods from computer vision, including domain adapted neural network, maximum classifier discrepancy and transferable vision transformers for audio spectrograms. Our experiments show that many of the methods carry forward well to spectrograms, though some do not. We also propose a knowledge distillation based method for multi-target domain adaptation. Multiple domain adapted teachers distill information into a lighter student model, with the result that the student retains most of the original domain information, and generalizes to the new domains. Our experiments on acoustic scene classification data using devices as domains highlight our observations.",
+  "abstractSha256": "78bbb78231764c047236a195384193822aefbdb40c98b8a2feb0b8243d017128",
+  "arxivId": "2611.39158",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.39158v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "领域适应",
+    "primaryTask": "声学场景分类",
+    "rankBucket": "前50%",
+    "score": 6.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.scene-classification",
+          "label": "声学场景分类"
+        },
+        {
+          "facet": "method",
+          "id": "method.domain-adaptation",
+          "label": "领域适应"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.environmental",
+          "label": "环境声"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "领域适应",
+      "primaryMethodId": "method.domain-adaptation",
+      "primaryTask": "声学场景分类",
+      "primaryTaskId": "task.scene-classification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Abhishek Dileep"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Naman Pratap Singh"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Himanshu Yadav"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Padmanabhan Rajan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对设备失配导致声学场景分类准确率大幅下滑的问题，本文系统比较梯度反转等视觉适配方法在频谱图上的效果并提出双教师蒸馏到轻量学生的多目标方案，在 TAU 2020 上将 MobileNetV3 目标均值从 49.28% 提升至 63.4% 并在蒸馏后保留源域性能，代价是短片段适配仍远低于长片段且需承担双教师训练与调参成本。",
+  "originalTitle": "Mic-drop: Bridging device gaps in acoustic scene classification via unsupervised domain adaptation",
+  "pdfUrl": "https://arxiv.org/pdf/2611.39158v1.pdf",
+  "readerTitle": "跨设备声学场景分类的无监督适配与多教师蒸馏",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

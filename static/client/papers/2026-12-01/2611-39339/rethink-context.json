@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.39339v1",
+  "abstract": "While open-weight Thai automatic speech recognition (ASR) has achieved strong general accuracy, the most accurate models require GPUs for real-time or high-concurrency use and fail on domain-specific named entities, such as product names, personal names, and rare words. In addition, Thai is written without spaces between words and permits multiple accepted spellings across Thai and Latin scripts, which prevents standard whitespace-based word spotting from being applied directly. We present Typhoon ASR Edge, a 33M-parameter FastConformer transducer with an auxiliary connectionist temporal classification (CTC) head, along with Typhoon Keyword Boosting, which spots listed keywords on the CTC posteriors, verifies each candidate under both heads, and rewrites only the verified spans of the transcript at decode time. Despite having only 33M parameters, Typhoon ASR Edge provides character error rates (CER) comparable to 115M- to 0.6B-parameter open-weight models on general Thai benchmarks. With a keyword list, Typhoon Keyword Boosting raises entity recall from 32.7% to 87.8%, within three percentage points of the strongest proprietary cloud service. Furthermore, a Rust inference engine runs both acoustic inference and keyword boosting with high throughput and low latency on x86-64 CPUs with Intel AMX, with support for other CPU architectures. The model weights, Typhoon Keyword Boosting, and the Rust inference engine are publicly released.",
+  "abstractSha256": "d4e3da35e35a3da4754b71572fddfefd3414fca8229499e7181aa17aa51d54d6",
+  "arxivId": "2611.39339",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.39339v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.tool-augmentation",
+          "label": "工具增强与约束解码"
+        },
+        {
+          "facet": "method",
+          "id": "method.conformer",
+          "label": "Conformer"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "工具增强与约束解码",
+      "primaryMethodId": "method.tool-augmentation",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Typhoon, SCB DataX"
+      ],
+      "name": "Warit Sirichotedumrong"
+    },
+    {
+      "affiliations": [
+        "Typhoon, SCB DataX"
+      ],
+      "name": "Adisai Na-Thalang"
+    },
+    {
+      "affiliations": [
+        "Typhoon, SCB DataX"
+      ],
+      "name": "Shah Faisal Wani"
+    },
+    {
+      "affiliations": [
+        "Typhoon, SCB DataX"
+      ],
+      "name": "Tanawin Samutsin"
+    },
+    {
+      "affiliations": [
+        "Typhoon, SCB DataX"
+      ],
+      "name": "Sittipong Sripaisarnmongkol"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对泰语无空格与多拼写下小模型难兼顾通用准确率与领域实体的问题，33M 双头 FastConformer 以 CTC 后验搜索验证替换实现解码时关键词增强，在 thai-contextasr-bench 上将实体召回由 32.7% 提至 87.8% 并在 500 干扰下保持 80.2%，代价是会议近场仍落后大模型且阈值需域内重校准与远场未验证。",
+  "originalTitle": "Typhoon ASR Edge: A 33M-Parameter Thai Speech Recognition Model with Decode-Time Keyword Boosting",
+  "pdfUrl": "https://arxiv.org/pdf/2611.39339v1.pdf",
+  "readerTitle": "33M 参数泰语识别如何用解码时关键词增强兼顾通用准确率与实体召回",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

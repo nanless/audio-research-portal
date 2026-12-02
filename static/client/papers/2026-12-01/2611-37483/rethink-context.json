@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.37483v1",
+  "abstract": "Instrument playing technique detection requires both recognition of fine-grained acoustic activity and localization of individual performance gestures. In guzheng music, techniques exhibit heterogeneous temporal characteristics and may overlap or extend beyond note boundaries. Although pretrained music encoders support technique recognition, the contribution of downstream context length and its interaction with event localization remain important questions. This study introduces MuQ-LC, a framework that adapts a pretrained MuQ encoder for continuous multi-label technique recognition, extends its contextual input using concatenated short- segment representations, and aggregates overlapping predictions in logit space. A separately optimized, class-agnostic technique-onset head subsequently localizes events while retaining the established activity predictions. On the Guzheng Tech99 official split, increasing the encoder context from 3 to 18 seconds and introducing over- lapping inference improves test frame macro-F1 from 82.89% to 88.11%, with consistent improvements across three continuation- training seeds. Decoupled onset learning raises event macro-F1from 79.18% to 81.06% relative to a note-onset baseline while pre- serving the activity predictions. The resulting system scores 3.61 percentage points above the strongest published MERTech frame macro-F1 and 4.96 points above its full-system event macro-F1. Layer-wise adaptation experiments, an eight-length context sweep, and candidate-level diagnostics characterize the respective contributions of representation adaptation, temporal context, and onset learning.",
+  "abstractSha256": "e839e5e6c47d551f0116175f33a15e99ac8d841581ac5f8deef4cea2cf9d3211",
+  "arxivId": "2611.37483",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.37483v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "SFT",
+    "primaryTask": "音频事件检测",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.event-detection",
+          "label": "音频事件检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.sft",
+          "label": "SFT"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.long-audio",
+          "label": "长音频处理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "SFT",
+      "primaryMethodId": "method.sft",
+      "primaryTask": "音频事件检测",
+      "primaryTaskId": "task.event-detection",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shanghai Lianshang Network Technology Group Co., Ltd., Shanghai, China"
+      ],
+      "name": "Youwei Feng"
+    },
+    {
+      "affiliations": [
+        "Shanghai Lianshang Network Technology Group Co., Ltd., Shanghai, China"
+      ],
+      "name": "Haoxuan Liu"
+    },
+    {
+      "affiliations": [
+        "Shanghai Lianshang Network Technology Group Co., Ltd., Shanghai, China"
+      ],
+      "name": "Yinquan Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对古筝连续演奏中技法重叠与跨音符延续导致的帧活动与起始定位难以兼顾问题，MuQ-LC 通过冻结前端、拼接 6 段特征扩展编码器至 18 秒并在对数几率空间重叠平均，再冻结活动模型单独学习类别无关起始头，在 Tech99 上把测试帧宏平均 F1 从 82.89% 提高到 88.11%、事件宏平均提高到 81.06%，代价是长窗推理与验证校准阈值的额外开销且结论仅在该数据集划分内验证。",
+  "originalTitle": "MuQ-LC: Long-Context Music Representation Adaptation for Guzheng Playing Technique Detection",
+  "pdfUrl": "https://arxiv.org/pdf/2611.37483v1.pdf",
+  "readerTitle": "长上下文与解耦起始如何改善古筝技法检测的持续活动与事件定位",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

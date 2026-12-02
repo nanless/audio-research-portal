@@ -1,0 +1,69 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.38815v1",
+  "abstract": "Estimating the biomass of dolphins is an essential tool for assessing the health of the marine environment. For long-term analysis, biomass can be evaluated by processing dolphin whistles. However, these whistles often overlap in time, so that a pod of dolphins can generate hundreds of whistles. As a result, it is challenging to estimate the number of dolphins. We present the first unsupervised clustering approach for source separation of dolphin whistles within a small pod of around 10 individuals. Rather than relying on the structure of the signal, our clustering method leverages the spatial separation as reflected in the reception geometry and propagation paths. Specifically, we consider the bearing angle, the time difference of arrival, and the slant delay. The algorithm first performs clustering by fitting a local mixture model to the channel features within short buffers. These buffers are then clustered using the Hungarian assignment framework to maintain consistent source labels over time. Finally, candidate labels for each whistle are fused using a voting system. Our method requires neither a signature-whistle catalog nor species prior and uses only a single user-defined parameter. Our approach scales nearly linearly with the number of whistles, making it suitable for long-term passive acoustic monitoring. Results from the simulations as well as a controlled sea experiment demonstrate a favorable F1-score compared to benchmark clustering schemes, with robustness across motion patterns, measurement noise levels and scalability for the number of sources. Demonstration is also given for real dolphin recordings.",
+  "abstractSha256": "2c471bad6cd9018dab522a35ca91614b3bfb63c14bec713b6a839a3cb849b060",
+  "arxivId": "2611.38815",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.38815v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "聚类与类别匹配",
+    "primaryTask": "音频分离",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-separation",
+          "label": "音频分离"
+        },
+        {
+          "facet": "method",
+          "id": "method.clustering",
+          "label": "聚类与类别匹配"
+        },
+        {
+          "facet": "application",
+          "id": "application.bioacoustics",
+          "label": "生物声学监测"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multichannel",
+          "label": "多通道"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "聚类与类别匹配",
+      "primaryMethodId": "method.clustering",
+      "primaryTask": "音频分离",
+      "primaryTaskId": "task.audio-separation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Hatter Department of Marine Technologies, University of Haifa, Haifa, Israel"
+      ],
+      "name": "Lixing Chen"
+    },
+    {
+      "affiliations": [
+        "Hatter Department of Marine Technologies, University of Haifa, Haifa, Israel",
+        "Faculty of Electrical Engineering and Computing, University of Zagreb, Zagreb, Croatia"
+      ],
+      "name": "Roee Diamant"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对无先验条件下密集交叠海豚哨声难以按声源归属的问题，本文提出仅用方位角或到达时间差与斜距延迟的缓冲局部混合聚类加匈牙利跨缓冲匹配与加权投票融合框架，在可控海试中联合特征以 0.992 的最佳 F1 领先基线，代价是依赖短时局部平稳假设与检出符号质量且仅验证约 10 头小群场景。",
+  "originalTitle": "Unsupervised Spatiotemporal Source Separation of Dolphin Whistles in Passive Acoustic Monitoring",
+  "pdfUrl": "https://arxiv.org/pdf/2611.38815v1.pdf",
+  "readerTitle": "不靠哨声结构靠空间信道：海豚哨声无监督按声源分离解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

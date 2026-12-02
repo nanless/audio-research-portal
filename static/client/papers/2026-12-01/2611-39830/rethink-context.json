@@ -1,0 +1,84 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.39830v1",
+  "abstract": "The acoustic diversity of universal sound separation (USS) calls for models that balance capacity and computational cost. We propose TF-MoE-USS with two complementary contributions. First, we extend TF-MoE from speech separation to USS, using its load-balanced time- and frequency-axis routing to expand model capacity with limited additional computation. Second, we introduce event-supervised mixture-level routing, which uses source-event labels to guide expert selection during training and complements acoustic routing with mixture-level semantic information. Both routing mechanisms use top-1 expert selection and require no labels or prompts at inference. Trained on 2,000 hours of source audio, TF-MoE-USS achieves 8.42 dB signal-to-distortion ratio (SDR), surpassing state-of-the-art models with 84.8\\% fewer multiply-accumulate operations.",
+  "abstractSha256": "482dd6dcbdba7fac72e3e9b5a7150ed10e3374f9efe32916b154e70278d458de",
+  "arxivId": "2611.39830",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.39830v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "混合专家模型",
+    "primaryTask": "音频分离",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-separation",
+          "label": "音频分离"
+        },
+        {
+          "facet": "method",
+          "id": "method.moe",
+          "label": "混合专家模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.conformer",
+          "label": "Conformer"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "混合专家模型",
+      "primaryMethodId": "method.moe",
+      "primaryTask": "音频分离",
+      "primaryTaskId": "task.audio-separation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Auditory Cognition and Computational Acoustics Lab, Shanghai Jiao Tong University, Shanghai, China"
+      ],
+      "name": "Bohan Liu"
+    },
+    {
+      "affiliations": [
+        "Auditory Cognition and Computational Acoustics Lab, Shanghai Jiao Tong University, Shanghai, China"
+      ],
+      "name": "Tianhua Li"
+    },
+    {
+      "affiliations": [
+        "Auditory Cognition and Computational Acoustics Lab, Shanghai Jiao Tong University, Shanghai, China",
+        "VUI Labs"
+      ],
+      "name": "Chenda Li"
+    },
+    {
+      "affiliations": [
+        "Auditory Cognition and Computational Acoustics Lab, Shanghai Jiao Tong University, Shanghai, China",
+        "VUI Labs"
+      ],
+      "name": "Wangyou Zhang"
+    },
+    {
+      "affiliations": [
+        "Auditory Cognition and Computational Acoustics Lab, Shanghai Jiao Tong University, Shanghai, China",
+        "VUI Labs"
+      ],
+      "name": "Yanmin Qian"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对任意混合的多声源分离在容量与算量上的矛盾，TF-MoE-USS 以时频稀疏路由加事件监督混合级路由实现单次前向三路分离，在 2,000 小时训练下以 8.42 dB SDR 超过稠密对照并减少 84.8% 乘加量，代价是实测速度反而更慢且部分感知分数未占优。",
+  "originalTitle": "TF-MoE-USS: Time-Frequency Mixture-of-Experts for Universal Sound Separation",
+  "pdfUrl": "https://arxiv.org/pdf/2611.39830v1.pdf",
+  "readerTitle": "稀疏专家如何兼顾容量与算量实现通用声音分离",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

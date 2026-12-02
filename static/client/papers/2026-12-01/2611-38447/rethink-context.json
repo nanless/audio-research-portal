@@ -1,0 +1,87 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.38447v1",
+  "abstract": "Diffusion and flow-matching models have advanced high-fidelity speech generation. However, their bidirectional attention requires generating a full utterance before playback, and iterative sampling adds further delay. Most streaming systems therefore rely on autoregressive generators and use diffusion only for acoustic decoding. In this paper, we ask instead whether a pretrained offline diffusion model can generate speech chunk by chunk in real time. We present CaDiS, an offline-to-streaming framework built on a causal diffusion transformer that decouples the architectural and acceleration challenges into a three-stage recipe: autoregressive diffusion adaptation finetunes the bidirectional model with block-causal attention to generate each chunk from past speech alone; causal consistency distillation reduces sampling to four steps; and distribution matching refinement restores teacher-level quality. We adapt CaDiS to two streaming tasks, text-to-speech (TTS) and voice conversion (VC), with dedicated task-specific efforts: a normalized positional encoding for asynchronously aligned text in TTS, and content-vector distillation plus reference-anchored positional re-encoding to address the voice consistency and artifact challenges in VC. We evaluate CaDiS on objective and subjective metrics across natural human and expressive anime voices. CaDiS preserves offline-teacher quality while streaming: its TTS model attains a 286 ms first-packet latency and 0.31 real-time factor on an A100 GPU, while its VC model achieves the best intelligibility and perceptual quality among streaming baselines with no look-ahead. Moreover, CaDiS attains among the best overall streaming efficiency profiles, demonstrating the potential of diffusion speech generators in streaming scenarios.",
+  "abstractSha256": "96c0223e3376be0264555372ce98b2dc0eedb79758065e8d78b7f0a670636fcd",
+  "arxivId": "2611.38447",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.38447v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "一致性模型与少步蒸馏",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "task",
+          "id": "task.voice-conversion",
+          "label": "语音转换"
+        },
+        {
+          "facet": "method",
+          "id": "method.consistency-distillation",
+          "label": "一致性模型与少步蒸馏"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "一致性模型与少步蒸馏",
+      "primaryMethodId": "method.consistency-distillation",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Adobe Research",
+        "University of Rochester"
+      ],
+      "name": "Baotong Tian"
+    },
+    {
+      "affiliations": [
+        "Adobe Research"
+      ],
+      "name": "Ke Chen"
+    },
+    {
+      "affiliations": [
+        "Adobe Research"
+      ],
+      "name": "Yunyun Wang"
+    },
+    {
+      "affiliations": [
+        "Adobe Research"
+      ],
+      "name": "Haonan Chen"
+    },
+    {
+      "affiliations": [
+        "Adobe Research"
+      ],
+      "name": "Zeyu Jin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对离线扩散语音因双向注意与多步采样难以流式化的问题，CaDiS 以块因果掩码、四步蒸馏与分布匹配精修统一文本转语音与语音转换，在保持离线质量的同时实现 286 ms 首包与零前视转换，但目标音色相似度仍落后于相似度最强的基线。",
+  "originalTitle": "CaDiS: Causal Diffusion Transformer for Streaming Speech Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2611.38447v1.pdf",
+  "readerTitle": "因果扩散变换器如何实现低延迟流式语音生成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

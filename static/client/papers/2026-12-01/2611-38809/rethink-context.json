@@ -1,0 +1,110 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.38809v1",
+  "abstract": "Direction of arrival (DOA) is a natural cue for multichannel directional speech extraction (DSE), but its few global geometric variables are poorly matched to dense time-frequency acoustic representations, limiting the performance of existing DSE methods. We propose CORE-DSE, a coarse extraction and refinement framework that addresses this representation-granularity mismatch. Specifically, the Coarse Extractor (CE) combines Time-Frequency Gated Cross-Attention (TF-GCA), which models the relevance of the target direction to individual time-frequency units, with a Local Gated Mixer (LGM) to produce direction-aware spectral and spatial representations. A Fine Enhancer (FE) then suppresses residual interference and restores target speech details. Experiments show that CORE-DSE consistently outperforms physics-informed and generic DOA conditioning baselines with only marginal computational overhead. Effective directional fusion yields greater gains than increasing model capacity, and CE consistently improves performance across different enhancement backbones.",
+  "abstractSha256": "5c60a58e2d73833939b494f74dc7c9f8e7a9dc5c2684a6ca94a85ed9d617cc57",
+  "arxivId": "2611.38809",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.38809v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "目标说话人提取",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.target-speaker",
+          "label": "目标说话人提取"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.microphone-array",
+          "label": "麦克风阵列"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "目标说话人提取",
+      "primaryTaskId": "task.target-speaker",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing 210093, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100094, China"
+      ],
+      "name": "Yifei Yang"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing 210093, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100094, China"
+      ],
+      "name": "Wentao Hua"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing 210093, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100094, China"
+      ],
+      "name": "Jizhe Lu"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing 210093, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100094, China"
+      ],
+      "name": "Leyan Yang"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing 210093, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100094, China"
+      ],
+      "name": "Jun Gao"
+    },
+    {
+      "affiliations": [
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100094, China"
+      ],
+      "name": "Yuxiang Hu"
+    },
+    {
+      "affiliations": [
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100094, China"
+      ],
+      "name": "Changbao Zhu"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing 210093, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100094, China"
+      ],
+      "name": "Jing Lu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对全局方向先验与稠密时频表征的粒度错位，CORE-DSE 以时频门控交叉注意力做逐单元方向调制，再经局部混合与增强主干精修，在 Easy 集上以 24.46 G/s 取得 10.56 dB SI-SDR 并跨主干一致增益，代价是仅仿真验证、无人工听测且依赖已知准确方向。",
+  "originalTitle": "CORE-DSE: Coarse Extraction and Refinement with Time-Frequency Gated Cross-Attention for Directional Speech Extraction",
+  "pdfUrl": "https://arxiv.org/pdf/2611.38809v1.pdf",
+  "readerTitle": "方向信息如何落到每个时频单元：粗提精修框架 CORE-DSE 解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

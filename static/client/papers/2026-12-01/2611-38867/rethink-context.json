@@ -1,0 +1,99 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.38867v1",
+  "abstract": "In multi-talker conditions, listeners have limited ability to attend to speakers based on distance. Recent hearable devices with sound bubble can preserve speech inside a user-specified spatial radius while suppressing speech outside. However, these systems have high computational cost and can mistakenly suppress speech inside the selected radius or retain speech outside. Since even occasional failures disrupt conversational continuity, improving robustness is as important as optimizing average extraction performance. To address this, we propose radius-conditioned TF-SkiMNet (RC-TF-SkiMNet), a lightweight causal deep neural network combining spatial features with a continuous radius input. To strengthen radius-based selection, we train the model with two radius settings for the same mixture and propose a contrastive loss to encourage similar model outputs when both radii select the same speech, and distinct outputs otherwise. This training incurs no computation cost at run time. RC-TF-SkiMNet requires only 0.13 M parameters and 1.05 GMACs/s. Compared with a lightweight baseline at a similar computational cost, it reduces low-scoring cases on real recordings and improves average speech quality and outside-speech suppression.",
+  "abstractSha256": "cf7af41878a1fc4bab96b01281a52fe3958031bbbad267fd2cafbf6b5d5d1e2a",
+  "arxivId": "2611.38867",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.38867v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "目标说话人提取",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.target-speaker",
+          "label": "目标说话人提取"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multichannel",
+          "label": "多通道"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对比学习",
+      "primaryMethodId": "method.contrastive",
+      "primaryTask": "目标说话人提取",
+      "primaryTaskId": "task.target-speaker",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Southern University of Science and Technology, Shenzhen, China"
+      ],
+      "name": "Shulin He"
+    },
+    {
+      "affiliations": [
+        "Southern University of Science and Technology, Shenzhen, China"
+      ],
+      "name": "Tongtao Ling"
+    },
+    {
+      "affiliations": [
+        "Southern University of Science and Technology, Shenzhen, China",
+        "Inner Mongolia University, Hohhot, China"
+      ],
+      "name": "Pengjie Shen"
+    },
+    {
+      "affiliations": [
+        "Southern University of Science and Technology, Shenzhen, China"
+      ],
+      "name": "Yuxuan Ma"
+    },
+    {
+      "affiliations": [
+        "Institute of Media Technology and Experience Design, Huawei, Shenzhen, China"
+      ],
+      "name": "Yue Qiao"
+    },
+    {
+      "affiliations": [
+        "Institute of Media Technology and Experience Design, Huawei, Shenzhen, China"
+      ],
+      "name": "Fan Fan"
+    },
+    {
+      "affiliations": [
+        "Southern University of Science and Technology, Shenzhen, China"
+      ],
+      "name": "Zhong-Qiu Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对耳机按半径保留近处语音而抑制远处语音时计算量大与偶发选错会打断对话的问题，本文提出仅需 0.13 M 参数与 1.05 GMACs/s 的半径条件网络与双半径对比训练，在实录混合上将两类失败率降至 0.50% 与 1.00% 并大幅提升抑制比，代价是仿真失败率仍超 15% 且结论依赖特定 8 麦克风阵列与实录重混数据。",
+  "originalTitle": "Efficient and Reliable Sound Bubble Extraction for Hearables",
+  "pdfUrl": "https://arxiv.org/pdf/2611.38867v1.pdf",
+  "readerTitle": "轻量因果声气泡提取如何兼顾连续半径选择与耳机算力",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
