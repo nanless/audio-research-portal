@@ -1,0 +1,105 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.40810v1",
+  "abstract": "Continuous multimodal embeddings and discrete semantic identifiers (SIDs) address complementary objectives: the former aligns heterogeneous observations in a metric space, whereas the latter allocates a finite catalog code budget for generative indexing and decoding. Standard residual vector quantization minimizes global reconstruction distortion, which can invert near-boundary query-candidate comparisons and force spurious fine-grained agreement when discriminative modalities are absent. We introduce Omni-SID, a retrieval-preserving semantic tokenizer learned over a frozen omni-modal embedding provider. Omni-SID jointly optimizes reconstruction commitment, query-margin preservation over near-boundary candidate triples, and partial-view coarse-prefix agreement gated by detached shared-evidence confidence. By coupling near-boundary comparisons with paired observation subsets during training, the tokenizer separates evidence-supported cross-view invariance from semantic shifts caused by missing audio, video, image, or text streams. We derive a deterministic pairwise margin certificate characterizing when continuous top-K rankings survive quantization, and export a versioned catalog manifest that serves dense retrieval, autoregressive decoding, parallel masked generation, discriminative ranking, and slate scoring from a single discrete code assignment. Across cross-modal audio-video retrieval and multimodal recommendation benchmarks, our evaluation framework isolates tokenizer retention and multi-consumer transfer from upstream representation gains under matched code budgets.",
+  "abstractSha256": "e3f9617da5dd1ef153a87e0cb5813387111e49eae4825bb8c1572c5f914c2a22",
+  "arxivId": "2611.40810",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.40810v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "向量量化",
+    "primaryTask": "统一多模态检索",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.unified-multimodal-retrieval",
+          "label": "统一多模态检索"
+        },
+        {
+          "facet": "task",
+          "id": "task.general-recommendation",
+          "label": "通用项目推荐"
+        },
+        {
+          "facet": "method",
+          "id": "method.vector-quantization",
+          "label": "向量量化"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "向量量化",
+      "primaryMethodId": "method.vector-quantization",
+      "primaryTask": "统一多模态检索",
+      "primaryTaskId": "task.unified-multimodal-retrieval",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Junxiang Zeng"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Haopeng Jin"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences"
+      ],
+      "name": "Bingkang Shi"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences"
+      ],
+      "name": "Tao Yu"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications"
+      ],
+      "name": "Yifei Ma"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences"
+      ],
+      "name": "Tianyu Zong"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences"
+      ],
+      "name": "Zhenyu Guan"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences"
+      ],
+      "name": "Hao Liu"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences"
+      ],
+      "name": "Hongzhu Yi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对平均重建误差易颠倒近边界查询候选且缺失模态使细粒度不变性不再成立的问题，Omni-SID 在冻结提供者上联合固定查询边距保持与证据门控粗前缀一致，在 24 比特下实现 97.5% 保持与多消费端迁移增益，代价是码率提升带来时延上升与人工标注覆盖依赖。",
+  "originalTitle": "Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation",
+  "pdfUrl": "https://arxiv.org/pdf/2611.40810v1.pdf",
+  "readerTitle": "以证据门控保持跨模态检索的生成式推荐分词器",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

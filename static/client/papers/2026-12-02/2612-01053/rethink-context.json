@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01053v1",
+  "abstract": "Short, low-semantic vocalisations such as uh, um and mm-hmm carry almost no lexical content, which suggests that they might expose a speech generator's fingerprint more cleanly than words. We test this in three generator families (vocoder copy-synthesis, open zero-shot text-to-speech and a commercial service with cloned voices), with every synthetic clip paired to a real recording of the same speaker and words, and with speakers, voices and source recordings disjoint between training and test. Within their own condition, fillers are about as informative as duration-matched content words, and for commercial speech more so. As training material for full sentences, however, they are worse: with filler- and word-trained attributors matched on training speakers and clips, and with confidence intervals that include training variance, the deficit exceeds five points for every main feature in the two text-to-speech families. We show why a fingerprint that is demonstrably shared by fillers and sentences still transfers poorly. Part of the deficit is a condition-wide shift in feature space, which a deployable normalisation against genuine recordings of each material type removes: for vocoders, fillers then train about as well as words for four of the five main features. The rest reflects how the generator renders fillers: in the text-to-speech families only 26 to 49% of the fillers' generator signal lies in the subspace that separates generators on sentences, against 76 to 88% for short crops cut from sentences (both at the SSL models' CNN output). Isolated vocoded clips also carry onset and offset artefacts, which we separate from clip length. We report which detection-side claims hold up only weakly, and give recommendations for evaluating short-clip attribution.",
+  "abstractSha256": "e3c9a31a91783875037489f757ae89a52d21dc7863bfc024220eacd101cccdc8",
+  "arxivId": "2612.01053",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01053v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "表示探测",
+      "primaryMethodId": "method.representation-probing",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Tarini Sai Padamanabhuni"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Sanjith Kumar"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Ayush Sahu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以配对合成与严格说话人隔离检验填充词探针，发现填充词自身与词同样可判，但在三族生成器上向整句迁移时落后 3 分至 27 分，声码器差距可用真实录音归一化消除而语音合成族因填充词特有渲染仅部分缩小，代价是需要同材料真实参考且预言式诊断不可部署，加之小样本格子不稳定。",
+  "originalTitle": "Do Fillers Reveal Generator Fingerprints? Shared Traces, Condition Shift and Transfer in Speech Deepfake Attribution",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01053v1.pdf",
+  "readerTitle": "填充词能暴露合成指纹却难以训练整句归因器",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

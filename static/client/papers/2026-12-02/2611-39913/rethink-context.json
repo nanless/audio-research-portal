@@ -1,0 +1,69 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.39913v1",
+  "abstract": "Automatic speech recognition (ASR) performs worse for speakers of African American English (AAE), and prior work links this disparity to individual phonological and morphosyntactic features. In natural speech, however, such features co-occur, and it is unknown whether their effects on ASR errors add up or compound. We test this for consonant cluster reduction (CCR) and the null copula in a Corpus of Regional African American Language (CORAAL) sample of 10,036 utterances from 223 speakers, using two hybrid, two self-supervised and one supervised model as released. The null copula had a larger effect on utterance word error rate (WER), whereas CCR mainly affected the exact transcription of the word carrying the cluster and had a relatively small effect on WER, which was significant in only one self-supervised model. When the two features co-occurred, their effects added rather than compounded, although moderate interactions cannot be ruled out. Larger or better-trained variants within a model family lowered overall WER but did not consistently reduce the effect of either feature. These findings show that the consequences of dialectal variation for ASR depend on a feature's linguistic level and on whether it alters a retained word or removes a word from the utterance. They also show that aggregate WER can obscure feature-specific error patterns: evaluating ASR at feature and token levels can reveal errors that it does not, and bias-mitigation training for ASR in linguistically diverse speech requires attention to specific phonological and morphosyntactic variation.",
+  "abstractSha256": "4c240e28a9472035bd7fc64339cda622a35101b9e90529797b672fc2fa9bc55e",
+  "arxivId": "2611.39913",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.39913v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "scientific_topic",
+          "id": "scientific_topic.sociophonetics",
+          "label": "社会语音学"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "统计分析",
+      "primaryMethodId": "method.statistical-analysis",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of English Language and Linguistics, Institute of English and American Studies, Faculty of Arts and Humanities, Heinrich Heine University Düsseldorf, Universitätsstraße 1, Düsseldorf, North Rhine-Westphalia, Germany",
+        "Department of Linguistics, University of Florida, Turlington Hall, Gainesville, Florida, United States of America"
+      ],
+      "name": "Hamid Mojarad"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Kevin Tang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本研究以 10,036 个话语检验辅音丛简化与零系词单独及共现时对五套公开识别系统误差的影响，发现零系词推高整句词错误率约 10 至 14 个百分点而简化主要降低所在词精确转写几率，且共现效应相加而非相乘，但交互置信区间仍无法排除中等程度的偏离。",
+  "originalTitle": "Disentangling Phonological and Morphosyntactic Contributions to ASR Bias in African American English",
+  "pdfUrl": "https://arxiv.org/pdf/2611.39913v1.pdf",
+  "readerTitle": "音系简化与零系词如何分别推高非裔美国人英语识别误差",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

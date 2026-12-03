@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.40658v1",
+  "abstract": "Considering the distortions introduced in signal transmission channels under the Errors-in-Variables (EIV) model, the Total Least Squares (TLS) method has been widely adopted due to its ability to minimize the squared total error. However, TLS tends to underperform in non-Gaussian noise environments, as it fails to fully exploit the statistical characteristics of the noise. To address this limitation, a novel Minimum Total Error Entropy (MTEE) criterion is proposed by combining the strengths of the TLS and Minimum Error Entropy (MEE) frameworks, enabling more effective handling of the EIV model under non-Gaussian noise conditions. Building on the MTEE criterion, a Functional Link Artificial Neural Network (FLANN) structure is employed to model the nonlinear characteristics of the system, resulting in the development of the MTEE-FLANN algorithm. Furthermore, recognizing the high computational complexity typically associated with MEE-type algorithms, a quantized variant, referred to as the QMTEE-FLANN algorithm, is proposed to significantly reduce computational demands while maintaining performance. In addition, theoretical analyses regarding the convergence behavior, step-size stability range, and computational complexity of the proposed algorithms are presented to support their practical deployment. To validate the applicability and robustness of the developed methods, experiments are conducted under a nonlinear Active Noise Control (ANC) framework based on the EIV model. The results demonstrate the superior performance and strong robustness of the proposed algorithms compared to existing approaches.",
+  "abstractSha256": "0967b1e353cdcd96b289f2b70e2b93818f8ab69149c79b8197733302160980c0",
+  "arxivId": "2611.40658",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.40658v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自适应滤波",
+    "primaryTask": "主动降噪",
+    "rankBucket": "后50%",
+    "score": 5.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.active-noise-control",
+          "label": "主动降噪"
+        },
+        {
+          "facet": "method",
+          "id": "method.adaptive-filtering",
+          "label": "自适应滤波"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.environmental",
+          "label": "环境声"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "自适应滤波",
+      "primaryMethodId": "method.adaptive-filtering",
+      "primaryTask": "主动降噪",
+      "primaryTaskId": "task.active-noise-control",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yuan Gao"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Haiquan Zhao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对变量含误差模型下非线性有源噪声控制同时受双侧传感污染与非高斯脉冲干扰的问题，本文把总体最小二乘与最小误差熵融合为最小总误差熵并用函数链接网络实现非线性，在对称稳定分布与两类真实噪声下以平均降噪量 ANR 取得更稳健的残余抑制，代价是仍需滑动窗口统计且理论依赖高信噪比 SNR 与大核宽假设。",
+  "originalTitle": "Robust Nonlinear Functional Link Minimum Total Error Entropy Adaptive Filtering Algorithm for Nonlinear Active Noise Control",
+  "pdfUrl": "https://arxiv.org/pdf/2611.40658v1.pdf",
+  "readerTitle": "双侧传感噪声与脉冲干扰下的非线性有源噪声控制",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

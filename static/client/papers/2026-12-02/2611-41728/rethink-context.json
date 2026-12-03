@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.41728v1",
+  "abstract": "Recent advances in audio-video generation have demonstrated strong capabilities in jointly modeling visual content and sound. However, instruction-guided editing of existing audio-video content remains challenging, as it requires coordinated modifications to both modalities while preserving unrelated content and audio-visual consistency. Moreover, adapting generative models for this task typically relies on extensive high-quality paired audio-video editing data, which are costly to obtain. Building on the rich cross-modal priors of pretrained text-to-audio-video models, we propose DAJA, a decoupled adaptation framework for instruction-guided audio-video editing that reduces reliance on paired editing data. By freezing the pretrained backbone and restricting adaptation to audio tokens, DAJA learns sound editing from readily available audio-only data, requiring only a small amount of paired audio-video supervision, while exploiting existing visual capabilities and cross-modal interactions. Beyond model adaptation, DAJA decouples multimodal edit reasoning from prompt formulation, preserving reasoning about scene dependencies while tailoring prompts to the generation model. Experimental results demonstrate that DAJA outperforms state-of-the-art audio-video editing methods in editing fidelity, audio-visual consistency, and generation quality, highlighting decoupled adaptation as a simple and effective approach to joint editing with limited paired audio-video supervision. Codes are available at https://github.com/YujiaHu1109/DAJA.",
+  "abstractSha256": "f68c9849eb572484584dcf44b2be98d82e77011dd8f0efb831f7f168475e3d59",
+  "arxivId": "2611.41728",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.41728v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "LoRA",
+    "primaryTask": "音频编辑",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-editing",
+          "label": "音频编辑"
+        },
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "LoRA",
+      "primaryMethodId": "method.lora",
+      "primaryTask": "音频编辑",
+      "primaryTaskId": "task.audio-editing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Yujia Hu"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Songhua Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对指令驱动的音视频联合编辑中成对数据稀缺与基座视觉强听觉弱的问题，DAJA 以冻结主干加源与目标音频适配器与两阶段规划实现协同，在 180 个任务上将音频保真从 0.067 提升至 0.465 并保持视觉不降，代价是新增事件仍最难且部分音质与对齐指标未居首且缺乏延迟实测。",
+  "originalTitle": "Decoupled Adaptation, Joint Alteration: Instruction-Guided Audio-Video Editing Made Simple",
+  "pdfUrl": "https://arxiv.org/pdf/2611.41728v1.pdf",
+  "readerTitle": "解耦适配与联合改写：指令驱动的音视频联合编辑",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

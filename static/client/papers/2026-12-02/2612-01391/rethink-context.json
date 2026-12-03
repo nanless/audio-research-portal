@@ -1,0 +1,118 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01391v1",
+  "abstract": "With the rising demand for voice-activated devices in the internet of things (IoT), optimizing keyword spotting (KWS) for minimal latency, power, and hardware cost remains a critical challenge. This paper introduces EchoChat, an intelligent system-on-chip (SoC) featuring an ultra-low latency, low-power KWS accelerator tailored for real-time voice interaction. We apply multi-dimensional optimizations to a lightweight KWS model, achieving a 98.3% reduction in memory usage and a 98.2% improvement in computation speed. Customized computations in the accelerator, including pipelining, sparsity, approximation, and aggressive diagonal computation, further boost efficiency. Postlayout simulations in a 40 nm CMOS process show that the KWS accelerator achieves 2.98 ms latency, 28.33 $μ\\mathrm{W}$ power consumption, and 0.28 $\\mathrm{mm}^2$ area. Compared with cutting-edge works, the accelerator provides a compact area and low latency. The EchoChat, with a compact 1.34 $\\mathrm{mm}^2$ footprint, delivers competitive performance among other IoT-oriented audio SoCs. Demonstrated on an FPGA prototype, EchoChat represents a significant advancement in energy-efficient, real-time voice processing, paving the way for smarter and more responsive embedded systems.",
+  "abstractSha256": "0a0a77cd502dd010360dec320baf3c1427ca8d0880039c72154948733ab5a0e0",
+  "arxivId": "2612.01391",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01391v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "硬件系统设计与验证",
+    "primaryTask": "关键词检测",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.keyword-detection",
+          "label": "关键词检测"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-interaction",
+          "label": "语音交互"
+        },
+        {
+          "facet": "method",
+          "id": "method.hardware-system-design",
+          "label": "硬件系统设计与验证"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "硬件系统设计与验证",
+      "primaryMethodId": "method.hardware-system-design",
+      "primaryTask": "关键词检测",
+      "primaryTaskId": "task.keyword-detection",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "College of Electronics and Information Engineering, Shenzhen University, Shenzhen, 518060, Guangdong, China",
+        "State Key Laboratory of Radio Frequency Heterogeneous Integration (Shenzhen University), Shenzhen, 518060, Guangdong, China",
+        "School of Intelligent Software and Engineering, Nanjing University, Suzhou, 215163, Jiangsu, China"
+      ],
+      "name": "Huihong Liang"
+    },
+    {
+      "affiliations": [
+        "College of Electronics and Information Engineering, Shenzhen University, Shenzhen, 518060, Guangdong, China",
+        "State Key Laboratory of Radio Frequency Heterogeneous Integration (Shenzhen University), Shenzhen, 518060, Guangdong, China"
+      ],
+      "name": "Longtao Huang"
+    },
+    {
+      "affiliations": [
+        "College of Electronics and Information Engineering, Shenzhen University, Shenzhen, 518060, Guangdong, China",
+        "State Key Laboratory of Radio Frequency Heterogeneous Integration (Shenzhen University), Shenzhen, 518060, Guangdong, China"
+      ],
+      "name": "Zhiyi Zeng"
+    },
+    {
+      "affiliations": [
+        "College of Electronics and Information Engineering, Shenzhen University, Shenzhen, 518060, Guangdong, China",
+        "State Key Laboratory of Radio Frequency Heterogeneous Integration (Shenzhen University), Shenzhen, 518060, Guangdong, China"
+      ],
+      "name": "Youquan Wang"
+    },
+    {
+      "affiliations": [
+        "College of Electronics and Information Engineering, Shenzhen University, Shenzhen, 518060, Guangdong, China",
+        "State Key Laboratory of Radio Frequency Heterogeneous Integration (Shenzhen University), Shenzhen, 518060, Guangdong, China"
+      ],
+      "name": "Dongxuan Jia"
+    },
+    {
+      "affiliations": [
+        "College of Electronics and Information Engineering, Shenzhen University, Shenzhen, 518060, Guangdong, China",
+        "State Key Laboratory of Radio Frequency Heterogeneous Integration (Shenzhen University), Shenzhen, 518060, Guangdong, China"
+      ],
+      "name": "Shida Zhong"
+    },
+    {
+      "affiliations": [
+        "School of Intelligent Software and Engineering, Nanjing University, Suzhou, 215163, Jiangsu, China"
+      ],
+      "name": "Luping Xiang"
+    },
+    {
+      "affiliations": [
+        "School of Intelligent Software and Engineering, Nanjing University, Suzhou, 215163, Jiangsu, China"
+      ],
+      "name": "Kun Yang"
+    },
+    {
+      "affiliations": [
+        "College of Electronics and Information Engineering, Shenzhen University, Shenzhen, 518060, Guangdong, China",
+        "State Key Laboratory of Radio Frequency Heterogeneous Integration (Shenzhen University), Shenzhen, 518060, Guangdong, China"
+      ],
+      "name": "Tao Yuan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对物联网常开唤醒对延迟、功耗与面积的苛刻约束，EchoChat 以 4 kHz 采样下的 MFCC 加向量量化与动态时间规整替代深度网络，并以全流水特征提取与对角简化匹配加速器实现 2.98 ms 与 28.33 μW，后布局仿真与 300 条现场指令验证了低延迟小面积优势，也付出了多词任务精度下降与未流片验证的代价。",
+  "originalTitle": "EchoChat: An Intelligent Audio SoC Featuring an Ultra-Low Latency, Low-Power Keyword Spotting Accelerator",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01391v1.pdf",
+  "readerTitle": "不用深度网络做唤醒：EchoChat 以模板匹配实现超低延迟关键词识别",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

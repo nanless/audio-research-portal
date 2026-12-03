@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.41298v1",
+  "abstract": "Code-based audio-video editing offers precise control over visual and audio content, enabling flexible modifications across extended timelines. Advances in multimodal agents have made such editing increasingly practical, requiring the integration of multimodal understanding, instruction following, temporal reasoning, and programmatic reconstruction. Yet existing code-based video benchmarks primarily focus on video generation or visual-only reconstruction in specific domains, leaving these combined capabilities insufficiently evaluated in audio-video editing. We introduce AVCodeEdit, a benchmark comprising 1,026 editing tasks with 3,024 editing goals, accompanied by 35,048 fine-grained checklist items. The benchmark spans 11 video categories and 28 subtypes and defines a comprehensive taxonomy of 38 editing operations across joint audio-video, video-only, non-speech audio, and speech editing, covering both local and global modifications across varying video lengths and complexity levels. Our dual-level evaluation combines objective and subjective metrics. Objective evaluation measures video and audio quality, cross-modal correspondence and synchronization, and output validity. Subjective evaluation uses checklists to evaluate edit correctness and the reconstruction fidelity of content outside the requested modifications, alongside five dimensions of audiovisual quality. Evaluations of 13 proprietary and open-weight model configurations reveal persistent challenges in edit correctness, reconstruction fidelity, and overall audiovisual quality, particularly for audio and cross-modal requirements. Code and dataset are released at https://avcodeedit.github.io.",
+  "abstractSha256": "f4107731bc3ca89de05ea21c7563da1b8017f79cc9238e898add353e83571d7d",
+  "arxivId": "2611.41298",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.41298v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音频编辑",
+    "rankBucket": "前25%",
+    "score": 7.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-editing",
+          "label": "音频编辑"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-editing",
+          "label": "语音编辑"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "音频编辑",
+      "primaryTaskId": "task.audio-editing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Fudan University, Shanghai, China"
+      ],
+      "name": "Zhenghan Chen"
+    },
+    {
+      "affiliations": [
+        "Fudan University, Shanghai, China"
+      ],
+      "name": "Zekai Shao"
+    },
+    {
+      "affiliations": [
+        "Fudan University, Shanghai, China"
+      ],
+      "name": "Leting Cheng"
+    },
+    {
+      "affiliations": [
+        "Sun Yat-sen University, Guangzhou, China"
+      ],
+      "name": "Xin Lin"
+    },
+    {
+      "affiliations": [
+        "Fudan University, Shanghai, China"
+      ],
+      "name": "Siming Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "AVCodeEdit 把长视频重建与多目标音视频编辑合为可执行代码任务并以客观加清单双层评测度量改对与保住，最强模型整体质量仅 2.99 分而保住率仅 58.60%，且音频与跨模态要求下降最大，代价是更多工具调用与更长耗时并不能换来保真。",
+  "originalTitle": "AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing",
+  "pdfUrl": "https://arxiv.org/pdf/2611.41298v1.pdf",
+  "readerTitle": "用可执行代码重建并编辑长视频的声音与画面",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

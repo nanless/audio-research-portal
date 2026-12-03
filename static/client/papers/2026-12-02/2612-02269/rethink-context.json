@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.02269v1",
+  "abstract": "Audio-visual large language models answer every question under the joint audio-visual condition, even when the question is answerable from audio alone or from video alone. We characterize the resulting failure as a modality-condition mismatch: a condition broader than necessary admits surplus-modality interference, whereas a condition reduced too aggressively causes joint-relation loss. Because the two failures call for opposite interventions, a fixed conditioning policy cannot avoid both. We propose Minimum-Sufficient Decoding (MSD), a training-free framework that chooses the modality condition supplied to the final answer generation pass of a single frozen model. MSD first estimates a model-induced belief over the question's modality requirement, then applies an asymmetric risk rule that keeps the joint condition whenever reduction is judged unsafe. When reduction is admissible, MSD selects an approximately minimum-sufficient condition from audio-only, video-only, and joint candidates, and rejects audio-only choices that the backbone cannot support reliably. MSD adds no trainable parameters, never combines or edits answer token logits, and costs two constrained single-token passes on top of one ordinary generation pass. Across three frozen audio-visual backbones and two hallucination benchmarks, MSD raises overall accuracy over Full-AV decoding by up to 12.2 points on CMM and 9.2 points on AVHBench and outperforms the strongest inference-time baseline on every backbone-benchmark pair.",
+  "abstractSha256": "412422390aedf30edbcb610ad48de19d5754d7bf5a45e6a9c6640b1d6d6a4bdd",
+  "arxivId": "2612.02269",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.02269v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.tool-augmentation",
+          "label": "工具增强与约束解码"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.hallucination-faithfulness",
+          "label": "幻觉与忠实度"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "工具增强与约束解码",
+      "primaryMethodId": "method.tool-augmentation",
+      "primaryTask": "音视频问答",
+      "primaryTaskId": "task.av-question-answering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Nanyang Technological University, College of Computing and Data Science, Singapore"
+      ],
+      "name": "Fuyao Zhang"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, College of Computing and Data Science, Singapore"
+      ],
+      "name": "Wei Yang Bryan Lim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对固定联合条件在单模态可答问题上引入干扰、在关系型问题上不可或缺的矛盾，最小充分解码用同一冻结模型的两次单轮次判定选出近似最小充分的单条件做最终生成，在三个冻结主干上较联合解码最高提升 12.2 个百分点与 9.2 个百分点，代价是两次预填充开销且增益依赖主干模态能力。",
+  "originalTitle": "Minimum-Sufficient Decoding for Hallucination Mitigation in Audio-Visual LLMs",
+  "pdfUrl": "https://arxiv.org/pdf/2612.02269v1.pdf",
+  "readerTitle": "按问题选择模态条件的最小充分解码",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

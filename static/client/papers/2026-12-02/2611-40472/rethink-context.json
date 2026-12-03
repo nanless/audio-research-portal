@@ -1,0 +1,122 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.40472v1",
+  "abstract": "Generating narrated explainer videos by writing executable animation code yields sharp typography, crisp vector diagrams, and exact mathematical visuals, yet existing declarative pipelines and native VLM agents remain slow, costly, and prone to spatial layout collisions and audio-visual drift. Analyzing multi-turn agent trajectories reveals that over two-thirds of model turns and token expenditure are consumed by mechanical bookkeeping---manual frame-offset arithmetic, pixel-level screenshot inspection, and uncached history replay---rather than high-level visual design. We propose EcoVid (Efficient code-to-Video), a carrier-agnostic, token-saving, and geometry-aware agent harness that offloads this mechanical bookkeeping to three deterministic runtime mechanisms. First, Symbolic TTS Timing Binding schedules visual transitions against symbolic sentence anchors in code and binds them to measured speech intervals at runtime, eliminating cumulative timing drift across variable speaking rates. Second, Geometry-Aware Feedback inspects the structured scene layout to deterministically flag bounding-box overlaps, shape occlusions, canvas overflows, and low contrast at zero vision-token cost, routing spatial residuals into a fast text-only repair loop before rendering video pixels. Third, Cache-Aware Context Management compacts multi-turn repair history only at discrete epoch boundaries, keeping the leading prompt prefix byte-identical across consecutive turns to maximize prefix KV-cache reuse while bounding context growth. Evaluated across a 60-topic bilingual benchmark spanning Remotion, HyperFrames, and Manim, EcoVid cuts token usage by 84% and API cost by 57%, reduces layout defects to 2.8%, and keeps animations tightly synchronized with spoken narration.",
+  "abstractSha256": "69cd0e89b83ba878a8397049e0b0fd1e064e421d81f948015a63d599211b44f6",
+  "arxivId": "2611.40472",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.40472v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.tool-augmentation",
+          "label": "工具增强与约束解码"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "application",
+          "id": "application.education",
+          "label": "教育"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "工具增强与约束解码",
+      "primaryMethodId": "method.tool-augmentation",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Zexuan Yan"
+    },
+    {
+      "affiliations": [
+        "Southern University of Science and Technology"
+      ],
+      "name": "Zhikai Wang"
+    },
+    {
+      "affiliations": [
+        "East China Normal University"
+      ],
+      "name": "Zhenkun Gao"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Yizhuo Jia"
+    },
+    {
+      "affiliations": [
+        "Nankai University"
+      ],
+      "name": "Juncheng Zhou"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Xinyu Wang"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Yuzhou Wu"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China"
+      ],
+      "name": "Jinghong Liu"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology"
+      ],
+      "name": "Yuanhuiyi Lyu"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology"
+      ],
+      "name": "Yue Ma"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Linfeng Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对代码生成讲解视频中机械记账吞掉七成词元并导致布局碰撞与音画漂移的问题，EcoVid 以符号语音绑定、几何感知校验与纪元压缩三机制在三载体上把缺陷压至 2.8% 至 6.8% 并省词元最高 84%，代价是仍需百 K 词元且个别同步单项未全面领先且无人工听测。",
+  "originalTitle": "EcoVid: Efficient Code to Video with a Token-Saving and Geometry-Aware Agent Harness",
+  "pdfUrl": "https://arxiv.org/pdf/2611.40472v1.pdf",
+  "readerTitle": "EcoVid：把定时对齐与版式检查交给确定性支架的代码生成讲解视频",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

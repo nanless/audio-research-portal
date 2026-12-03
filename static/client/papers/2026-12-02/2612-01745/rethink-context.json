@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01745v1",
+  "abstract": "Recent advances in spoken large language model (SLLM)-based full-duplex dialogue systems have enabled increasingly natural real-time interactions. However, accurate turn state prediction under streaming constraints remains a fundamental challenge, as the system must reliably distinguish interruptions, backchannels, and turn completion with limited context and low latency. Existing approaches typically rely on pipeline architectures, where voice activity detection (VAD), automatic speech recognition (ASR), and turn prediction are performed by separate modules. Such designs not only introduce additional latency but also prevent effective integration of semantic information from ASR into turn decision making, leading to suboptimal performance in streaming scenarios. In this work, we propose Gvoice-Turn, a unified streaming framework that jointly models ASR and turn state prediction within a single LLM-based architecture. Our model generates transcriptions while simultaneously predicting word-level turn state labels, enabling fine-grained and low-latency turn detection. Notably, the proposed model is lightweight (0.6B parameters) while maintaining strong performance. To support evaluation in realistic streaming settings, we construct a word-level streaming turn detection benchmark, which captures long-form conversational dynamics. Furthermore, we introduce a delayed decision mechanism with retrospective refinement, allowing the model to revise recent predictions using limited future context, thereby improving turn state accuracy with minimal additional latency.",
+  "abstractSha256": "9fa88cb1d5300eda157980337777517cd3b341340bb492bd5ded3f839ac33a9b",
+  "arxivId": "2612.01745",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01745v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多任务学习",
+    "primaryTask": "轮次切换",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.turn-taking",
+          "label": "轮次切换"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.multitask",
+          "label": "多任务学习"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多任务学习",
+      "primaryMethodId": "method.multitask",
+      "primaryTask": "轮次切换",
+      "primaryTaskId": "task.turn-taking",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Gvoice, Tencent"
+      ],
+      "name": "Hang Shao"
+    },
+    {
+      "affiliations": [
+        "Gvoice, Tencent"
+      ],
+      "name": "Jingyong Hou"
+    },
+    {
+      "affiliations": [
+        "Gvoice, Tencent"
+      ],
+      "name": "Yuanbo Fang"
+    },
+    {
+      "affiliations": [
+        "Gvoice, Tencent"
+      ],
+      "name": "Fei Jiang"
+    },
+    {
+      "affiliations": [
+        "Gvoice, Tencent"
+      ],
+      "name": "Dong Yang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对流式全双工对话中打断与附和等话轮状态难以低时延准确判断的问题，Gvoice-Turn 以交错音频文本输入加双头联合建模统一流式识别与词级状态预测，在 Easy-Turn 单句与自建长时流式基准上取得同组较优的准确率与词级状态错误率，代价是联合训练带来识别退化与小分块下对 CTC 预填和延迟回改的依赖及额外时延。",
+  "originalTitle": "Gvoice-Turn: Unified Streaming ASR and Word-Level Turn Detection with Interleaved Audio-Text LLMs",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01745v1.pdf",
+  "readerTitle": "交错音频文本如何实现统一流式识别与词级话轮检测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

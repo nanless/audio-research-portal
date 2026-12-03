@@ -1,0 +1,67 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.00226v1",
+  "abstract": "Fréchet Audio Distance (FAD) uses finite collections of audio embeddings, and FAD$_\\infty$ extrapolates scores to reduce sample-size bias. However, resampling embeddings from a fixed corpus does not supply additional independent recordings, and multiple embeddings from the same recording may be dependent. Using controlled synthetic data and real ESC-50 embeddings with known population targets, we show that frame-level FAD$_\\infty$ retains substantial finite-corpus bias, even when repeated resampling improves the extrapolation fit. On ESC-50 embeddings, recording-level bootstrap correction reduces RMSE from $0.7740$ for FAD$_\\infty$ to $0.2670$ at $K=128$ recordings, with similar gains at larger budgets. We further show that estimation accuracy varies substantially with recording allocation at a fixed embedding count. Although recording-level correction reduces estimation error, it does not consistently improve close FAD rankings. These results support accounting for recording structure when correcting finite-corpus FAD estimates and interpreting comparisons across recording budgets.",
+  "abstractSha256": "de2a6f92474cd5cd2fbf9dcc4769e704021d1cae47b6800ece3c8bf5a900733b",
+  "arxivId": "2612.00226",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.00226v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "音频质量评估",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-quality",
+          "label": "音频质量评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.formal-analysis",
+          "label": "形式化分析"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.environmental",
+          "label": "环境声"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "统计分析",
+      "primaryMethodId": "method.statistical-analysis",
+      "primaryTask": "音频质量评估",
+      "primaryTaskId": "task.audio-quality",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Stanford University, USA"
+      ],
+      "name": "Aris J. Aristorenas"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文揭示帧级 FAD∞ 因固定录音库而残留有限语料偏置并提出按录音分组的自助校正，在 ESC-50 上将 K = 128 时 RMSE 从 0.7740 降至 0.2670 ，代价是仍残留偏置且不能保证改善小差距排序。",
+  "originalTitle": "Finite-Corpus Bias in Extrapolated Fréchet Audio Distance",
+  "pdfUrl": "https://arxiv.org/pdf/2612.00226v1.pdf",
+  "readerTitle": "有限录音库下外推型 FAD 的偏置与录音级校正",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

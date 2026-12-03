@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.40966v1",
+  "abstract": "In automotive engineering, Miles Per Gallon (MPG) captures the economic efficiency of a car and BHP-Per-Tonne captures dynamic performance, providing interpretable and indispensable ratios. Here, we introduce corresponding efficiency ratio metrics for speech enhancement, leveraging parameter count and latency respectively. These intuitive efficiency metrics capture the various trade-offs in speech enhancement, thereby elucidating (and re-arranging) benchmark rankings. In the process, we briefly introduce a Very Efficient Low Latency Speech Enhancement (VELLSE) model designed according to these efficiency metrics. We demonstrate state-of-the-art results on the VoiceBank-DEMAND benchmark across both lightweight and heavyweight classes of model.",
+  "abstractSha256": "3f76798fc8e1efc98969df7ebe4b86a6594f6f875425b53546087dda0433bc64",
+  "arxivId": "2611.40966",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.40966v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音增强",
+    "rankBucket": "后50%",
+    "score": 5.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-enhancement",
+          "label": "语音增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "语音增强",
+      "primaryTaskId": "task.speech-enhancement",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Andrew J. R. Simpson"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Fabio Ritrovato"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对实时语音增强中性能随延迟与规模增长而难以兼顾感知阈值的问题，本文提出以百万参数与毫秒为分母的效率比值并研制在 48 kHz 下延迟为 1.98 ms 的时域模型 VELLSE，在 VoiceBank-DEMAND 双组基准上以 PESQ 为 3.18 与延迟效率高出约两个数量级的成绩居首，代价是未经高通修正的可懂度偏低、轻量级尺寸效率仅居中游且缺人工听测与公开复现资源。",
+  "originalTitle": "Miles Per Gallon: Efficiency Metrics & Preliminary Benchmarking Results for Very Efficient Low Latency Speech Enhancement",
+  "pdfUrl": "https://arxiv.org/pdf/2611.40966v1.pdf",
+  "readerTitle": "每加仑英里数：语音增强的效率比与超低延迟基准",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.02230v1",
+  "abstract": "Co-speech gestures are essential for expressive virtual humans, yet generating semantically meaningful gestures, i.e.~the iconic, metaphoric, and deictic movements that convey aspects of spoken content, remains challenging. While recent methods generate convincing beat gestures, semantic gestures are underrepresented in motion-capture corpora and require language understanding that is difficult to learn from only a few dozen hours of paired speech-motion training data. We address semantic gesture generation from a representation-learning perspective. Instead of learning semantic representations solely from limited gesture corpora, we leverage pretrained speech and language foundation models and adaptively fuse prosodic and semantic cues for gesture synthesis. This improves gesture realism by 3.6% (Frechet Gesture Distance 0.55->0.53) over the state-of-the-art EMAGE baseline while preserving speech synchrony. Beyond semantic conditioning, we systematically investigate the role of the underlying discrete motion representation by comparing a learned-codebook tokenizer (VQ-VAE) with parameter-free Finite Scalar Quantization (FSQ). Our results reveal a counterintuitive trade-off: although FSQ reconstructs motion substantially more accurately (up to 43.6\\% lower vertex error), it consistently produces less realistic gestures. This demonstrates that representations optimized for motion reconstruction are not necessarily well suited for generative modeling. Together, our findings identify two distinct bottlenecks in semantic gesture generation: representing semantic meaning and the representation of motion itself. Addressing either representation in isolation is insufficient, highlighting the need to jointly consider semantic and motion representations when designing realistic co-speech gesture generation systems.",
+  "abstractSha256": "05389e1642d3265a10e6e2c41753c4060d55763fb7138ac3a59b8db542ed5915",
+  "arxivId": "2612.02230",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.02230v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "语音驱动手势生成",
+    "rankBucket": "后50%",
+    "score": 5.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-driven-gesture",
+          "label": "语音驱动手势生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.vector-quantization",
+          "label": "向量量化"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "语音驱动手势生成",
+      "primaryTaskId": "task.speech-driven-gesture",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "FU Berlin, Berlin, Germany"
+      ],
+      "name": "Fahad Ahmad"
+    },
+    {
+      "affiliations": [
+        "Fraunhofer HHI & Humboldt Univ., Berlin, Germany"
+      ],
+      "name": "Peter Eisert"
+    },
+    {
+      "affiliations": [
+        "Fraunhofer HHI, Berlin, Germany"
+      ],
+      "name": "Anna Hilsmann"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对配对动作捕捉稀缺导致语义手势难学的问题，SAGE 冻结 WavLM 与 Llama2-7B 并以交叉注意力融合韵律与语义，在 BEAT2 Speaker 2 上以 VQ-VAE 取得 0.53 的 FGD 较 EMAGE 基线提升 3.6% 并保持同步，代价是重建误差低 43.6% 的 FSQ 反而真实感更差且结论仅依赖自动指标而无人工听测。",
+  "originalTitle": "SAGE: Semantic-Aware Gesture gEneration from Multi-modal Encoders",
+  "pdfUrl": "https://arxiv.org/pdf/2612.02230v1.pdf",
+  "readerTitle": "SAGE：以冻结语音与语言基础模型生成语义手势",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

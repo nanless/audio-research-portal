@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.41510v1",
+  "abstract": "We fine-tuned automatic speech recognition models with differing zero-shot Cantonese accuracy on 6.3 hours of scripted speech from the Cantonese Life Scenarios corpus. Our W500 submission adapts Whisper-small, a weak zero-shot recognizer, via source-conditional two-stage fine-tuning. WenetSpeech-Yue steps update only the encoder and alternate with competition steps that update the full model. On the official 200-utterance blind test, W500 scored 69.49 with a character error rate (CER) of 24.73%. Under unified symmetric scoring, it reached 8.09% CER on the 1,900-utterance public in-domain set, also used to determine Stage 2 eligibility, and cut CER from 62.69% zero-shot to 25.04% on three independent spontaneous conversations in MagicData-Conv. Across 12 Whisper runs, validation and in-domain test results ranked LoRA and full fine-tuning differently. Scaling beyond medium yielded little validation gain. Traditional/simplified script mismatch drove unnormalized out-of-domain errors. In a three-seed control matched for exposure to external MDCC audio, freezing the decoder on external steps lowered validation accuracy without reducing conversational CER relative to mixed-batch training. For Qwen3-ASR, a strong zero-shot Cantonese recognizer, ChinaVoices LoRA on the same scripted speech lowered 1.7B in-domain CER from 9.69% to 3.31% but raised MagicData-Conv CER from 9.09% to 14.12%. A tenfold learning-rate reduction to 1e-5 preserved the in-domain gain and cut the increase in conversational CER by 47% at 1.7B and 78% at 0.6B. Replicating all 17 Qwen3-ASR runs on different hardware and testing on the public WSYue-ASR-eval benchmark reproduced the degradation and monotonic ordering across learning rates. Excess conversational error persisted after normalizing numerals and written variants. Code and the W500 checkpoint are public, and per-utterance predictions are available.",
+  "abstractSha256": "db0fd38c63d6c5f4428a57413aeede6244c0927a20104bb277835e618d58916e",
+  "arxivId": "2611.41510",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.41510v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "SFT",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.sft",
+          "label": "SFT"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.low-resource",
+          "label": "低资源"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "SFT",
+      "primaryMethodId": "method.sft",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Hong Kong SAR, China"
+      ],
+      "name": "Shun Cheung"
+    },
+    {
+      "affiliations": [
+        "Dark Unit AI Limited"
+      ],
+      "name": "Victor Lam"
+    },
+    {
+      "affiliations": [
+        "Dark Unit AI Limited"
+      ],
+      "name": "Xihui Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在 6 小时剧本粤语上，按源切换解码器掩码的 W500 让弱先验 Whisper-small 口语 CER 从 62.69% 降至 25.04%，而同一剧本的 ChinaVoices LoRA 让强先验 Qwen3-ASR-1.7B 域内从 9.69% 降至 3.31% 却使口语从 9.09% 升至 14.12%，将学习率降低十倍可保留域内并大幅收窄域外损失。",
+  "originalTitle": "When Does Fine-Tuning Hurt? Cross-Domain Generalization in Low-Resource Cantonese ASR",
+  "pdfUrl": "https://arxiv.org/pdf/2611.41510v1.pdf",
+  "readerTitle": "微调何时有害：低资源粤语识别中的跨域泛化",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

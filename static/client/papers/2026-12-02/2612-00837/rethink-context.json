@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.00837v1",
+  "abstract": "Learnable channel weighting can turn a microphone array into the single input of an end-to-end speech recognizer, but it is unclear what such a weighting learns under joint training and whether its gain over a fixed reference channel comes from the learned weights. We study a weighting that scores every microphone at every time frequency bin from its own log-magnitude with a shared network, and forms a complex sum weighted by a soft per-bin selection, without cross-channel phase or array geometry. We measure the trained score maps, derive sufficient conditions under which the soft selection becomes a copy of the loudest microphone, describe how a microphone gain moves that choice, and compare the learned weighting with fixed per-bin rules trained from scratch. On AISHELL-4 and AliMeeting, the trained score maps are provably strictly increasing on the observed log-magnitude range, so the weights collapse to a near one-hot copy of the loudest microphone in each bin; with zero reference bias, a 0.35~dB lead forces the selection weight above 0.997. A frozen copy of the maximum with no score network reaches a character error rate (CER) comparable to that of the learned weighting, 39.27% against 39.44% on AISHELL-4 and 29.86% against 29.72% on AliMeeting, well below a matched reference channel (43.62% and 34.63%--36.11%), with no consistent advantage for the learned score across seeds. The second-largest magnitude and the across-microphone mean also keep most of this gain.",
+  "abstractSha256": "26c4712310571677abd63d980c5fe3dbc8615d5b03449115892dee4d6b8c749f",
+  "arxivId": "2612.00837",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.00837v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.formal-analysis",
+          "label": "形式化分析"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multichannel",
+          "label": "多通道"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Zhejiang Lab, Hangzhou, China"
+      ],
+      "name": "Jian Zhu"
+    },
+    {
+      "affiliations": [
+        "Zhejiang Lab, Hangzhou, China"
+      ],
+      "name": "Jun Sun"
+    },
+    {
+      "affiliations": [
+        "Zhejiang Lab, Hangzhou, China"
+      ],
+      "name": "LinYao Yang"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China, Hefei, China"
+      ],
+      "name": "Lei Liu"
+    },
+    {
+      "affiliations": [
+        "Huazhong University of Science and Technology, Wuhan, China"
+      ],
+      "name": "Chang Tang"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China, Hefei, China"
+      ],
+      "name": "Li-Rong Dai"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文追问联合训练的逐频点麦克风加权学到什么，证明单调评分迫使柔性选择塌缩为最响拷贝，冻结最大值以无评分网络在 AISHELL-4 与 AliMeeting 上达到与可学习加权相近的字符错误率，但增益集中于 2 dB 内小领先频点并包含不可忽略的电平效应。",
+  "originalTitle": "Collapse of Learned Per-Bin Microphone Array Weighting in Multi-Channel Speech Recognition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.00837v1.pdf",
+  "readerTitle": "可学习逐频点麦克风加权为何塌缩为最响通道拷贝",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

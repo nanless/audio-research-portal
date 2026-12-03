@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01075v1",
+  "abstract": "Reward fine-tuning adapts a diffusion model to rewards combined with fixed weights and to a fixed degree of specialization. However, both are preferences that vary with the user and the prompt in practice. We present DIAL (Diffusion post-training for Inference-time Adjustable aLignment), an online method that learns a single model conditioned on two controls chosen at inference time. The reward importance weights the rewards, and the strength sets how far the model departs from the pre-trained model. To this end, we modify an existing online reinforcement learning method in three ways. We reparameterize its objective so that the model can also be trained at zero strength, compute the reward scale once from the pre-trained model, and anchor the trained model to the pre-trained one. We theoretically show that, with these modifications, each pair of control values specifies a stationary policy of training. Moreover, for small strengths, the distribution that maximizes the weighted reward under a KL penalty toward the pre-trained model approximately satisfies the stationary condition, and a larger strength corresponds to a weaker penalty. Experiments on text-to-image and video-to-audio generation show that the two controls change the samples as intended. At full strength, the model is competitive with dedicated multi-reward methods.",
+  "abstractSha256": "da0bd4a163e315489fc541128522f4a7bb9cdb054a640ec9999a53a57708f377",
+  "arxivId": "2612.01075",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01075v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "强化学习",
+    "primaryTask": "视频到声音生成",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-to-audio",
+          "label": "视频到声音生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "强化学习",
+      "primaryMethodId": "method.reinforcement",
+      "primaryTask": "视频到声音生成",
+      "primaryTaskId": "task.video-to-audio",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Masato Ishii"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Akio Hayakawa"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Takashi Shibuya"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Yuki Mitsufuji"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对固定权重与固定特化难以适应用户偏好的问题，本文提出以奖励权重与偏离强度为条件的单模型在线微调方法，满强度下与专用多奖励方法相当，代价是大强度超出理论一阶范围且依赖自动评价。",
+  "originalTitle": "DIAL: Diffusion Post-Training for Inference-Time Adjustable Alignment by Reward Importance and Strength",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01075v1.pdf",
+  "readerTitle": "双控制扩散微调：权重与强度在推理时可调",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

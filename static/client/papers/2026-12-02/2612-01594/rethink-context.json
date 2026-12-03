@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01594v1",
+  "abstract": "Modern neural speech systems bind a strong generator to its jointly trained acoustic decoder. We ask whether a strictly frozen speech generator can instead drive an independently pretrained, frozen neural acoustic decoder through a tiny learned interface, without retraining either endpoint. We show that a compact feedforward temporal bridge (no attention, diffusion, or recurrence, and at most one frame / 80 ms of lookahead) suffices to map free-running generative trajectories across heterogeneous frame rates and coding manifolds, using only ~0.1% (down to 0.007%) of the combined endpoint parameters. (1) Low-cost stitching. Across eight pairings of six generators and three frozen decoders spanning FSQ-iSTFT, RVQ, and Mel-iSTFT paradigms, sub-0.2% bridges let a frozen generator inherit an external decoder's strengths, e.g., LiquidCodec's 17.7x faster CPU decoding for Qwen3-TTS at <2% bridge overhead, or Vocos's fidelity for Audio8-TTS. (2) What makes stitching work. Deeply fused source taps and warm-start adaptation enable near-native intelligibility, whereas early semantic-speaker decoupling and coarse multi-frame latent patches break it. A controlled Qwen3-TTS -> LiquidCodec study shows why the bridge can be so small: single-frame maps already explain most target variance, the correspondence is frame-local, and 5 h of data trained for about six minutes on one GPU nearly matches the full 25 h pool. (3) Downstream deployment. Removing the decoding bottleneck enables generator-side co-optimization that reaches 6.1x-7.4x speedups on ARM64 CPUs. These results suggest a modular, mix-and-match path for speech and omni-modal foundation models.",
+  "abstractSha256": "0c8cde3bb58ecc967b1fdaa80693d89d6015fae468398b1cb45c17a4a89fa5a9",
+  "arxivId": "2612.01594",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01594v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Adapter",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.adapter",
+          "label": "Adapter"
+        },
+        {
+          "facet": "method",
+          "id": "method.quantization",
+          "label": "模型量化"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.on-device",
+          "label": "端侧运行"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "Adapter",
+      "primaryMethodId": "method.adapter",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Shengjie Chen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Bohan Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文证明仅训练占冻结端点 0.007% 至 0.16% 的前馈时域桥即可让冻结生成器驱动冻结外部解码器，在 Qwen 到液态配对上以总误差 1.18% 接近原生并继承 17.70 倍解码加速，而端侧分组折叠达 6 倍以上加速的代价是音色相似度与预测自然度下降且未经人工听测验证。",
+  "originalTitle": "Can a Voice Change Its Medium? A 0.1%-Parameter Bridge Between Frozen Speech Giants",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01594v1.pdf",
+  "readerTitle": "冻结语音巨模型经由极窄桥互换声学介质",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

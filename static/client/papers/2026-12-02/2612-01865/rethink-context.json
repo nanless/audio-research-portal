@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01865v1",
+  "abstract": "Audio-visual (AV) deepfake detectors have become increasingly effective by exploiting temporal coherence between speech and facial motion. In this paper, we show that this strength can also become a shared vulnerability: many AV detectors appear to rely on similar cross-modal synchronization statistics as discriminative cues. Motivated by this observation, we propose a coherence-guided adversarial attack that manipulates alignment priors. Specifically, we construct a local cross-modal alignment distribution from pre-trained AV encoders and characterize it with two complementary terms: expected absolute deviation from the temporal center, which captures off-center synchronization, and alignment entropy, which captures diffuse or uncertain correspondence. We combine these terms into a unified coherence score and optimize it directly to generate bounded joint perturbations on both video and audio. Experiments on FakeAVCeleb show that the proposed method substantially degrades representative AV deepfake detectors while preserving perceptual quality. Beyond attack effectiveness, our results highlight cross-modal coherence as a potential robustness bottleneck in AV deepfake detection.",
+  "abstractSha256": "b3ec960bc4e48c550d085ffc6a9a3bdeaed08bbe731bdf00dc13d11be639627f",
+  "arxivId": "2612.01865",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01865v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对抗攻击构造",
+    "primaryTask": "音频系统攻击与防御",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-system-attack-defense",
+          "label": "音频系统攻击与防御"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-deepfake",
+          "label": "音频深度伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.adversarial-attack",
+          "label": "对抗攻击构造"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对抗攻击构造",
+      "primaryMethodId": "method.adversarial-attack",
+      "primaryTask": "音频系统攻击与防御",
+      "primaryTaskId": "task.audio-system-attack-defense",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shenzhen Campus of Sun Yat-sen University, Peng Cheng Laboratory, Shenzhen, China"
+      ],
+      "name": "Jiawei Liang"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Campus of Sun Yat-sen University, Shenzhen, China"
+      ],
+      "name": "Xinle Wang"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Campus of Sun Yat-sen University, Shenzhen, China"
+      ],
+      "name": "Xianghao Jiao"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Campus of Sun Yat-sen University, Peng Cheng Laboratory, Shenzhen, China"
+      ],
+      "name": "Xiaochun Cao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对音视频伪造检测器共同依赖唇音同步统计这一可利用捷径，提出仅优化冻结编码器导出的中心偏离与对齐熵合成的一致性分数的双模态有界攻击，在 FakeAVCeleb 上使 SpeechForensics 平均下降 0.646 的 AP 与 0.849 的 AUC ，代价是视觉主导且在仅音频伪造等类别上迁移减弱且缺乏人工听测验证。",
+  "originalTitle": "Exploiting Cross-Modal Coherence Shortcuts: Adversarial Attacks on Audio-Visual Deepfake Detection",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01865v1.pdf",
+  "readerTitle": "跨模态一致性捷径的双向攻击解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,106 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.00215v1",
+  "abstract": "Removing an object from interactions changes the state of the world, and a different state leads to a different future: other objects could take new paths, contact new objects of different materials, and make new sounds. Recent video object removal methods begin to delete an object together with some of its effects: if a hand were deleted, the balloon it held would float up. However, these models fail when the removal leads to new contacts with different objects, and they do not generate the sounds of these new contacts. We introduce physically grounded audio-visual object removal, a new task that requires the edited audio and video to follow the causal consequences described in the removal instruction consistently with mechanics and acoustics. To observe how the same scene evolves from different world states, we simulate each scene with and without the target object in Isaac Sim and solve for the sound with modal synthesis and a GPU-accelerated wave solver. From these simulations, we build IsaacWave, the first dataset of its kind, with 49.6 hours of audio and video counterfactual pairs. We then train GRAVITY by fine-tuning a pretrained joint audio-video diffusion model (LTX-2.5) on IsaacWave and using two control branches to condition the model on a visual mask and an audio mask. On simulated scenes, given the same instructions, GRAVITY generates the new contacts and their sounds more faithfully than video removal, audio-visual editing, and cascaded methods, including those fine-tuned on IsaacWave. Trained only in simulation, GRAVITY generalizes what it learns to recordings of the real world. Removing an object is one of many ways to change the state of the world. We will release IsaacWave and we hope it will serve as a testbed for research on audio-visual world models.",
+  "abstractSha256": "839dabbd2aff9a1cd527cea0ad91417a40f8a6be89eb1c5b26b4d5f3f60ff761",
+  "arxivId": "2612.00215",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.00215v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "音频编辑",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-editing",
+          "label": "音频编辑"
+        },
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "扩散模型",
+      "primaryMethodId": "method.diffusion",
+      "primaryTask": "音频编辑",
+      "primaryTaskId": "task.audio-editing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Texas at Dallas"
+      ],
+      "name": "Zijun Cui"
+    },
+    {
+      "affiliations": [
+        "ELLIS Institute Finland",
+        "Aalto University"
+      ],
+      "name": "Weiguo Pian"
+    },
+    {
+      "affiliations": [
+        "University of Toronto"
+      ],
+      "name": "Kai Wang"
+    },
+    {
+      "affiliations": [
+        "University of Texas at Dallas"
+      ],
+      "name": "Saksham Singh Kushwaha"
+    },
+    {
+      "affiliations": [
+        "Adobe Research"
+      ],
+      "name": "Sayan Nag"
+    },
+    {
+      "affiliations": [
+        "ELLIS Institute Finland",
+        "Aalto University"
+      ],
+      "name": "Qi Chen"
+    },
+    {
+      "affiliations": [
+        "Adobe Research"
+      ],
+      "name": "Kuldeep Kulkarni"
+    },
+    {
+      "affiliations": [
+        "University of Texas at Dallas"
+      ],
+      "name": "Yapeng Tian"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对移除物体后剩余物体会产生新轨迹新接触与新声音而现有方法只会补背景或保留原声的问题，论文构建 49.6 小时的 IsaacWave 反事实仿真并微调 22B 参数联合扩散模型 GRAVITY ，以可视与音频双掩码分支引导生成，在仿真真值上以 28.00 的峰值信噪比， 0.74 的对数谱距离与 0.716 的对比物理响应分数全面领先并在 52 对真实录制上获得 93.3% 的人耳总体偏好，代价是依赖显式后果指令与精确掩码且采样延迟与显存开销原文未披露。",
+  "originalTitle": "GRAVITY: Physically Grounded Audio-Visual Object Removal",
+  "pdfUrl": "https://arxiv.org/pdf/2612.00215v1.pdf",
+  "readerTitle": "删物改写因果： GRAVITY 如何生成新的碰撞轨迹与声音",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

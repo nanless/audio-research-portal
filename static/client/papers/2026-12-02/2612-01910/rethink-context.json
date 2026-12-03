@@ -1,0 +1,104 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01910v1",
+  "abstract": "Traditional noise-robust speaker verification methods uniformly denoise noisy speech with a front-end speech enhancement module, either pretrained or trained from scratch, before extracting speaker embeddings. Recent studies have shown promising results using dual-branch architectures to disentangle speaker information from noise through an auxiliary selfreconstruction task. However, self-reconstruction alone does not explicitly prevent the noise branch from retaining speaker information, potentially providing a shortcut that undermines the disentanglement. To address this limitation, we propose a Cross-Reconstruction framework based on independently augmented views of the same speech segment for Noise Disentanglement (CRND). Two lightweight encoders separately encode noisy speech and the corresponding injected noise. The speech representation extracted from one noisy view is combined with the noise representation associated with another view to reconstruct the latter's input features, encouraging the speech encoder to preserve speaker information shared across views while reducing noise dependence. The resulting speech representation is subsequently fed into a speaker encoder for supervised speaker classification. Meanwhile, a multi-view contrastive objective further promotes embedding consistency across noisy views while enhancing interspeaker separation. Experimental results on multiple noisecontaminated datasets demonstrate the effectiveness of the proposed framework across diverse noise conditions.",
+  "abstractSha256": "bef5f00ac0c1986c51ed265a121e62c3d64330a1590d0771b0edc807bca71bc0",
+  "arxivId": "2612.01910",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01910v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "生成模型",
+    "primaryTask": "说话人验证",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speaker-verification",
+          "label": "说话人验证"
+        },
+        {
+          "facet": "method",
+          "id": "method.generative",
+          "label": "生成模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "生成模型",
+      "primaryMethodId": "method.generative",
+      "primaryTask": "说话人验证",
+      "primaryTaskId": "task.speaker-verification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University, Hong Kong SAR"
+      ],
+      "name": "Chong-Xin Gan"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University, Hong Kong SAR"
+      ],
+      "name": "Youzhi Tu"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical Engineering, Stanford University, Stanford, CA 94305, USA"
+      ],
+      "name": "Zhe Li"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University, Hong Kong SAR"
+      ],
+      "name": "Zezhong Jin"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University, Hong Kong SAR"
+      ],
+      "name": "Lishi Zuo"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University, Hong Kong SAR"
+      ],
+      "name": "Man-Wai Mak"
+    },
+    {
+      "affiliations": [
+        "Center for Speech Technology Research, The University of Edinburgh, United Kingdom"
+      ],
+      "name": "Peter Bell"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University, Hong Kong SAR"
+      ],
+      "name": "Kong Aik Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对含噪说话人确认中自重构无法约束分支分工的问题，所提跨视角交换重构加多视角对比方法在域内平均等错误率 4.41% 与域外平均 3.99% 取得最低平均，代价是训练需要噪声参考与多视角重构计算且人声极低信噪比仍高达 42.4%。",
+  "originalTitle": "Noise Disentanglement via Cross-Reconstruction for Noise-Robust Speaker Verification",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01910v1.pdf",
+  "readerTitle": "交叉重构解耦噪声的含噪说话人确认方法解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

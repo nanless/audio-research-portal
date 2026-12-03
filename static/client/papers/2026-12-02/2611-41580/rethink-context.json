@@ -1,0 +1,125 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.41580v1",
+  "abstract": "Multimodal agents that interact with users over days or months must remember not only what was said, but also what was shown, heard, and played. Current memory benchmarks offer limited modality coverage and often rely on aggregate scores that conflate retrieval and answer-generation errors. We introduce OmniMemBench, a long-term memory benchmark of multi-session dialogues that interleave images, audio, and video, with 103 characters and 6,655 QAs across eight task types and four context tiers. An anti-leakage pipeline filters out questions that a text-only model can answer from the dialogue alone. Two LLM-judged retrieval metrics, Clue Coverage and Entry Relevance, score the retrieved content rather than entry IDs, so RAG and memory systems can be diagnosed on the same scale. Injecting unrelated distractor sessions scales the context from 128K to 1M tokens while keeping the evidence and answers fixed. We evaluate 13 pipeline configurations and seven full-context models with GLM-5.2 as the judge, and validate its answer and retrieval scores against independent human annotations. The strongest full-context models score highest overall, while simple retrieval remains better at single-hop fact lookup. Converting media to captions works better than indexing raw media in all four methods that support both, yet case studies show that captions can drop perceptual details, raw-media retrieval can miss the required entry, and the QA model can misread correctly retrieved media. Retrieving more entries improves QA, whereas a larger model for memory construction brings no consistent gain. OmniMemBench provides a common testbed for studying how multimodal agents retain, retrieve, and use past information. The evaluation code (https://github.com/jshmshijh/OmniMemBench) and benchmark dataset (https://huggingface.co/datasets/jshmsjh/OmniMemBench) are publicly available.",
+  "abstractSha256": "710561e06122cd3ea00d52ba1634fc3d6c29ff50e51fdee8e1dc10e407e957a1",
+  "arxivId": "2611.41580",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.41580v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前25%",
+    "score": 8.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "音视频问答",
+      "primaryTaskId": "task.av-question-answering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Junhan Shi"
+    },
+    {
+      "affiliations": [
+        "Tongyi Lab, Alibaba Group",
+        "Nanjing University"
+      ],
+      "name": "Qiyi Wang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Zhenning Shi"
+    },
+    {
+      "affiliations": [
+        "Tongyi Lab, Alibaba Group"
+      ],
+      "name": "Xiongwei Wu"
+    },
+    {
+      "affiliations": [
+        "Tongyi Lab, Alibaba Group",
+        "School of Future Technology, University of Chinese Academy of Sciences"
+      ],
+      "name": "Ming Ma"
+    },
+    {
+      "affiliations": [
+        "Tongyi Lab, Alibaba Group"
+      ],
+      "name": "Baoqi Pei"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University",
+        "Peng Cheng Laboratory"
+      ],
+      "name": "Yong Jiang"
+    },
+    {
+      "affiliations": [
+        "Peng Cheng Laboratory"
+      ],
+      "name": "Qing Li"
+    },
+    {
+      "affiliations": [
+        "Tongyi Lab, Alibaba Group"
+      ],
+      "name": "Weigao Sun"
+    },
+    {
+      "affiliations": [
+        "Tongyi Lab, Alibaba Group"
+      ],
+      "name": "Yiran Zhong"
+    },
+    {
+      "affiliations": [
+        "Tongyi Lab, Alibaba Group"
+      ],
+      "name": "Steven Hoi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多会话图像、音频与视频记忆缺少可比评测的问题，OmniMemBench 以 103 个角色、 6,655 道可追踪题目与内容型检索指标比较 13 种流程配置与全上下文模型，发现最强全上下文模型总体领先而简单检索在单跳查找更准，但字幕转换与检索深度等增益伴随细节丢失与耗时代价。",
+  "originalTitle": "OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory",
+  "pdfUrl": "https://arxiv.org/pdf/2611.41580v1.pdf",
+  "readerTitle": "长期多模态记忆评测 OmniMemBench 存检用的可比检验",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

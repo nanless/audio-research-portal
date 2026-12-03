@@ -1,0 +1,69 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.02041v1",
+  "abstract": "Classical array processing for indoor sound source localization relies on near free-field propagation, a dominant direct path, and an array aperture on the order of the wavelength. Indoors, reverberation and multipath break the first two assumptions, and the compact arrays of robots and wearables break the third. Most buildings, however, have a floor plan, which makes it possible to simulate the channel from a candidate source to the receiver instead of estimating it from the recordings alone. Floor plans omit furniture, partitions, and other obstacles, so simulating the plan as drawn can consistently favor a wrong location. We present Auris, which uses the floor plan as a prior rather than as ground truth: it represents the missing geometry with Gaussian primitives and optimizes them jointly with the source position to explain all recordings. Through acoustic reciprocity, a fixed set of receiver-side wave simulations scores every candidate position at once, without knowing the emitted signal. A penalty on added geometry keeps wrong source hypotheses from matching the recordings by inventing structure around them. We evaluate Auris in simulation and on real recordings from Meta Aria smart glasses. On simulated floors where the plan alone is misled, Auris gets within 1 m of the source by a median of stop 5, versus stop 8 or later for the other methods, with a mean error near 2.4 m, versus over 4 m for array-processing baselines. On one real walk it finishes 1.0 m from the source, while the plan alone points 10.4 m away. Since physics is applied at inference time, a new building needs only its floor plan and no training data.",
+  "abstractSha256": "f5eb65ff4677faec25b11cc5f485fe60e55839b75f79d37eb7491f35749de39f",
+  "arxivId": "2612.02041",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.02041v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "声源定位",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.localization",
+          "label": "声源定位"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.microphone-array",
+          "label": "麦克风阵列"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "声源定位",
+      "primaryTaskId": "task.localization",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Maryland, Department of Computer Science, College Park, Maryland, USA"
+      ],
+      "name": "Danyil Butkovskyi"
+    },
+    {
+      "affiliations": [
+        "University of Maryland, Department of Computer Science, College Park, Maryland, USA"
+      ],
+      "name": "Harshvardhan Takawale"
+    },
+    {
+      "affiliations": [
+        "University of Maryland, Department of Computer Science, College Park, Maryland, USA"
+      ],
+      "name": "Nirupam Roy"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对室内混响与小孔径导致常规阵列定位失效的问题，Auris 把可微波动模拟放进感知循环并为每个声源假设补学缺失几何，在 75 个可达仿真户型上以中位第 5 站进入 1 m 内并在真实眼镜行走中把终点误差从 10.4 m 降到 1.0 m，代价是新建筑虽免训练但当前计算为离线运行且一次只假设单个周期信标。",
+  "originalTitle": "Auris: Indoor Sound Source Localization by Learning What the Floor Plan Leaves Out",
+  "pdfUrl": "https://arxiv.org/pdf/2612.02041v1.pdf",
+  "readerTitle": "平面图缺家具时如何用波动模拟与高斯基元定位室内声源",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.02017v1",
+  "abstract": "Large-scale mined parallel speech corpora are crucial for end-to-end speech-to-speech translation (S2ST), but frequently contain global mismatches and local omissions that degrade S2ST performance but are not captured by a single utterance-level quality score. We decompose paired-speech alignment into two complementary likelihood-based criteria over discrete target units. The grounding score (GS) measures the likelihood gain from source conditioning over a target-only unit language model, while the source dependence score (SDS) aggregates the lower-tail likelihood change caused by masking local source windows. Separately adapted speech-to-unit models produce continuous, interpretable scores that are standardized and combined for data ranking. Experiments on CVSS-C and SpeechMatrix show improvements over unfiltered training, yielding gains of 1.19 ASR-BLEU on FR-EN and 2.19 ASR-BLEU on DE-EN.",
+  "abstractSha256": "84bbfed8d3c392133c0bf5bfa805609344096d025341dabf7f569bc205fe0d4f",
+  "arxivId": "2612.02017",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.02017v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "偏好优化",
+    "primaryTask": "语音到语音翻译",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-to-speech-translation",
+          "label": "语音到语音翻译"
+        },
+        {
+          "facet": "method",
+          "id": "method.preference-optimization",
+          "label": "偏好优化"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "偏好优化",
+      "primaryMethodId": "method.preference-optimization",
+      "primaryTask": "语音到语音翻译",
+      "primaryTaskId": "task.speech-to-speech-translation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Data Science, The Chinese University of Hong Kong, Shenzhen, China"
+      ],
+      "name": "Qixu Chen"
+    },
+    {
+      "affiliations": [
+        "School of Artificial Intelligence, The Chinese University of Hong Kong, Shenzhen, China"
+      ],
+      "name": "Satoshi Nakamura"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对挖矿并行语音中整句单一分数无法区分全局失配与局部漏译的问题，本文用接地得分与来源依赖得分两个轻量连续似然得分加权排序过滤数据，在法语到英语上比未过滤高 1.19 分、在德语到英语上高 2.19 分，代价是来源依赖需多窗口遮蔽前向且最优权重随语言变化。",
+  "originalTitle": "Grounding and Source Dependence: Complementary Alignment Scoring for S2ST Data Filtering",
+  "pdfUrl": "https://arxiv.org/pdf/2612.02017v1.pdf",
+  "readerTitle": "接地与来源依赖：面向语音到语音翻译数据过滤的互补对齐打分",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

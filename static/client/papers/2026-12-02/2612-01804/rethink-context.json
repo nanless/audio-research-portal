@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01804v1",
+  "abstract": "Robust speaker diarization training requires large and diverse multi-speaker data, which is often difficult to collect. Synthetic mixtures constructed from real recordings are widely used to mitigate this data scarcity. In this work, we investigate a complementary direction: generating diarization training data with Text-to-Speech (TTS). We study the impact of TTS-based data generation on end-to-end neural speaker diarization training through three separately evaluated strategies: direct voice cloning from an existing speech corpus, cross-lingual voice cloning for accent diversity, and speech generation using speaker references from a target domain. For each strategy, we create multi-speaker mixtures from real and TTS-generated utterances, applying noise and reverberation augmentations. Our experiments provide a comparative analysis of how different forms of TTS-based augmentation affect speaker diarization performance. Importantly, the proposed augmentation pipeline relies on publicly available speech corpora and open-source or open-weight components, making TTS-based diarization data expansion reproducible and accessible without proprietary data generation tools.",
+  "abstractSha256": "8ebe3fcfde378444b1a9fb574f5408f8c9a7c02bb90c1bb4826d267edd3eaefc",
+  "arxivId": "2612.01804",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01804v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "数据增强",
+    "primaryTask": "说话人分离标注",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.diarization",
+          "label": "说话人分离标注"
+        },
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.augmentation",
+          "label": "数据增强"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据增强",
+      "primaryMethodId": "method.augmentation",
+      "primaryTask": "说话人分离标注",
+      "primaryTaskId": "task.diarization",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "NVIDIA, USA"
+      ],
+      "name": "Sofia Kostandian"
+    },
+    {
+      "affiliations": [
+        "NVIDIA, USA"
+      ],
+      "name": "Tatiana Timofeeva"
+    },
+    {
+      "affiliations": [
+        "NVIDIA, USA"
+      ],
+      "name": "Ivan Medennikov"
+    },
+    {
+      "affiliations": [
+        "NVIDIA, USA"
+      ],
+      "name": "Taejin Park"
+    },
+    {
+      "affiliations": [
+        "NVIDIA, USA"
+      ],
+      "name": "Nikolay Karpov"
+    },
+    {
+      "affiliations": [
+        "NVIDIA, USA"
+      ],
+      "name": "Jagadeesh Balam"
+    },
+    {
+      "affiliations": [
+        "NVIDIA, USA"
+      ],
+      "name": "Boris Ginsburg"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文研究用 TTS 合成扩充端到端说话人日志训练数据，在统一仿真下对比直接克隆、跨语种口音与目标域参考三种策略，发现三语种宽夸张混合取得 20.8% 的最好宏平均而直接克隆无增益，代价是远场与部分单通道条件不升反降且增益依赖通道匹配的参考音频。",
+  "originalTitle": "Exploring Text-to-Speech as a Data Source for Speaker Diarization",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01804v1.pdf",
+  "readerTitle": "用语音合成扩展说话人日志训练数据何时有效",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

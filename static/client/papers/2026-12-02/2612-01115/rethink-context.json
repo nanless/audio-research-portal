@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01115v1",
+  "abstract": "Pure spoken language models are trained on discrete units from self-supervised speech encoders without text. Syllable-scale units have recently reduced sequence lengths and bitrates of spoken language models, while showing strong syntactic modeling performance. However, current unsupervised syllable boundaries still fall short of oracle alignments. We examine whether pursuing better boundary detection is worthwhile. We compare different strategies in a controlled pipeline: fixed-rate pooling, the unsupervised ZeroSyl method, a lightweight supervised predictor, and oracle forced alignments. Every system mean-pools the same self-supervised features within its segments, quantizes them, and trains a language model. Supervised and oracle boundaries follow true syllables more closely on clustering metrics. Downstream, however, unsupervised boundaries remain competitive, even leading on lexical probing tasks, with only modest oracle gains on syntax and narrative. Boundary quality is therefore not the bottleneck for frozen-encoder spoken language models. However, boundaries still matter at low bitrate: at roughly 50 bit/s, fixed-rate pooling trails on every probe. Higher-rate fixed pooling is competitive on lexical and narrative probes, though it still lags on syntax.",
+  "abstractSha256": "a2c953c3edcd32ea492082599f4638086b63593456f607a27926e1339d8709bf",
+  "arxivId": "2612.01115",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01115v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "语音离散词元化",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-tokenizer",
+          "label": "语音离散词元化"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.clustering",
+          "label": "聚类与类别匹配"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "语音离散词元化",
+      "primaryTaskId": "task.speech-tokenizer",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electrical and Electronic Engineering, Stellenbosch University, South Africa"
+      ],
+      "name": "Nicol Visser"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Electronic Engineering, Stellenbosch University, South Africa"
+      ],
+      "name": "Herman Kamper"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在冻结 WavLM 特征与同一量化建模流程下，无监督 ZeroSyl 边界已接近预言边界的下游效果，监督与预言仅在句法与叙事小幅领先，而固定切分只在双倍码率下赢得词法与叙事。",
+  "originalTitle": "Do Better Syllable Boundaries Improve Pure Spoken Language Models?",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01115v1.pdf",
+  "readerTitle": "更好音节边界能否提升纯语音语言模型",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

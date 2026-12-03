@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01017v1",
+  "abstract": "As AI companions increasingly participate in shared interactive experiences, such as co-watching and commenting on a game video with a user, they must continuously process streaming inputs to determine when and how to contribute. However, existing proactive real-time streaming models primarily optimize for predefined targets via supervised fine-tuning, such as flagging specific events or answering set queries, which falls short in open-ended scenarios, as it fails to ensure that the interaction trajectory remains contextually grounded, dynamically adapts to shifting conversational dynamics, and stays well-coordinated with others. We address this gap with reinforcement learning using a reward that assesses contextual grounding, adaptability, and human-AI coordination. Experiments demonstrate that this approach outperforms supervised learning and reference-based rewards, substantially improving proactive interaction quality and reducing multimodal grounding errors while preserving general video understanding capabilities.",
+  "abstractSha256": "2079fa47a04dba4b4696c6d5cc4bcd58244f129b2cefb5cff9932c5db4531684",
+  "arxivId": "2612.01017",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01017v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "强化学习",
+    "primaryTask": "语音交互",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-interaction",
+          "label": "语音交互"
+        },
+        {
+          "facet": "task",
+          "id": "task.av-understanding",
+          "label": "音视频理解"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.subjective-evaluation",
+          "label": "主观评测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "强化学习",
+      "primaryMethodId": "method.reinforcement",
+      "primaryTask": "语音交互",
+      "primaryTaskId": "task.speech-interaction",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Texas at Austin"
+      ],
+      "name": "Jingyu Tang"
+    },
+    {
+      "affiliations": [
+        "Microsoft Research"
+      ],
+      "name": "Jinpei Ye"
+    },
+    {
+      "affiliations": [
+        "University of Texas at Austin"
+      ],
+      "name": "Keyang Xuan"
+    },
+    {
+      "affiliations": [
+        "Microsoft Gaming"
+      ],
+      "name": "Mingqi Wu"
+    },
+    {
+      "affiliations": [
+        "University of Texas at Austin"
+      ],
+      "name": "Jiaxin Pei"
+    },
+    {
+      "affiliations": [
+        "Microsoft Research"
+      ],
+      "name": "Jianxun Lian"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对开放式实时主动交互中单条示范无法评价多种合理行为的问题，本文用整段轨迹强化的多模态轨迹质量奖励优化 4B 模型，在域内总体 LiveU 6.32 、FinalQ 5.36 与轨迹质量 4.84 上取得展示列最高，代价是指导场景主动性与总体 LiveU 在部分切分上未同步占优且通用理解略低于基座。",
+  "originalTitle": "Proact-VL2: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01017v1.pdf",
+  "readerTitle": "从模仿单条示范到优化完整交互轨迹的实时主动交互",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

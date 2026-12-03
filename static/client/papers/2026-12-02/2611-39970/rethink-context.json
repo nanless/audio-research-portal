@@ -1,0 +1,104 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.39970v1",
+  "abstract": "Recent open large audio language models perform well on short audio but struggle with long, multi-speaker conversations. Clinical documentation is a useful setting for evaluating this ability: in doctor-patient conversations, symptoms, medical history, examination findings, clinical assessments, and treatment plans are distributed across the conversation. In this setting, end-to-end models that generate SOAP notes directly from audio often add unsupported information or omit relevant details, and cascaded ASR-then-summarization pipelines are commonly reported to outperform them. We introduce the Beyond Transcription Challenge (BeTraC) to address this gap. Participating systems must generate SOAP notes directly from long doctor-patient conversation audio without intermediate transcription. BeTraC includes a Lightweight Track for a single end-to-end model with at most 6 billion parameters and a Heavyweight Track that allows multi-model systems, tools, and agent-based architectures with at most 36 billion parameters in total. Training data, in the form of synthetic doctor-patient conversation audio and SOAP pairs (Synth-DoPaCo), was provided to the teams. Official rankings used Open Medical Concept F1 on held-out Synth-DoPaCo, while post-competition evaluation assessed Faithfulness, Coverage, Structure, and Conciseness with an LLM judge and tested generalization to recorded OSCE interviews. Results showed strong transfer from synthetic to real data under both metrics. The two metrics agreed closely for high-scoring systems but diverged for low-scoring ones, exposing systematic blind spots in the automated metric.",
+  "abstractSha256": "5e60007b4145fe5ed87e54bc0ebf5b4d41c239aa16c4bcbee08e866fc79ce745",
+  "arxivId": "2611.39970",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.39970v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音摘要",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-summarization",
+          "label": "语音摘要"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "语音摘要",
+      "primaryTaskId": "task.speech-summarization",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Computer Science and Engineering The Ohio State University Columbus, United States"
+      ],
+      "name": "Jiyun Chun"
+    },
+    {
+      "affiliations": [
+        "Language Technologies Institute Carnegie Mellon University Pittsburgh, USA"
+      ],
+      "name": "Samuele Cornell"
+    },
+    {
+      "affiliations": [
+        "Abigail Wexner Research Institute Nationwide Children’s Hospital Columbus, Ohio"
+      ],
+      "name": "Syed-Amad Hussain"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing Johns Hopkins University Baltimore, United States"
+      ],
+      "name": "Leibny Paola Garcia Perera"
+    },
+    {
+      "affiliations": [
+        "Data Science and AI Institute Johns Hopkins University Baltimore, United States"
+      ],
+      "name": "Ahmed Hassoon"
+    },
+    {
+      "affiliations": [
+        "IAR Karlsruhe Institute of Technology Karlsruhe, Germany"
+      ],
+      "name": "Markus Müller"
+    },
+    {
+      "affiliations": [
+        "Health Information Systems Solventum Pittsburgh, United States"
+      ],
+      "name": "Thomas Schaaf"
+    },
+    {
+      "affiliations": [
+        "Computer Science and Engineering The Ohio State University Columbus, United States"
+      ],
+      "name": "Andrew Perrault"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长医患对话直接生成 SOAP 笔记幻觉多、级联依赖转写的问题，BeTraC 以无转写规则与合成训练加双指标评测组织挑战，重量级 TalTech 以 0.563 的 ID C-F1 与 0.08% 幻觉率领先并迁移至真实录音，代价是参考与指标均有否定与可读性盲区且合成未复现非词彙线索。",
+  "originalTitle": "The Beyond Transcription Challenge: End-to-End Long Clinical Audio Summarization",
+  "pdfUrl": "https://arxiv.org/pdf/2611.39970v1.pdf",
+  "readerTitle": "超越转写：长临床音频直达 SOAP 笔记的挑战",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

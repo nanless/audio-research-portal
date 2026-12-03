@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.40378v1",
+  "abstract": "Passive acoustic sensing is attractive for roadside traffic monitoring because it is inexpensive, non-radiating, and simple to deploy. A microphone line beside a road records two distinct delay structures. The direct sound wavefront arrives at the speed of sound, and its inter-microphone delay at any instant is set by the source position. Vehicle speed enters that delay only through its change over time. The convective ridge follows the sound-energy pattern that travels along the array with the vehicle, and its lag carries the speed directly. The gated estimator reads speed only from the convective ridge and excludes the wavefront by construction. A blind protocol fixes the estimator and its acceptance gates, reduces a full recording to a frozen accepted set, and measures the independent ground truth only afterward, with no calibration. On an hour of highway traffic the accepted pass-bys with video agreed with that reference without a detectable systematic bias. In a controlled low-speed experiment against satellite positioning, the gated estimator evaluated at the pass times accepted at most two of eleven passes, and these read below the logged speed by less than the stated accuracy of the satellite positioning. A simpler envelope read, chosen afterward, was broadly consistent with the reference at a close offset and failed at a wider offset and higher speed, where its lags fell far below the convective lag and no speed was recovered. The study is a proof of concept for the measurement method rather than a finished product.",
+  "abstractSha256": "f83de4d01fdf5b6e747ac1b75e7f9d24c28152f54aece4c5d4719bebb5c2126e",
+  "arxivId": "2611.40378",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.40378v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "声学系统参数估计",
+    "rankBucket": "前50%",
+    "score": 6.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.acoustic-parameter-estimation",
+          "label": "声学系统参数估计"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.environmental",
+          "label": "环境声"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "声学系统参数估计",
+      "primaryTaskId": "task.acoustic-parameter-estimation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering"
+      ],
+      "name": "Anthony Raffaele"
+    },
+    {
+      "affiliations": [
+        "Tandon School of Engineering, New York University, Brooklyn, NY 11201 USA"
+      ],
+      "name": "Unnikrishna Pillai"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "路侧被动声学测速需区分随车移动的对流脊与声传播波前，本文用只搜长时延的门控估计器并冻结门限盲测，高速公路 19 个有效事件与视频一致且无系统偏置，代价是仅接受极少数孤立事件且宽距失效。",
+  "originalTitle": "Blind Field Validation of Passive Acoustic Vehicle-Speed Estimation from the Convective Correlation Ridge",
+  "pdfUrl": "https://arxiv.org/pdf/2611.40378v1.pdf",
+  "readerTitle": "只读对流脊的被动声学测速如何通过盲验证",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

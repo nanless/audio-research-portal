@@ -1,0 +1,149 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01461v1",
+  "abstract": "Omni-modal LLMs perceive streaming video and audio, making them natural candidates for proactive egocentric assistants that speak up without being asked. In egocentric streams, the sounds of objects outside the wearer's view often change, such as a microwave beeping once heating is done, and a wearer busy with another task may miss these changes. To alert the wearer to such changes, an assistant must perceive off-screen sounds and use this perception to decide when to speak up, staying silent for changes the wearer likely already knows about, such as those in view or made by the wearer. However, existing benchmarks mainly target on-screen sounds and test perception and the decision on different sources, so they cannot tell which one causes a wrong alert. We therefore introduce EgoSOS, a streaming benchmark that evaluates off-screen sound understanding and proactive alerting on the same sound sources, with 2,249 human-verified questions from 380 Ego4D and EPIC-KITCHENS clips. All 14 models we evaluate fall well below humans, failing in perception by attributing off-screen sounds to visible objects and reporting changes for continuing sounds, and in the decision by speaking up for the wrong changes and at the wrong times. To isolate the decision from perception, we give models each sound source's annotated identity, state, and visibility, with which they largely solve perception questions but still struggle with decision questions about the same changes. EgoSOS thus separates perception and decision as two bottlenecks, which our training-free baselines narrow but do not close. We will release the EgoSOS benchmark soon.",
+  "abstractSha256": "192c1d012728bff6e5723265671ff9b3af0fe775a40eae6701d4da971b8710fe",
+  "arxivId": "2612.01461",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01461v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-understanding",
+          "label": "音视频理解"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-interaction",
+          "label": "语音交互"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "音视频理解",
+      "primaryTaskId": "task.av-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Meta",
+        "KAIST"
+      ],
+      "name": "Chaeyoung Jung"
+    },
+    {
+      "affiliations": [
+        "Meta",
+        "KAIST"
+      ],
+      "name": "Juil Koo"
+    },
+    {
+      "affiliations": [
+        "Meta",
+        "POSTECH"
+      ],
+      "name": "Kim Jun-Seong"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Teja Gollapudi"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Siddhant Arora"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Renjie Tao"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Kai Sun"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Haibin Wu"
+    },
+    {
+      "affiliations": [
+        "KAIST"
+      ],
+      "name": "Joon Son Chung"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Anuj Kumar"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Ahmed Aly"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Yue Liu"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Seungwhan Moon"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Xin Luna Dong"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Zhaojiang Lin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "EgoSOS 以 380 个片段的 2,249 个人工核验问题在同一声源上同时考验视野外声音感知与主动发声抉择，发现 14 个全模态大模型全面落后于人，而标注信息能使感知超过 93% 却仍难解决抉择，训练无关基线仅能部分缩小差距且伴随误报与时机偏差的代价。",
+  "originalTitle": "EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01461v1.pdf",
+  "readerTitle": "视野外声音理解与主动提醒：EgoSOS 如何分离感知与抉择",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

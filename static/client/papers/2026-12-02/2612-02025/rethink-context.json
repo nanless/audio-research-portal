@@ -1,0 +1,116 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.02025v1",
+  "abstract": "Multimodal large language models (MLLMs) have evolved into Omni MLLMs that understand and generate text, images, and speech. However, extending an existing MLLM with a new modality often causes catastrophic forgetting, degrading its existing capabilities. Moreover, the growing number of input-output modality combinations makes it difficult to collect sufficient paired training data for each combination. As a result, an MLLM extended with new modalities struggles with cross-modal alignment in tasks such as speech-to-image (S2I) generation, where speech-image pairs are scarce, despite better performance on speech-to-text (S2T) and text-to-image (T2I) generation. To address these challenges, we propose SIMB, a Self-Improving Cross-Modal Distillation method via a Mixture-of-Bridges without Forgetting for Omni MLLMs. Its Mixture-of-Bridges (MoB) architecture connects frozen modality experts through separate learnable bridges, enabling new modality combinations without degrading existing capabilities. To extract more informative supervision from limited paired data, Cross-Modal Self-Distillation uses the experts' well-trained pathways as teachers and new cross-modal pathways formed through learnable bridges as students, aligning the students with the teachers' output distributions. Difficulty-Aware Dynamic Self-Augmentation further alleviates data scarcity by generating additional training samples and dynamically selecting those with large teacher-student discrepancies. Extensive experiments show that SIMB preserves existing capabilities, outperforms competing models on data-scarce cross-modal tasks, and matches or surpasses cascaded inference without intermediate text conversion.",
+  "abstractSha256": "de563c232fdadcbd4abb99c8a012d7f64353a2e113b7d9e94cba86b6b5a8406a",
+  "arxivId": "2612.02025",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.02025v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "通用多模态问答",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.generic-multimodal-qa",
+          "label": "通用多模态问答"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-synthesis",
+          "label": "语音合成"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.adapter",
+          "label": "Adapter"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "通用多模态问答",
+      "primaryTaskId": "task.generic-multimodal-qa",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Korea University"
+      ],
+      "name": "Donghwan Chi"
+    },
+    {
+      "affiliations": [
+        "Korea University"
+      ],
+      "name": "Yongjin Kim"
+    },
+    {
+      "affiliations": [
+        "Korea University"
+      ],
+      "name": "Erdembileg Davaasuren"
+    },
+    {
+      "affiliations": [
+        "Korea University"
+      ],
+      "name": "Hyomin Kim"
+    },
+    {
+      "affiliations": [
+        "Korea University"
+      ],
+      "name": "Seohwan Yun"
+    },
+    {
+      "affiliations": [
+        "Korea University"
+      ],
+      "name": "Yoonjin Oh"
+    },
+    {
+      "affiliations": [
+        "Korea Telecom Research"
+      ],
+      "name": "Min-Jun Kim"
+    },
+    {
+      "affiliations": [
+        "Korea Telecom Research"
+      ],
+      "name": "Yu-Jung Heo"
+    },
+    {
+      "affiliations": [
+        "KAIST"
+      ],
+      "name": "Wonjun Oh"
+    },
+    {
+      "affiliations": [
+        "Korea University"
+      ],
+      "name": "Sungwoong Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对接入语音时遗忘图文能力与语音图像配对稀缺，SIMB 以冻结双专家加通路专用桥并用文本教师蒸馏与按差异选样训练，在直接语音到图像与语音问答上超越同结构微调并接近自身级联，代价是部分细分仍低于级联且依赖合成语音与较大算力。",
+  "originalTitle": "SIMB: Self-Improving Cross-Modal Distillation via a Mixture-of-Bridges without Forgetting",
+  "pdfUrl": "https://arxiv.org/pdf/2612.02025v1.pdf",
+  "readerTitle": "冻结专家与专用桥接如何实现无遗忘的语音图像互生",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.00675v1",
+  "abstract": "Rotary Position Embedding (RoPE) is a strong alternative to relative positional encoding in modern automatic speech recognition (ASR) encoder models. However, its discrete, uniformly-spaced chronological index is misaligned with the continuous, semantic nature of speech features. We propose Convolutional Dynamic RoPE (CD-RoPE), a dynamic positional encoding complementing Branchformer's attention path by warping the rotary temporal index conditioned on local acoustic context via a lightweight depthwise-separable convolution. Additive position modulation preserves RoPE's harmonic structure, enabling continuous input-dependent shifts. CD-RoPE achieves consistent WER improvements over RelPos on Branchformer across all LibriSpeech test sets with 2.2M fewer parameters. Targeted robustness evaluation on Speech Robust Bench (SRB) confirms that CD-RoPE's advantage is strongest under temporal perturbations, validating the temporal warping mechanism.",
+  "abstractSha256": "f2dd97302ab8cc5090de81fccbb5adfbd5c8d092b00aedd14d182413e3ae89c1",
+  "arxivId": "2612.00675",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.00675v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "method",
+          "id": "method.cnn",
+          "label": "CNN"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Carnegie Mellon University, United States"
+      ],
+      "name": "Euijin Hong"
+    },
+    {
+      "affiliations": [
+        "University of Pittsburgh, United States"
+      ],
+      "name": "Meng-Chun Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对旋转位置编码离散等距索引与语音连续弹性失配的问题，CD-RoPE 以轻量深度可分离卷积预测有界时间偏移并以加性方式弯曲旋转索引，在 LibriSpeech 三个评测集上以少 2.2M 参数实现词错率一致下降，并在 Speech Robust Bench 时间类扰动下取得最大增益，代价是结论仅限 Branchformer 单数据集单种子且缺乏部件级消融与机制可解释性。",
+  "originalTitle": "Convolutional Dynamic Rotary Positional Encoding",
+  "pdfUrl": "https://arxiv.org/pdf/2612.00675v1.pdf",
+  "readerTitle": "卷积动态旋转位置编码如何为语音注意力补上局部时间弹性",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

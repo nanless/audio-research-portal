@@ -1,0 +1,62 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.00324v1",
+  "abstract": "I distilled Wav2Nano, a 157 KB speech model with roughly 10,000 times fewer parameters than its WavLM teacher, to estimate vocal affect on iPhone and Android. The model scores how energized, assertive, and positive or negative a voice sounds. For ten seconds of speech, Wav2Nano requires 0.840 billion floating-point operations (GFLOPs), compared with 360.624 GFLOPs for WavLM and 1.564 GFLOPs for a Wav2Small reimplementation. On one Apple M3 CPU thread, Wav2Nano scored the same window in 19.52 ms at the median, compared with 35.15 ms for Wav2Small. My first student gave nearly identical arousal and dominance scores and struggled to distinguish happy from angry speech. I kept the architecture fixed and revised the training targets and loss weights. On a 14-speaker CREMA-D subset, the student's AUC for ranking happy speech above angry speech rose from 0.40 to 0.707. This improvement came at the same inference cost.",
+  "abstractSha256": "979afb1c6c52f715d919cafdfc396ca61f45526bb2cdd5d82ed64a797e0bada9",
+  "arxivId": "2612.00324",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.00324v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "前50%",
+    "score": 6.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.emotion-recognition",
+          "label": "语音情感识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.on-device",
+          "label": "端侧运行"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "语音情感识别",
+      "primaryTaskId": "task.emotion-recognition",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Sabber Ahamed"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对手机端持续语音情感估计中每段音频重复计算带来的内存与延迟压力，论文把 24 层 WavLM 教师蒸馏为 31,459 个参数的卷积学生 Wav2Nano，在相同 1,148 条 14 人 CREMA-D 子集上把开心相对愤怒的效价 AUC 从 0.40 提升至 0.707，同时以 0.840 GFLOPs 与单线程 19.52 ms 中位延迟完成 10 秒打分，代价是效价仍明显弱于唤醒度且结论仅限于表演语音的排序区分。",
+  "originalTitle": "Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.00324v1.pdf",
+  "readerTitle": "极小语音模型如何在手机上估计语气情感",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,87 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.41267v1",
+  "abstract": "Multi-audio reasoning requires large audio-language models to compare recordings presented sequentially, making input position a potential confound in evaluation. Ideally, model judgments should depend on acoustic content rather than where a recording appears, yet serialization inevitably changes its position and surrounding context. We study this positional sensitivity with balanced permutations that vary recording order while keeping the comparison problem and correct answer identifier fixed. Our analysis examines three aspects: whether position effects occur systematically, how they vary across tasks and target criteria, and how they change with input scale. Across five models and ten tasks, we observe significant position effects with gaps of 5.8--13.8 percentage points. The effects vary substantially across tasks and targets, and can partially cancel when aggregated. As candidate sets grow from 5 to 32 recordings, accuracy consistently declines, while changes in relative positional effects remain model- and task-dependent. These findings suggest that multi-audio benchmarks should account for positional sensitivity rather than relying on performance under a single input arrangement.",
+  "abstractSha256": "13eb3ce1c2393918ae7cebc988c7390f5da47e77db3ce2e2d847405ecf5a46e4",
+  "arxivId": "2611.41267",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.41267v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音频推理",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-reasoning",
+          "label": "音频推理"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.audio-language",
+          "label": "音频大模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "音频推理",
+      "primaryTaskId": "task.audio-reasoning",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "College of Computer Science, Nankai University",
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Hui Wang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Meng Gao"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Yunfei Chu"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Jin Xu"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science, Nankai University"
+      ],
+      "name": "Yong Qin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该研究用固定答案标识的平衡排列评测 5 个大音频语言模型在 10 个多音频比较任务上的位置敏感性，发现 5.8 至 13.8 个百分点的位置差距具有任务与目标条件性，并在候选增至 32 个时伴随一致的绝对准确率下降。",
+  "originalTitle": "Where You Put It Matters: Characterizing Positional Sensitivity in Large Audio Language Models",
+  "pdfUrl": "https://arxiv.org/pdf/2611.41267v1.pdf",
+  "readerTitle": "录音放在哪里为何重要：大音频语言模型位置敏感性的系统刻画",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

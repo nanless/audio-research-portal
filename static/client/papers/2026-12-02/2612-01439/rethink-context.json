@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01439v1",
+  "abstract": "Audio--visual navigation in multi-source environments requires an embodied agent to determine whether auditory and visual observations refer to the target, reject salient distractors, and retrieve useful history during long-horizon search. Existing methods often fuse modality-specific observations and memory features without explicitly modeling target-conditioned cross-modal congruency or selective information regulation, leading to false confirmation and redundant exploration. We propose BioAVNav, a bio-inspired hierarchical framework with two components. A congruency gate inspired by the superior temporal sulcus (STS) scores audio--visual event pairs using target identity, spatial agreement, and task-schema relevance, enhancing target-consistent evidence while suppressing incongruent pairs. A controller inspired by the prefrontal cortex (PFC) uses the task goal and inferred scene schema to filter current multi-sensory evidence and query multi-scale spatial memory for decision-relevant history. Experiments in multi-source environments show that BioAVNav improves navigation success, action efficiency, path efficiency, and target localization over representative baselines. Ablation studies confirm that both components contribute to these improvements, while further analyses show that the model forms scene-consistent task schemas and assigns higher readout weights to decision-relevant memories. Overall, BioAVNav provides a structured approach to target-conditioned multi-sensory regulation for embodied navigation under partial observability.",
+  "abstractSha256": "70dfc4beab3e969e6298352143dc3ac029fd1e4932030f26dda82d2489d985c1",
+  "arxivId": "2612.01439",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01439v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "视听导航",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-visual-navigation",
+          "label": "视听导航"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "视听导航",
+      "primaryTaskId": "task.audio-visual-navigation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Hanyu Liu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Guoxuan Chi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Yuchong Gao"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Danyang Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Zheng Yang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多声源跨房间导航中显著干扰易带偏搜索与目标证据不足导致冗余探索的问题，框架 BioAVNav 以空间任务图式为上下文经上丘脑沟启发的一致性门控增强目标一致证据并抑制不一致配对，再经前额叶启发的感知过滤与多尺度记忆检索形成决策状态，在 10 个场景共 1,000 个片段上相对最强基线提升总体成功率 7.2 个百分点并同步改善效率与定位，而长程五房间成功率仍仅 31.3% 且计算与部署开销未披露。",
+  "originalTitle": "BioAVNav: Emulating Biological Multisensory Integration in a Hierarchical Framework for Audio-Visual Navigation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01439v1.pdf",
+  "readerTitle": "仿生分层调控改善多声源音频视觉导航",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

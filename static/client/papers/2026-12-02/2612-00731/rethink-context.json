@@ -1,0 +1,81 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.00731v1",
+  "abstract": "Speech is a rich signal, and labeled audio-text pairs are costly to obtain, making self-supervised learning essential for scalable speech representation learning. A core challenge is generating pseudo-labels that are both informative and efficient: HuBERT-style targets improve downstream performance but rely on external encoders and multi-stage pipelines, while BEST-RQ achieves simplicity at the cost of weaker labels. We propose BiRQ, a bilevel self-supervised learning framework that reuses part of the encoder to generate pseudo-labels. Intermediate representations are discretized by a random-projection quantizer to produce enhanced labels, while anchoring labels to the raw input stabilizes training. Training is cast as a first-order bilevel problem solved end-to-end with differentiable Gumbel-softmax targets, so the pipeline needs no external label encoder and reduces memory cost. Building on BiRQ, we propose Auto-BiRQ, which learns the labeling layer jointly with the encoder. The best layer shifts across architectures and datasets. We relax nested layer selection into a single softmax-weighted objective trained by the same single-loop solver and prove that its solution is $ε$-optimal for the original selection problem and concentrates on one layer. On the 960-hour LibriSpeech, 150-hour AMI, and 5,000-hour YODAS benchmarks, BiRQ improves over BEST-RQ on 137M, 155M, and 275M Conformers, while Auto-BiRQ learns a selection that concentrates on a single layer and matches BiRQ's performance.",
+  "abstractSha256": "a86f4e4b9a1530a5f8d41e43b17122f6c75002e0bf935040d22336a9a92902ca",
+  "arxivId": "2612.00731",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.00731v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.self-supervised",
+          "label": "自监督学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.vector-quantization",
+          "label": "向量量化"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "自监督学习",
+      "primaryMethodId": "method.self-supervised",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Rochester"
+      ],
+      "name": "Liuyuan Jiang"
+    },
+    {
+      "affiliations": [
+        "IBM T. J. Watson Research Center, IBM Research"
+      ],
+      "name": "Xiaodong Cui"
+    },
+    {
+      "affiliations": [
+        "IBM T. J. Watson Research Center, IBM Research"
+      ],
+      "name": "Brian Kingsbury"
+    },
+    {
+      "affiliations": [
+        "Cornell University, Cornell Tech"
+      ],
+      "name": "Tianyi Chen"
+    },
+    {
+      "affiliations": [
+        "University of Rochester"
+      ],
+      "name": "Lisha Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把语音自监督的标签生成写成双层问题，用编码器前段加随机投影产生可微增强标签并以原始输入锚定标签稳定训练，再用可学习分布自动选择标注层，在三档 Conformer 上以词错误率验证了优于随机量化基线并集中到单层的结论，其代价是候选集与前端固定且仅有单点显存证据。",
+  "originalTitle": "Auto-BiRQ: Automatic Self-Label Selection Bilevel Random Quantization for Speech SSL",
+  "pdfUrl": "https://arxiv.org/pdf/2612.00731v1.pdf",
+  "readerTitle": "复用编码器自身做标签：双层随机量化与自动层选择",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,122 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01849v1",
+  "abstract": "Achieving natural and controllable emotional expression remains a key challenge in text-to-speech (TTS) synthesis. Reinforcement learning offers a promising approach through emotion reward optimization. However, such optimization relies on reward models that can reliably recognize emotions in synthesized speech. Since human-verified emotional labels for synthesized speech are scarce, existing methods typically employ speech emotion recognition (SER) models trained on real human speech as reward models. Yet, we identify a substantial misalignment between such models and human judgments on synthesized speech. To address this issue, we curate an open-source dataset of manually filtered synthesized speech with clear emotional expression and train a de-biased emotion reward model that better aligns with human judgments. Based on this model, we introduce Dr.EMO, a post-training framework that integrates human-aligned emotion reward modeling with multi-objective group relative policy optimization to enhance emotional expressiveness while preserving general TTS capabilities. Experiments demonstrate that Dr.EMO achieves state-of-the-art emotional expressiveness among the evaluated systems, with over 90% of synthesized utterances exhibiting clear emotional expression. Our findings highlight the importance of reliable, de-biased rewards for effective emotional TTS training.",
+  "abstractSha256": "c722d3c1ca916e2c2d1e006cfd7e5be7127470619cf5c7efd40c2d85d701dea6",
+  "arxivId": "2612.01849",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01849v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "强化学习",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "task",
+          "id": "task.emotion-recognition",
+          "label": "语音情感识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.human-evaluation",
+          "label": "人类参与评测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "强化学习",
+      "primaryMethodId": "method.reinforcement",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Haishu Zhao"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Yuan Ge"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Bingsen Zhou"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Bingyu Liu"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "AoKai Hao"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Kaiyang Ye"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Junxiang Zhang"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Chenglong Wang"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Jingbo Zhu"
+    },
+    {
+      "affiliations": [
+        "Kunming University of Science and Technology"
+      ],
+      "name": "Zhengtao Yu"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Tong Xiao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对真实人声训练的情感识别模型在合成语音上与人耳脱节的问题，Dr.EMO 用人工筛选的混合数据训练出去偏奖励并结合情感、内容与时长多目标组相对策略优化，在两条骨干上将人工情感成功率提升至 91.1% 与 91.7% ，代价是机器预测自然度分轻微回落且开心一类泛化仍存短板。",
+  "originalTitle": "Dr.EMO: De-biased Reward Optimization for Emotionally Expressive Text-to-Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01849v1.pdf",
+  "readerTitle": "去偏奖励优化如何让合成语音情感更鲜明可感",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

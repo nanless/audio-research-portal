@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01480v1",
+  "abstract": "The deployment of robust speech processing systems in real-world environments is fundamentally hindered by the persistent domain mismatch between simulated training data and target acoustic conditions. While simulated corruptions offer scalable supervision, they fail to capture the complex, entangled acoustic characteristics of real-world recordings; conversely, real recordings lack the paired clean sources and task-specific labels required for supervised learning. We address this dilemma through a reference-guided transfer framework that leverages unlabeled target-domain recordings as acoustic exemplars. Given a labeled clean source utterance and a real reference recording, our framework generates a new utterance that preserves the source's linguistic content and speaker identity while faithfully adopting the reference's acoustic conditions (including noise, reverberation, channel coloration, and codec artifacts), thereby enabling label-preserving data construction for any downstream task. We realize this framework with DStyle, a reference-conditioned flow-matching Diffusion Transformer (DiT) that learns to transfer realistic acoustic conditions from synthetic triplets and generalizes to real-world references at deployment without retraining. Extensive experiments demonstrate that DStyle achieves superior acoustic fidelity over prior GAN-based baselines across VoiceBank-DEMAND, CHiME-4, and CHiME-7, as measured by Frechet Distance (FD). Crucially, DStyle-generated data yields consistent performance improvements on three representative downstream tasks (speech enhancement, automatic speech recognition, and speaker verification) on CHiME-7, CHiME-4, and VOiCES, validating its efficacy as a practical and scalable solution for domain-adaptive speech modeling.",
+  "abstractSha256": "7d28452fc28b79201509ce0099d26b515cf3f553332478d15344e0416c8b19a4",
+  "arxivId": "2612.01480",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01480v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "语音增强",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-enhancement",
+          "label": "语音增强"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.speaker-verification",
+          "label": "说话人验证"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.domain-adaptation",
+          "label": "领域适应"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "语音增强",
+      "primaryTaskId": "task.speech-enhancement",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Chinese University of Hong Kong, Shenzhen, China, and Shenzhen Loop Area Institute, China"
+      ],
+      "name": "Jinming Zhang"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Haoyang Li"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Wei Rao"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Eng Siong Chng"
+    },
+    {
+      "affiliations": [
+        "Chinese University of Hong Kong, Shenzhen, China, and Shenzhen Loop Area Institute, China"
+      ],
+      "name": "Haizhou Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对仿真训练与真实目标声学失配且实录缺少标签的问题，DStyle 以真实参考录音为条件用流匹配扩散变换器生成标签保持的目标域语音，在三档保真度上取得展示表中的最低分布距离并带动增强、识别与确认三项下游改善，代价是梅尔谱表示丢失相位约束且评估依赖神经代理而无人工听测。",
+  "originalTitle": "DStyle: Reference-Guided Transfer of Real-World Acoustic Conditions for Robust Speech Processing",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01480v1.pdf",
+  "readerTitle": "用真实参考指定声学条件：DStyle 如何生成标签保持的目标域语音",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

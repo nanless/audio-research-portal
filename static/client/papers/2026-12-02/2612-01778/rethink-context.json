@@ -1,0 +1,69 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01778v1",
+  "abstract": "In this study, we propose Dynamic Layer Fusion for EEND (DLF-EEND), a novel approach for integrating Transformer layer information in end-to-end speaker diarization. The model introduces an auxiliary branch during training, using dynamic routing to adaptively fuse multi-resolution representations at each time step. Applying Permutation-Invariant Training (PIT) loss to the fused features enhances hierarchical learning, from low-level acoustic cues to high-level speaker separation. This preserves distinct layer-specific information and improves diarization accuracy, particularly in overlapping speech and speaker transitions. During inference, only the main branch is used, reducing computation while maintaining inter-layer fusion benefits. Experiments show DLF-EEND reduces Diarization Error Rate (DER) by 59.18% on simulated datasets and improves CALLHOME performance by 14.26%, outperforming SA-EEND.",
+  "abstractSha256": "f88db0a089f7d79919db8cc19add8a73e569a1f1a02c2268664cbb5d0f05ee5e",
+  "arxivId": "2612.01778",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01778v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型融合",
+    "primaryTask": "说话人分离标注",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.diarization",
+          "label": "说话人分离标注"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-combination",
+          "label": "模型融合"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型融合",
+      "primaryMethodId": "method.model-combination",
+      "primaryTask": "说话人分离标注",
+      "primaryTaskId": "task.diarization",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Incheon National University"
+      ],
+      "name": "Bongsu Jung"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Incheon National University",
+        "Human-centered Artificial Intelligence Research Center, Incheon National University, Incheon 22012, Republic of Korea"
+      ],
+      "name": "Wooil Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对深层 SA-EEND 浅层学习不足与重叠语音难分的问题，DLF-EEND 以逐帧动态路由在训练期融合 4 层编码器表示并以双重排列不变损失优化，在 Sim2spk 上将 DER 从 4.90% 降至 2.00%，在 CALLHOME 上从 13.46% 降至 11.54%，代价是结论仅在双说话人离线整段评分下成立且需承担训练期路由开销与胶囊数调参。",
+  "originalTitle": "DLF-EEND: Dynamic Layer Fusion for End-to-End Speaker Diarization",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01778v1.pdf",
+  "readerTitle": "动态层融合如何让端到端说话人日志兼顾声学连续与说话人判别",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01167v1",
+  "abstract": "Music-driven 3D dance generation produces increasingly realistic motion, yet music--motion alignment is judged largely by the Beat Alignment Score (BAS), which rewards motion-speed minima near discrete beats and leaves continuous correspondence unmeasured. On FineDance, real dancers even score lower on BAS than the existing models. We present MMC-Dance (Music-Motion Coupled Dance), which builds on MACE-Dance and combines attention masking with guidance learned from real SMPL dance through beat-phase-organized, part-level motion speeds. Together, these tie the dance's motion to the music's beat grid and intensity over time. We introduce two interpretable measurements: Beat-Phase Locking (BPL), which measures sustained, offset-invariant phase consistency between whole-body quantity of motion and the musical beat reference, and Intensity--Motion Coupling (IMC), which measures zero-lag correspondence between smoothed movement speed and the audio root-mean-square envelope. We validate both by showing that real dancers score significantly higher with their own music than with a tempo-matched mismatched song, whereas MACE-Dance shows no detectable original-music advantage. On FineDance, MMC-Dance improves BPL from 0.304 to 0.392 and IMC from 0.055 to 0.223 over MACE-Dance, outperforming the compared models on both metrics.",
+  "abstractSha256": "8ae588f0c4375430ba2e229be948129b1b24ee26c4e5a7dc9ce6c7d69b38c3c9",
+  "arxivId": "2612.01167",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01167v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音乐驱动演奏动作生成",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-driven-motion",
+          "label": "音乐驱动演奏动作生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "音乐驱动演奏动作生成",
+      "primaryTaskId": "task.music-driven-motion",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Texas A&M University"
+      ],
+      "name": "Samir Kumar Patro"
+    },
+    {
+      "affiliations": [
+        "Texas A&M University"
+      ],
+      "name": "Xin Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "离散节拍分数无法刻画持续的相位与强度对应，MMC-Dance 以 ± 2 秒局部注意与节拍相位价值评估引导将 FineDance 节拍锁定从 0.304 提升至 0.392 、强度耦合从 0.055 提升至 0.223 并恢复音乐特异性，代价是几何多样性回落与跨数据集运动学距离上升。",
+  "originalTitle": "Beyond Beat Alignment: Measuring and Improving Music-Motion Coupling in 3D Dance Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01167v1.pdf",
+  "readerTitle": "超越离散踩点：持续节拍锁定与强度耦合的度量与改进",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

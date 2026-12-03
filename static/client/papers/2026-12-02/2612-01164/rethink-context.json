@@ -1,0 +1,76 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01164v1",
+  "abstract": "High probe performance is often taken as evidence that speech representations encode linguistic structure, but recoverability alone cannot establish that a productive phonological process has been learned. We examine this distinction using Assamese advanced tongue root (ATR) vowel harmony and four frozen self-supervised speech models (S3Ms) (XLS-R-300m, MMS-300m, wav2vec2-large, and HuBERT-large). We propose a diagnostic framework that separates acoustic recoverability, reconstruction from surface vowel composition, and process-level encoding. In human speech, the ATR category of individual vowels is recoverable from all models (83.6-86.3% accuracy), compared with 79.7% for an MFCC baseline. Word-level harmony type is also recoverable with nearly identical mean accuracy in multilingual and English-only models. However, harmony status can be reconstructed from constituent vowel predictions at comparable accuracy. Masking the target vowel before encoding shows that some ATR information is recoverable from the surrounding vowels, but a target-free symbolic classifier does at least as well, and the representations show no reliable directional asymmetry. In synthetic speech, ATR is highly recoverable within each TTS system, whereas human-to-TTS transfer is weaker for both S3M and MFCC representations. Replacing an intervening vowel with the blocker /A/ lowers [+ATR] probability in Assamese and Bengali but not consistently in English. The results show strong recoverability without clear evidence of a productive harmony process and motivate a stricter interpretation of phonological probing results.",
+  "abstractSha256": "e2ddd46e5b382539389400fabb178278f62577df6c37b42f9706031245963324",
+  "arxivId": "2612.01164",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01164v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-attributes",
+          "label": "语音属性识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "表示探测",
+      "primaryMethodId": "method.representation-probing",
+      "primaryTask": "语音属性识别",
+      "primaryTaskId": "task.speech-attributes",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Centre for Linguistic Science & Technology, Indian Institute of Technology Guwahati, India"
+      ],
+      "name": "Sneha Ray Barman"
+    },
+    {
+      "affiliations": [
+        "Centre for Linguistic Science & Technology, Indian Institute of Technology Guwahati, India",
+        "Mehta Family School of Data Science & AI, Indian Institute of Technology Guwahati, India"
+      ],
+      "name": "Neeraj Kumar Sharma"
+    },
+    {
+      "affiliations": [
+        "Centre for Linguistic Science & Technology, Indian Institute of Technology Guwahati, India",
+        "Department of Humanities & Social Sciences, Indian Institute of Technology Guwahati, India"
+      ],
+      "name": "Shakuntala Mahanta"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以阿萨姆语舌根和谐为检验案例，发现冻结语音表征对元音类别与词和谐状态虽有 83.6% 至 86.3% 的强可恢复性且合成域内可分，但方向、距离与跨域迁移等诊断均可被声学线索、表层组合与域偏移解释，不支持生产性规则编码。",
+  "originalTitle": "Recoverability Is Not Rule Learning: A Diagnostic Framework for Phonological Probing of Speech SSL Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01164v1.pdf",
+  "readerTitle": "可恢复不等于学会规则：阿萨姆语和谐检验语音自监督表征的诊断框架",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

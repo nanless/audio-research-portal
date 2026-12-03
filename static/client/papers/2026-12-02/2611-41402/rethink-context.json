@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.41402v1",
+  "abstract": "Always-on wearable AI can support older adults' memory, but its continuous presence raises the question of when such support is worth its social and behavioral costs. We deployed Memoro 2, an always-on, audio-based AI memory agent, as a technology probe with 10 older adults aged 60 to 86 for 10 days in their own contexts. Memoro 2 supports memory through on-demand recall of past conversations, proactive reminders extracted from speech, and end-of-day summaries. Across 144 hours of transcribed conversation, 464 memory interactions, and 60 interviews, the probe surfaced three findings. (i) Adoption was a context-dependent tradeoff that followed daily rhythms: reminders cued morning routines and recalls served as end-of-day review. In the situations participants chose to use it, 96% of recalls were rated helpful, while in the situations where support would have mattered most, participants chose not to use it at all. Skips concentrated in high-stakes settings and sensitive conversations where recording carried legal and social costs. (ii) Although designed as a personal aid, Memoro 2 functioned as a shared social tool. Reviewing summaries and recalls prompted reflection on communication styles, and the record drifted into a joint utility for settling disagreements and maintaining relationships. (iii) Participants wanted always-on capture they could regulate in the moment: adjusting how visibly the system gives feedback to fit the setting, treating bystander consent as ongoing, and curating what the record retains so capturing everything stays manageable. These findings suggest that the value of always-on memory support extends beyond the individual user and depends on older adults' ability to control it in the moment.",
+  "abstractSha256": "f31b8edad8186f045354152e2fc2e4c7f0f46813d22428b33b6c9f606bb60407",
+  "arxivId": "2611.41402",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.41402v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "用户研究",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "后50%",
+    "score": 5.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-dialogue",
+          "label": "语音对话系统"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-summarization",
+          "label": "语音摘要"
+        },
+        {
+          "facet": "method",
+          "id": "method.user-study",
+          "label": "用户研究"
+        },
+        {
+          "facet": "method",
+          "id": "method.retrieval-augmented",
+          "label": "检索增强"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "用户研究",
+      "primaryMethodId": "method.user-study",
+      "primaryTask": "语音对话系统",
+      "primaryTaskId": "task.speech-dialogue",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "MIT Media Lab, Cambridge, USA"
+      ],
+      "name": "Wazeer Zulfikar"
+    },
+    {
+      "affiliations": [
+        "MIT Media Lab, Cambridge, USA"
+      ],
+      "name": "Sally Ahmed"
+    },
+    {
+      "affiliations": [
+        "MIT Media Lab, Cambridge, USA"
+      ],
+      "name": "Manasi Vaidya"
+    },
+    {
+      "affiliations": [
+        "Indian Institute of Technology, Madras, India"
+      ],
+      "name": "Samarth KJ"
+    },
+    {
+      "affiliations": [
+        "MIT Media Lab, Cambridge, USA"
+      ],
+      "name": "Pattie Maes"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "研究以 Memoro 2 常开音频助手为技术探测跟随 10 名老年人试用 10 天，发现提醒嵌入晨间计划而回忆用于睡前复盘并获 94% 在位有用率，但高价值高摩擦情境被主动跳过且离线作答准确率仅 72%，指向逐情境权衡的采纳门槛与持续协商的同意管理。",
+  "originalTitle": "Always-On, But Worth It? How Older Adults Use a Wearable AI Memory Agent in Daily Life",
+  "pdfUrl": "https://arxiv.org/pdf/2611.41402v1.pdf",
+  "readerTitle": "常开但值得吗 老年人如何在日常生活中使用可穿戴记忆助手",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

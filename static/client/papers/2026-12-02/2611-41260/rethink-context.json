@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.41260v1",
+  "abstract": "Automatic speech recognition (ASR) systems are increasingly deployed in interactive applications where they may be expected to operate in conversational settings with diverse accents and different contextual conditions. To enable controlled evaluations of how these conditions impact performance, we introduce CARB, an English speech dataset designed to evaluate ASR systems under realistic deployment conditions, involving variations along five key dimensions: Context, Accent, Response length and correctness, and Phonetic ambiguity. The dataset contains 43 hours of speech, encompassing 2,244 context-answer pairs recorded in parallel by 138 speakers across 54 countries, and enriched with human judgments. We benchmark eight SOTA ASR models on this dataset to demonstrate the concrete challenges and failure modes that CARB is designed to address.",
+  "abstractSha256": "63b0d176c3c2a3dd8f217bb3068a81bdb0880fbdc02f009e05f7dd0684b90f1e",
+  "arxivId": "2611.41260",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.41260v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, UAE"
+      ],
+      "name": "Hamdan Al-Ali"
+    },
+    {
+      "affiliations": [
+        "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, UAE"
+      ],
+      "name": "Rufael Marew"
+    },
+    {
+      "affiliations": [
+        "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, UAE"
+      ],
+      "name": "Injy Hamed"
+    },
+    {
+      "affiliations": [
+        "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, UAE"
+      ],
+      "name": "Hanan Aldarmaki"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对标准评测无法预判带口音短回答在课堂问答等场景中的失效,本文构建覆盖五个维度的 CARB 问答数据集并用 8 个先进模型验证,发现单字与重口音误差最高而上下文拼接可降低总体误差,但代价是错误回答被过度纠正的比例一致上升。",
+  "originalTitle": "CARB: A Dataset for Evaluating Context, Accent, Response, and Phonetic Ambiguity in ASR",
+  "pdfUrl": "https://arxiv.org/pdf/2611.41260v1.pdf",
+  "readerTitle": "CARB 如何实现对上下文、口音、回答正误与语音歧义的可控评测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

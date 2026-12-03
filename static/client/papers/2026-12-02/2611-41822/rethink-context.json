@@ -1,0 +1,94 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.41822v1",
+  "abstract": "Text-to-audio generation has progressed rapidly toward realistic and diverse audio synthesis, yet reliable evaluation remains an open challenge. Widely used embedding-similarity metrics (e.g., CLAPScore) provide a useful signal for overall relevance but are not well-suited to fine-grained semantic alignment or compositional reasoning. To address this, we propose Dahlia, a multimodal large language model (MLLM)-based automatic evaluation metric that calibrates MLLM score distributions using embedding-based audio-caption alignment features. Specifically, Dahlia combines an Audio-to-Caption Alignment (A2C-Align) module with score distribution encoding and blending, leveraging both MLLM-based reasoning and similarity-based cross-modal evidence. Across XACLE, RELATE, and Clotho, Dahlia achieves the best SRCC among the compared metrics on all three benchmarks.",
+  "abstractSha256": "8f9f492ee8573203e99bb2bcbcac8e02b5d50d7cc5dced2e5f4aff21f5d843ed",
+  "arxivId": "2611.41822",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.41822v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "文本到音频生成",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.text-to-audio",
+          "label": "文本到音频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "文本到音频生成",
+      "primaryTaskId": "task.text-to-audio",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Neurogica Inc.",
+        "Keio University"
+      ],
+      "name": "Shuitsu Koyama"
+    },
+    {
+      "affiliations": [
+        "Keio University"
+      ],
+      "name": "Hiroki Nishimaki"
+    },
+    {
+      "affiliations": [
+        "Keio University"
+      ],
+      "name": "Koki Seno"
+    },
+    {
+      "affiliations": [
+        "Keio University"
+      ],
+      "name": "Yusuke Takagi"
+    },
+    {
+      "affiliations": [
+        "Keio University"
+      ],
+      "name": "Hina Kogure"
+    },
+    {
+      "affiliations": [
+        "Keio University"
+      ],
+      "name": "Yuiga Wada"
+    },
+    {
+      "affiliations": [
+        "Neurogica Inc."
+      ],
+      "name": "Shunya Nagashima"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对文本到音频生成中全局嵌入相似难以捕捉事件包含与时间顺序等细节的问题，Dahlia 用冻结对齐证据与分布编码预测样本相关先验以校准大模型分数分布，在 XACLE、RELATE 与 Clotho 三套基准秩相关分别达 65.1、60.0 与 63.5 且九列中八列最好，代价是依赖 30B 量级大模型推理且仅在域内相关性上验证。",
+  "originalTitle": "Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2611.41822v1.pdf",
+  "readerTitle": "Dahlia 如何校准大模型打分分布以评价细粒度文本音频对齐",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

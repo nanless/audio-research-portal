@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.00912v1",
+  "abstract": "In speech recognition, a recent framework for confidence estimation computes the probability of each word, when given the surrounding words. Unlike prior frameworks, this expresses a diversity of time alignments and implicit competing hypotheses, and is computationally stable. This paper proposes to extend this framework to predict the word error type, in addition to the confidence, thereby providing more informative feedback. The probabilities of deletion, insertion, and substitution errors can be computed efficiently from the same numerator lattice that is already used to compute the confidence. This paper also proposes to express the multiple ways that each word can be tokenised by the same tokeniser, which can accommodate for formatting variations in the text hypothesis. The multiple tokenisations are expressed as a compact lexicon graph. Experiments using a multilingual connectionist temporal classification model for confidence estimation show that the proposed extensions perform comparably against existing confusion network approaches, while improving computational stability.",
+  "abstractSha256": "874387a9475c5186202b980a9ad5fc9da0b1aaa6105e62deb5a606ae933311f6",
+  "arxivId": "2612.00912",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.00912v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "不确定性估计与校准",
+    "primaryTask": "语音识别错误估计",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr-error-estimation",
+          "label": "语音识别错误估计"
+        },
+        {
+          "facet": "method",
+          "id": "method.uncertainty-estimation",
+          "label": "不确定性估计与校准"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "不确定性估计与校准",
+      "primaryMethodId": "method.uncertainty-estimation",
+      "primaryTask": "语音识别错误估计",
+      "primaryTaskId": "task.asr-error-estimation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute for Infocomm Research (I2R), A⋆STAR, Singapore"
+      ],
+      "name": "Jeremy H. M. Wong"
+    },
+    {
+      "affiliations": [
+        "Institute for Infocomm Research (I2R), A⋆STAR, Singapore"
+      ],
+      "name": "Muhammad Huzaifah"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把上下文置信度从单一正确概率扩展为删除插入替换三类错误概率并复用同一分子格高效计算，同时用紧凑词典图容纳同一分词器的多种切分，在三套测试集上与混淆网络法表现相当但计算更稳定，代价是只能给出至少一次删除的概率且训练仍偏向单一切分。",
+  "originalTitle": "Detecting deletion, insertion, and substitution errors with lattice-based multiple tokenisation confidence estimation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.00912v1.pdf",
+  "readerTitle": "基于分子格上下文与多切分的删除插入替换错误类型置信度估计",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

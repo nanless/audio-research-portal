@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01513v1",
+  "abstract": "Automatic music transcription and score following have been extensively studied for piano, but violin remains underexplored. Weak onsets, continuous pitch variation from vibrato and portamento, limited training data, and frequent silences in ensemble settings make both tasks particularly challenging. Moreover, existing violin transcription models have mainly focused on offline processing, which limits their use in real-time applications. To address this gap, we propose STRAdi, a fully causal violin transcription model designed for streaming inference, and pair it with a symbolic tracker for real-time score following. Despite strict causality, STRAdi remains competitive with its offline non-causal counterpart. The resulting transcribe-and-track pipeline improves tracking robustness over audio-based baselines. In particular, the pipeline is more robust to violin-silent passages than audio-based trackers.",
+  "abstractSha256": "34c457e4181644e6b5cc8300f89f893f61c7b68f55d3931074cbc2365deeb6b7",
+  "arxivId": "2612.01513",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01513v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "RNN",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.transcription",
+          "label": "音乐转录"
+        },
+        {
+          "facet": "task",
+          "id": "task.score-alignment",
+          "label": "乐谱对齐"
+        },
+        {
+          "facet": "method",
+          "id": "method.rnn",
+          "label": "RNN"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "RNN",
+      "primaryMethodId": "method.rnn",
+      "primaryTask": "音乐转录",
+      "primaryTaskId": "task.transcription",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Graduate School of Culture Technology, KAIST, South Korea"
+      ],
+      "name": "Sein Lee"
+    },
+    {
+      "affiliations": [
+        "Graduate School of Culture Technology, KAIST, South Korea"
+      ],
+      "name": "Jiyun Park"
+    },
+    {
+      "affiliations": [
+        "Graduate School of Culture Technology, KAIST, South Korea"
+      ],
+      "name": "Juhan Nam"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对小提琴弱起音、连续音高与长休止导致的离线依赖问题，STRAdi 以全因果卷积循环网络加基频头实现流式转录并接入符号跟踪器，在 104 个测试文件上以 67.3% 总 F1 持平离线对照并将跟踪成功率从 23.5% 提升到 85.3%，代价是 128 ms 内在延迟与装饰音过细转录时的对齐误差。",
+  "originalTitle": "STRAdi: Real-Time Violin Transcription for Score Following",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01513v1.pdf",
+  "readerTitle": "流式小提琴转录如何支撑乐谱跟踪：STRAdi 因果模型与转录后跟踪流程解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

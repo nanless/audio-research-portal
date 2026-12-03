@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01470v1",
+  "abstract": "We propose LlaSep, an autoregressive approach for speaker separation. LlaSep uses discrete audio tokens with a causal language model to generatively separate mixed speech signals. Unlike existing methods that rely on continuous spectral representations and task-specific components our system operates entirely in the discrete token domain. LlaSep generates per-speaker codec token streams in a single decoding pass, conditioned on the tokenized mixture and semantic features from a pretrained speech encoder. LlaSep is trained via supervised fine-tuning on ground-truth speaker tokens from a large-scale synthetic multilingual conversation dataset spanning seven languages and 15k hours. Evaluation on LibriCSS and CallHome demonstrates competitive separation and diarization performance and substantially higher audio quality compared to previous baselines, demonstrating that token-level language modeling is a viable paradigm for multi-speaker speech processing.",
+  "abstractSha256": "44c3e53c491da7396f4547936445aad59a24dcf5bc2360a32aa64afdab4d6052",
+  "arxivId": "2612.01470",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01470v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自回归模型",
+    "primaryTask": "语音分离",
+    "rankBucket": "前50%",
+    "score": 6.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-separation",
+          "label": "语音分离"
+        },
+        {
+          "facet": "task",
+          "id": "task.diarization",
+          "label": "说话人分离标注"
+        },
+        {
+          "facet": "method",
+          "id": "method.autoregressive",
+          "label": "自回归模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "自回归模型",
+      "primaryMethodId": "method.autoregressive",
+      "primaryTask": "语音分离",
+      "primaryTaskId": "task.speech-separation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "ETH Zürich, Switzerland"
+      ],
+      "name": "Luca A. Lanzendörfer"
+    },
+    {
+      "affiliations": [
+        "ETH Zürich, Switzerland"
+      ],
+      "name": "Constantin Pinkl"
+    },
+    {
+      "affiliations": [
+        "ETH Zürich, Switzerland"
+      ],
+      "name": "Florian Grötschla"
+    },
+    {
+      "affiliations": [
+        "ETH Zürich, Switzerland"
+      ],
+      "name": "Roger Wattenhofer"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多人重叠对话的盲分离问题，LlaSep 以冻结语义特征加混合词元为前缀用预训练语言模型一次自回归生成多路离散词元，在 LibriCSS 平均日志误差 23.43% 与感知质量上领先基线，代价是输出为重新生成而非波形保留且误差随人数增长而累积。",
+  "originalTitle": "Speaker Separation via Audio Language Modeling",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01470v1.pdf",
+  "readerTitle": "以自回归词元生成重做说话人分离：LlaSep 解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

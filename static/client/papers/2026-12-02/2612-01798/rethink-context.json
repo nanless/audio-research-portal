@@ -1,0 +1,122 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01798v1",
+  "abstract": "Long, coherent multi-shot audio-video generation requires more than independently generating and concatenating short clips. Each realized shot may introduce identity, action, dialogue, or audio errors that enter persistent memory and propagate to subsequent shots. Existing agentic systems provide planning, retrieval, and refinement operations, but their post-generation reactions and memory updates are typically controlled by fixed pipelines or test-time search rather than learned from requirement-level feedback. We introduce GenViC, an agentic framework that learns a Director for a Generate-Verify-Commit (GVC) decision process above a frozen memory-text-to-audio-video (MT2AV) generator. The Adaptive GVC Director Policy maps the evolving multimodal state and verification evidence to executable actions for memory selection, prompt rewriting, generation, acceptance, repair, and commitment. The State-Aware AV Verification and Memory Consolidation evaluates each candidate against visual, action, and audio requirements and admits only accepted, quality-screened results to trusted memory. The Restorable-Prefix Group Policy Optimization restores verified story prefixes and compares same-prefix current-shot trajectories using multi-dimensional rewards, avoiding expensive replay from the beginning of each story. The Director is first initialized through supervised fine-tuning on human tool-use demonstrations and is subsequently optimized with group relative policy optimization (GRPO). Across the compared methods, GenViC achieves the best overall performance, with particularly strong gains in requirement-level visual and action compliance. Human evaluation also assigns GenViC the highest multi-method preference. Demonstrations with Seedance 2.0 further suggest that the GVC decision interface can be paired with a different audio-video generator.",
+  "abstractSha256": "240af31acc030237b755152d5a23afb70ed896c4e4bc84b1becf2476dce1f5cb",
+  "arxivId": "2612.01798",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01798v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.verifiable-reward-rl",
+          "label": "可验证奖励强化学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.sft",
+          "label": "SFT"
+        },
+        {
+          "facet": "method",
+          "id": "method.subjective-evaluation",
+          "label": "主观评测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "可验证奖励强化学习",
+      "primaryMethodId": "method.verifiable-reward-rl",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Yijun Liu"
+    },
+    {
+      "affiliations": [
+        "Joy Future Academy, Jingdong"
+      ],
+      "name": "Zeyue Xue"
+    },
+    {
+      "affiliations": [
+        "Joy Future Academy, Jingdong"
+      ],
+      "name": "Yanwen Ma"
+    },
+    {
+      "affiliations": [
+        "Joy Future Academy, Jingdong"
+      ],
+      "name": "Xiaoxiao Ma"
+    },
+    {
+      "affiliations": [
+        "Joy Future Academy, Jingdong"
+      ],
+      "name": "Junhao Zhuang"
+    },
+    {
+      "affiliations": [
+        "Joy Future Academy, Jingdong"
+      ],
+      "name": "Jiaqi Shi"
+    },
+    {
+      "affiliations": [
+        "Joy Future Academy, Jingdong"
+      ],
+      "name": "Yuming Li"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Zijian Lin"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Shijia Ge"
+    },
+    {
+      "affiliations": [
+        "Joy Future Academy, Jingdong"
+      ],
+      "name": "Xuying Zhang"
+    },
+    {
+      "affiliations": [
+        "Joy Future Academy, Jingdong"
+      ],
+      "name": "Haoran Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长故事中单镜头错误污染后续记忆的难题，GenViC 在冻结生成器上学习导演的生成验证提交决策与可恢复前缀分组优化，在 10 个 10 镜头故事上取得需求级视觉 85.71 与动作 79.00 的最优并获 42% 人工偏好，代价是每镜头至多 2 轮重生成与 8 张 H200 上约 24 小时的训练开销。",
+  "originalTitle": "GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01798v1.pdf",
+  "readerTitle": "学习生成验证与提交决策的长故事音频视频导演",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

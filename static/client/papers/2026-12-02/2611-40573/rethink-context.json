@@ -1,0 +1,116 @@
+{
+  "absUrl": "https://arxiv.org/abs/2611.40573v1",
+  "abstract": "Multimodal affective computing aims to understand and generate human affect through language, voice, facial expressions, and other behavioral signals. This long-standing research field is undergoing a profound paradigm shift as Large Language Models (LLMs) bring extensive world knowledge, flexible instruction following, and powerful reasoning capabilities to affective modeling, fueling rapidly growing research on recognition and generation. This survey organizes these developments into two overarching paradigms by consolidating related tasks around affective understanding and expression. We adopt a challenge-oriented perspective centered on \\textit{Subjective and Contextual Variability}, the \\textit{Multimodal Affective Gap}, and \\textit{Affective Process Opacity}. Within this framework, methods are grouped by the challenges they address and the mechanisms they employ, revealing methodological connections across task boundaries. The review examines shared design principles and methodological differences within and across categories, alongside the data resources supporting their development. A field-wide analysis places these approaches in a broader context, examining temporal trends, task coverage, and the relationship between recognition and generation. Through this synthesis, we aim to clarify an increasingly diverse research landscape and help researchers navigate existing approaches, assess their connections, and identify opportunities for further investigation.",
+  "abstractSha256": "6d29cf6d795f3e25549dc6aaa40212ad641fde16d17d2c10118046b853a2aedb",
+  "arxivId": "2611.40573",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2611.40573v1",
+  "assessment": {
+    "documentType": "综述",
+    "primaryMethod": "文献综述方法",
+    "primaryTask": "多模态情感极性分析",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.multimodal-sentiment",
+          "label": "多模态情感极性分析"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-synthesis",
+          "label": "语音合成"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-dialogue",
+          "label": "语音对话系统"
+        },
+        {
+          "facet": "method",
+          "id": "method.literature-review",
+          "label": "文献综述方法"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "文献综述方法",
+      "primaryMethodId": "method.literature-review",
+      "primaryTask": "多模态情感极性分析",
+      "primaryTaskId": "task.multimodal-sentiment",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Psychological and Cognitive Sciences, Tsinghua University, Beijing 100084, China"
+      ],
+      "name": "Daiqing Wu"
+    },
+    {
+      "affiliations": [
+        "School of Data Science, The Chinese University of Hong Kong, Shenzhen, Shenzhen 518172, China"
+      ],
+      "name": "Hongrui Zhang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu 611731, China"
+      ],
+      "name": "Yuman Wang"
+    },
+    {
+      "affiliations": [
+        "Department of Psychological and Cognitive Sciences, Tsinghua University, Beijing 100084, China"
+      ],
+      "name": "Siyuan Liu"
+    },
+    {
+      "affiliations": [
+        "Department of Psychological and Cognitive Sciences, Tsinghua University, Beijing 100084, China"
+      ],
+      "name": "Hangshek Lau"
+    },
+    {
+      "affiliations": [
+        "Department of Psychological and Cognitive Sciences, Tsinghua University, Beijing 100084, China"
+      ],
+      "name": "Shuo Lu"
+    },
+    {
+      "affiliations": [
+        "School of Software, Tsinghua University, Beijing 100084, China"
+      ],
+      "name": "Guiguang Ding"
+    },
+    {
+      "affiliations": [
+        "Chair of Health Informatics, Technical University of Munich, Munich 81675, Germany",
+        "Department of Computing, Imperial College London, London SW7 2AZ, U.K."
+      ],
+      "name": "Björn Schuller"
+    },
+    {
+      "affiliations": [
+        "Department of Psychological and Cognitive Sciences, Tsinghua University, Beijing 100084, China"
+      ],
+      "name": "Sicheng Zhao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本综述以主观多变、模态鸿沟与过程不透明为主线，统一整理识别与生成的三类数据与六类方法，显示微调与强化学习在传统集上逼近专家而在开放基准上仍有反例，且显式推理与多智能体带来延迟与监督成本。",
+  "originalTitle": "Toward Multimodal Emotion Recognition and Generation with Large Language Models",
+  "pdfUrl": "https://arxiv.org/pdf/2611.40573v1.pdf",
+  "readerTitle": "大模型时代的多模态情感识别与生成：挑战、方法与数据全景",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

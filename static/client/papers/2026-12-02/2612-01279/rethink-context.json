@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01279v1",
+  "abstract": "Estimating the number of concurrent sound sources is a fundamental step for spatial audio processing, yet it remains challenging in highly reverberant environments. While recent deep learning methods utilize spherical microphone arrays, they predominantly rely on magnitude-only spatial power maps, discarding the phase information of the incident sound field. We propose SGCT (Spherical GCN-Transformer), an end-to-end architecture that estimates source counts directly from complex-valued Steered Response Functional (SRF) maps. The model projects the SRF onto a HEALPix-discretized sphere, using a Graph Convolutional Network (GCN) to capture spatial geometry and a Transformer encoder to model temporal dynamics across frames. Experimental results on simulated reverberant scenes demonstrate that retaining phase information and leveraging spherical graph convolutions yields a macro F1 score of 0.919, significantly outperforming classical estimators and magnitude-only baselines, particularly for high source counts.",
+  "abstractSha256": "592b25a6aa2fe0d9bd547eb243d9a096256c820b3b7e9b7c0ae0c85c7a431c80",
+  "arxivId": "2612.01279",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01279v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "图神经网络",
+    "primaryTask": "说话人计数",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speaker-counting",
+          "label": "说话人计数"
+        },
+        {
+          "facet": "method",
+          "id": "method.gnn",
+          "label": "图神经网络"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.microphone-array",
+          "label": "麦克风阵列"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "图神经网络",
+      "primaryMethodId": "method.gnn",
+      "primaryTask": "说话人计数",
+      "primaryTaskId": "task.speaker-counting",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Graduate School of Informatics, Middle East Technical University (METU), Ankara, Türkiye"
+      ],
+      "name": "Bilal Onur Eskili"
+    },
+    {
+      "affiliations": [
+        "Graduate School of Informatics, Middle East Technical University (METU), Ankara, Türkiye"
+      ],
+      "name": "Huseyin Hacihabiboglu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对混响下并发声源计数受旁瓣与反射干扰的问题，SGCT 以复数转向响应函数为输入，用 HEALPix 图卷积编码空间几何再用 Transformer 建模时序，在 75000 个仿真场景上取得宏 F1 为 .919，代价是仅验证窄带合成单频点与固定房间，尚未检验宽带真实录音与更多声源。",
+  "originalTitle": "SGCT: Spherical GCN-Transformer for Acoustic Source Counting on Time series of Steered Response Functions",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01279v1.pdf",
+  "readerTitle": "球面图卷积加时序建模如何数清混响中的并发声源",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,62 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.02114v1",
+  "abstract": "Malaysian speech mixes Malay, English, Mandarin and Tamil. Recognisers that handle it are large and need a GPU. We train a small recogniser that runs on one CPU core. It is a Zipformer encoder with a CTC head and a transducer head. The two released models have 36.1M and 40.4M parameters and are under 50 MB with 8-bit weights. The training set has 4,071 hours of speech. A fine-tuned Whisper large-v3, used only through its API, transcribed 80% of it, and we keep its transcript only where it was confident. Every transcript is normalized to one written form, and 45% of training clips pass through a simulated telephone line. On a public Malaysian benchmark the first release has a word error rate of 10.2% with the transducer and 14.2% with CTC. The best Whisper-family model under 50 MB has 27.0%, and the teacher has 10.7%. In an ablation, the teacher's transcripts of podcasts and video carry the benchmark, and the human labels carry Mandarin, Tamil, Malay dialects and telephone calls. The same weights also stream. Averaging the weights of short continuations beat the best single run on almost every test set. Mixing new audio into the old data and averaging again gave the current release. It has 9.6% on the benchmark, and 13.8% in 320 ms chunks with a median word latency of 425 ms. The CTC model transcribes 60 seconds of audio per second on one core. Both models are at https://huggingface.co/collections/Scicom-intl/tiny-stt.",
+  "abstractSha256": "f4fe0f5ead1c53fb1b79a68e76444817c3e9d3ab205e96e2d7fd02e0184d6957",
+  "arxivId": "2612.02114",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.02114v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-combination",
+          "label": "模型融合"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Scicom (MSC) Berhad, Malaysia"
+      ],
+      "name": "Husein Zolkepli"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对马来西亚混语通话装不下 1.54B 生产模型的问题，该文经教师接口蒸馏 3,247 小时文本并统一四语书写与电话线模拟训练出 36.1M 与 40.4M 双头 Zipformer，在公开基准上 transducer 以 10.2% 追平教师 10.7% 并远好于同尺寸马来西亚 Whisper tiny 27.0%，代价是读英语与大陆口音普通话仍弱、流式分块掉点与新数据直接微调会遗忘而须混入旧数据重训加权平均弥补。",
+  "originalTitle": "Tiny Malaysian Speech-to-Text",
+  "pdfUrl": "https://arxiv.org/pdf/2612.02114v1.pdf",
+  "readerTitle": "单核可跑的马来西亚四语小语音识别器",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

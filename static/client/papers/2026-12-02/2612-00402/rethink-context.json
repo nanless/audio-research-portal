@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.00402v1",
+  "abstract": "Multimodal models keep improving, largely by growing in size. This growth puts them out of reach wherever a model has to run on local hardware, as it often must in medicine for reasons of privacy. We present MELT, a method that trims the decoder of a large multimodal model without ground-truth responses. MELT scores a layer by skipping it and measuring how far the hidden states of all later layers drift from those of the original model. Layers are removed by a greedy algorithm, with the scores computed again after every removal. The trimmed model is then repaired in two stages by low-rank adapters placed only around the removed layers, first on hidden states and then on the output distribution of the original model. The same recipe, with the same hyperparameters, applies to vision-language, audio-language and audio-vision-language models. Across 27 benchmarks, the trimmed models retain 84% to 90% of the original performance with 25% of the layers removed, and MELT obtains the highest overall performance among the compared layer-selection methods on all three model families. The recovery trains 0.5% of the weights and takes less than one hour on a single GPU for Qwen3-VL-8B.",
+  "abstractSha256": "91b76fd7693de344402076cfd45ac7ad2ffe548d07974f88c5aa773ba417da01",
+  "arxivId": "2612.00402",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.00402v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型剪枝",
+    "primaryTask": "音频理解",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-understanding",
+          "label": "音频理解"
+        },
+        {
+          "facet": "method",
+          "id": "method.pruning",
+          "label": "模型剪枝"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.peft",
+          "label": "参数高效微调"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型剪枝",
+      "primaryMethodId": "method.pruning",
+      "primaryTask": "音频理解",
+      "primaryTaskId": "task.audio-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of California, Santa Barbara"
+      ],
+      "name": "Alireza Parsay"
+    },
+    {
+      "affiliations": [
+        "University of California, Santa Barbara"
+      ],
+      "name": "Parsa Madinei"
+    },
+    {
+      "affiliations": [
+        "University of California, Santa Barbara"
+      ],
+      "name": "Miguel Eckstein"
+    },
+    {
+      "affiliations": [
+        "University of California, Santa Barbara"
+      ],
+      "name": "Ramtin Pedarsani"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多模态大模型解码器在无真实答案时如何选层与低成本修复的问题，MELT 以跳层后全部后续隐状态漂移做贪心选择并用缺口低秩适配器分两遍向密集模型对齐，在三类模型上以 25% 裁剪保留 84% 至 90% 性能并在同恢复下取得总体第一，代价是语音转写在高裁剪率下退化更快且需约 2.3 小时单卡准备。",
+  "originalTitle": "MELT: Multimodal Efficient Layer Trimming without Labels",
+  "pdfUrl": "https://arxiv.org/pdf/2612.00402v1.pdf",
+  "readerTitle": "无标签裁剪多模态解码器：MELT 的漂移评分与缺口修复",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

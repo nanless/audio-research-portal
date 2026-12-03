@@ -1,0 +1,103 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.01443v1",
+  "abstract": "Leveraging large language models (LLMs) as backbones and extending them to speech is a common way to develop speech language models (SLMs), yet effectively transferring the capabilities of LLMs to SLMs remains challenging. To address this issue, we first define the layer-wise evolution of hidden representations as the depth-wise reasoning trajectory, which characterizes how models transform and understand inputs in the hidden space. We then propose to align such trajectories between LLMs and SLMs to reduce the modality gap. Specifically, we construct equivalent textual and speech inputs and obtain text-conditioned reasoning trajectories from LLMs, which are then used to supervise the learning of speech-conditioned reasoning trajectories in SLMs, encouraging SLMs to process speech in a manner analogous to how LLMs process text. Experiments on multiple benchmarks show that our method effectively extends LLMs to the speech modality while alleviating the degradation of text capabilities.",
+  "abstractSha256": "8c5cc27ff46ce898c3bdbd597b1eef7c508017e8087b6e8751ec64f6fe1cfc1d",
+  "arxivId": "2612.01443",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.01443v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.emotion-recognition",
+          "label": "语音情感识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-question-answering",
+          "label": "音频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "音频问答",
+      "primaryTaskId": "task.audio-question-answering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Hong Kong SAR, China"
+      ],
+      "name": "Weidong Chen"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Hong Kong SAR, China"
+      ],
+      "name": "Jiankun Zhao"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Hong Kong SAR, China"
+      ],
+      "name": "Yuanyuan Wang"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Hong Kong SAR, China"
+      ],
+      "name": "Dongrui Han"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Hong Kong SAR, China"
+      ],
+      "name": "Rongjie Huang"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Hong Kong SAR, China"
+      ],
+      "name": "Helen Meng"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Hong Kong SAR, China"
+      ],
+      "name": "Xixin Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对只用交叉熵难以把文本推理能力迁移到语音且易遗忘文本的问题，本文提出冻结大模型并以其文本轨迹逐层逐词元监督语音模型，在三个骨干上一致提升语音理解并减轻文本退化，代价是双塔前向与逐层计算的额外训练开销。",
+  "originalTitle": "Depth-Wise Reasoning Trajectory Alignment for Extending Large Language Models to Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01443v1.pdf",
+  "readerTitle": "深度推理轨迹对齐：把大语言模型的逐层思考搬到语音上",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

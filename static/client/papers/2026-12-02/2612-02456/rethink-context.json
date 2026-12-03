@@ -1,0 +1,104 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.02456v1",
+  "abstract": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites. Each task specifies a starting URL and source boundary for studying evidence acquisition within a site. We measure task success across representative large language models (LLMs) and agent harnesses and inspect selected trajectories for acquisition failures. Our analysis shows that agents can reach the right resource yet fail to inspect the views or moments needed to answer the question. These findings point to evidence selection and observation coverage as practical targets for improving search agents and motivate examining acquisition behavior alongside answer quality. We will open-source the evaluation code soon. The benchmark dataset is available at https://huggingface.co/datasets/John1208/InSite-Bench.",
+  "abstractSha256": "0fc109227abfa8a0177bc681c5682f58944227a27769d140d5cda43016f9d51d",
+  "arxivId": "2612.02456",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.02456v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "通用多模态问答",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.generic-multimodal-qa",
+          "label": "通用多模态问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "通用多模态问答",
+      "primaryTaskId": "task.generic-multimodal-qa",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "HKUST"
+      ],
+      "name": "John Lau"
+    },
+    {
+      "affiliations": [
+        "HKUST"
+      ],
+      "name": "Ziheng Tan"
+    },
+    {
+      "affiliations": [
+        "HKUST"
+      ],
+      "name": "Chenyu Lu"
+    },
+    {
+      "affiliations": [
+        "HKUST"
+      ],
+      "name": "Sing Wing Shu"
+    },
+    {
+      "affiliations": [
+        "CUHK"
+      ],
+      "name": "Ben Fei"
+    },
+    {
+      "affiliations": [
+        "HKU"
+      ],
+      "name": "Qiushi Sun"
+    },
+    {
+      "affiliations": [
+        "Ant Group"
+      ],
+      "name": "Hao Zhu"
+    },
+    {
+      "affiliations": [
+        "HKUST"
+      ],
+      "name": "Qifeng Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对端到端评测无法区分找得到来源与看得全证据的问题，构建包含 802 个任务的站内多模态获取基准并比较模型、工具与执行框架，发现 DS-V4.1-Flash 在总体上领先但仍存在选错证据与覆盖不全的失败，且广覆盖工具与框架选择在提升成功率的同时显著影响成本与用时。",
+  "originalTitle": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+  "pdfUrl": "https://arxiv.org/pdf/2612.02456v1.pdf",
+  "readerTitle": "知道位置还不够：站内多模态证据获取的基准与失败诊断",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
