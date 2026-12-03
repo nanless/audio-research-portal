@@ -70,6 +70,8 @@
   {{- $healed = replace $healed "⋆" ` \star ` -}}
   {{- $healed = replace $healed "√" ` \surd ` -}}
   {{- $healed = replace $healed "–" "-" -}}
+  {{- $healed = replaceRE `([A-Za-z])ˆ([A-Za-z]{2,})` `\hat{${1}}_{\text{${2}}}` $healed -}}
+  {{- $healed = replaceRE `([A-Za-z])ˆ` `\hat{${1}}` $healed -}}
   {{- $healed = replaceRE `ˆ([A-Za-zα-ωΑ-Ωϵϕϑ])` `\hat{${1}}` $healed -}}
   {{- $healed = replaceRE `˜([A-Za-zα-ωΑ-Ωϵϕϑ])` `\tilde{${1}}` $healed -}}
   {{- $healed = replaceRE `¯([A-Za-zα-ωΑ-Ωϵϕϑ])` `\bar{${1}}` $healed -}}
