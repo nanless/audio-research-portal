@@ -19,6 +19,7 @@
   "\\Cov" "\\operatorname{Cov}"
   "\\Var" "\\operatorname{Var}"
   "\\updelta" "\\delta"
+  "\\sg" "\\operatorname{sg}"
   "\\xspace" ""
   "\\minus" "-"
   "\\accentset" "\\overset{#1}{#2}"
@@ -41,6 +42,11 @@
   {{- $healed = replace $healed `\centering\@add@centering` "" -}}
   {{- $healed = replace $healed `\mathchar 45` "-" -}}
   {{- $healed = replaceRE `\\(?:text)?color\s*\[[A-Za-z]+\]\s*\{[^}]*\}` " " $healed -}}
+  {{- $healed = replace $healed `\uptheta` `\theta` -}}
+  {{- $healed = replace $healed `\upphi` `\phi` -}}
+  {{- $healed = replace $healed `\uppi` `\pi` -}}
+  {{- $healed = replace $healed `\uprho` `\rho` -}}
+  {{- $healed = replace $healed `\upsigma` `\sigma` -}}
   {{- if in $healed `\begin{array}` -}}
     {{- $healed = replaceRE `\\begin\{array\}\s*\[\]` `\begin{array}` $healed -}}
     {{- range $arrSpec := findRE `\\begin\{array\}\{(?:[^{}]|\{[^{}]*\})*\}` $healed -}}
