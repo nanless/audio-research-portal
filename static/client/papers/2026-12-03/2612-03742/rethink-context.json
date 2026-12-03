@@ -1,0 +1,109 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.03742v1",
+  "abstract": "Conventional ASR systems often omit nonverbal vocalizations (NVVs) that carry important paralinguistic information. Track~1 of the NVVSpeech Challenge requires bilingual tagged transcription of 16 NVV categories, jointly evaluating lexical recognition, category prediction, and transcript-relative tag placement. The task is complicated by fragmented and long-tailed resources, scarce natural recordings, and language-dependent error patterns. To address these challenges, we adapt Qwen3-ASR-1.7B along three dimensions. At the data level, we combine tagged speech generation and voice conversion with aligned insertion of isolated NVVs into natural recordings. At the training level, class-aware sampling and language-dependent tag weighting are used during LoRA fine-tuning. At inference time, language- and class-specific decoding calibration adjusts residual precision--recall imbalance. On the official test set, our system achieves official language-specific scores of 66.76 for Chinese and 63.56 for English, ranking first and second in the respective language tracks. Its official bilingual score of 65.16 ranks second and exceeds the official baseline by 31.84 absolute points.",
+  "abstractSha256": "45aa0f5a789ac1fe5044aa08246a103101b9a8a6651d58d849fda92ae61838e9",
+  "arxivId": "2612.03742",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.03742v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "数据增强",
+    "primaryTask": "音频事件检测",
+    "rankBucket": "前50%",
+    "score": 6.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.event-detection",
+          "label": "音频事件检测"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.augmentation",
+          "label": "数据增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据增强",
+      "primaryMethodId": "method.augmentation",
+      "primaryTask": "音频事件检测",
+      "primaryTaskId": "task.event-detection",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Yun Chen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Taihui Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Ziyu Zhang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Jinzheng Zhao"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Arshdeep Singh"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Rilin Chen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Philip J. B. Jackson"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Mark D. Plumbley"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对中英双语 16 类非言语发声标记转写中的长尾与语言相关失衡，本文用生成加对齐插入双分支增强、类别感知采样与分语言加权校准适配 Qwen3-ASR-1.7B ，以中文 66.76 分、英文 63.56 分与双语 65.16 分超出基线 31.84 分，代价是权重与偏置依赖官方测试集反馈调参。",
+  "originalTitle": "Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.03742v1.pdf",
+  "readerTitle": "面向双语非言语发声识别的定向增强与类别感知训练",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

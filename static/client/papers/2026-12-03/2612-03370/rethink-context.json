@@ -1,0 +1,63 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.03370v1",
+  "abstract": "This paper describes the CARTSE systems submitted to both the online and offline tracks of the Real-World Target Speaker Extraction (REAL-TSE) Challenge. Both systems keep the architecture of the official band-split RNN baseline nearly unchanged and instead invest in the training recipe: large-scale simulated pre-training, a pseudo-label generation-and-filtering pipeline for unlabeled real recordings, and multi-stage fine-tuning with multiple metric-aware objectives. The recipe amounts to self-training, as the model trained at each stage generates the pseudo-labels for the next. On the official leaderboard, both systems improve over the official baselines on all four ranking metrics by large margins, and the online system is verified to stream within a 22.9\\,ms effective future dependency. The online and offline systems achieved 1st place and 3rd place in Tracks 1 and 2, respectively. We distill three lessons: (i) carefully generated and filtered pseudo-labels, not architecture, drive most of the gain on real data; (ii) self-training is effective, but metric-aware losses and metric-based filtering built on the evaluation models risk overfitting the evaluators themselves, with metric gains no longer reflecting perceptual quality; and (iii) a base model pre-trained on large-scale simulated data is a prerequisite.",
+  "abstractSha256": "5b69ae17a3eb18ea931d46255713fe51c59138374983d086253edcfceccd8075",
+  "arxivId": "2612.03370",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.03370v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "半监督学习",
+    "primaryTask": "目标说话人提取",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.target-speaker",
+          "label": "目标说话人提取"
+        },
+        {
+          "facet": "method",
+          "id": "method.semi-supervised",
+          "label": "半监督学习"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "半监督学习",
+      "primaryMethodId": "method.semi-supervised",
+      "primaryTask": "目标说话人提取",
+      "primaryTaskId": "task.target-speaker",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "AI Lab, CyberAgent, Inc., Tokyo, Japan"
+      ],
+      "name": "Li Li"
+    },
+    {
+      "affiliations": [
+        "AI Lab, CyberAgent, Inc., Tokyo, Japan"
+      ],
+      "name": "Shogo Seki"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "真实录音缺乏干净参考使目标说话人提取难以训练，本文以几乎不变的分带循环基线叠加大规模仿真预训练、三轮伪标签自训练与多阶段评价模型感知微调，在评测集上相对基线将离线 OVRL 由 1.61 提升至 3.36 且四项指标全面改善并分获第一赛道第一名与第二赛道第三名，代价是将评价模型同时用作损失与过滤从而引发指标过拟合与听感背离风险。",
+  "originalTitle": "When Metric Becomes Target: Real-World Target Speaker Extraction with Pseudo-Label Self-Training",
+  "pdfUrl": "https://arxiv.org/pdf/2612.03370v1.pdf",
+  "readerTitle": "指标成为目标时真实目标说话人提取的伪标签自训练",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

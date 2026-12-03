@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.03513v1",
+  "abstract": "Turn-taking prediction in multi-party conversations is important for spoken dialogue systems operating in the wild. A previous method, Multimodal Multiparty Voice Activity Projection (MuVAP), can predict turn-taking events for conversations with any number of speakers using single-channel mixture speech and face embeddings. However, because it relies only on face embeddings to identify speakers, its performance drops sharply when faces become invisible due to occlusion or movement outside the camera frame. We propose Guided Speaker Embedding-based MuVAP (gMuVAP), which uses each speaker's profile extracted from the mixture as an additional identifier alongside face embeddings. The proposed method iteratively updates these speaker profiles using its own predicted voice activity for each speaker as a guide. Furthermore, we introduce identifier dropout, which randomly drops face embeddings and speaker profiles during training to improve robustness when one of the identifiers is missing. Experiments show that gMuVAP maintains performance comparable to MuVAP when faces are visible, while achieving higher accuracy when visual information is missing. Our source code is available at https://github.com/OU-sigma-dis/gmuvap.",
+  "abstractSha256": "3aff244f1933ffb7c48213cee1bf35c84bc360e39c5fce1c8884ecfda68d012a",
+  "arxivId": "2612.03513",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.03513v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "轮次切换",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.turn-taking",
+          "label": "轮次切换"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "轮次切换",
+      "primaryTaskId": "task.turn-taking",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Osaka, Toyonaka, Osaka, 560-8531, Japan"
+      ],
+      "name": "Hien Ohnaka"
+    },
+    {
+      "affiliations": [
+        "University of Osaka, Toyonaka, Osaka, 560-8531, Japan"
+      ],
+      "name": "Koichiro Yoshino"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对仅靠脸部嵌入识别说话人导致遮挡时失效的问题，gMuVAP 增加自引导更新的声纹轮廓并配合标识符丢弃，在脸部半数缺失时将当前说话人识别准确率从 72.6% 维持至 77.6% 而全局轮流 F1 相当，代价是从未见脸且未建档的说话人仍无法处理且依赖语音活动估计准确性。",
+  "originalTitle": "Guided Speaker Embedding Based Multiparty VAP",
+  "pdfUrl": "https://arxiv.org/pdf/2612.03513v1.pdf",
+  "readerTitle": "引导声纹辅助的多人轮流预测：在脸部缺失时保持说话人识别",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

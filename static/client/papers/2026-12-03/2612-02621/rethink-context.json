@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.02621v1",
+  "abstract": "AI-generated text, images, audio, and video are now ubiquitous and difficult for humans to reliably identify, making automated detection a practical necessity. Existing detectors are, however, largely unimodal and their predictions are not faithfully explainable. We propose a unified method that addresses both of these issues by extending neologism learning from steering of text generation to multimodal classification. We add two tokens $\\lt\\mathtt{REAL}\\gt$ and $\\lt\\mathtt{AIGEN}\\gt$, to the vocabulary of an otherwise-frozen multimodal LLM (MLLM) and train only their embedding rows (less than 0.001% of the backbone), making the model's next-token distribution encode the real vs. AI-generated prediction. Because all modalities exist in a shared input embedding space, the same token pair may apply across text, image, audio, and video without the need for modality-specific heads. We show that configurations trained on only some of these modalities do, in fact, transfer to held-out modalities. The trained tokens further admit natural-language descriptions of what $\\lt\\mathtt{REAL}\\gt$ and $\\lt\\mathtt{AIGEN}\\gt$ have come to mean, without explicit supervision; we validate their causal faithfulness via plug-in evaluation. Across text, audio, image, and video benchmarks, our method matches or exceeds modality-specific detectors and outperforms MLLM-based explainable detectors, despite training orders of magnitude fewer parameters without human-annotated explanations. Code, weights, and data are available at https://neologism-detection.github.io/.",
+  "abstractSha256": "d36ea33834a2142a8ca93bdacd24ed6492e1e7b2cdd0708b347845b72e413ad7",
+  "arxivId": "2612.02621",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.02621v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "参数高效微调",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "前50%",
+    "score": 7.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "task",
+          "id": "task.image-forgery-detection",
+          "label": "图像伪造检测"
+        },
+        {
+          "facet": "task",
+          "id": "task.video-forgery-detection-attribution",
+          "label": "视频伪造检测与溯源"
+        },
+        {
+          "facet": "method",
+          "id": "method.peft",
+          "label": "参数高效微调"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "参数高效微调",
+      "primaryMethodId": "method.peft",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Stanford University"
+      ],
+      "name": "Daniel Fein"
+    },
+    {
+      "affiliations": [
+        "Stanford University"
+      ],
+      "name": "Arpita Singhal"
+    },
+    {
+      "affiliations": [
+        "Stanford University"
+      ],
+      "name": "Maneesh Agrawala"
+    },
+    {
+      "affiliations": [
+        "Stanford University"
+      ],
+      "name": "Maty Bohacek"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文只训练冻结多模态大语言模型中 `<REAL>` 与 `<AIGEN>` 两行嵌入，以对数概率差实现四模态统一检测，在分布内可比专用方法、分布外与未见生成器上保持优势并能自我描述，代价是图像联合训练明显下降与强扰动下差距收窄。",
+  "originalTitle": "Multimodal AI Detection In Two Words",
+  "pdfUrl": "https://arxiv.org/pdf/2612.02621v1.pdf",
+  "readerTitle": "两个词元统一四模态伪造检测与自我解释",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

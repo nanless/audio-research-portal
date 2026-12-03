@@ -1,0 +1,106 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.03953v1",
+  "abstract": "In this work, we investigate training strategies for improved Whisper adaptation for Greek dialects under low-resource constraints. We propose a unified framework that integrates three pillars: data augmentation with an adjacent donor language, multitask learning (joint speech recognition and translation), and a staged curriculum. Our curriculum is implemented as a progressive training pipeline, beginning with cross-lingual translation and donor-language supervision, gradually transitioning to dialect-specific ASR. Empirical results across three distinct low-resource settings (Cypriot, Cretan, and Messenian) demonstrate that our method consistently outperforms conventional fine-tuning across various model scales. Furthermore, detailed ablations validate our design choices, confirming that the synergy between curriculum learning and multitask supervision is essential for effective adaptation.",
+  "abstractSha256": "1852830b22852a59158abdb5bc41375a4826c61adcd77578f680058206a0e552",
+  "arxivId": "2612.03953",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.03953v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "课程学习",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-translation",
+          "label": "语音翻译"
+        },
+        {
+          "facet": "method",
+          "id": "method.curriculum",
+          "label": "课程学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.multitask",
+          "label": "多任务学习"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.low-resource",
+          "label": "低资源"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "课程学习",
+      "primaryMethodId": "method.curriculum",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute for Language and Speech Processing (ILSP), Athena Research Center, Greece"
+      ],
+      "name": "Antigoni Klimi"
+    },
+    {
+      "affiliations": [
+        "Institute for Language and Speech Processing (ILSP), Athena Research Center, Greece"
+      ],
+      "name": "Dimitrios Damianos"
+    },
+    {
+      "affiliations": [
+        "Institute for Language and Speech Processing (ILSP), Athena Research Center, Greece",
+        "Archimedes Unit, Athena Research Center, Greece"
+      ],
+      "name": "Stavros Bompolas"
+    },
+    {
+      "affiliations": [
+        "Institute for Language and Speech Processing (ILSP), Athena Research Center, Greece",
+        "Archimedes Unit, Athena Research Center, Greece"
+      ],
+      "name": "Vivian Stamou"
+    },
+    {
+      "affiliations": [
+        "Institute for Language and Speech Processing (ILSP), Athena Research Center, Greece",
+        "Archimedes Unit, Athena Research Center, Greece"
+      ],
+      "name": "Stella Markantonatou"
+    },
+    {
+      "affiliations": [
+        "Institute for Language and Speech Processing (ILSP), Athena Research Center, Greece"
+      ],
+      "name": "Vassilis Katsouros"
+    },
+    {
+      "affiliations": [
+        "Institute for Language and Speech Processing (ILSP), Athena Research Center, Greece"
+      ],
+      "name": "Georgios Paraskevopoulos"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对希腊方言低资源下直接微调误差倍增的问题，论文提出从标准希腊语翻译经混合过渡到方言转写的四阶段多任务课程，在三种方言与三种 Whisper 容量上均超越直接微调并在大模型塞浦路斯上达到 24.89% 的 WER，代价是数倍于单阶段微调的采样量与尚未验证的跨变体泛化。",
+  "originalTitle": "Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning",
+  "pdfUrl": "https://arxiv.org/pdf/2612.03953v1.pdf",
+  "readerTitle": "超越标准希腊语：分阶段课程多任务学习适配希腊方言语音识别",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

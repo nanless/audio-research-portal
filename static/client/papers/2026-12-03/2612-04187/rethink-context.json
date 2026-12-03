@@ -1,0 +1,122 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.04187v1",
+  "abstract": "Audio-visual target speech extraction uses facial video to recover a designated speaker from a single-microphone mixture. Under a one-stream acquisition constraint, a system must select a camera using only the audio and current view observed so far. We show that changing the interferer can reverse which view yields better extraction, even when the target videos and extractor remain fixed. We propose VoxPivot, a causal camera-selection policy that predicts the difference in extraction quality between two views from audio-visual prefix statistics. Offline paired-view replay supplies supervision with the mixture and extractor fixed. Inference uses audio statistics, mouth motion, and their correlations, without the alternative view or future frames. Our analysis shows that outperforming the best fixed camera requires the prefix-conditional expected quality difference to take both positive and negative values; view reversals alone are insufficient. On 1,248 mixtures from held-out actors, VoxPivot improves scale-invariant signal-to-distortion ratio improvement (SI-SDRi) by 0.829 dB over the best fixed camera, recovering 94.2% of the per-mixture oracle headroom. Compared with an audio-only ridge selector, it gains 0.121 dB and reduces harmful switches from 79 to 35. The advantage persists across six actor folds and three extraction backbones.",
+  "abstractSha256": "1eafd548f4b34e60e0c96c76bcc0393a9da8bb476e693e204286f22814266994",
+  "arxivId": "2612.04187",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.04187v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "正则化",
+    "primaryTask": "目标说话人提取",
+    "rankBucket": "前50%",
+    "score": 7.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.target-speaker",
+          "label": "目标说话人提取"
+        },
+        {
+          "facet": "method",
+          "id": "method.regularization",
+          "label": "正则化"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "正则化",
+      "primaryMethodId": "method.regularization",
+      "primaryTask": "目标说话人提取",
+      "primaryTaskId": "task.target-speaker",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Huazhong University of Science and Technology"
+      ],
+      "name": "Haoyang Wu"
+    },
+    {
+      "affiliations": [
+        "Beijing Institute of Technology"
+      ],
+      "name": "Ziqian Wang"
+    },
+    {
+      "affiliations": [
+        "Huazhong University of Science and Technology"
+      ],
+      "name": "Shoudong Han"
+    },
+    {
+      "affiliations": [
+        "Xi’an Jiaotong-Liverpool University"
+      ],
+      "name": "Taoran Fu"
+    },
+    {
+      "affiliations": [
+        "Huazhong University of Science and Technology"
+      ],
+      "name": "Chaoyue Li"
+    },
+    {
+      "affiliations": [
+        "Huazhong University of Science and Technology"
+      ],
+      "name": "Heng Li"
+    },
+    {
+      "affiliations": [
+        "Huazhong University of Science and Technology"
+      ],
+      "name": "Wen Yang"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Jiachen Luo"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Zhenhao Zhang"
+    },
+    {
+      "affiliations": [
+        "Shanghai Maritime University"
+      ],
+      "name": "Hao Geng"
+    },
+    {
+      "affiliations": [
+        "Jiangxi University of Water Resources and Electric Power"
+      ],
+      "name": "Zhenyang Xie"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对单流约束下须在后缀到达前选择相机且视角优劣随干扰翻转的问题，VoxPivot 以 0.6 s 前缀的 23 维音视统计经岭回归预测边际符号，在 1,248 个未见说话人混合上较最佳固定侧视提升 0.829 dB 并捕获 94.2% 预言余量，代价是仍需离线双视角复放提供监督且增益依赖唇能对齐与小边际错误的集中。",
+  "originalTitle": "VoxPivot: Interference-Aware Camera Selection for Target Speech Extraction",
+  "pdfUrl": "https://arxiv.org/pdf/2612.04187v1.pdf",
+  "readerTitle": "干扰感知相机选择提升目标语音抽取",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

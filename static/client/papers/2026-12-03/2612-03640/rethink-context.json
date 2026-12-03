@@ -1,0 +1,87 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.03640v1",
+  "abstract": "Streaming video assistants must sustain user requests across ongoing observations, intervening questions, and instruction changes. Timely responses require tracking both visual events and the changing requests and reminder histories associated with them. We introduce WatchWeave, a runtime for concurrent proactive perception over a shared video stream. It maintains independently editable, versioned per-request records (Watches) and combines event-phase and transition evidence with reminder history to determine notification eligibility for each request. It checks proposed updates against current state and revalidates requests before releasing generated responses. On all 3,738 IPIBench episodes, WatchWeave achieves Overall scores of 30.58% and 34.54% with Qwen3-VL-8B and Qwen3-VL-32B, respectively. The 8B configuration exceeds published same-backbone IPI-Agent by 2.93 percentage points, with gains in repeated monitoring and multi-task management. On all 250 OmniInteract samples, native speech achieves an overall Interaction-Aware Quality-Timeliness F1 (IA-QTF1) score of 0.420 under video-time evaluation, extending the assessment to continuous multimodal interaction.",
+  "abstractSha256": "c11a5345a758c234e6238711240da78ebaa34772d3f793da49d8c320c482577e",
+  "arxivId": "2612.03640",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.03640v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "文本查询视频时段检索",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-moment-retrieval",
+          "label": "文本查询视频时段检索"
+        },
+        {
+          "facet": "task",
+          "id": "task.av-interaction",
+          "label": "音视频交互"
+        },
+        {
+          "facet": "method",
+          "id": "method.rule-based",
+          "label": "规则与词典方法"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "规则与词典方法",
+      "primaryMethodId": "method.rule-based",
+      "primaryTask": "文本查询视频时段检索",
+      "primaryTaskId": "task.video-moment-retrieval",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Xiaohongshu Inc."
+      ],
+      "name": "Chao Yuan"
+    },
+    {
+      "affiliations": [
+        "Xiaohongshu Inc.",
+        "Huazhong University of Science and Technology"
+      ],
+      "name": "Hewen Pan"
+    },
+    {
+      "affiliations": [
+        "Xiaohongshu Inc."
+      ],
+      "name": "Jiyang Qi"
+    },
+    {
+      "affiliations": [
+        "Xiaohongshu Inc."
+      ],
+      "name": "Daoxin Zhang"
+    },
+    {
+      "affiliations": [
+        "Xiaohongshu Inc."
+      ],
+      "name": "Cheng Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对共享视频流上多个可独立编辑请求的准时提醒难题，WatchWeave 以版本化监视、事件进展与提醒历史结合的发生感知及先预留后生成的事务执行实现并发主动感知，在 3,738 个片段上以 8B 总体 30.58% 超过同骨干已发表智能体 2.93 个百分点并在 250 个样本上以原生语音取得 0.420 的视频时间分数，代价是多角色模型调用、6 秒间隔等策略约束与无固定阈值的峰值恢复可能引入噪声候选。",
+  "originalTitle": "WatchWeave: Concurrent Proactive Perception and Transactional Action over Streaming Video",
+  "pdfUrl": "https://arxiv.org/pdf/2612.03640v1.pdf",
+  "readerTitle": "WatchWeave：流式视频上的并发主动感知与事务执行",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.03219v1",
+  "abstract": "Audio-driven co-speech avatar generation has achieved impressive visual quality, yet existing methods lack frame-level spatiotemporal control over body motion. In particular, text instructions cannot precisely specify fine-grained poses or align them with exact timestamps. To address this limitation, we introduce KFCAvatar, a training-free framework that enables timestamped keyframe control for existing audio-driven avatar models. Given a reference image and sparse keyframes, KFCAvatar first constructs a dense pseudo-video motion prior through pose interpolation and pose-conditioned video generation. It then employs Keyframe-Anchored Directional Sampling, which locally steers the model's denoising direction toward the prior around each target timestamp. This mechanism improves keyframe fidelity and temporal alignment while preserving smooth transitions, visual quality, and audio synchronization. This modular design allows KFCAvatar to combine different motion priors with existing avatar backbones without retraining. Experiments on a dedicated benchmark demonstrate that KFCAvatar substantially improves the keyframe controllability of existing audio-driven avatar models while maintaining high visual quality and accurate lip synchronization.",
+  "abstractSha256": "0bb4684fbfaa5b38b61e8bae6c8b8589cd3085b0b67e8d4686e0d613f0d226d7",
+  "arxivId": "2612.03219",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.03219v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "前50%",
+    "score": 6.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.talking-portrait",
+          "label": "语音驱动人像视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "语音驱动人像视频生成",
+      "primaryTaskId": "task.talking-portrait",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Yu Zhang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Yuwang Wang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Zhiping Qiu"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Jianhua Tao"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Honglei Guo"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Tao Yu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对语音驱动化身难以在指定时刻复现指定动作的问题，KFCAvatar 以姿态插值伪视频先验加关键帧锚定方向采样实现免训练控制，在三条主干上把 KF-LPIPS 降至 0.09 左右并把时间正确性推高至 9 分上下，代价是依赖二维插值质量与冻结主干上限且构造路线仍保真更高。",
+  "originalTitle": "KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.03219v1.pdf",
+  "readerTitle": "稀疏关键帧如何实现免训练的语音化身时刻控制",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

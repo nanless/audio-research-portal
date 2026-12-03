@@ -1,0 +1,108 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.04027v1",
+  "abstract": "Audio models are increasingly asked for decisions rather than text: which of these labels fits the clip, is this the same speaker, how good is this recording. System One models such as Jev answer such questions in a single forward pass with calibrated probabilities, read from typed output heads, and Qwen-Audio-Jev brought this interface to audio. These heads are fixed in size: one weight row per option slot up to a hard maximum (64 choices in Qwen-Audio-Jev, 255 in Jev), and a separate head for each decision type. A slot is trained only if some training question has that many options, so accuracy falls towards chance as soon as a question offers more options than training did, and no question can go past the cap. We propose Optio, a unified readout in which nothing depends on the number of options. Each option in the prompt is followed by an [OPT] token, and the model scores it by matching that token's state against the decision state; yes/no questions become two options and ratings one option per level, so a single readout serves every decision type. With the same data and training as the Jev head, on Qwen2-Audio-7B and Qwen3-Omni-30B-A3B, Optio matches it in-domain, and its advantage grows with the number of options: trained on questions with at most 13 options, it keeps 86-90% accuracy on ESC-50 questions with 50 options, 46 of them never seen in training, where the Jev head falls to 22-24%, and still answers 73-81% of questions with 219 options, about 17 times more than in training and far past the Jev head's cap of 64. It also adapts to rating scales of other lengths and leaves the backbone's own text generation intact. Optio-Audio-Jev is, to our knowledge, the first open family of System One models for audio: we document every design choice with ablations and release the code, the models and a server that accepts the Jev request format.",
+  "abstractSha256": "9845f8da2398a7fd3076d34568588a8cfeab42cde87fdbb6ee5771103c0b5499",
+  "arxivId": "2612.04027",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.04027v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音频分类",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "task",
+          "id": "task.speaker-verification",
+          "label": "说话人验证"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-quality",
+          "label": "语音质量评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "音频分类",
+      "primaryTaskId": "task.audio-classification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Idiap Research Institute, Martigny, Switzerland"
+      ],
+      "name": "Sergio Burdisso"
+    },
+    {
+      "affiliations": [
+        "Idiap Research Institute, Martigny, Switzerland",
+        "EPFL, Lausanne, Switzerland"
+      ],
+      "name": "Hasindri Watawana"
+    },
+    {
+      "affiliations": [
+        "Idiap Research Institute, Martigny, Switzerland",
+        "Centro de Investigación en Matemáticas (CIMAT), Guanajuato, México"
+      ],
+      "name": "Diego A. Moreno-Galván"
+    },
+    {
+      "affiliations": [
+        "Idiap Research Institute, Martigny, Switzerland",
+        "EPFL, Lausanne, Switzerland"
+      ],
+      "name": "Shashi Kumar"
+    },
+    {
+      "affiliations": [
+        "Idiap Research Institute, Martigny, Switzerland"
+      ],
+      "name": "Yanis Labrak"
+    },
+    {
+      "affiliations": [
+        "Idiap Research Institute, Martigny, Switzerland"
+      ],
+      "name": "Dairazalia Sánchez-Cortés"
+    },
+    {
+      "affiliations": [
+        "Idiap Research Institute, Martigny, Switzerland"
+      ],
+      "name": "Esaú Villatoro-Tello"
+    },
+    {
+      "affiliations": [
+        "Idiap Research Institute, Martigny, Switzerland",
+        "Brno University of Technology, Brno, Czech Republic"
+      ],
+      "name": "Petr Motlicek"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以同一数据与训练比较固定槽位读出与统一选项读出，在域内保持相当的同时，以 50 个选项上 86% 至 90% 对 22% 至 24% 以及 219 个选项上 73% 至 81% 的准确率证明参数不依赖选项数的设计消除了数量上限，代价是仍受位置与措辞影响并需借助增强配方学会跟随问题。",
+  "originalTitle": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
+  "pdfUrl": "https://arxiv.org/pdf/2612.04027v1.pdf",
+  "readerTitle": "固定读出为何装不下更多选项而统一读出可以",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

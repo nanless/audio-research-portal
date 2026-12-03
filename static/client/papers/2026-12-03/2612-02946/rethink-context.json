@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.02946v1",
+  "abstract": "Passive acoustic monitoring (PAM) is a powerful technique for studying the distribution and behavior of marine mammals. While wide-baseline hydrophone arrays can accurately track sources over large areas, they present unique signal processing challenges due to the complex spatially and temporally varying underwater propagation environment with multiple propagation paths, especially with multiple marine mammals present. In this paper, we develop a sequential Bayesian estimation approach to address these challenges. We integrate the computation of multipath arrivals based on ray-tracing into a nonlinear statistical model for multisensor multisource tracking based on time-difference-of-arrival (TDOA) measurements. The new statistical model is used to develop a belief propagation (BP) method implemented using particles. Our approach incorporates the TDOAs of direct and surface-reflected paths received by both individual bottom-mounted hydrophones and pairs of such hydrophones. Parallel instances of probabilistic data association are performed for each individual hydrophone and hydrophone pair to associate TDOA measurements, provided by a preprocessing stage, with the modeled TDOAs. The performance of our method is evaluated using two sets of real acoustic sperm whale data, comprising a single whale scenario and a multiple whale scenario. Analysis is supplemented with simulated data of multiple vocalizing sperm whales.",
+  "abstractSha256": "c07c193ac86222b857f3207cc9f82c9e2555e7c6315769a5b2b2a7ca118598b1",
+  "arxivId": "2612.02946",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.02946v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "声源追踪",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.source-tracking",
+          "label": "声源追踪"
+        },
+        {
+          "facet": "application",
+          "id": "application.bioacoustics",
+          "label": "生物声学监测"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "声源追踪",
+      "primaryTaskId": "task.source-tracking",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of California San Diego, USA"
+      ],
+      "name": "Luisa Watkins"
+    },
+    {
+      "affiliations": [
+        "Pina Gruden s.p., Slovenia"
+      ],
+      "name": "Pina Gruden"
+    },
+    {
+      "affiliations": [
+        "Graz University of Technology, Austria"
+      ],
+      "name": "Erik Leitinger"
+    },
+    {
+      "affiliations": [
+        "University of Hawaii, USA"
+      ],
+      "name": "Eva-Marie Nosal"
+    },
+    {
+      "affiliations": [
+        "University of California San Diego, USA"
+      ],
+      "name": "Florian Meyer"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "宽基线下多径非线性与多鲸关联模糊使三维跟踪困难，本文把 Bellhop 射线追踪写入到达时差似然并用置信传播做并行关联与粒子滤波，在反射充足仿真中达到平均三维误差 6.6 m，代价是鲸数固定已知且稀疏反射时深度依赖运动模型外推。",
+  "originalTitle": "Passive Acoustic Tracking of Multiple Sperm Whales in 3-D Using Belief Propagation With Integrated Ray-Tracing",
+  "pdfUrl": "https://arxiv.org/pdf/2612.02946v1.pdf",
+  "readerTitle": "宽基线多径下多头抹香鲸三维被动声跟踪：集成射线追踪的置信传播方法",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

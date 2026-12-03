@@ -1,0 +1,64 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.04163v1",
+  "abstract": "Beat and downbeat trackers for symbolic music are usually trained with beat labels, mostly on piano performances. We test whether a music generator trained without beat labels, the Anticipatory Music Transformer, can serve as the basis of such a tracker. We take its state after the eighth block at every note and distill that part of the generator (158 M parameters) into a model of 24.4 M parameters, trained without beat labels to reproduce the state. We train a classifier on top of the hidden states of the distilled model using beat labels on the same dataset that was used to train PM2S and M2BERT. Output of every model used for beat-tracking in this work is decoded with post-processing of PM2S. We evaluate the proposed framework on 24 datasets: 8 with piano and 16 with guitar, melody lines, strings, choir, ensembles, drums and transcribed audio. The FrankenAMT with the SVM classifier reaches a mean beat F-measure of 72.5 and a mean downbeat F-measure of 65.2 over 24 benchmark datasets outperforming competing approaches. The PM2S reaches 65.0 and 45.5, whereas M2BERT, fine-tuned from its released checkpoint, reaches 64.2 and 58.1. The proposed tracker outperforms PM2S on 5 out of 8 piano datasets for beats and on 7 out of 8 datasets for downbeats. It surpasses M2BERT on 5 out of 8 and 5 out of 8 datasets respectively. The presented tracker also shows superior generalization ability compared to PM2S and M2BERT approaches, outperforming them on all 16 non-piano datasets, although its classifier was trained with piano labels only.",
+  "abstractSha256": "3334bb5c0dfc78c39a223daa92b77dbaf504ed168efa0240d5d98108953ba451",
+  "arxivId": "2612.04163",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.04163v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "节拍跟踪",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.beat-tracking",
+          "label": "节拍跟踪"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "节拍跟踪",
+      "primaryTaskId": "task.beat-tracking",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Atomic Intelligence, Zagreb, Croatia"
+      ],
+      "name": "Marin Jezidžić"
+    },
+    {
+      "affiliations": [
+        "University of Zagreb, Faculty of Science, Department of Mathematics, Zagreb, Croatia",
+        "Ruđer Bošković Institute, Division of Computing and Data Science, Zagreb, Croatia"
+      ],
+      "name": "Matej Mihelčić"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对符号拍点跟踪依赖钢琴标签且跨乐器泛化弱的问题，FrankenAMT 把无拍点标签训练的 AMT 生成器第 8 层状态蒸馏为 24.4 M 模型并只用钢琴标签训练轻量分类器，在 24 个数据集上以 SVM 取得拍点 72.5 与下拍点 65.2 的平均 F-measure 超过 PM2S 与 M2BERT，代价是转录音频与鼓组等场景分数仍偏低且在 MAPS 等重叠测试集上未胜出。",
+  "originalTitle": "FrankenAMT: A deformed transformer-classifier for symbolic beat tracking",
+  "pdfUrl": "https://arxiv.org/pdf/2612.04163v1.pdf",
+  "readerTitle": "无拍点标签的生成器状态如何支撑符号拍点跟踪",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

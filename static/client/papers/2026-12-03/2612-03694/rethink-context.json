@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.03694v1",
+  "abstract": "Novel-view acoustic synthesis (NVAS) generates binaural audio at unseen listener poses from sparse observations. Existing explicit acoustic representations often require scene-specific optimization, while the contribution of scene geometry to acoustic synthesis remains poorly understood. We introduce AcouSplat, a novel framework that constructs visually grounded acoustic Gaussian fields in a feed-forward manner without optimizing the Gaussian representation separately for each scene. Depth-anchored primitives encode learned acoustic attributes and are queried through splatting-style compositing and spatial aggregation to produce listener-conditioned scene features. These features guide a transfer-function decoder that transforms observed audio into the target binaural signal. By varying geometric conditioning while maintaining a shared decoder and synthesis pipeline, we systematically investigate the contribution of explicit scene geometry. Experiments on SoundSpaces-NVAS, Replay-NVAS, and RWAVS demonstrate strong performance against state-of-the-art NVAS baselines, achieving leading results in magnitude reconstruction and binaural level accuracy. Controlled evaluations reveal consistent gains from scene-aligned Gaussian fields on synthetic environments, additional improvements on real-world recordings, and the conditions under which simpler geometric conditioning remains competitive. Our results show the effectiveness of feed-forward Gaussians for novel-view acoustic synthesis and provide insight into the role of explicit geometry in spatial audio modeling. Project page: cyberiada.github.io/AcouSplat/",
+  "abstractSha256": "ad60f56ca18bf8275bb98e1210b4468dde09fa23571cec562dd1ad40a251410c",
+  "arxivId": "2612.03694",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.03694v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "空间音频生成",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.spatial-audio-generation",
+          "label": "空间音频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "空间音频生成",
+      "primaryTaskId": "task.spatial-audio-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Koç University"
+      ],
+      "name": "Hakan Çapuk"
+    },
+    {
+      "affiliations": [
+        "EPFL"
+      ],
+      "name": "Andrew Bond"
+    },
+    {
+      "affiliations": [
+        "UCLA"
+      ],
+      "name": "Oğuz Kağan Hitit"
+    },
+    {
+      "affiliations": [
+        "Koç University"
+      ],
+      "name": "Gizem Çeliker"
+    },
+    {
+      "affiliations": [
+        "Hacettepe University"
+      ],
+      "name": "Erkut Erdem"
+    },
+    {
+      "affiliations": [
+        "Koç University"
+      ],
+      "name": "Aykut Erdem"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "AcouSplat 从深度构建表面对齐的高斯场并以四类查询形成场景码，再经幅度域传递函数合成目标双耳信号，在三套基准上改善幅度与左右声级误差，但感知与包络增益有限且真实场景中几何对齐收益很小。",
+  "originalTitle": "AcouSplat: Feed-Forward Acoustic Gaussian Fields for Novel-View Binaural Synthesis",
+  "pdfUrl": "https://arxiv.org/pdf/2612.03694v1.pdf",
+  "readerTitle": "前馈声学高斯场如何支持新视角双耳合成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

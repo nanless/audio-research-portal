@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.03517v1",
+  "abstract": "AI-generated audio has become very feasible in film sound design, but it affects the sound designers' sense of authorship. We interviewed five professionals and built three concepts they envisioned into a Pro Tools plugin. Thirteen professionals then used this in their own environments for a total of almost 24 hours. When the system only marked where sound was needed (spotting), perceived authorship, psychological ownership, expressiveness, and authentic pride did not differ significantly from unaided work. When it supplied the sound (recommendation, generation), authorship, ownership, and pride fell with large effects, and real recordings fared no better than generated sound, but were preferred. We therefore developed synthetic reference audio (SRA), a method that uses generated sound only for retrieving a matching library recording. Four of five participants rated this an improvement and all expected the sound design to remain their own. Our plugin, services, and index are all open source.",
+  "abstractSha256": "6bc3809e82cd0495ceea05f8fde2666068d73920f2ad938d0180402f14c695a1",
+  "arxivId": "2612.03517",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.03517v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "用户研究",
+    "primaryTask": "音频检索",
+    "rankBucket": "前50%",
+    "score": 6.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-retrieval",
+          "label": "音频检索"
+        },
+        {
+          "facet": "task",
+          "id": "task.video-to-audio",
+          "label": "视频到声音生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.user-study",
+          "label": "用户研究"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.environmental",
+          "label": "环境声"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "用户研究",
+      "primaryMethodId": "method.user-study",
+      "primaryTask": "音频检索",
+      "primaryTaskId": "task.audio-retrieval",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Television and Film Munich, LMU Munich, Munich, Germany"
+      ],
+      "name": "Christoph Johannes Weber"
+    },
+    {
+      "affiliations": [
+        "LMU Munich, Munich, Germany"
+      ],
+      "name": "Ludwig Degenhardt"
+    },
+    {
+      "affiliations": [
+        "University of Television and Film Munich, Munich, Germany"
+      ],
+      "name": "Rodolfo Anes Silveira"
+    },
+    {
+      "affiliations": [
+        "LMU Munich, Munich, Germany"
+      ],
+      "name": "Andreas Butz"
+    },
+    {
+      "affiliations": [
+        "University of Television and Film Munich, Munich, Germany"
+      ],
+      "name": "Sylvia Rothe"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本研究针对影片声音设计中生成式支持是否侵蚀作者归属的问题，构建嵌入 Pro Tools 的推荐、生成与定点三模式插件并提出仅以生成声作检索查询的合成参考音频方法，主对照实验显示定点与无支持基线无显著差异而推荐与生成在作者身份、所有权与自豪感上显著低 3 分至 5 分且两者间无差异，代价在于系统是否向交付物供声而非自动化程度或合成质量。",
+  "originalTitle": "Synthetic Reference Audio: Generated Sound as an Intermediate Step to Real Library Recordings in Film Sound Design",
+  "pdfUrl": "https://arxiv.org/pdf/2612.03517v1.pdf",
+  "readerTitle": "合成参考音频：以生成声检索真实馆藏的影片声音设计支持",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

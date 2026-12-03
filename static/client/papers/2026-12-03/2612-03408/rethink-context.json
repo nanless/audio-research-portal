@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.03408v1",
+  "abstract": "Spatial audio editing for immersive media requires jointly controlling semantic content and sound-field geometry while preserving the surrounding acoustic scene. This task introduces three critical requirements: multi-channel representations that retain spatial cues essential for source localization, editing models that modify instructed targets without altering non-target components, and evaluation protocols that go beyond overall audio quality and instruction adherence to measure target grounding, spatial accuracy, and surrounding soundscape preservation. To address these challenges, we introduce NativeFOA, a unified framework operating directly in the first-order Ambisonics (FOA) domain. For representation, NativeFOA-VAE introduces a novel spatial reconstruction objective that improves acoustic fidelity and spatial consistency. Building on this latent representation, NativeFOA-Editor leverages conditional flow matching to perform source trajectory modification, source removal, and source replacement while keeping the non-target sound field intact. To evaluate spatial editing systematically, we establish NativeFOA-Bench to jointly assess target spatial accuracy, audio fidelity, and non-target preservation. Experiments demonstrate that NativeFOA achieves state-of-the-art performance across all tasks, with accurate target control and faithful non-target preservation. Demo and code are provided at: https://nativefoa.github.io/.",
+  "abstractSha256": "6294837b1a328efb0166e7bad720aa04c01cbecf11344c85c2811342535a32a2",
+  "arxivId": "2612.03408",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.03408v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "音频编辑",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-editing",
+          "label": "音频编辑"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.spatial-audio",
+          "label": "空间音频信号"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "音频编辑",
+      "primaryTaskId": "task.audio-editing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electronic Engineering, The Chinese University of Hong Kong, Hong Kong SAR, China"
+      ],
+      "name": "Zining Liang"
+    },
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Junjie Shi"
+    },
+    {
+      "affiliations": [
+        "Department of Electronic Engineering, The Chinese University of Hong Kong, Hong Kong SAR, China"
+      ],
+      "name": "Runbang Wang"
+    },
+    {
+      "affiliations": [
+        "Department of Music and CSE, University of California San Diego, USA"
+      ],
+      "name": "Shlomo Dubnov"
+    },
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Xuzhou Ye"
+    },
+    {
+      "affiliations": [
+        "Department of Electronic Engineering, The Chinese University of Hong Kong, Hong Kong SAR, China"
+      ],
+      "name": "Qiuqiang Kong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对沉浸式声景中只改指定声源而保持周围不动的需求，NativeFOA 以对向波束频谱目标学习保真表示并以条件流匹配在隐空间执行移动移除与替换，在基准上取得空间精度最优，但以全场景重建的频谱距离与多步积分为代价。",
+  "originalTitle": "NativeFOA: Representation, Editing, and Benchmarking for Spatial Audio",
+  "pdfUrl": "https://arxiv.org/pdf/2612.03408v1.pdf",
+  "readerTitle": "在原生一阶声场中直接表示编辑与评测空间音频",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

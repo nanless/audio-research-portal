@@ -1,0 +1,106 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.03900v1",
+  "abstract": "Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or explicit policy likelihoods. To eliminate these dependencies, we introduce DiffusionPOND, an online RL framework for few-step generators based solely on distribution matching over rollouts from the evolving policy. Using black-box rewards, DiffusionPOND ranks rollouts into positive and negative distributions and matches a mixture of the online and negative distributions to the positive target, pulling the generator toward high-reward outputs while pushing it away from low-reward ones. In text-to-image RL at four function evaluations (NFE = 4) on SD3.5-M-Turbo, DiffusionPOND leads few-step baselines on six of seven metrics and ranks among the top two methods on five of seven metrics against 40-step RL baselines. In text-to-video RL at NFE = 4 on Wan2.1, DiffusionPOND outperforms both multi-step and few-step baselines at 1.3B with a VBench score of 84.25, and scales to 14B to improve Gemini-judged test-set video quality by 20.1% over the four-step initialization and 10.9% over the 50-step base model. Scaling further to 33B MiniMax-H3 for joint audio-video RL at NFE = 6, DiffusionPOND effectively reinforces the Pika initialization and achieves competitive performance among open-source few-step H3 models. Beyond bidirectional generators, DiffusionPOND also directly reinforces autoregressive video models, providing a simple and scalable RL framework across few-step generative paradigms. Project page: https://zhenglin-cheng.com/diffusion_pond",
+  "abstractSha256": "496c85947cabde23e831d97f91137432460ff8dc7349a9de270f5ea415dae7e5",
+  "arxivId": "2612.03900",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.03900v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "强化学习",
+    "primaryTask": "视频生成",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-generation",
+          "label": "视频生成"
+        },
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "强化学习",
+      "primaryMethodId": "method.reinforcement",
+      "primaryTask": "视频生成",
+      "primaryTaskId": "task.video-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Zhejiang University",
+        "SII",
+        "Westlake University",
+        "Tencent"
+      ],
+      "name": "Zhenglin Cheng"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University",
+        "Westlake University",
+        "Tencent"
+      ],
+      "name": "Peng Sun"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University",
+        "SII",
+        "Westlake University",
+        "Tencent"
+      ],
+      "name": "Jun Xie"
+    },
+    {
+      "affiliations": [
+        "MBZUAI"
+      ],
+      "name": "Jiacheng Liu"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Jiaming Liu"
+    },
+    {
+      "affiliations": [
+        "SII"
+      ],
+      "name": "Jiaqi Wang"
+    },
+    {
+      "affiliations": [
+        "Westlake University"
+      ],
+      "name": "Tao Lin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对少步生成器直接强化成本高与蒸馏侵蚀奖励的问题，DiffusionPOND 只用黑盒奖励排序构建正负分布并匹配在线与负样本混合到正目标，在 NFE = 4 下于图像六项少步对比居首与视频 VBench 达 84.25 分，代价是依赖排序信号质量与多轮采样开销。",
+  "originalTitle": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.03900v1.pdf",
+  "readerTitle": "少步扩散模型的在线强化学习如何摆脱教师与似然依赖",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

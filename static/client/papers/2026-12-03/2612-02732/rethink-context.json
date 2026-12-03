@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.02732v1",
+  "abstract": "Efficient audio-visual perception is essential for real-time multimodal understanding in resource-constrained applications. To this end, audio-visual adaptation offers a lightweight solution, yet they typically learn cross-modal interactions separately for each task. Meanwhile, multimodal large language models (MLLMs) offer rich priors but are costly to deploy. We propose Heterogeneous Audio-Visual Spatial-Temporal distillation (HAViST), which distills a frozen MLLM's spatial-temporal and semantic knowledge into lightweight adapters and LoRA on frozen unimodal encoders. Direct distillation is difficult because teacher and student tokens differ in context and granularity. We place one bottleneck adapter per encoder stage to model cross-modal spatial interactions and temporal dependencies. Learnable resamplers reconcile token granularity, while spatial, temporal, and fusion losses align token features, inter-segment relations, and joint clip representations. After distillation, the same pretrained student is adapted with task-specific heads, without the teacher or resamplers. HAViST achieves 83.0% accuracy on AVE with 3.5% trainable parameters. The same distilled initialization transfers to segmentation and question answering, suggesting that MLLM priors can be reused across tasks with different spatial and semantic demands.",
+  "abstractSha256": "10fa7ac61dbd8d8586fd3004c74ac5ed9411cb929975002ea9eae7a7068a33f8",
+  "arxivId": "2612.02732",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.02732v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "音频事件检测",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.event-detection",
+          "label": "音频事件检测"
+        },
+        {
+          "facet": "task",
+          "id": "task.av-sounding-object-segmentation",
+          "label": "音视频发声对象分割"
+        },
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.adapter",
+          "label": "Adapter"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "音频事件检测",
+      "primaryTaskId": "task.event-detection",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Michigan State University"
+      ],
+      "name": "Yifan Li"
+    },
+    {
+      "affiliations": [
+        "The Ohio State University"
+      ],
+      "name": "Zheda Mai"
+    },
+    {
+      "affiliations": [
+        "Michigan State University"
+      ],
+      "name": "Yu Kong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对轻量音视频适配器每任务从零学习且模态不对齐的问题，HAViST 把冻结多模态大模型的空间时间与语义知识一次蒸馏到每阶段适配器与低秩更新中，同一套初始化在分割与定位上取得展示范围内最高精度而问答整体次优，代价是离线教师推理与单轮评测等前提限制。",
+  "originalTitle": "HAViST: Heterogeneous Audio-Visual Spatial-Temporal Distillation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.02732v1.pdf",
+  "readerTitle": "异构蒸馏让轻量适配器复用大模型的时空知识",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.03556v1",
+  "abstract": "Real-time dysarthric speech recognition is difficult because articulation varies widely across speakers while streaming systems must run under strict CPU latency limits. We present our Track 2 (Streaming ASR) system for the Speech Accessibility Project Challenge 2 (SAPC2). We fine-tuned a 66.1M-parameter causal Zipformer transducer on the SAPC2 training set, supplemented with TORGO recordings and 41,850 synthetic utterances from Qwen and Kokoro TTS. Training used randomized causal chunk sizes, SpecAugment, and acoustic perturbations. We also expanded the vocabulary from 500 to 510 tokens to emit digits directly while keeping the original token IDs intact. For CPU deployment, we exported the model to mixed-precision INT8 ONNX and streamed 100-ms audio chunks through sherpa-onnx. On the official Test1 leaderboard, our greedy model reached 22.18% CER and 31.73% WER, beating the 34.59% CER baseline, with a 1.38 s median stable first-token latency and 117 ms last-token delay. On a 100-recording local subset, 4-path beam search further lowered WER to 19.47% (12.59% CER). Perceptual annotations of 437 samples show that recognition errors track perceived speech clarity (19.30% WER on clear vs. 57.28% on unclear speech) at least as strongly as medical etiology. Finally, we introduce Cadrate ASR, a 2.70M-parameter dual-rate CNN-GRU prototype that cuts CPU compute time below Zipformer, highlighting the trade-off between raw inference speed and recognition accuracy.",
+  "abstractSha256": "3663dcc5be24f86edf3f9ba184b493dc7e76fddf4ca8fec8c06fd60436c46d28",
+  "arxivId": "2612.03556",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.03556v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "SFT",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.sft",
+          "label": "SFT"
+        },
+        {
+          "facet": "method",
+          "id": "method.quantization",
+          "label": "模型量化"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "SFT",
+      "primaryMethodId": "method.sft",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Sanjid Hasan"
+    },
+    {
+      "affiliations": [
+        "Dept. of Computer Science and Engineering Khulna University of Engineering and Technology, Khulna 9203, Bangladesh"
+      ],
+      "name": "Zaina Rahman"
+    },
+    {
+      "affiliations": [
+        "Dept. of Computer Science and Engineering Khulna University of Engineering and Technology, Khulna 9203, Bangladesh"
+      ],
+      "name": "Suhita Islam Aurthi"
+    },
+    {
+      "affiliations": [
+        "Dept. of Computer Science and Engineering Khulna University of Engineering and Technology, Khulna 9203, Bangladesh"
+      ],
+      "name": "Md Rashaduzzaman Rakib"
+    },
+    {
+      "affiliations": [
+        "Dept. of Computer Science and Engineering Khulna University of Engineering and Technology, Khulna 9203, Bangladesh"
+      ],
+      "name": "Sadia Jahan Turabe"
+    },
+    {
+      "affiliations": [
+        "Dept. of Computer Science and Engineering Khulna University of Engineering and Technology, Khulna 9203, Bangladesh"
+      ],
+      "name": "Md. Wasif Rahman"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对构音障碍语音在 100 ms CPU 串流下的高可变性与延迟约束，论文以 66.1M 参数因果换能器加 510 词元移植与混合精度部署在官方测试集取得 31.73% WER 与 22.18% CER 并揭示清晰度主导误差，代价是稳定首字仍需 1.38 s 且极速原型精度不足。",
+  "originalTitle": "Beyond Recognition Accuracy: Efficient CPU Streaming ASR for Dysarthric Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2612.03556v1.pdf",
+  "readerTitle": "超越识别精度：在 CPU 上兼顾精度与稳定的构音障碍流式识别",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

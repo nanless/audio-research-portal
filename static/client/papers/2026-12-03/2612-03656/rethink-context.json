@@ -1,0 +1,93 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.03656v1",
+  "abstract": "Medical instructional videos are one of the main ways to learn health-related procedures. Yet, understanding them requires more than recognizing what is shown: a procedure unfolds as a sequence of steps that may be demonstrated on screen, spoken in narration, or shown as on-screen text, each at a precise moment in time. Existing medical video benchmarks focus on answer localization or vision-only captioning, and lack both a precise, modality-aware definition of a procedural step and training data at scale. To bridge this gap, we present MedInstructBench, a vision-audio-language benchmark for dense procedural video captioning. We define an explicit omni-modal step protocol, covering atomic instructions, a step's onset at its first appearance in any modality, and strict temporal continuity. Under this protocol, we build a test set of 1,974 question-clip pairs from 737 videos through a human-anchored pipeline, in which up to three human annotations per clip are fused with automatic boundary signals by an LLM, checked by an LLM judge and verified by human annotators. We further build a training corpus of 10.4K question-clip pairs, named MedInstruct10K. To provide a robust evaluation for our benchmark, we define a comprehensive framework with evaluation metrics measuring temporal grounding, annotation granularity and captioning quality of the models. We evaluate baseline models based on the Qwen2.5-Omni family, leveraging our corpus for supervised fine-tuning followed by GRPO with temporal, semantic, and granularity rewards. Comparative experiments show the importance of a holistic evaluation of the models' generated outputs, and that state-of-the-art open-source omni LLMs are outperformed by our fine-tuned ones.",
+  "abstractSha256": "52c4c8f56b0384dab0a93bd2e5be8ea10aa40a0cac4726637e85e8ba6730f922",
+  "arxivId": "2612.03656",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.03656v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-understanding",
+          "label": "音视频理解"
+        },
+        {
+          "facet": "method",
+          "id": "method.verifiable-reward-rl",
+          "label": "可验证奖励强化学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "可验证奖励强化学习",
+      "primaryMethodId": "method.verifiable-reward-rl",
+      "primaryTask": "音视频理解",
+      "primaryTaskId": "task.av-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Doshisha University"
+      ],
+      "name": "Zihao Chen"
+    },
+    {
+      "affiliations": [
+        "German Research Center for Artificial Intelligence (DFKI)"
+      ],
+      "name": "Frédéric Li"
+    },
+    {
+      "affiliations": [
+        "Endo Health GmbH"
+      ],
+      "name": "Falco Lentzsch"
+    },
+    {
+      "affiliations": [
+        "Doshisha University"
+      ],
+      "name": "Miho Ohsaki"
+    },
+    {
+      "affiliations": [
+        "University of Luebeck",
+        "German Research Center for Artificial Intelligence (DFKI)"
+      ],
+      "name": "Marcin Grzegorzek"
+    },
+    {
+      "affiliations": [
+        "Doshisha University"
+      ],
+      "name": "Kimiaki Shirahama"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对医疗教学视频中指令分散在画面、旁白与屏上文字且粒度含糊的问题，论文提出显式多模态步骤协议与三维评估，构建 1,974 个片段的测试集与 10,441 个片段的训练集，并以有监督微调加分组相对策略优化训练 Qwen2.5-Omni，在时间定位上取得最优但仍系统性欠切分且训练测试粒度存在分布差异。",
+  "originalTitle": "MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos",
+  "pdfUrl": "https://arxiv.org/pdf/2612.03656v1.pdf",
+  "readerTitle": "医疗教学视频的多模态步骤切分与描述基准",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
