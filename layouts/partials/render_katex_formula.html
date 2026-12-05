@@ -42,6 +42,7 @@
   {{- $healed = replace $healed `\centering\@add@centering` "" -}}
   {{- $healed = replace $healed `\mathchar 45` "-" -}}
   {{- $healed = replaceRE `\\(?:text)?color\s*\[[A-Za-z]+\]\s*\{[^}]*\}` " " $healed -}}
+  {{- $healed = replaceRE `\\text\{([^{}]*?)\\textsubscript\{([^{}]*)\}\{\}\}` `\\text{$1}_{\\text{$2}}` $healed -}}
   {{- $healed = replace $healed `\uptheta` `\theta` -}}
   {{- $healed = replace $healed `\upphi` `\phi` -}}
   {{- $healed = replace $healed `\uppi` `\pi` -}}
