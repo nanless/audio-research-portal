@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.05889v1",
+  "abstract": "In streaming end-to-end neural diarization, a missed-speech output alone does not reveal whether speech evidence was lost in the representation or retained but not read out. We study this ambiguity in Streaming Sortformer, a representative recent architecture that can exhibit all-slot suppression, where all speaker slots become inactive during single-speaker speech. This failure accounts for 48.2% of miss time in our analysis. The two cases require different improvement strategies. Tracing the failure inward, we find that the correct speaker often remains top-ranked and suppressed speech remains separable from silence before the speaker head. Access to preceding hidden states improves this separation, and preserving their order adds another gain. We call this temporal readout mismatch, where speech evidence is distributed across hidden states but not fully exploited by the framewise speaker head. This diagnosis motivates Hidden-Evidence Top-Slot Recovery (HTR), which detects missed speech with a lightweight causal reader receiving the pre-head state sequence and assigns speaker identity using the original ranking, without retraining Sortformer. HTR reduces baseline pooled DER by 4.08-4.64 points and outperforms global threshold retuning across three analysis corpora. These results indicate that similar failures should be addressed first at the readout interface rather than through representation retraining.",
+  "abstractSha256": "4f96827adadc022418ab7964d364fdbf0c12e7d4e6fb768b08e952ef94ecadf2",
+  "arxivId": "2612.05889",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.05889v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "说话人分离标注",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.diarization",
+          "label": "说话人分离标注"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "表示探测",
+      "primaryMethodId": "method.representation-probing",
+      "primaryTask": "说话人分离标注",
+      "primaryTaskId": "task.diarization",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Academy of Artificial Intelligence and Advanced Technology, Xi’an Jiaotong-Liverpool University, Suzhou, China"
+      ],
+      "name": "Wenxuan He"
+    },
+    {
+      "affiliations": [
+        "Academy of Artificial Intelligence and Advanced Technology, Xi’an Jiaotong-Liverpool University, Suzhou, China"
+      ],
+      "name": "Zewei Li"
+    },
+    {
+      "affiliations": [
+        "Academy of Artificial Intelligence and Advanced Technology, Xi’an Jiaotong-Liverpool University, Suzhou, China"
+      ],
+      "name": "Yongke Yang"
+    },
+    {
+      "affiliations": [
+        "Academy of Artificial Intelligence and Advanced Technology, Xi’an Jiaotong-Liverpool University, Suzhou, China"
+      ],
+      "name": "Yunpeng Li"
+    },
+    {
+      "affiliations": [
+        "Academy of Artificial Intelligence and Advanced Technology, Xi’an Jiaotong-Liverpool University, Suzhou, China"
+      ],
+      "name": "Yuze Li"
+    },
+    {
+      "affiliations": [
+        "Institute of Acoustics, Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Yin Cao"
+    },
+    {
+      "affiliations": [
+        "Academy of Artificial Intelligence and Advanced Technology, Xi’an Jiaotong-Liverpool University, Suzhou, China"
+      ],
+      "name": "Shan Liang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "流式日志中近半漏检来自单说话人区四槽全零抑制，冻结主干并用因果读出器加原始排序回填可将混合 DER 降低 4.08 至 4.64 个百分点，代价是外加 0.48 s 延迟与虚警混淆上升。",
+  "originalTitle": "When the Output Goes Silent: Diagnosing Temporal Readout Mismatch in Streaming Sortformer",
+  "pdfUrl": "https://arxiv.org/pdf/2612.05889v1.pdf",
+  "readerTitle": "输出静默时证据仍在：流式 Sortformer 的时序读出失配与恢复",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,82 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.05293v1",
+  "abstract": "Generative models have advanced target speaker extraction (TSE), but most condition on the entire input speech and are unsuitable for streaming. With limited context, existing streaming TSE models lose intelligibility and perceptual quality as the chunk shrinks. We propose a streaming generative TSE architecture that integrates target-speaker automatic speech recognition (TS-ASR) to provide reliable semantic conditioning. A TS-ASR model transcribes the target speaker chunk by chunk, and a codec language model generates the target speech frame by frame from the recognized text, target-aware semantic features of the TS-ASR model, and mixture codec tokens. A single model supports chunk sizes from 80 ms to 2 s and offline inference. On Libri2Mix, it outperforms prior streaming generative TSE in intelligibility at every chunk size, with perceptual quality comparable to offline generative models, and runs in real time with low first-packet latency on one GPU. Our code and models are available at https://github.com/AmphionTeam/Listen-Then-Resynthesize.",
+  "abstractSha256": "ad8196fb74ca76de0bb7f29e70e3ea3dd5e7e8b0d00e4f6a5e78327d638971a9",
+  "arxivId": "2612.05293",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.05293v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自回归模型",
+    "primaryTask": "目标说话人提取",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.target-speaker",
+          "label": "目标说话人提取"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.autoregressive",
+          "label": "自回归模型"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "自回归模型",
+      "primaryMethodId": "method.autoregressive",
+      "primaryTask": "目标说话人提取",
+      "primaryTaskId": "task.target-speaker",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen, China",
+        "Amphion Technology Co., Ltd., China"
+      ],
+      "name": "Xu Li"
+    },
+    {
+      "affiliations": [
+        "Amphion Technology Co., Ltd., China"
+      ],
+      "name": "Yanglin Zhang"
+    },
+    {
+      "affiliations": [
+        "Amphion Technology Co., Ltd., China"
+      ],
+      "name": "Mingdong Yu"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen, China",
+        "Amphion Technology Co., Ltd., China"
+      ],
+      "name": "Zhizheng Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对短分块下流式目标说话人提取可懂度与感知质量同步下滑的问题，该工作用分块目标说话人识别提供文本与目标感知语义特征，再由编解码语言模型逐帧重合成，在 Libri2Mix 上实现全分块可懂度领先且质量接近离线，代价是 80 ms 档仍有 22.6% 差分词错误率且结论仅限干净双人英语混合与神经代理评价。",
+  "originalTitle": "Listen, Then Resynthesize: Streaming Target Speaker Extraction with Target-Aware Semantic Conditioning",
+  "pdfUrl": "https://arxiv.org/pdf/2612.05293v1.pdf",
+  "readerTitle": "先听后重合成：用目标感知语义条件实现流式目标说话人提取",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

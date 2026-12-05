@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.05282v1",
+  "abstract": "Masked discrete diffusion text-to-speech predicts neural codec tokens in parallel, but few-call inference forces irreversible decisions before their context is fully resolved. We develop reveal-time distribution distillation (RTD), which extracts cell-specific targets from a full refinement trajectory for a low-rank few-call adapter. A frozen 32-call teacher and the student share a stage-matched corrupted ground-truth canvas. Each masked cell learns the teacher's soft posterior at its own reveal event. On OmniVoice, RTD reduces LibriSpeech-PC WER from 2.332% to 1.604% at eight calls and from 7.733% to 2.318% at four. It retains 3.360x and 5.819x speedups at eight and four calls with the original sampler. Matched controls support reveal-time posterior supervision and cell-specific reveal times. Paired analysis localizes the correction to difficult decisions, and the English-trained adapters also improve Hindi and Tamil synthesis.",
+  "abstractSha256": "c35b170c38c7f925c1d61178e42fd8c70388c68a2d34234a0ff9531303ee66e2",
+  "arxivId": "2612.05282",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.05282v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "SPRING Lab, Indian Institute of Technology, Madras, India"
+      ],
+      "name": "Akash Paswan"
+    },
+    {
+      "affiliations": [
+        "SPRING Lab, Indian Institute of Technology, Madras, India"
+      ],
+      "name": "Srinivasan Umesh"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对少调用掩码扩散被迫提前固化模糊词元的问题，揭示时刻分布蒸馏以冻结 32 次调用教师的单元级揭示前软后验监督低秩适配器，在 LibriSpeech-PC 上将 4 次调用 WER 由 7.733% 降至 2.318% 并保留约 5.819 倍加速，代价为需按调用数独立训练且绝对质量仍不及完整调用教师并缺乏人工听测验证。",
+  "originalTitle": "Reveal Time Distribution Distillation: Accelerating Masked Diffusion Text to Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2612.05282v1.pdf",
+  "readerTitle": "揭示时刻蒸馏加速掩码扩散语音合成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

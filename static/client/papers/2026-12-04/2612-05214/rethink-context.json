@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.05214v1",
+  "abstract": "Self-supervised speech models (S3Ms) have become useful tools for analyzing speech variation, yet their potential for studying global patterns in accented speech remains underexplored. We investigate the structure of second-language (L2) English accents across various first-language (L1) backgrounds as encoded in the latent spaces of S3Ms. Using a controlled dataset of read English speech, we extract and compare layer-wise representations from a pretrained and language identification fine-tuned models. We find that middle transformer layers yield accent representations whose pairwise distances correlate significantly with geographical, human genetic, and lexical distances among the speakers' background languages. Comparison with L1 speech data reveals substantial correspondence between language and accent distance structures. However, the accent representations form more cohesive clusters, potentially because controlling for linguistic content allows shared phonetic characteristics to emerge more clearly. These clusters primarily reflect areal and contact-based relationships, with their cohesion appearing to vary according to the degree to which English is institutionally established in the corresponding regions. The resulting groupings also appear to reflect geographical proximity and historical population relationships more strongly than linguistic relatedness. Phoneme-level analysis further reveals that individual segments contribute differentially to the emergent groupings, with some segments showing linguistically interpretable patterns of L1 transfer. Our results demonstrate that S3M representations capture meaningful global structure in L2 English accents, opening new avenues for large-scale speech-based studies of accent variation.",
+  "abstractSha256": "78f752701e119c3adbbe05d3cb118f91564daccfd7dac85e61fbdcda755c37fa",
+  "arxivId": "2612.05214",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.05214v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-attributes",
+          "label": "语音属性识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "scientific_topic",
+          "id": "scientific_topic.sociophonetics",
+          "label": "社会语音学"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.accent-dialect",
+          "label": "口音与方言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "表示探测",
+      "primaryMethodId": "method.representation-probing",
+      "primaryTask": "语音属性识别",
+      "primaryTaskId": "task.speech-attributes",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Tuukka Törö"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Antti Suni"
+    },
+    {
+      "affiliations": [
+        "University of Helsinki, Fabianinkatu 33, Helsinki, Finland"
+      ],
+      "name": "Juraj Šimko"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以同一段落朗读控制词汇内容，用 MMS 预训练与语言辨识微调模型中层 1,280 维质心距离复现 91 种英语口音的地理与接触结构，最强证据是南亚簇轮廓系数达 0.652 且音素 /a/ 平均相关达 0.48，代价是录音级几乎不成簇且结论依赖欧洲偏多的样本与无听测验证的距离相关。",
+  "originalTitle": "Global Patterns of English: Accent Variation and Language Relationships in Self-Supervised Speech Representations",
+  "pdfUrl": "https://arxiv.org/pdf/2612.05214v1.pdf",
+  "readerTitle": "同一段英语朗读如何在自监督表征中显现全球接触格局",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

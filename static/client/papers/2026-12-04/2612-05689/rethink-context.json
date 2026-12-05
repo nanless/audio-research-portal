@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.05689v1",
+  "abstract": "Humans engaged in face-to-face conversation utilize both speech and gesture for communication, motivating recent research into systems that jointly synthesize speech audio and 3D hand-and-body gesture motion from input text. However, maintaining coherent multimodal generation over extended durations remains challenging. In response, we present Mahjong, a unified flow-matching framework for jointly generating long-form speech and 3D gestures directly from text. We develop a three-tier noise schedule inspired by Diffusion Forcing to enable stable chunk-wise autoregressive continuation. Mahjong also supports voice and gesture-style imitation. Extensive evaluations against nine speech-driven gesture-generation (SDG) systems and two text-conditioned joint speech-and-gesture-generation (TTSG) systems demonstrate high speech quality, strong gesture-generation performance relative to TTSG systems, and competitive gesture synthesis quality and cross-modal alignment compared with SDG systems. Further results show effective voice and gesture-style imitation, stable per-segment generation quality, and temporal continuity at segment boundaries in long-form synthesis.",
+  "abstractSha256": "b452df347aefd1d1dcdcc8c4eb99106822030558cae0483f3a922ef002999934",
+  "arxivId": "2612.05689",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.05689v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-driven-gesture",
+          "label": "语音驱动手势生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        },
+        {
+          "facet": "method",
+          "id": "method.autoregressive",
+          "label": "自回归模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Sen Yan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Éva Székely"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Jonas Beskow"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Gustav Eje Henter"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "Mahjong 针对文本到长时语音与 3D 手势联合生成的音色漂移与边界断裂，提出固定干净参考加轻度加噪历史的三层扩散强制与内置引导，在 BEAT2 上取得同协议最低 FGD 与可比主观真实感，代价是时长系统性偏短约 5.8% 与边界平滑仍不及真值。",
+  "originalTitle": "Long-Form Joint Speech and Gesture Synthesis from Text with Diffusion Forcing",
+  "pdfUrl": "https://arxiv.org/pdf/2612.05689v1.pdf",
+  "readerTitle": "长时语音与手势联合生成：Mahjong 的三层扩散强制",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

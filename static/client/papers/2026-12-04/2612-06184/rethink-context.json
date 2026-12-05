@@ -1,0 +1,102 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.06184v1",
+  "abstract": "Objective. Imagined-speech brain-computer interfaces are evaluated almost entirely on Indo-European languages and on corpora recorded in a single session. We release DarijaEEG, to our knowledge the first EEG corpus of imagined and articulated speech in Moroccan Darija, together with a reproducible decoding benchmark. Approach. One native speaker produced fifteen care-giving words, imagined and articulated, fifteen times each per condition in each of eight sessions on separate days: 1797 imagined and 1796 articulated trials of 64-channel EEG with synchronised audio, released in XDF and BIDS. The benchmark predefines leave-one-session-out and sub-block partitions, balanced accuracy reported with the detectability bound implied by sample size, and reference results for ten representations and two convolutional networks, with nested pipeline selection and temporal, spectral and electrode controls. Main results. Event timing was stable to 1.1 ms, and the visual evoked response to the written cue was consistent across the eight days. Articulated speech decoding reached 30.5% balanced accuracy across sessions (chance 6.7%). Imagined speech decoding reached 7.6% under nested selection (p = 0.056), at the resolution limit of the corpus, and no representation or network performed above chance after correction for the configurations searched. Imagery nonetheless produced a theta-to-beta desynchronisation, strongest in mu over left central electrodes and without the low-gamma increase of articulation. Three apparently positive imagined-speech results did not survive the controls of the benchmark. Significance. DarijaEEG gives Darija imagined-speech research a common starting point: a multi-session corpus, predefined partitions, reference results, code that recomputes every number, and an evaluation protocol that separates real decoding gains from pipeline selection and artifact.",
+  "abstractSha256": "0e2f51f71d7bc517a05d0f95f2a71d52edc6e2bdd23665d73f52a42dc54b3bd2",
+  "arxivId": "2612.06184",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.06184v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "言语神经解码",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.neural-speech-decoding",
+          "label": "言语神经解码"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.neural",
+          "label": "脑信号"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "言语神经解码",
+      "primaryTaskId": "task.neural-speech-decoding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Laboratory of Information Technologies, National School of Applied Sciences El Jadida, Chouaib Doukkali University, El Jadida, 24000, Morocco"
+      ],
+      "name": "Sanae Belfrouh"
+    },
+    {
+      "affiliations": [
+        "Laboratory of Information Technologies, National School of Applied Sciences El Jadida, Chouaib Doukkali University, El Jadida, 24000, Morocco"
+      ],
+      "name": "Fatima Zahra Salmam"
+    },
+    {
+      "affiliations": [
+        "Laboratory of Information Technologies, National School of Applied Sciences El Jadida, Chouaib Doukkali University, El Jadida, 24000, Morocco"
+      ],
+      "name": "Rahhal Errattahi"
+    },
+    {
+      "affiliations": [
+        "Department of Signal Theory, Telematics and Communications, University of Granada, ETS Ingenierías Informática y",
+        "Center for Research in Information and Communication Technologies (CITIC), University of Granada, C./ Periodista Rafael Gómez Montero s/n, Granada, 18071, Spain"
+      ],
+      "name": "Owais Mujtaba Khanday"
+    },
+    {
+      "affiliations": [
+        "Department of Signal Theory, Telematics and Communications, University of Granada, ETS Ingenierías Informática y",
+        "Center for Research in Information and Communication Technologies (CITIC), University of Granada, C./ Periodista Rafael Gómez Montero s/n, Granada, 18071, Spain"
+      ],
+      "name": "Mohamed Baha Ben Ticha"
+    },
+    {
+      "affiliations": [
+        "Mind, Brain and Behavior Research Center (CIMCYC), University of Granada, Campus Universitario Cartuja s/n, Granada, 18071, Spain",
+        "Department of Experimental Psychology, University of Granada, Campus Universitario Cartuja s/n, Granada, 18071, Spain"
+      ],
+      "name": "Marc Ouellet"
+    },
+    {
+      "affiliations": [
+        "Department of Signal Theory, Telematics and Communications, University of Granada, ETS Ingenierías Informática y",
+        "Center for Research in Information and Communication Technologies (CITIC), University of Granada, C./ Periodista Rafael Gómez Montero s/n, Granada, 18071, Spain"
+      ],
+      "name": "Jose A. Gonzalez-Lopez"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对想象语音脑电解码长期受肌电污染与时间漂移与小样本高估困扰而缺乏跨天基准的问题，本文采集 1 名母语者 8 天 3,600 试次的达里贾语想象与发音配对语料并预定义留一会话评估与嵌套选择与三组对照，发音跨天达 30.5% 而想象嵌套估计仅 7.62% 未达显著，代价是单人设计无法估计个体变异且无肌电记录使 26 Hz 至 45 Hz 贡献无法排除。",
+  "originalTitle": "DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark",
+  "pdfUrl": "https://arxiv.org/pdf/2612.06184v1.pdf",
+  "readerTitle": "达里贾语想象与发音脑电语料与可复现解码基准",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

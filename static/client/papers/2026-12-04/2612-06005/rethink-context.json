@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.06005v1",
+  "abstract": "This paper presents a methodology for extensive evaluation and tuning of the Open Binaural Renderer (OBR) library, developed for Eclipsa Audio, a spatial audio container based on the Immersive Audio Model and Format (IAMF) specification. This evaluation informs the iterative refinement of the renderer, leading to the creation of binaural filter profiles and improvements in spatial and timbral fidelity. The study focuses on channel-based audio content in a 7.1.4 loudspeaker layout. The study follows an extended three-stage evaluation. A pilot study gathered Overall Listening Experience (OLE) ratings and qualitative feedback, an intermediate study investigated the influence of Ambisonic order, and the main study examined Envelopment, Externalisation, Timbral Balance, Voice Quality and OLE. Listening test results are presented, comparing OBR with established rendering solutions, alongside a novel objective analysis framework based on entropy measures and interaural coherence to investigate perceptual differences. The framework combines Energy Entropy (EE), Spectral Entropy (SE), Spherical Acoustic Spatial Entropy (SASE) and Interaural Coherence (IC), revealing that SE consistently tracks Timbral Balance, IC distinguishes the OBR profiles from benchmark renderers, and SASE predicts OLE and Timbral Balance. As a result of the iterative refinement detailed in this work, OBR v2_Ambient performs at or above three commercial renderers.",
+  "abstractSha256": "06dd3801f0df08ab6f9eb30574e0cba82af57aaa1c9b884f1210f2fa3e4649f7",
+  "arxivId": "2612.06005",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.06005v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "信号处理",
+    "primaryTask": "空间音频渲染",
+    "rankBucket": "前50%",
+    "score": 6.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.spatial-rendering",
+          "label": "空间音频渲染"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.subjective-evaluation",
+          "label": "主观评测"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "空间音频渲染",
+      "primaryTaskId": "task.spatial-rendering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "AudioLab, University of York, York, United Kingdom"
+      ],
+      "name": "Katarzyna Sochaczewska"
+    },
+    {
+      "affiliations": [
+        "AudioLab, University of York, York, United Kingdom"
+      ],
+      "name": "Tomasz Rudzki"
+    },
+    {
+      "affiliations": [
+        "AudioLab, University of York, York, United Kingdom"
+      ],
+      "name": "Luca Resti"
+    },
+    {
+      "affiliations": [
+        "Google LLC"
+      ],
+      "name": "Jan Skoglund"
+    },
+    {
+      "affiliations": [
+        "Google LLC"
+      ],
+      "name": "Felicia Lim"
+    },
+    {
+      "affiliations": [
+        "Google LLC"
+      ],
+      "name": "Jani Huoponen"
+    },
+    {
+      "affiliations": [
+        "AudioLab, University of York, York, United Kingdom"
+      ],
+      "name": "Gavin Kearney"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以 7.1.4 通道内容转耳机为对象，用三阶段听测把开放双耳渲染器从落后调到与 3 个商用渲染器持平或更优，并用能量熵、频谱熵、空间熵与双耳相干解释音色与空间差异，代价是混响引入与内容依赖的权衡。",
+  "originalTitle": "Perceptually-Driven Tuning of the Open Binaural Renderer",
+  "pdfUrl": "https://arxiv.org/pdf/2612.06005v1.pdf",
+  "readerTitle": "开放双耳渲染器的感知驱动调参与熵客观解释",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

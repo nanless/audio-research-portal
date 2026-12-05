@@ -1,0 +1,128 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.04743v1",
+  "abstract": "Fongbe (Fon) now has dozens of public speech recognition checkpoints, but until now there was no shared way to compare them. We present FonBench, an open leaderboard that ranks 87 system configurations from 69 model repositories, spanning nine architecture families, CTC and encoder-decoder decoders, and system combination, on a private test set of 6,382 utterances (13.97 h, 60 speakers) disjoint from the training data in clips, speakers and sentences. Fon writes lexical tone with diacritics, so every system is scored with and without tones. Three findings stand out. (i) There is a 40-point gap: the best system reaches 13.59% WER, the best system not trained on the JML corpus 54.10%. (ii) Data matters far more than architecture or size. Under a common recipe, four 0.6-1B-parameter encoders, CTC and encoder-decoder alike, lie within 0.71 WER points of each other, while the same backbones lose 38 to 65 points without in-domain Fon training. Within one model family spanning 300M to 7B parameters, size is unrelated to accuracy ($ρ= -0.05$). (iii) Tone separates the systems. A tone-free control system shows that about 54% of Fon words carry a tone mark. JML-trained systems get about 90% of these tones right, the best general-purpose multilingual models 45 to 70%, and 14 of the 18 community models we could assess get essentially none. A tonal 4-gram LM and ROVER combination each add 1 to 2 points on top. Submission requires no account, model revisions are pinned, and the scoring code is shared.",
+  "abstractSha256": "dcc1b6d412701d8887b4828d509ca549b84b57f28dfc903ea0ac49e48be8dc84",
+  "arxivId": "2612.04743",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.04743v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.low-resource",
+          "label": "低资源"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Fréjus A. A. Laleye"
+    },
+    {
+      "affiliations": [
+        "Agency for Information Systems and Digital Affairs (ASIN), Benin"
+      ],
+      "name": "Izzoudine M. L. Yahaya"
+    },
+    {
+      "affiliations": [
+        "Agency for Information Systems and Digital Affairs (ASIN), Benin"
+      ],
+      "name": "Gaëlle P. Gangbe"
+    },
+    {
+      "affiliations": [
+        "Agency for Information Systems and Digital Affairs (ASIN), Benin"
+      ],
+      "name": "Imane A. Adeoti"
+    },
+    {
+      "affiliations": [
+        "IamYourClounon, Benin"
+      ],
+      "name": "Fabroni B. Yoclounon"
+    },
+    {
+      "affiliations": [
+        "Regional Digital Lab, Institute for Inclusive Digital Africa (IIDiA), Benin"
+      ],
+      "name": "Jean-Eudes D. Awanvoeke"
+    },
+    {
+      "affiliations": [
+        "Ministry of Digital Transformation and Innovation, Benin"
+      ],
+      "name": "Kevin Degila"
+    },
+    {
+      "affiliations": [
+        "Regional Digital Lab, Institute for Inclusive Digital Africa (IIDiA), Benin"
+      ],
+      "name": "Ferdinand Sodokin"
+    },
+    {
+      "affiliations": [
+        "Agency for Information Systems and Digital Affairs (ASIN), Benin"
+      ],
+      "name": "Anziz A. Adehan"
+    },
+    {
+      "affiliations": [
+        "Regional Digital Lab, Institute for Inclusive Digital Africa (IIDiA), Benin"
+      ],
+      "name": "Mathieu Soglonou"
+    },
+    {
+      "affiliations": [
+        "Agency for Information Systems and Digital Affairs (ASIN), Benin"
+      ],
+      "name": "Marc-André Loko"
+    },
+    {
+      "affiliations": [
+        "Ministry of Digital Transformation and Innovation, Benin"
+      ],
+      "name": "Mahuna Akplogan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "FonBench 针对丰贝语缺少可比评测的问题，用 6,382 句私密测试与带声调和去声调双评分比较 87 个配置，发现最佳系统达到 13.59% WER 而未用域内数据者止于 54.10%，代价是单一采集协议与语言和领域效应混杂且无人工听测佐证。",
+  "originalTitle": "FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.04743v1.pdf",
+  "readerTitle": "声调决定成败：FonBench 如何比较丰贝语识别系统",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

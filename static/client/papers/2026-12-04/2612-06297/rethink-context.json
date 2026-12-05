@@ -1,0 +1,123 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.06297v1",
+  "abstract": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natural reaction window even when the speaker is independent of the destination. We present RoboLINE, the first multimodal framework for learning this task. Learning this capability presents three key challenges: (1) multi-person audiovisual dynamics are hard to simulate, motivating learning from egocentric multi-human videos; (2) raw human demonstrations entangle orientation changes due to navigation with spontaneous head turns; and (3) human-robot differences in physical and safety constraints prevent naive retargeting from humans to robots. RoboLINE addresses these challenges by grounding 3D entity-aware visual perception with spatial audio to forecast gaze toward active speakers as timed Look controls, decoupling speaker orientation from navigation, and adapting learned human motion into safe humanoid actions via real-to-sim reinforcement learning and retargeting. Across unseen and zero-shot scenes, RoboLINE achieves state-of-the-art collision-free arrival, path efficiency, and timely orientation toward active speakers, streaming 10 FPS perception with <100 ms gaze forecasting and 0.45 s per 2 s action chunk on a single GPU.",
+  "abstractSha256": "09eeaf80cbcfb40c5806e04f26403308e00bc0545d8898780b9e203855c750b7",
+  "arxivId": "2612.06297",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.06297v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "视听导航",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-visual-navigation",
+          "label": "视听导航"
+        },
+        {
+          "facet": "task",
+          "id": "task.active-speaker-detection",
+          "label": "可见活跃说话人检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "视听导航",
+      "primaryTaskId": "task.audio-visual-navigation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Washington",
+        "NVIDIA"
+      ],
+      "name": "Mingfei Chen"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Amrita Mazumdar"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Elie Aljalbout"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Alperen Degirmenci"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Shengze Wang"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Claudia D'Arpino"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Christian Jacobsen"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Yashraj Narang"
+    },
+    {
+      "affiliations": [
+        "University of Washington"
+      ],
+      "name": "Eli Shlizerman"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Shalini De Mello"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Koki Nagano"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "RoboLINE 针对目的地与说话人无关时边走边及时注视的难题，用三维实体感知加定时注视控制与真实到仿真强化学习实现条件化根头轨迹，在未见与零样本场景中取得最高的无碰撞到达率与说话人朝向，代价是依赖短程难例后训练、安全兜底与 12.83 GiB 级峰值显存。",
+  "originalTitle": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+  "pdfUrl": "https://arxiv.org/pdf/2612.06297v1.pdf",
+  "readerTitle": "边走边及时看向说话人：从第一视角音视频中学习交互感知导航",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

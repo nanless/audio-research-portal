@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.05554v1",
+  "abstract": "End-of-turn (EOT) detection enables real-time voicebots to respond promptly without interrupting within-turn pauses. However, existing resources may not jointly provide scale, task-oriented structure or temporal control required for EOT research. We introduce TurnMaster, a large-scale synthetic spoken-dialogue corpus derived from Taskmaster dialogues. It provides synthesized user speech, reference transcripts, dialogue-level speaker consistency, speaker-disjoint splits, and controllable variants incorporating disfluencies and extended pauses. The corpus is curated through dual-ASR validation and duration-based filtering. We also propose a response-time-conditioned streaming Conformer-Transducer, allowing EOT behavior to be adjusted at inference time. Experiments show that budget-conditioned training improves the latency/cutoff trade-off over fixed-budget models, both on TurnMaster and out-of-domain EOT-Bench evaluation.",
+  "abstractSha256": "7b5b5487ca9e978ce7600fad3204991bec4929481dec569a755218dce2a1a19c",
+  "arxivId": "2612.05554",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.05554v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "Conformer",
+    "primaryTask": "轮次切换",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.turn-taking",
+          "label": "轮次切换"
+        },
+        {
+          "facet": "method",
+          "id": "method.conformer",
+          "label": "Conformer"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "Conformer",
+      "primaryMethodId": "method.conformer",
+      "primaryTask": "轮次切换",
+      "primaryTaskId": "task.turn-taking",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Orange research, Cesson-Sévigné, France"
+      ],
+      "name": "Camille Lavigne"
+    },
+    {
+      "affiliations": [
+        "Orange research, Cesson-Sévigné, France"
+      ],
+      "name": "Youness Dkhissi"
+    },
+    {
+      "affiliations": [
+        "Orange research, Cesson-Sévigné, France"
+      ],
+      "name": "Valentin Vielzeuf"
+    },
+    {
+      "affiliations": [
+        "Orange research, Cesson-Sévigné, France"
+      ],
+      "name": "Antoine Caubrière"
+    },
+    {
+      "affiliations": [
+        "Orange research, Cesson-Sévigné, France"
+      ],
+      "name": "Olivier Zhang"
+    },
+    {
+      "affiliations": [
+        "Orange research, Cesson-Sévigné, France"
+      ],
+      "name": "Jean-Emile Dartois"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对语音助手难以区分轮中停顿与真正轮次结束的问题，论文构建大规模合成任务型对话数据 TurnMaster 并提出响应时间预算条件的流式 Conformer-Transducer 模型，使单个模型在推理时可调延迟与误切断权衡，在受控静音变体与域外 EOT-Bench 数据上取得有竞争力的表现，代价是合成停顿与填充词仍与真实交互存在差距且评测为仿真流式而非完整实时链路。",
+  "originalTitle": "TurnMaster: A Synthetic Spoken Dialogue Benchmark for Voicebot End-Of-Turn detection",
+  "pdfUrl": "https://arxiv.org/pdf/2612.05554v1.pdf",
+  "readerTitle": "合成任务对话与可调预算如何支撑语音助手的轮次结束检测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,69 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.04554v1",
+  "abstract": "The human auditory system effortlessly processes signals across nearly 100 dB of dynamic range, utilizing mechanical and electrical mechanisms that adapt wide-range audio into low-dynamic-range neural spike trains. Conventional neural networks struggle to capture this adaptability, often relying on distillation processes that inherently reduce parameter precision and dynamic range. To address this gap and enable the development of hyper-personalized auditory models, we describe fully differentiable, biophysically inspired models that integrate cochlear filtering with an adaptive feedback loop. Because tailored hearing solutions require fitting models to individual data, we show that our architecture seamlessly integrates into standard machine learning training loops. In this work, we detail the model's architecture, demonstrate that this non-matrix-oriented network can be successfully optimized to fit a specific subject's unique auditory capabilities, and outline its future integration into a complete, hyper- personalized hearing enhancer.",
+  "abstractSha256": "d963bb85bea36ca09a82e481916ddbf9860528cb0658362d3565aeda236c475e",
+  "arxivId": "2612.04554",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.04554v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "语音增强",
+    "rankBucket": "后50%",
+    "score": 5.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-enhancement",
+          "label": "语音增强"
+        },
+        {
+          "facet": "task",
+          "id": "task.intelligibility",
+          "label": "语音可懂度评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "application",
+          "id": "application.hearing-aids",
+          "label": "助听器"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "语音增强",
+      "primaryTaskId": "task.speech-enhancement",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "CCRMA, Stanford University, Stanford CA 94305",
+        "International Computer Science Institute, Berkeley, CA 94704"
+      ],
+      "name": "Malcolm Slaney"
+    },
+    {
+      "affiliations": [
+        "Department of Otolaryngology – Head & Neck Surgery (OHNS), Stanford University, Stanford, CA 94305"
+      ],
+      "name": "Matthew B. Fitzgerald"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "纯音阈值无法解释同一高频平均阈值下达 15 dB 的噪声下言语差异，本文提出先拟合个体听觉再冻结为神经代理并离线训练增强器的两阶段流程，以 592 Hz 到 640 Hz 的滤波器对齐、元音 /a/ 平均谱锐化与平坦 40 dB 损失下中频约 35 dB 的压缩增益证明梯度可穿过生物物理结构，代价是验证仅限合成窄条件且无真实听测、对照试验与运行开销。",
+  "originalTitle": "Differentiating a Biophysically Plausible Model of the Auditory System",
+  "pdfUrl": "https://arxiv.org/pdf/2612.04554v1.pdf",
+  "readerTitle": "可微生物物理听觉模型与超个性化增强器的可行性探针",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

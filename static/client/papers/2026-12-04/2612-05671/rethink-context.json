@@ -1,0 +1,115 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.05671v1",
+  "abstract": "Modern zero-shot text-to-speech (TTS) systems can clone a speaker from a short reference prompt. Yet expressive emotional control still relies on a suitable emotion prompt manually provided by the user, which is labor-intensive for long-form generation where each sentence may require a different emotional delivery. Existing automatic attempts reduce manual prompting by mapping text to symbolic emotion labels; however, this label-based abstraction can collapse subtly different emotional deliveries into the same category. We propose EmoPilot, a family of label-free systems that predict TTS backend emotion embeddings from target text alone or together with a speaker prompt. The predictors learn from paired audio embeddings without explicit emotion-category or Valence-Arousal-Dominance (VAD) annotation targets. The predicted embeddings support audio-prompt retrieval or direct latent conditioning. On MSP-Podcast with IndexTTS2, our best label-free retrieval system achieves 0.81 prompt-level cosine similarity (Prompt-CoS) and 3.42 generation mean opinion score (G-MOS), approaching the 3.67 G-MOS upper bound obtained with the ground-truth emotion prompt. Label-free prediction thus offers scalable emotional expressiveness for long-form TTS.",
+  "abstractSha256": "abdb80040f7c22d433ef6e3360b34f094af7fae452ee60f69457e4024fbe527b",
+  "arxivId": "2612.05671",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.05671v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "检索增强",
+    "primaryTask": "韵律与风格控制",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.prosody-style-control",
+          "label": "韵律与风格控制"
+        },
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-retrieval",
+          "label": "音频检索"
+        },
+        {
+          "facet": "method",
+          "id": "method.retrieval-augmented",
+          "label": "检索增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "检索增强",
+      "primaryMethodId": "method.retrieval-augmented",
+      "primaryTask": "韵律与风格控制",
+      "primaryTaskId": "task.prosody-style-control",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Yiyang Chen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Tianze Xu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Aref Farhadipour"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Sergio Burdisso"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Pawel Cyrta"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Volker Dellwo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Srikanth Madikeri"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Ricard Marxer"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Petr Motlicek"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长篇合成逐句手动挑选情感提示费力且符号标签会折叠细微情感差异的问题，EmoPilot 以免标签方式直接在 IndexTTS2 情感嵌入空间预测目标线索并支持检索与直接注入两种使用方式，在 MSP-Podcast 上以 0.81 提示余弦与 3.42 生成听感分接近 3.67 真值上限，代价是预测器绑定特定后端且检索受库覆盖限制而直接模式显存与合成耗时仍与后端相当。",
+  "originalTitle": "EmoPilot: Label-Free Emotion Cue Prediction for Zero-Shot Text-to-Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2612.05671v1.pdf",
+  "readerTitle": "免标签情感线索预测支撑零样本语音合成的长篇表达",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

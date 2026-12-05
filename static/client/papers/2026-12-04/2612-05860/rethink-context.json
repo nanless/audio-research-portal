@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.05860v1",
+  "abstract": "Audio LLMs have advanced music understanding, yet how they combine audio and text remains unclear, and standard attribution methods do not test whether attributed features are necessary or sufficient when perturbed. We adapt DIME to disentangle unimodal contributions from multimodal interactions in Qwen2.5-Omni-7B and AudioFlamingo3 on HumMusQA, and evaluate their necessity and sufficiency through masking. Across both models, audio's unimodal contribution is often sufficient but rarely necessary, whereas interaction features have substantially higher necessity and, under complete input, approach text contributions. These results suggest that audio primarily influences predictions through its interaction with the question rather than as an independent decision signal.",
+  "abstractSha256": "ee3bd63c31e058d5919f91ee506cb846cf6824e8bb8d041dc6f2bfe649757d83",
+  "arxivId": "2612.05860",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.05860v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "激活因果干预",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-question-answering",
+          "label": "音频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.activation-intervention",
+          "label": "激活因果干预"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.interpretability",
+          "label": "可解释性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "激活因果干预",
+      "primaryMethodId": "method.activation-intervention",
+      "primaryTask": "音频问答",
+      "primaryTaskId": "task.audio-question-answering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Dipartimento di Elettronica, Informazione e Bioingegneria, Politecnico di Milano, Italy"
+      ],
+      "name": "Flavio Ingenito"
+    },
+    {
+      "affiliations": [
+        "Dipartimento di Elettronica, Informazione e Bioingegneria, Politecnico di Milano, Italy"
+      ],
+      "name": "Luca Comanducci"
+    },
+    {
+      "affiliations": [
+        "Dipartimento di Elettronica, Informazione e Bioingegneria, Politecnico di Milano, Italy"
+      ],
+      "name": "Francesca Ronchini"
+    },
+    {
+      "affiliations": [
+        "Dipartimento di Elettronica, Informazione e Bioingegneria, Politecnico di Milano, Italy"
+      ],
+      "name": "Paolo Bestagini"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本篇用 audioDIME 把音乐问答拆成音频与文本的单模态贡献和交互残差并做保留与删除干预，发现在完整输入下音频独立必要性极低而交互必要性接近文本，代价是结论仅适用于单字多选冻结解释且缺乏人工听测与显著性检验。",
+  "originalTitle": "Investigating Necessity and Sufficiency of Multimodal Interaction in Music-QA LLMs via audioDIME",
+  "pdfUrl": "https://arxiv.org/pdf/2612.05860v1.pdf",
+  "readerTitle": "音频是独立证据还是与问题协同：audioDIME 的必要充分检验",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.04940v1",
+  "abstract": "Neural speech codecs often compress speech into a one-dimensional sequence, making it difficult to model time and frequency explicitly across sampling rates. We introduce CA2D, a codec that applies learned image compression to the two-dimensional time-frequency field of a complex short-time Fourier transform. CA2D organizes tokens according to local content, stabilizes entropy skipping, and merges coded streams into a compact bitstream. A single 69M-parameter model processes speech at 16, 24, and 48 kHz without sampling-rate-specific branches. At around 800 bps, CA2D achieves quality comparable to or better than BigCodec (159M parameters, 1040 bps). At 48 kHz, its quality is comparable to that of FlowDec operating at 6 kbps.",
+  "abstractSha256": "1e665ed86efbcd361d1d4cce912c7b35e81d12f0c71b1caa60d86926435ab2fb",
+  "arxivId": "2612.04940",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.04940v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "神经编解码与离散单元",
+    "primaryTask": "语音编码",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-coding",
+          "label": "语音编码"
+        },
+        {
+          "facet": "method",
+          "id": "method.neural-codec",
+          "label": "神经编解码与离散单元"
+        },
+        {
+          "facet": "method",
+          "id": "method.state-space",
+          "label": "状态空间模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.time-frequency",
+          "label": "时频分析"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "神经编解码与离散单元",
+      "primaryMethodId": "method.neural-codec",
+      "primaryTask": "语音编码",
+      "primaryTaskId": "task.speech-coding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Information Science and Electronic Engineering, Shanghai Jiao Tong University"
+      ],
+      "name": "Yuhan Liu"
+    },
+    {
+      "affiliations": [
+        "School of Information Science and Electronic Engineering, Shanghai Jiao Tong University"
+      ],
+      "name": "Jun Xu"
+    },
+    {
+      "affiliations": [
+        "School of Information Science and Electronic Engineering, Shanghai Jiao Tong University"
+      ],
+      "name": "Fengxi Zhang"
+    },
+    {
+      "affiliations": [
+        "School of Information Science and Electronic Engineering, Shanghai Jiao Tong University"
+      ],
+      "name": "Zhengxue Cheng"
+    },
+    {
+      "affiliations": [
+        "School of Information Science and Electronic Engineering, Shanghai Jiao Tong University"
+      ],
+      "name": "Li Song"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对一维序列编码难以兼顾频率结构与多采样率复用的问题， CA2D 把复数短时傅里叶变换谱建模为二维时频场并复用学习型图像压缩与内容自适应排序，在仅 69M 参数下以约 800 bps 实现可比 1 kbps 级基线的主客观质量并以约 789 bps 逼近 6,000 bps 全频带基线，代价是统一模型仍按率失真折中点分别训练且未验证通用音频与流式实时部署。",
+  "originalTitle": "2D Learned Speech Compression with Content-Adaptive Time-Frequency Modeling",
+  "pdfUrl": "https://arxiv.org/pdf/2612.04940v1.pdf",
+  "readerTitle": "二维时频场如何实现统一多采样率的极低码率语音压缩",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

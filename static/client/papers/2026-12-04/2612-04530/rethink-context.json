@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.04530v1",
+  "abstract": "Text-to-audio generation has advanced faster than the methods used to evaluate it. Models are known to miss parts of a prompt, but prevailing measures judge a generated clip against its prompt as a whole and cannot show which parts are missed or where research should focus. We introduce the Generative Audio Structured Alignment (GASA) benchmark. GASA treats prompt fidelity as structured alignment, organizing the properties of a scene description into 25 fields and judging each field with a large audio-language model. Because such judges may answer from text-only priors without listening, we validate judge probes on real caption-audio pairs against a Gaussian-noise control, keeping for each field the probe whose accuracy depends most on the audio. Human raters answering the same probes on generated clips confirm that the judge detects 23 of the 25 fields in generated audio and set the ceiling each field score can attain. Using this validated judge, we evaluate 11 models on 2,500 generation prompts (100 per field). Scores vary far more across fields than across models, and every model leaves several fields near the control. Source identity is strongest, static acoustic properties weakest, and pitch and timbre are rendered more faithfully as changes than as static levels. GASA pinpoints where each model fails, giving researchers specific targets and a measure of progress toward models that realize every part of a prompt.",
+  "abstractSha256": "bd1047e3b5398987e85a9dc8bfe2dba15fbdfa077434ec83f9c21a457c924cab",
+  "arxivId": "2612.04530",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.04530v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "文本到音频生成",
+    "rankBucket": "前25%",
+    "score": 7.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.text-to-audio",
+          "label": "文本到音频生成"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "method",
+          "id": "method.subjective-evaluation",
+          "label": "主观评测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "文本到音频生成",
+      "primaryTaskId": "task.text-to-audio",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "New Jersey Institute of Technology"
+      ],
+      "name": "Yuan Zhang"
+    },
+    {
+      "affiliations": [
+        "New Jersey Institute of Technology"
+      ],
+      "name": "Sripathi Sridhar"
+    },
+    {
+      "affiliations": [
+        "New Jersey Institute of Technology"
+      ],
+      "name": "Amy K. Hoover"
+    },
+    {
+      "affiliations": [
+        "University of Gothenburg"
+      ],
+      "name": "Swen E. Gaudl"
+    },
+    {
+      "affiliations": [
+        "American University"
+      ],
+      "name": "Mark J. Nelson"
+    },
+    {
+      "affiliations": [
+        "New Jersey Institute of Technology"
+      ],
+      "name": "Mark Cartwright"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对整句相似度无法定位提示缺失的问题，GASA 以 25 个字段与高斯噪声验证的音频语言模型探针构造 2,500 条最小对基准，证明 11 个模型中 EzAudio 与 TangoFlux 以 .401 与 .394 并列领先但统计不可区分且字段间差异远大于模型间差异，代价是距离与位置两字段因裁判失效被剔除且每字段需单独天花板标定。",
+  "originalTitle": "GASA: A Structured Alignment Benchmark for Text-to-Audio Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.04530v1.pdf",
+  "readerTitle": "结构化对齐如何定位文本到音频生成的缺失字段",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

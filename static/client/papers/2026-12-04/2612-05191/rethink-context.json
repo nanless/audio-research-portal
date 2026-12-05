@@ -1,0 +1,102 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.05191v1",
+  "abstract": "Recent advances in multimodal motion generation and whole-body control have enabled humanoid robots to perform expressive motions conditioned on text or music. However, generating an entire reference trajectory before execution delays motion onset and prevents the robot from responding to new commands mid-motion. Generating reference segments concurrently with tracking reduces startup latency, but each segment must arrive before the execution buffer runs out and continue smoothly from already committed frames. We present MotionRelay, an online framework that coordinates concurrent motion generation and whole-body tracking across segment boundaries and command switches. Its Execution-Aligned Relay synchronizes newly generated segments with the advancing execution timeline while preserving committed frames. Variable-prefix training promotes coherent continuation, and four-step flow distillation enables low-latency synthesis. In simulation, MotionRelay substantially reduces boundary discontinuities at segment boundaries while maintaining motion quality and tracking stability. On a physical Unitree G1 humanoid, MotionRelay enables smooth motion transitions in response to real-time text commands and uninterrupted tracking of minute-long music-driven performance.",
+  "abstractSha256": "27ee09b76d3e733810601e0c771c7fe42f8c653e38dbe49303906fee89af6aa7",
+  "arxivId": "2612.05191",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.05191v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "机器人技能学习与适配",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.robot-skill-learning-adaptation",
+          "label": "机器人技能学习与适配"
+        },
+        {
+          "facet": "task",
+          "id": "task.music-driven-motion",
+          "label": "音乐驱动演奏动作生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.consistency-distillation",
+          "label": "一致性模型与少步蒸馏"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "机器人技能学习与适配",
+      "primaryTaskId": "task.robot-skill-learning-adaptation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Key Laboratory of Intelligent Information Processing Institute of Computing Technology (ICT), Chinese Academy of Sciences (CAS)",
+        "University of Chinese Academy of Sciences",
+        "Noetix Robotics"
+      ],
+      "name": "Yuwei Gui"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences",
+        "Noetix Robotics"
+      ],
+      "name": "Shuai Yuan"
+    },
+    {
+      "affiliations": [
+        "Noetix Robotics"
+      ],
+      "name": "Siyuan Meng"
+    },
+    {
+      "affiliations": [
+        "Noetix Robotics"
+      ],
+      "name": "Wenhao Cui"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Intelligent Information Processing Institute of Computing Technology (ICT), Chinese Academy of Sciences (CAS)"
+      ],
+      "name": "Ruibing Hou"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences"
+      ],
+      "name": "Bingpeng Ma"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Intelligent Information Processing Institute of Computing Technology (ICT), Chinese Academy of Sciences (CAS)",
+        "University of Chinese Academy of Sciences"
+      ],
+      "name": "Shiguang Shan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "MotionRelay 以执行对齐接力锁定已承诺帧并补偿延迟，结合随机前缀延续训练与四步轨迹蒸馏，在仿真中将边界跳变降至 0.107 与 1.52 并保持质量，代价是部分接触指标非最优且仅在 Unitree G1 上验证。",
+  "originalTitle": "MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions",
+  "pdfUrl": "https://arxiv.org/pdf/2612.05191v1.pdf",
+  "readerTitle": "接力式实时生成与执行如何实现长时程人形运动的平滑过渡",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

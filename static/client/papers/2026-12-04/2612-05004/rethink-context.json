@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.05004v1",
+  "abstract": "Missing modalities are common in real-world multimodal learning applications. Models therefore need features that support prediction from individual modalities while remaining effective when combined with other modalities. A natural solution is to train each modality-specific model independently and then combine their representations. However, we observe that even when each encoder achieves its best single-modality performance with its own classifier, the learned features may still discard information essential for multimodal fusion. To address this issue, we investigate how to learn modality-specific encoders that preserve information useful for fusion while maintaining strong predictive performance when modalities are missing. To this end, we propose Bilevel Conditional Optimization for Multimodal Learning (BiCOM) to connect single-modality learning with multimodal fusion. BiCOM alternates between two steps: (1) freezing the current fusion classifier and training auxiliary encoders to estimate how much each main encoder's single-modality loss could be reduced; and (2) updating the main encoders and fusion classifier using penalties on these gaps together with the full-input loss. This encourages the learned features to support both single-modality prediction and multimodal fusion. Our experiments demonstrate that BiCOM performs well under missing-modality settings. Specifically, when one randomly selected modality is missing in half of the test examples, BiCOM ranks first on three of five benchmarks and achieves the highest average macro-F1 among nine methods, exceeding the best baseline average by 1.54 macro-F1 points. Moreover, with complete inputs, BiCOM is the only method to rank among the top two on all five benchmarks and also achieves the highest average macro-F1, demonstrating that BiCOM matches or outperforms leading methods even when all modalities are available.",
+  "abstractSha256": "04f82787299dc2e7b862424821a32489dc3e8186b7574944c8a9cf1e3732b252",
+  "arxivId": "2612.05004",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.05004v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "约束数值优化",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-understanding",
+          "label": "音视频理解"
+        },
+        {
+          "facet": "task",
+          "id": "task.emotion-recognition",
+          "label": "语音情感识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.constrained-numerical-optimization",
+          "label": "约束数值优化"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "约束数值优化",
+      "primaryMethodId": "method.constrained-numerical-optimization",
+      "primaryTask": "音视频理解",
+      "primaryTaskId": "task.av-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Xiamen University"
+      ],
+      "name": "Haotian Zheng"
+    },
+    {
+      "affiliations": [
+        "Xiamen University"
+      ],
+      "name": "Chendi Wang"
+    },
+    {
+      "affiliations": [
+        "University of Texas at Arlington"
+      ],
+      "name": "Peiran Yu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文提出双层条件优化 BiCOM ，以下层估计当前融合头下单模态可改进间隙并以上层联合缩小间隙，在五个基准缺失一半样本一模态时平均宏平均 F1 达 62.55% 居首，完整输入时同样平均最优，但部分单列与显著性仍存在例外与额外训练代价。",
+  "originalTitle": "Fusion-Conditioned Unimodal Learning Improves Multimodal Performance with Missing Modalities",
+  "pdfUrl": "https://arxiv.org/pdf/2612.05004v1.pdf",
+  "readerTitle": "融合头引导的单模态学习如何改善缺失模态表现",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

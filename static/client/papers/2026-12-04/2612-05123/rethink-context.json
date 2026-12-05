@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.05123v1",
+  "abstract": "This paper presents EduCS, a 1,456-hour Mandarin-English code-switched educational corpus for speech generation. To process long-form teaching recordings, we develop a pipeline that combines vocal extraction, speaker diarization, context-aware annotation with a multimodal large language model, and transcript filtering based on automatic speech recognition (ASR). The resulting transcripts preserve rich punctuation, actual spoken forms, and phonetic demonstrations using International Phonetic Alphabet (IPA) annotations. Moreover, we construct EduCS-eval and EduCS-eval-IPA to assess code-switched speech generation and IPA pronunciation accuracy, respectively. To evaluate EduCS, we fine-tune CosyVoice3 with discrete speech tokens and dots.tts-soar with continuous speech representations. Experimental results show improved code-switched intelligibility and naturalness on EduCS-eval. Under matched data duration and training budgets, fine-tuning on a subset of EduCS yields lower word error rates and higher naturalness preference than fine-tuning on TALCS. Besides, models fine-tuned on EduCS achieve substantially higher IPA pronunciation accuracy on EduCS-eval-IPA than the evaluated open-source TTS models that support English phoneme input.",
+  "abstractSha256": "3fe3159d21558cb9b1854e5c2252a66fbad9f6fa1a5d6fff35312317b6a00174",
+  "arxivId": "2612.05123",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.05123v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.code-switching",
+          "label": "代码转换"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "iFLYTEK Research, Hefei, China"
+      ],
+      "name": "Chang Liu"
+    },
+    {
+      "affiliations": [
+        "iFLYTEK Research, Hefei, China"
+      ],
+      "name": "Yuan-Jie Dong"
+    },
+    {
+      "affiliations": [
+        "iFLYTEK Research, Hefei, China"
+      ],
+      "name": "Rui Song"
+    },
+    {
+      "affiliations": [
+        "iFLYTEK Research, Hefei, China"
+      ],
+      "name": "Ya-Jun Hu"
+    },
+    {
+      "affiliations": [
+        "iFLYTEK Research, Hefei, China"
+      ],
+      "name": "Lei Sun"
+    },
+    {
+      "affiliations": [
+        "iFLYTEK Research, Hefei, China"
+      ],
+      "name": "Jian-Qing Gao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对双语教学中中英混读与音标示范难以合成的问题，论文以 1,456.65 小时上下文标注语料与 0.7 筛选流程微调离散与连续两种架构，在等时长对照下把混读词错误率降至 2.4% 左右并把音标句准确率从 13% 至 25% 提升至 87% 与 93%，代价是说话人相似度与单语可懂度回退。",
+  "originalTitle": "EduCS: A Mandarin-English Code-Switched Educational Corpus with IPA Annotations for Speech Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.05123v1.pdf",
+  "readerTitle": "双语课堂混读语音如何变成可训练的合成语料",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
