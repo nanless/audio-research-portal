@@ -1,0 +1,101 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.06997v1",
+  "abstract": "Movie dubbing aims to generate speech that aligns temporally and emotionally with video clips. However, existing methods often focus on isolated utterances, simplifying the complex dubbing process into fragmented workflows. This overlooks the script-driven nature of professional dubbing, failing to capture inter-character emotional dependencies, interaction tension, and iterative refinement mechanisms in multi-speaker scenarios. To address these challenges, we propose DAR-Dub, a scenario-level movie dubbing framework. Specifically, we first construct DAR-Animation, a scenario-level benchmark of 100 movies comprising approximately 120 hours of speech across about 2,400 scenarios, and introduce evaluation metrics SECT and SEACCC to respectively assess speaker emotional transition naturalness and global emotional consistency. We then develop a closed-loop multi-agent architecture comprising a Director, Actor, and Reviewer to enable feedback-driven performance refinement and RAG-based knowledge accumulation. Furthermore, we design EmotionGateformer within the Actor agent to implement a two-stage dubbing paradigm, simulating professional emotional cognition by fusing multimodal guidance and scenario-level context for emotional brewing prior to utterance-level generation. Extensive experiments demonstrate that DAR-Dub significantly outperforms state-of-the-art methods in emotional consistency, interaction quality, and scenario-level naturalness.",
+  "abstractSha256": "8695902b8bc5bc5d4118b0fd7f24baac2490c46ad734d7f1794799a23fad3014",
+  "arxivId": "2612.06997",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.06997v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "检索增强",
+    "primaryTask": "语音配音",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.dubbing",
+          "label": "语音配音"
+        },
+        {
+          "facet": "method",
+          "id": "method.retrieval-augmented",
+          "label": "检索增强"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "检索增强",
+      "primaryMethodId": "method.retrieval-augmented",
+      "primaryTask": "语音配音",
+      "primaryTaskId": "task.dubbing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Chengdu Institute of Computer Applications, Chinese Academy of Sciences",
+        "University of Chinese Academy of Sciences"
+      ],
+      "name": "Qinglei Wang"
+    },
+    {
+      "affiliations": [
+        "Chengdu Institute of Computer Applications, Chinese Academy of Sciences",
+        "University of Chinese Academy of Sciences"
+      ],
+      "name": "Fan Yang"
+    },
+    {
+      "affiliations": [
+        "Chengdu Institute of Computer Applications, Chinese Academy of Sciences",
+        "University of Chinese Academy of Sciences"
+      ],
+      "name": "Yuhang Cheng"
+    },
+    {
+      "affiliations": [
+        "Beijing Technology and Business University"
+      ],
+      "name": "Lin Chen"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China"
+      ],
+      "name": "Leyang Wang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Huaye Zhang"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China"
+      ],
+      "name": "Jikai Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对单句配音丢失场景情感轨迹的问题，DAR-Dub 以导演演员评审闭环与 EmotionGateformer 实现先酝酿后合成，在 DAR-Animation 上以 EMO-ACC 52.53% 与 SEACCC 0.752 领先所展示对比方法，代价是总 RTF 升至 1.02 与显存 21.38 GB 且频谱指标未居首。",
+  "originalTitle": "DAR-Dub: A Multi-Agent Director-Actor-Reviewer Framework for Scenario-level Emotionally Consistent Movie Dubbing",
+  "pdfUrl": "https://arxiv.org/pdf/2612.06997v1.pdf",
+  "readerTitle": "导演演员评审闭环如何实现场景级情感连贯的电影配音",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

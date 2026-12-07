@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.07338v1",
+  "abstract": "Speech enhancement (SE) is a central challenge in audio signal processing, particularly when robustness is required across different microphone array geometries and acoustic conditions. In recent years, neural networks have become the dominant approach, but most existing methods are either tailored to a specific microphone array geometry or depend on large and diverse training datasets. Beamformer outputs have been proposed as preferred inputs over raw microphone signals for array-agnostic models, but this direction has not yet been explored extensively. In this work, we investigate microphone signals and beamformer outputs from smart-glasses arrays as inputs to a neural network for array-geometry-agnostic SE, and show that they offer complementary advantages across frequency ranges. Based on this observation, we propose hybrid microphone-beamformer fusion models, including learned fusion strategies, that integrate both representations within a unified framework. We evaluate fusion with two enhancement backbones and compare their baselines with additional architectures. Experiments across diverse array configurations and array steering function models demonstrate backbone-dependent benefits from fusion, evaluated using scale-invariant signal-to-distortion ratio (SI-SDR), perceptual evaluation of speech quality (PESQ), short-time objective intelligibility (STOI), and word error rate (WER). We further address the challenge of comparing performance across acoustic conditions by introducing an acoustically balanced SI-SDR measure, designed to account for differences in the initial SI-SDR distributions and thereby reduce bias in the evaluation. These results highlight the potential of hybrid processing as a robust approach to array-agnostic SE for smart glasses.",
+  "abstractSha256": "9fc39c14669303d5688ed5b2e97377651ef9980f4602b635f010f6c10e79c236",
+  "arxivId": "2612.07338",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.07338v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "波束成形",
+    "primaryTask": "语音增强",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-enhancement",
+          "label": "语音增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.beamforming",
+          "label": "波束成形"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multichannel",
+          "label": "多通道"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "波束成形",
+      "primaryMethodId": "method.beamforming",
+      "primaryTask": "语音增强",
+      "primaryTaskId": "task.speech-enhancement",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Electrical and Computer Engineering, Ben-Gurion University of the Negev, Beer-Sheva, Israel"
+      ],
+      "name": "Yuval Bar Ilan"
+    },
+    {
+      "affiliations": [
+        "Reality Labs Research, Meta, Redmond, WA, USA"
+      ],
+      "name": "Vladimir Tourbabin"
+    },
+    {
+      "affiliations": [
+        "School of Electrical and Computer Engineering, Ben-Gurion University of the Negev, Beer-Sheva, Israel"
+      ],
+      "name": "Boaz Rafaely"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对智能眼镜麦克风位置扰动下的阵列失配问题，提出麦克风信号与波束成形输出的固定分频与可学习融合框架，以 FT-JNF 紧凑主干获得一致增益而 SpatialNet 增益与指标相关，并以声平衡 SI-SDR 校正不同声学条件比较偏差，代价是随机阵列训练在匹配条件下略有下降且大转向误差仍导致退化。",
+  "originalTitle": "Neural Microphone-Beamforming Fusion for Array-Agnostic Speech Enhancement with Smart Glasses",
+  "pdfUrl": "https://arxiv.org/pdf/2612.07338v1.pdf",
+  "readerTitle": "麦克风与波束成形融合实现阵列无关的智能眼镜语音增强",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

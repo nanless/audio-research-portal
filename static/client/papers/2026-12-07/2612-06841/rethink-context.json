@@ -1,0 +1,99 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.06841v1",
+  "abstract": "Reinforcement learning with Group Relative Policy Optimization (GRPO) has improved the reasoning capabilities of multimodal large language models, yet transferring it to emotion reasoning remains difficult. Discrete hard-label rewards cannot capture the continuous and subjective nature of human affect, while unconstrained process rewards reinforce reasoning that is logically coherent but factually incorrect. We identify two interconnected failure modes: reasoning-answer inconsistency and coherent hallucination. To address them, we propose CARPO (Calibrated Affective Reasoning Policy Optimization), a GRPO-based reinforcement learning framework that anchors reasoning consistency in prediction correctness. Its core mechanism, correctness-anchored adaptive modulation, gates the consistency reward quadratically by classification evidence, so that coherence is credited in proportion to correctness rather than independently of it, and requires neither a learned reward model nor an external verifier. Two components supply the quantities this gate acts on. Hierarchical minimal-sufficient evidence distillation compresses free-text reasoning into quantifiable, causally grounded intermediate states, forming an information bottleneck. On these states, process self-consistency measures agreement among cue-level affect, candidate distributions, and the final prediction on the continuous valence-arousal (VA) manifold, while a peak penalty acts as an uncertainty calibrator that keeps plausible ambiguity instead of unwarranted certainty. Experiments on multiple benchmarks demonstrate that CARPO achieves state-of-the-art emotion recognition with competitive reasoning quality, with ablations showing that the correctness gate and the peak penalty each contribute to the imbalance-sensitive metrics.",
+  "abstractSha256": "300d43dc7f53a624c07c5cc1d72e3b44b244895e1b3c5e4b03f0ef4b5dda0557",
+  "arxivId": "2612.06841",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.06841v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "多模态情感极性分析",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.multimodal-sentiment",
+          "label": "多模态情感极性分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.verifiable-reward-rl",
+          "label": "可验证奖励强化学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "可验证奖励强化学习",
+      "primaryMethodId": "method.verifiable-reward-rl",
+      "primaryTask": "多模态情感极性分析",
+      "primaryTaskId": "task.multimodal-sentiment",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Information Science and Engineering, Lanzhou University, Lanzhou, China"
+      ],
+      "name": "Haobo Liang"
+    },
+    {
+      "affiliations": [
+        "School of Information Science and Engineering, Lanzhou University, Lanzhou, China"
+      ],
+      "name": "Changsheng Ma"
+    },
+    {
+      "affiliations": [
+        "Xi’an University of Electronic Science and Technology, China"
+      ],
+      "name": "Jiajie Jing"
+    },
+    {
+      "affiliations": [
+        "School of Information Science and Engineering, Lanzhou University, Lanzhou, China"
+      ],
+      "name": "Baozhen An"
+    },
+    {
+      "affiliations": [
+        "School of Information Science and Engineering, Lanzhou University, Lanzhou, China"
+      ],
+      "name": "Kai Li"
+    },
+    {
+      "affiliations": [
+        "School of Information Science and Engineering, Lanzhou University, Lanzhou, China",
+        "Beijing Institute of Technology, China"
+      ],
+      "name": "Bin Hu"
+    },
+    {
+      "affiliations": [
+        "School of Information Science and Engineering, Lanzhou University, Lanzhou, China"
+      ],
+      "name": "Minqiang Yang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对离散硬标签不管中间证据与加性过程奖励加固错误连贯的两处断裂， CARPO 以分层蒸馏压缩证据并在效价唤醒流形上度量一致性，再以正确性锚二次门控只在正确处放行连贯，在 MER2023 以双模态 83.79% 命中居首并零样本迁移至 MER2025 ，代价是结构化采样开销与单基准消融及未验证部署条件。",
+  "originalTitle": "CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.06841v1.pdf",
+  "readerTitle": "正确性锚定如何让情感推理既连贯又正确",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

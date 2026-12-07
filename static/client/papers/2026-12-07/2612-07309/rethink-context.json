@@ -1,0 +1,75 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.07309v1",
+  "abstract": "Synthetic speech detectors usually collapse the whole utterance into a single score, so the regions that drive their decisions can only be inferred afterward, with post hoc attribution methods. We propose a detector that is interpretable by construction: its decision is a fixed, parameter-free combination of per-frame probabilities, so the frame scores are the very quantities the decision is made of. We formulate detection as multiple instance learning, in which a frame is positive when it carries detectable evidence of spoofing, and derive, under explicit assumptions, a single likelihood for bonafide, fully spoofed, and partially spoofed utterances, so that no frame-level annotation is needed. For the frame scores to reflect the evidence near each frame, we pursue locality with a training protocol that penalizes non-local solutions by building, on the fly, partially spoofed utterances from bonafide and spoofed recordings of the same speaker. A simple architecture which employs a frozen self-supervised front-end as a feature extractor is used to test the proposed formulation. Trained on ASVspoof 2019, the model achieves an equal error rate close to that of a baseline with the same front-end, outperforms it on the ASVspoof 2021 hidden subsets, and, when locality is enforced during training, makes decisions that remain reliable at the natural threshold out of domain, without calibration. Its frame scores are sparse, and, on a verified subset of PartialSpoof never seen in training, 90-98% of the active frames lie in the spoofed regions, while bonafide frames far from them are almost never misclassified.",
+  "abstractSha256": "e34c05f5a662d23facc8fa33f1252c1990fdbffecf2363520d18a646ec62ed93",
+  "arxivId": "2612.07309",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.07309v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "弱监督学习",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.weak-supervised",
+          "label": "弱监督学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "弱监督学习",
+      "primaryMethodId": "method.weak-supervised",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Signal Theory, Telematics and Communications, University of Granada, 18071 Granada, Spain"
+      ],
+      "name": "Eros Roselló"
+    },
+    {
+      "affiliations": [
+        "Department of Signal Theory, Telematics and Communications, University of Granada, 18071 Granada, Spain"
+      ],
+      "name": "Iván López-Espejo"
+    },
+    {
+      "affiliations": [
+        "Department of Signal Theory, Telematics and Communications, University of Granada, 18071 Granada, Spain"
+      ],
+      "name": "Antonio M. Peinado"
+    },
+    {
+      "affiliations": [
+        "Department of Signal Theory, Telematics and Communications, University of Granada, 18071 Granada, Spain"
+      ],
+      "name": "Angel M. Gomez"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对整句打分无法指出依据位置的问题，该文把检测建模为帧是否携带可检测伪造证据的多示例学习并以无参数或门汇合帧概率，在 ASVspoof 系列上保持接近基线的判别力并在隐藏子集与自然阈值下更稳定，代价是域内误差小幅上升与域外仍有虚警。",
+  "originalTitle": "Multiple Instance Learning for Interpretable Frame-Dependent Synthetic Speech Detection",
+  "pdfUrl": "https://arxiv.org/pdf/2612.07309v1.pdf",
+  "readerTitle": "让合成语音检测的每一帧都可解释的多示例学习",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

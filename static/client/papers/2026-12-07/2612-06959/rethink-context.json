@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.06959v1",
+  "abstract": "Text-queried universal sound separation has recently emerged as a flexible way to isolate target sound events from complex mixtures. In this paper, we evaluate ChainSep under a label-derived text-query setting, where event names from AudioSet and VGGSound are encoded by a text encoder and used as target queries. Existing query-based methods typically recover each event independently, overlooking the acoustic context that previously separated events may provide for later separation. Inspired by the human auditory system's tendency to parse sound in an ``easy-to-hard'' manner, we propose ChainSep, an iterative separation approach that first identifies an easy-to-hard order for the events using an audio event detection (AED) model, and then recovers the events sequentially. At each iteration, previously recovered events are aggregated into an audio-pool representation, which is used as contextual information to recover the next event. Extensive experiments on the AudioSet and VGGSound datasets demonstrate that ChainSep consistently outperforms strong baselines for 2~5 source mixtures. Moreover, ChainSep supports a query-free setting in which the events in the mixture are unknown. Further analysis confirms that the improvement is attributed to (1) the iterative separation process that follows the ``easy-to-hard'' principle, and (2) conditioning on aggregated acoustic contextual information. Source code and audio samples can be found at https://github.com/asip-cslt/chainsep.",
+  "abstractSha256": "6243f48f539f7d0f0c5c3c6f77baf290d604a8399c69d7469ca6cb419b9de859",
+  "arxivId": "2612.06959",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.06959v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音频分离",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-separation",
+          "label": "音频分离"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "task",
+          "id": "task.event-detection",
+          "label": "音频事件检测"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.environmental",
+          "label": "环境声"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "音频分离",
+      "primaryTaskId": "task.audio-separation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing 100876, China"
+      ],
+      "name": "Tianhao Wang"
+    },
+    {
+      "affiliations": [
+        "School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing 100876, China"
+      ],
+      "name": "Xiaoxue Luo"
+    },
+    {
+      "affiliations": [
+        "School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing 100876, China"
+      ],
+      "name": "Lantian Li"
+    },
+    {
+      "affiliations": [
+        "BNRist at Tsinghua University, Beijing 100084, China"
+      ],
+      "name": "Dong Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多事件混合中独立查询忽略已分离声学上下文的问题，ChainSep 以检测模型定序加音频池迭代复用已分离信号，在 AudioSet 与 VGGSound 的 2～5 源混合上稳定提升 SI-SDRi，代价是事件未知时受检测计数制约且推理耗时随源数成倍增长。",
+  "originalTitle": "ChainSep: Iterative Sound Separation by Leveraging Aggregated Acoustic Information",
+  "pdfUrl": "https://arxiv.org/pdf/2612.06959v1.pdf",
+  "readerTitle": "ChainSep：按由易到难顺序迭代利用已分离声音的标签查询分离",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

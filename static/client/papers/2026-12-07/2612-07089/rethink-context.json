@@ -1,0 +1,104 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.07089v1",
+  "abstract": "Detectors of AI-generated speech are trained on public corpora of real and synthetic audio. Such corpora can contain shortcuts: superficial properties, such as clip length or loudness that differ between real and fake recordings for reasons of data collection rather than speech synthesis. With these, a model can learn to predict classes correctly without actually understanding what synthetic speech sounds like. This paper shows that these shortcuts are reflected at three escalating levels of detector sophistication. (i) Auditing 20 widely used corpora (2.9M files), we find that trivial single features (duration, silence, loudness or spoken content) correlate strongly with the label (real vs. fake) and allow much better-than-chance classification. (ii) White-box academic detectors (AASIST, TCM-ADD, Nes2Net) trained on a shortcut-affected corpus exhibit the behavior predicted by its duration shortcut: truncating bona-fide test speech drives false positives up. Countermeasures such as duration-normalising do not remove the effect. (iii) A black-box, commercially deployed detector exhibits behavior consistent with the same global \"short => fake\" prior: its false positives on real CommonVoice speech rise from 2.1% to 20.1% when audio is truncated from 4 to 1 seconds. We thus argue that practitioners need to more carefully understand, clean, and in some cases even discard shortcut-affected datasets from training to prevent degraded model performance and malicious attacks on their models.",
+  "abstractSha256": "f3a5ac174e89cd5315bf3895247c2023b7ef5334c469bca2ee550442d3cbc441",
+  "arxivId": "2612.07089",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.07089v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音频深度伪造检测",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-deepfake",
+          "label": "音频深度伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.security",
+          "label": "音频安全"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "音频深度伪造检测",
+      "primaryTaskId": "task.audio-deepfake",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Nicolas M. Müller"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Piotr Kawa"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Horia Cucu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Dan Oneaţă"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Adriana Stan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Aditya Tirumala Bukkapatnam"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Piotr Syga"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Pascal Debus"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对真假语音语料中时长等采集偏差与合成指纹无关却可预测标签的问题，用单特征带分类器审计 20 个语料并以截断探针检验白盒与商用检测器，发现 MLAAD 前导静音单特征达 2.9% EER 而短真语音误报可升至 100.0% 与 20.1% ，代价是高偏差语料难以修复而需重平衡或丢弃。",
+  "originalTitle": "Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets",
+  "pdfUrl": "https://arxiv.org/pdf/2612.07089v1.pdf",
+  "readerTitle": "为错的理由答对：音频伪造数据集中的平凡捷径",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

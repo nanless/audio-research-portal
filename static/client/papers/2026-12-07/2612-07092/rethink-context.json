@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.07092v1",
+  "abstract": "Audio effect transfer aims to reproduce the processing of a reference recording on new audio using an executable effect chain. A key challenge is to find executable effect chains that reproduce the target processing in audio. Existing methods either predict settings directly or optimize them per query. We introduce post-hoc FX registration, which keeps the effect encoder and processor library fixed and learns a lightweight head mapping effect representations to executable candidates. Candidates are rendered and verified by the frozen encoder, requiring neither query-time parameter optimization nor renderer gradients. We also introduce CounterFX-200, an adjacent-window benchmark with an exact audio target that enables direct comparison of effect representations on the same rendered candidate pool, without requiring effect normalization. With only 16 proposed effect-chain settings, the method matches 512-sample random search when topology is known and outperforms it when topology is hidden. It also outperforms CMA-ES in audio matching while reducing inference time. A listening study supports the perceptual relevance of the metric. Overall, post-hoc registration enables fast and accurate effect transfer. Audio examples and supplementary results are available on the project page.",
+  "abstractSha256": "b703f4cc480d3e57660823f9eae47aec79b9903b8d5ef008c810b45bf15d122b",
+  "arxivId": "2612.07092",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.07092v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "参数高效微调",
+    "primaryTask": "音乐后期制作",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-post-production",
+          "label": "音乐后期制作"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "method",
+          "id": "method.peft",
+          "label": "参数高效微调"
+        },
+        {
+          "facet": "method",
+          "id": "method.tool-augmentation",
+          "label": "工具增强与约束解码"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "参数高效微调",
+      "primaryMethodId": "method.peft",
+      "primaryTask": "音乐后期制作",
+      "primaryTaskId": "task.music-post-production",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Galaxy Audio Effect Team, Tencent Music Entertainment"
+      ],
+      "name": "Xinlu Liu"
+    },
+    {
+      "affiliations": [
+        "Galaxy Audio Effect Team, Tencent Music Entertainment"
+      ],
+      "name": "Huibin Lin"
+    },
+    {
+      "affiliations": [
+        "Galaxy Audio Effect Team, Tencent Music Entertainment"
+      ],
+      "name": "Zhenhai Yan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对参考引导效果迁移中可执行链难获取与无精确目标难评价的问题，论文以冻结编码器加轻量注册头提议并渲染验证候选，在 CounterFX-200 上以 16 个候选匹配 512 个随机搜索并快 21 倍至 24 倍，代价是限于固定效果库且排序仍留间隙。",
+  "originalTitle": "Post-hoc FX Registration and Rendered Verification for Audio Effect Transfer",
+  "pdfUrl": "https://arxiv.org/pdf/2612.07092v1.pdf",
+  "readerTitle": "事后注册与渲染验证如何以 16 个候选实现音频效果迁移",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

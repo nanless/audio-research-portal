@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.07208v1",
+  "abstract": "Articulatory copy synthesis (ACS) is the task of reproducing a target utterance by estimating controls for an articulatory speech synthesizer. When these controls are intended for articulatory analysis, intelligible resynthesis is not sufficient: acoustic-to-articulatory inversion is one-to-many, and inferred articulatory trajectories may differ from a speaker's measured movements. We study this issue in speaker-dependent VocalTractLab-based ACS on the Haskins Production Rate Comparison corpus, which includes speech and electromagnetic articulography (EMA) recordings. Building on an iterative acoustic-to-articulatory inversion framework, we train an encoder to predict motor trajectories and speaker anatomy from mel-spectrograms, and add an articulatory-to-acoustic decoder that provides a frozen differentiable acoustic loss during a second training phase at each iteration. With a moderate decoder acoustic-loss weight, decoder-guided training reduces ASR WER from 74.7% to 43.9%, increases STOI from 0.719 to 0.815, and lowers MCD from 7.024 to 5.771 relative to an encoder-only Conformer baseline, while mean EMA correlation decreases from 0.289 to 0.260. A sweep over the decoder acoustic-loss weight suggests a trade-off between improved intelligibility and reduced agreement with measured EMA trajectories. EMA recording-site analysis further shows that this degradation is concentrated in specific tracking dimensions. These results show that ACS should be evaluated jointly for acoustic fidelity, lexical intelligibility, and articulatory agreement.",
+  "abstractSha256": "74cc06c04a478f6c483fbe8322924d2d5be5834ad92f5816f8f4545a6497b075",
+  "arxivId": "2612.07208",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.07208v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "正则化",
+    "primaryTask": "声学到构音反演",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.acoustic-articulatory-inversion",
+          "label": "声学到构音反演"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-synthesis",
+          "label": "语音合成"
+        },
+        {
+          "facet": "method",
+          "id": "method.regularization",
+          "label": "正则化"
+        },
+        {
+          "facet": "method",
+          "id": "method.self-supervised",
+          "label": "自监督学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "正则化",
+      "primaryMethodId": "method.regularization",
+      "primaryTask": "声学到构音反演",
+      "primaryTaskId": "task.acoustic-articulatory-inversion",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electrical Engineering–ESAT, KU Leuven"
+      ],
+      "name": "Henry Grafé"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical Engineering–ESAT, KU Leuven"
+      ],
+      "name": "Vipul Arora"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical Engineering–ESAT, KU Leuven"
+      ],
+      "name": "Hugo Van hamme"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文研究说话人相关 VocalTractLab 发音复制合成中声学可懂度与发音忠实度的矛盾，提出每轮重训并在第二阶段冻结发音到声学解码器提供声学损失的方法，在 HPRC 上以适中权重把 WER 从 74.7% 降至 43.9% 、STOI 升至 0.815 、MCD 降至 5.771 ，代价是平均 EMA 相关从 0.289 降至 0.260 且退化集中于少数唇部站点。",
+  "originalTitle": "Evaluating the Intelligibility-Articulatory Fidelity Trade-Off in Speaker-Dependent Articulatory Copy Synthesis",
+  "pdfUrl": "https://arxiv.org/pdf/2612.07208v1.pdf",
+  "readerTitle": "可懂度提升与发音忠实度下降：说话人相关发音复制合成中的权衡",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

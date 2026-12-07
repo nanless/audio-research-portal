@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.07516v1",
+  "abstract": "Audio-driven talking head generation has achieved strong lip synchronization and visual fidelity, yet generated faces often lack the spontaneous head pose and gaze behavior observed in natural conversation. While recent studio datasets offer rich geometric supervision, they commonly rely on script-reading protocols that artificially constrain head motion and fixate gaze on screens. We introduce the Dynamic Talking Head (DYNAMITE) dataset, a calibrated multi-view dataset recorded during unscripted face-to-face conversations, providing synchronized high-resolution video and audio together with 3D facial landmarks, head pose, and gaze direction annotations, capturing broader head pose and gaze distributions than scripted datasets. We establish an initial person specific benchmark using representative 2D and 3D Gaussian Splatting (3DGS) paradigms, demonstrating the utility of our multi-modal supervision annotations. Furthermore, because head pose generation is inherently one-to-many, conventional Landmark Distance severely penalizes plausible head movements by forcing a deterministic match to a single ground-truth pose. We therefore introduce Pose-Invariant Landmark Distance (PI-LMD), which isolates non-rigid facial deformation by factoring out global rigid alignment. Controlled experiments demonstrate its pose invariance and sensitivity to non-rigid deformation.",
+  "abstractSha256": "32243d00affe4850592bdc25da3112f918cb181cc50c3304d979dc738f6a6668",
+  "arxivId": "2612.07516",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.07516v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "前50%",
+    "score": 6.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.talking-portrait",
+          "label": "语音驱动人像视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "语音驱动人像视频生成",
+      "primaryTaskId": "task.talking-portrait",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Computer Vision Lab, Delft University of Technology, the Netherlands"
+      ],
+      "name": "Xiangwei Shi"
+    },
+    {
+      "affiliations": [
+        "Computer Vision Lab, Delft University of Technology, the Netherlands"
+      ],
+      "name": "Jan van Gemert"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对语音驱动说话人头部与视线自然度不足及标准关键点距离误罚合理姿态的问题，DYNAMITE 以 12 视角 4K 面对面交谈提供头部视线标注并用三分支高斯方法验证，确定性重建 6 项指标均优于 TalkingGaussian 而随机生成以分布距离 15.074 与姿态不变距离 6.222 获益但同步分数低于 EDTalk，且特定身份与受控访问限制泛化与复现。",
+  "originalTitle": "DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze",
+  "pdfUrl": "https://arxiv.org/pdf/2612.07516v1.pdf",
+  "readerTitle": "自然头部姿态与视线驱动的说话人数据集与姿态不变评价",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,87 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.07074v1",
+  "abstract": "Beat and downbeat tracking is to predict beat and downbeat time steps from a given music piece. Some deep learning models with a dilated structure such as Temporal Convolutional Network (TCN) and Dilated Self-Attention Network (DSAN) have achieved promising performance for this task. However, most of them have to see the whole music context during inference, which limits their deployment to online systems. In this paper, we propose LC-Beating, a novel latency-controlled (LC) mechanism for online beat and downbeat tracking, in which the model only looks ahead a few frames. By appending limited future information, the model can better capture the activity of relevant musical beats, which significantly boosts the performance of online algorithms with limited latency. Moreover, LC-Beating applies a novel real-time implementation of the LC mechanism to TCN and DSAN. The experimental results show that our proposed method outperforms the previous online models by a large margin and is close to the results of the offline models.",
+  "abstractSha256": "6642cf19480946f0f43445ca494d8f102e95d15b1145d4e88f0ea7d6151a7599",
+  "arxivId": "2612.07074",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.07074v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "CNN",
+    "primaryTask": "节拍跟踪",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.beat-tracking",
+          "label": "节拍跟踪"
+        },
+        {
+          "facet": "method",
+          "id": "method.cnn",
+          "label": "CNN"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "CNN",
+      "primaryMethodId": "method.cnn",
+      "primaryTask": "节拍跟踪",
+      "primaryTaskId": "task.beat-tracking",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Fudan University, Shanghai, China"
+      ],
+      "name": "Xinlu Liu"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Fudan University, Shanghai, China"
+      ],
+      "name": "Jiale Qian"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Fudan University, Shanghai, China"
+      ],
+      "name": "Qiqi He"
+    },
+    {
+      "affiliations": [
+        "Digital Content and Media Sciences Research Division, National Institute of Informatics (NII), Tokyo, Japan"
+      ],
+      "name": "Yi Yu"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Fudan University, Shanghai, China",
+        "Shanghai Key Laboratory of Intelligent Information Processing, Fudan University, Shanghai, China"
+      ],
+      "name": "Wei Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对离线膨胀结构需整曲可见而严格因果丢失音符释放段信息的矛盾， LC-Beating 在每层固定前视少量帧并用缓存实现在线推理，在 GTZAN 上以 47 帧约 0.47 s 时延取得拍 84.33% 与下拍 57.23% 的 F 值，代价是步长为 1 的极低时延下反而低于因果且增益需更大时延才显现。",
+  "originalTitle": "LC-Beating: An Online System for Beat and Downbeat Tracking using Latency-Controlled Mechanism",
+  "pdfUrl": "https://arxiv.org/pdf/2612.07074v1.pdf",
+  "readerTitle": "受控时延在线拍跟踪：用少量未来帧逼近离线精度的 LC-Beating",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
