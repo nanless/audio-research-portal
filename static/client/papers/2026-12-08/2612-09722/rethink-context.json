@@ -1,0 +1,109 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.09722v1",
+  "abstract": "Co-speech 3D gesture generators now animate characters in film, games, and virtual agents. They produce natural motion that follows the rhythm of speech. However, they rarely produce meaningful gestures that show what the speech means. Moreover, current benchmarks measure only rhythm and realism, and none evaluate whether a gesture shows a word's meaning. Additionally, measuring how clearly a gesture shows a word has several challenges. People gesture for the same word in many forms, and some show it more clearly than others. A single ground-truth pose cannot capture this range. We introduce a benchmark that grades how clearly a generated gesture shows a word, compared with how people gesture for it. Our judge is trained on word-level gesture labels from three datasets and scores how well a clip shows a marked word in its sentence. It then compares a generated clip's score with those of people who gesture for the same word. The comparison gives the Semantic Expressiveness Rating (SER), an Elo-style scale where a typical human gesture scores 1500. Our results show that the judge tells which word a held-out human gesture shows, while existing scorers stay near chance. Lastly, we benchmark ten recent generators and find that generating semantically expressive gestures remains challenging. Qualitative results and the leaderboard are on our project page: https://moving-without-meaning.github.io",
+  "abstractSha256": "7ed1aeb20e99a4e76a738ad6737e16ec2c848e41dd77a111a72162f8811b980c",
+  "arxivId": "2612.09722",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.09722v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音驱动手势生成",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-driven-gesture",
+          "label": "语音驱动手势生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.subjective-evaluation",
+          "label": "主观评测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "语音驱动手势生成",
+      "primaryTaskId": "task.speech-driven-gesture",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of North Carolina at Chapel Hill"
+      ],
+      "name": "Viswonathan Manoranjan"
+    },
+    {
+      "affiliations": [
+        "University of North Carolina at Chapel Hill"
+      ],
+      "name": "Haolan Xu"
+    },
+    {
+      "affiliations": [
+        "University of North Carolina at Chapel Hill"
+      ],
+      "name": "Jie Zhu"
+    },
+    {
+      "affiliations": [
+        "Qualcomm Technologies Inc"
+      ],
+      "name": "Yifei Huang"
+    },
+    {
+      "affiliations": [
+        "Qualcomm Technologies Inc"
+      ],
+      "name": "Keli Cheng"
+    },
+    {
+      "affiliations": [
+        "Qualcomm Technologies Inc"
+      ],
+      "name": "Lei Wang"
+    },
+    {
+      "affiliations": [
+        "Qualcomm Technologies Inc"
+      ],
+      "name": "Ning Bi"
+    },
+    {
+      "affiliations": [
+        "University of North Carolina at Chapel Hill"
+      ],
+      "name": "Xiaoming Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对随语音手势只跟节奏不表词义且缺乏自动语义评测的问题 , 本文训练逐帧语义裁判并以 Elo 式 SER 对照同一词的人类参照打分 , 在 2,148 个样本上裁判辨词达 83.1% 而现有方法接近 50% , 十个生成器仍落后真人约 200 至 260 分且多数未显著高于无意义下限 .",
+  "originalTitle": "Moving Without Meaning: Benchmarking Semantic Expressiveness in Co-Speech Gesture Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.09722v1.pdf",
+  "readerTitle": "只摆动无含义 : 随语音手势语义表达力的自动基准",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

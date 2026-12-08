@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.08199v1",
+  "abstract": "Visual and auditory information are closely intertwined in videos, making joint audio-video editing essential for coherent multimodal content manipulation. However, existing research has largely focused on video-only editing, while joint editing methods often require costly training on large-scale paired data. Pretrained audio-video generation models offer a promising foundation, but adapting them to precise, content-preserving editing remains challenging. In this work, we propose AVANT, a training-free agentic framework for instruction-guided joint audio-video editing. AVANT translates complex instructions into executable editing plans and adaptively orchestrates specialized perception and editing tools. At its core, task-adaptive attention control selectively modulates the self-attention of the pretrained audio-video generator across task-specific denoising stages, enabling precise modifications while preserving non-target content. We further introduce AVANT-Bench, a benchmark covering diverse editing tasks with an emphasis on joint editing, together with a unified multi-dimensional evaluation protocol. Extensive experiments demonstrate that AVANT consistently outperforms prior methods in editing accuracy, content preservation, and perceptual quality while maintaining strong cross-modal consistency, highlighting the potential of pretrained generative models for flexible, controllable, and training-free joint editing.",
+  "abstractSha256": "f25b489aa72b0546757eff2f35334fa4e9106a2547635de992ff7e4ecb709970",
+  "arxivId": "2612.08199",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.08199v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音频编辑",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-editing",
+          "label": "音频编辑"
+        },
+        {
+          "facet": "task",
+          "id": "task.video-generation",
+          "label": "视频生成"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "method",
+          "id": "method.tool-augmentation",
+          "label": "工具增强与约束解码"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "音频编辑",
+      "primaryTaskId": "task.audio-editing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Johns Hopkins University"
+      ],
+      "name": "Wen Zhang"
+    },
+    {
+      "affiliations": [
+        "Johns Hopkins University"
+      ],
+      "name": "Jiacong Xu"
+    },
+    {
+      "affiliations": [
+        "Johns Hopkins University"
+      ],
+      "name": "Dingqiang Ye"
+    },
+    {
+      "affiliations": [
+        "Johns Hopkins University"
+      ],
+      "name": "Vishal M. Patel"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "AVANT 针对指令引导的联合音视频编辑中固定流程适应差与保留难的问题，提出免训练的感知规划执行智能体结合任务自适应注意力控制，在 AVANT-Bench 上 8 项指标中 7 项领先并在外部基准保持泛化，代价是单片段平均 11.7 min 生成耗时与约 0.09 美元接口成本。",
+  "originalTitle": "AVANT: Agentic Audio-Video Editing with Attention Control",
+  "pdfUrl": "https://arxiv.org/pdf/2612.08199v1.pdf",
+  "readerTitle": "免训练智能体如何用注意力控制实现联合音视频编辑",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

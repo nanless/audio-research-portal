@@ -1,0 +1,97 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.09697v1",
+  "abstract": "Conversational Speech Synthesis (CSS) aims to generate natural and empathic speech in user-agent interactions. Existing empathic CSS methods usually directly predict the target emotion from dialogue context or further introduce explainable contextual reasoning, such as chain-of-thought and theory-of-mind, to improve empathic understanding. However, the neurobiological dual-route theory of empathy suggests that empathy involves complementary coordination between rapid affective empathy and deliberative cognitive empathy, rather than a single empathic judgment. Without such coordination, models struggle to reconcile surface affective cues with deeper psychological needs, leading to a mismatch between the empathy conveyed by the generated speech and the user's actual needs. To address these issues, we propose Janus-Talker, an empathic CSS framework with affective-cognitive empathy coordination. Specifically, Rapid Affective Empathy Perception understands affective change in the context to infer the immediate affective response required by the target utterance. Deliberative Cognitive Empathy Reasoning reasons step by step about the causes of the user's affective change and the underlying psychological needs, thereby determining the empathic response stance that the agent should take. Affective-Cognitive Empathy Coordination assesses the consistency between affective empathy and cognitive empathy, performs complementary discussion or conflict debate, and generates a reconciled empathic expression description. Finally, EmoGRPO-based Speech Generation optimizes candidate speech generation with speech-quality and affective rewards, improving emotional expression while ensuring speech quality. Extensive experiments demonstrate that Janus-Talker achieves strong performance in both speech quality and emotional expression compared with advanced baselines.",
+  "abstractSha256": "9070f93349277f7aebc874da7a2941bda1dc9973aa36376debc3e4cffaa7e07c",
+  "arxivId": "2612.09697",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.09697v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.verifiable-reward-rl",
+          "label": "可验证奖励强化学习"
+        },
+        {
+          "facet": "task",
+          "id": "task.prosody-style-control",
+          "label": "韵律与风格控制"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.sft",
+          "label": "SFT"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "可验证奖励强化学习",
+      "primaryMethodId": "method.verifiable-reward-rl",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Inner Mongolia University, Hohhot, China"
+      ],
+      "name": "Zhenqi Jia"
+    },
+    {
+      "affiliations": [
+        "Inner Mongolia University, Hohhot, China"
+      ],
+      "name": "Yuan Zhao"
+    },
+    {
+      "affiliations": [
+        "Inner Mongolia University, Hohhot, China"
+      ],
+      "name": "Yifan Hu"
+    },
+    {
+      "affiliations": [
+        "Baidu Inc., Shenzhen, China"
+      ],
+      "name": "Shuwei He"
+    },
+    {
+      "affiliations": [
+        "Inner Mongolia University, Hohhot, China"
+      ],
+      "name": "Rui Liu"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen, China"
+      ],
+      "name": "Haizhou Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对单路情绪判断难以调和表层感受与深层需求的问题，Janus-Talker 以快速情感感知、深思认知推理、一致性协调与质量加情感的组相对优化生成共情语音，在 NCSSD-EmCap 上除 ESim 外取得主观与客观最优，但依赖域内数据与多智能体调用代价。",
+  "originalTitle": "Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis",
+  "pdfUrl": "https://arxiv.org/pdf/2612.09697v1.pdf",
+  "readerTitle": "双路共情如何让对话语音更懂人心：Janus-Talker 解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

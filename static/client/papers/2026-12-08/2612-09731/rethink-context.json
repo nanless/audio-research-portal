@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.09731v1",
+  "abstract": "Multimodal sentiment analysis (MSA) predicts utterance-level sentiment from language, acoustic prosody, and visual behavior. Nonverbal cues are observable but context-dependent, as the same cue can signal agreement, sarcasm, or politeness depending on its temporal unfolding and co-occurring speech. We formulate MSA as an evidence resolution problem that requires deciding when a nonverbal cue becomes sentiment-relevant evidence and how to interpret it in linguistic context. We propose Interactive Evidence Resolution Architecture, namely, IERA, which organizes this resolution into three ordered stages. First, Adaptive Temporal Support Encoding learns acoustic and visual representations across multiple temporal scales. Second, Language-Conditioned Selective Evolution updates nonverbal representations via text-conditioned state evolution, yielding interpreted acoustic-language and visual-language evidence. Finally, Language-anchored routing keeps text as an always-active semantic anchor while routing only complementary nonverbal evidence. Experiments on three MSA benchmarks show IERA outperforms strong fusion, state-space, and expert-routing baselines. Across the three benchmarks, IERA improves Acc-2 and F1 by 0.59 and 0.75 percentage points on average over the strongest reported baselines and reducing MAE by 6.5% on CMU-MOSI and 4.4% on CMU-MOSEI. Ablations confirm each stage's contribution and the benefit of language anchoring with selective nonverbal routing, advancing context-sensitive affective computing by treating nonverbal cues as context-dependent evidence rather than static fusion features.",
+  "abstractSha256": "9126ae090f3f333ad29575bc1a5fcf76c45551bde2eb45c683f1604e177d3948",
+  "arxivId": "2612.09731",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.09731v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "状态空间模型",
+    "primaryTask": "多模态情感极性分析",
+    "rankBucket": "前50%",
+    "score": 6.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.multimodal-sentiment",
+          "label": "多模态情感极性分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.state-space",
+          "label": "状态空间模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.moe",
+          "label": "混合专家模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "状态空间模型",
+      "primaryMethodId": "method.state-space",
+      "primaryTask": "多模态情感极性分析",
+      "primaryTaskId": "task.multimodal-sentiment",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Communication and Information Engineering, School of Integrated Circuits, Nanjing Institute of Technology, Nanjing 210096, China"
+      ],
+      "name": "Xiaohua Huang"
+    },
+    {
+      "affiliations": [
+        "School of Communication and Information Engineering, School of Integrated Circuits, Nanjing Institute of Technology, Nanjing 210096, China"
+      ],
+      "name": "Bingrui Lei"
+    },
+    {
+      "affiliations": [
+        "School of Economics and Management, Southeast University, Nanjing 211196, China"
+      ],
+      "name": "Xiuyan Shao"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Xiaopeng Hong"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Child Development and Learning Science (Southeast University), Ministry of Education, Nanjing 210096, China, and also with the School of Biological Science and Medical Engineering, Southeast University, Nanjing 210096, China"
+      ],
+      "name": "Yuan Zong"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Macau University of Science and Technology, Macau SAR, 999078, China"
+      ],
+      "name": "Ling Zhou"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Child Development and Learning Science (Southeast University), Ministry of Education, Nanjing 210096, China, and also with the School of Biological Science and Medical Engineering, Southeast University, Nanjing 210096, China"
+      ],
+      "name": "Wenming Zheng"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对非语言线索语境依赖导致的情感误判， IERA 以自适应时间支撑、语言条件演化与语言锚定路由三阶段串行解决证据形成解释与分配，在 CMU-MOSEI 七分类上高于最强基线 1.89 个百分点，代价是更重的状态空间堆叠与未验证的流式部署。",
+  "originalTitle": "Interactive Evidence Resolution for Multimodal Sentiment Analysis",
+  "pdfUrl": "https://arxiv.org/pdf/2612.09731v1.pdf",
+  "readerTitle": "把微笑与语调变为证据：交互式证据解决的多模态情感分析解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,100 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.08872v1",
+  "abstract": "Neural audio codecs perform well at low bitrates, but scaling them to high-bitrate music remains underexplored: additional RVQ stages may exhibit poor utilization and provide diminishing reconstruction gains, while larger decoders increase computation. We present LyCodec, a spectrogram-domain codec for 124 kbps mono audio. It decomposes the complex STFT into a low-band branch and a full-band residual branch, then conditions residual decoding on the quantized low-band representation after RVQ. On music, LyCodec achieves a Mel-spectrogram distance of 0.01296, MAE of 0.00333, and SNR of 26.67 dB with 650M convolutional-decoder MACs/s. At the same bitrate, it improves all reported reconstruction metrics over a reduced-width DAC baseline under this accounting convention. In separate end-to-end engineering tests, the decoder sustained background playback on mobile devices from multiple major vendors; these tests demonstrate feasibility on the tested device-runtime configurations rather than provide a standardized latency comparison.",
+  "abstractSha256": "455420fee6032f11073fb5f0d9b2169d7ef89874ee6aca65bf6f27635bb3fc95",
+  "arxivId": "2612.08872",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.08872v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "神经编解码与离散单元",
+    "primaryTask": "音频编码",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-coding",
+          "label": "音频编码"
+        },
+        {
+          "facet": "method",
+          "id": "method.neural-codec",
+          "label": "神经编解码与离散单元"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "神经编解码与离散单元",
+      "primaryMethodId": "method.neural-codec",
+      "primaryTask": "音频编码",
+      "primaryTaskId": "task.audio-coding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong",
+        "Tencent Music Entertainment"
+      ],
+      "name": "Lixing He"
+    },
+    {
+      "affiliations": [
+        "Tencent Music Entertainment"
+      ],
+      "name": "Zhouxuan Chen"
+    },
+    {
+      "affiliations": [
+        "Tencent Music Entertainment"
+      ],
+      "name": "Mingshuai Liu"
+    },
+    {
+      "affiliations": [
+        "Tencent Music Entertainment"
+      ],
+      "name": "Wucheng Wang"
+    },
+    {
+      "affiliations": [
+        "Georgia Institute of Technology"
+      ],
+      "name": "Qiaoyu Yang"
+    },
+    {
+      "affiliations": [
+        "Tencent Music Entertainment"
+      ],
+      "name": "Lingcheng Kong"
+    },
+    {
+      "affiliations": [
+        "Tencent Music Entertainment"
+      ],
+      "name": "Bin Wu"
+    },
+    {
+      "affiliations": [
+        "Tencent Music Entertainment"
+      ],
+      "name": "Wenjiang Zhou"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对高码率音乐新增比特难以转化为重建增益的问题， LyCodec 以复数谱域低频分支加全频带残差分支与量化后跨分支融合在 124 kbps 下取得 0.01296 梅尔距离并全面优于缩减宽度对照，代价是 8 kHz 至 16 kHz 高频距离仍落后于传统编码器且低码率适应性偏弱。",
+  "originalTitle": "LyCodec: Scaling Neural Audio Codecs for High-Bitrate Music Streaming with Coordinated Band Modeling",
+  "pdfUrl": "https://arxiv.org/pdf/2612.08872v1.pdf",
+  "readerTitle": "高码率音乐流媒体的频带协同编码解读： LyCodec 如何用双分支与量化后融合提升重建",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

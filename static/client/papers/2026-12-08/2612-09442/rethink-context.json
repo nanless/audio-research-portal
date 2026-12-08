@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.09442v1",
+  "abstract": "In human-agent cooperative music production, delegated lead-melody development requires creative judgment beyond edit execution. Mnemotif implements theme-centric cognitive augmentation (TCCA) in REAPER, separating cognitive evidence from execution. Creative Reflection organizes evidence from piece-specific thematic memory and contextual musical expectation around a shared melodic candidate, supporting reuse, variation, and contrast while preserving agent autonomy. Across 45 runs (five configurations, nine song-task pairs), both dual-resource configurations exhibited higher mean thematic coverage than the baseline and either single-resource configuration. Compared with independent access, integrated reflection retained substantial coverage and exhibited a higher variant share. Mean absolute changes in musical surprise between adjacent bars were also smaller. Trace and final-event evidence illustrate reflection-informed revision. In blind comparisons, 20 listeners favored full TCCA over the execution-capable baseline in 72.2% of overall and 76.7% of thematic-development choices. These findings support cognitive resource complementarity and candidate-centered evidence organization as design principles for cooperative creative work.",
+  "abstractSha256": "b0e7e81d5ab4840b9f7ed94966cf6bf12f9f0105b12872bf3ee4a17a8d7f21c7",
+  "arxivId": "2612.09442",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.09442v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "符号音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.symbolic-music",
+          "label": "符号音乐生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.tool-augmentation",
+          "label": "工具增强与约束解码"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        },
+        {
+          "facet": "method",
+          "id": "method.subjective-evaluation",
+          "label": "主观评测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "工具增强与约束解码",
+      "primaryMethodId": "method.tool-augmentation",
+      "primaryTask": "符号音乐生成",
+      "primaryTaskId": "task.symbolic-music",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Zhejiang University Hangzhou, China"
+      ],
+      "name": "Youwei Feng"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University Hangzhou, China"
+      ],
+      "name": "Haoxuan Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对委托主旋律发展中保留、变奏与对比的创意判断难题，Mnemotif 以主题记忆加音乐预期的双资源与以候选为中心的集成反思在 REAPER 中分离认知证据查询与工程执行，在 9 个歌曲任务对上双资源覆盖更高且完整增强获 20 位听众 72.2% 整体与 76.7% 主题发展偏好，代价是单次执行约 328 秒且结论限于符号域小样本与配置专属指引前提。",
+  "originalTitle": "Mnemotif: Theme-Centric Cognitive Augmentation for Agentic Melody Development in DAWs",
+  "pdfUrl": "https://arxiv.org/pdf/2612.09442v1.pdf",
+  "readerTitle": "主题记忆与音乐预期如何共同支持智能体主旋律发展",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

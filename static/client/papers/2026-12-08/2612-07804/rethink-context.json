@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.07804v1",
+  "abstract": "We present VoXtream3, a zero-shot text-to-speech (TTS) model that speaks 80 languages and streams both its text input and its audio output. It extends the full-stream VoXtream models in two ways. First, a hybrid head generates the 32 codebooks of the Mimi codec in four steps per frame, three autoregressive steps and one mixture-of-Gaussians step that predicts the continuous latent of the remaining 28 codebooks, instead of one autoregressive step per codebook. Second, text is represented by phonemes of the International Phonetic Alphabet rather than by subwords: every phoneme is decomposed into a root and its stress, length, tone and articulation attributes, so that 157 root phonemes are shared by all languages, and a language embedding is added to every phoneme. Trained on 103.3k hours of speech, against 0.6M to more than 10M hours for comparable systems, VoXtream3 is competitive with much larger models on English, Chinese, multilingual and cross-lingual zero-shot benchmarks, and its character error rate is below 10% in 71 of the 72 FLEURS languages it was evaluated on. It generates speech 11 times faster than real time with a first-packet latency of 20 ms on a consumer GPU, runs in real time on a single CPU core, and keeps both intelligibility and the voice of the prompt over several minutes of speech. The code https://github.com/herimor/voxtream and the model https://huggingface.co/herimor/voxtream3 are available.",
+  "abstractSha256": "a8a47c94df523e04f9995deee814cf195274d61394032ccee6cfab2c83411f5a",
+  "arxivId": "2612.07804",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.07804v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "自回归模型",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前25%",
+    "score": 7.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "task",
+          "id": "task.voice-cloning",
+          "label": "语音克隆"
+        },
+        {
+          "facet": "method",
+          "id": "method.autoregressive",
+          "label": "自回归模型"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "自回归模型",
+      "primaryMethodId": "method.autoregressive",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Speech, Music and Hearing, KTH Royal Institute of Technology, Stockholm, Sweden"
+      ],
+      "name": "Nikita Torgashov"
+    },
+    {
+      "affiliations": [
+        "Department of Speech, Music and Hearing, KTH Royal Institute of Technology, Stockholm, Sweden"
+      ],
+      "name": "Gustav Eje Henter"
+    },
+    {
+      "affiliations": [
+        "Department of Speech, Music and Hearing, KTH Royal Institute of Technology, Stockholm, Sweden"
+      ],
+      "name": "Gabriel Skantze"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多语零样本合成难以兼顾流式低延迟与小数据覆盖的问题,VoXtream3 以三步自回归加一步高斯混合潜变量预测覆盖 32 个码本并以分解式国际音标加语言嵌入共享 80 种语言发音,在 103.3k 小时与 0.47B 参数下实现英语测试集 1.52% 词错误率与 RTX 3090 上 20 ms 首包延迟和 0.091 实时系数,代价是中文与部分低资源语言仅以客观指标验证且无人工听测.",
+  "originalTitle": "VoXtream3: Efficient Streaming Multilingual TTS",
+  "pdfUrl": "https://arxiv.org/pdf/2612.07804v1.pdf",
+  "readerTitle": "小参数全流式模型如何支撑 80 种语言零样本语音合成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

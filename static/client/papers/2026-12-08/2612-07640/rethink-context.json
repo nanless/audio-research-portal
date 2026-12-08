@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.07640v1",
+  "abstract": "Frozen contrastive audio-text models lose accuracy under acoustic noise, motivating training-free repairs that modify selected attention heads. Such methods depend on a diagnostic signal to identify which heads to intervene on. We compare two causal signals: a cross-modal signal based on each head's effect on the model's text-anchored true-class log-probability, and a unimodal signal based on whether head ablation restores similarity to a clean reference embedding.   Across 105 conditions, three complete 30-cell grids plus one 15-cell partial grid, text-score-selected repair performs better overall. Its advantage concentrates on a fragile backbone under codec, band-limiting, and resampling corruption; the signals are largely indistinguishable on healthy backbones and when the backbone performs near chance. We identify reference-path corruption as a contributing mechanism in a targeted failure cell: routing the reference around the corruption improves downstream repair by only +0.61 points and does not close the full gap, while two registered extensions are mixed. An access-matched control shows that ground-truth label access does not solely explain the result and is consistent with a cross-modal-anchor benefit. On noisy speech recognition the pattern holds for two Whisper-encoder audio LLMs but reverses on a Conformer-based Granite model, showing architecture dependence. Same-path references can silently become unreliable, but neither a text anchor nor trusted rerouting is universally superior across architectures and tasks.",
+  "abstractSha256": "37de3805dee7c79aa34295d2940abf665b71caabc26bc5f397261a686f04b852",
+  "arxivId": "2612.07640",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.07640v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "激活因果干预",
+    "primaryTask": "音频分类",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.activation-intervention",
+          "label": "激活因果干预"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "激活因果干预",
+      "primaryMethodId": "method.activation-intervention",
+      "primaryTask": "音频分类",
+      "primaryTaskId": "task.audio-classification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "KC Machine Learning Lab"
+      ],
+      "name": "Tu Vo"
+    },
+    {
+      "affiliations": [
+        "KC Machine Learning Lab"
+      ],
+      "name": "Sheir A. Zaheer"
+    },
+    {
+      "affiliations": [
+        "KC Machine Learning Lab"
+      ],
+      "name": "Chan Y. Park"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "冻结音频文本模型在退化处理链路下失准，本文固定秩 2 投影修复而对比两种头部归因信号，发现文本锚定平均优于同路干净参照且优势集中于脆弱基座交付退化，但增益温和、依赖任务能力并随架构逆转。",
+  "originalTitle": "The Corrupted Yardstick: Clean References Can Mislead Head Attribution under Audio-Pipeline Corruption",
+  "pdfUrl": "https://arxiv.org/pdf/2612.07640v1.pdf",
+  "readerTitle": "受损标尺：干净参照何时误导音频链路退化下的注意力头归因",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

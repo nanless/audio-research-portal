@@ -1,0 +1,109 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.08766v1",
+  "abstract": "Social robots encounter diverse people, environments, and interaction contexts that cannot be fully anticipated at design time. Consequently, both the failures that emerge and the social capabilities needed to address them are often revealed only through real-world interactions. Yet, most deployed social robotic systems remain static, relying on developers to manually identify failures, diagnose their causes, and implement improvements.We introduce Social Harness, a framework that treats real-world interactions as supervision for continual self-improvement of the robot's harness (the stack that integrates foundation models with the robot's perception, context management, and action capabilities) to improve robot social intelligence. The framework records multimodal interactions, diagnoses behavioral failures, proposes harness improvements and integrates them. Counterfactual practice via experience replay compares robot behaviors under the original and modified harnesses given identical recorded sensory inputs, using video compositing and a vision-language model judge to assess improvements. A five-day user study with six returning participants (18 sessions) demonstrates end-to-end feasibility: the loop incorporated 40 new modifications, while mean perceived social intelligence ratings rose across three visits. These findings provide promising evidence that Social Harness enables continual improvement of robot social intelligence through real-world human--robot interactions.",
+  "abstractSha256": "85e267eca0b0a265b356499bf5fc97c01b2f534b1e3c2d89732e6e974da47c46",
+  "arxivId": "2612.08766",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.08766v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "音视频交互",
+    "rankBucket": "后50%",
+    "score": 5.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-interaction",
+          "label": "音视频交互"
+        },
+        {
+          "facet": "method",
+          "id": "method.tool-augmentation",
+          "label": "工具增强与约束解码"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-dialogue",
+          "label": "语音对话系统"
+        },
+        {
+          "facet": "method",
+          "id": "method.continual",
+          "label": "持续学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.user-study",
+          "label": "用户研究"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "工具增强与约束解码",
+      "primaryMethodId": "method.tool-augmentation",
+      "primaryTask": "音视频交互",
+      "primaryTaskId": "task.av-interaction",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Massachusetts Institute of Technology"
+      ],
+      "name": "Dong Won Lee"
+    },
+    {
+      "affiliations": [
+        "Massachusetts Institute of Technology"
+      ],
+      "name": "Hae Won Park"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Chaitanya Ahuja"
+    },
+    {
+      "affiliations": [
+        "Massachusetts Institute of Technology"
+      ],
+      "name": "Yoon Kim"
+    },
+    {
+      "affiliations": [
+        "Massachusetts Institute of Technology"
+      ],
+      "name": "Paul Pu Liang"
+    },
+    {
+      "affiliations": [
+        "Massachusetts Institute of Technology"
+      ],
+      "name": "Jon Ferguson"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University"
+      ],
+      "name": "Louis-Philippe Morency"
+    },
+    {
+      "affiliations": [
+        "Massachusetts Institute of Technology"
+      ],
+      "name": "Cynthia Breazeal"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对部署后才暴露的社交短板，论文提出白天录制夜间重放的支架层自我改进闭环并用固定语境的实体合成对比做评审，在 6 人 18 次会话中总体评分从 4.62 升至 5.33 并保留 40 项改动，但结论受小样本无对照与模型评审代理的限制。",
+  "originalTitle": "Social Harness: Continual Self-Improvement for Robot Social Intelligence",
+  "pdfUrl": "https://arxiv.org/pdf/2612.08766v1.pdf",
+  "readerTitle": "社交支架层自我改进：用真实交互驱动机器人社交能力持续演进",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

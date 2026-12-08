@@ -1,0 +1,70 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.09564v1",
+  "abstract": "Most video-to-audio (V2A) systems mix sources and room acoustics into a single waveform, preventing independent edits. Compositional systems separate sources but leave generation coupled or room acoustics unmodeled. We propose RoomSFX, a training-free compositional V2A system with sound event and acoustic space descriptors as the encoder-decoder interface. A vision-language model groups shots by space and provides four symbolic acoustic attributes. These are mapped to reverberation time, direct-to-reverberant ratio, and band ratio to retrieve a room impulse response (RIR) from six public RIR databases. Each source is generated separately, rendered binaurally, and convolved with its space's RIR, keeping sources and acoustics editable. On FoleyBench, RoomSFX achieves the best FD-VGG of 2.076 among the compared systems. On FoleyBench-2S, which is constructed to evaluate room response changes across two spaces, RoomSFX matches shots of the same space in 75.1% of clips versus 42.2-59.2% for the baselines.",
+  "abstractSha256": "483d73c3e483c373a8bfe6aa6428f443f92e135e956ceb85e30b0d0acdb03bce",
+  "arxivId": "2612.09564",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.09564v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "检索增强",
+    "primaryTask": "视频到声音生成",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-to-audio",
+          "label": "视频到声音生成"
+        },
+        {
+          "facet": "task",
+          "id": "task.rir-estimation",
+          "label": "房间脉冲响应估计"
+        },
+        {
+          "facet": "task",
+          "id": "task.spatial-rendering",
+          "label": "空间音频渲染"
+        },
+        {
+          "facet": "method",
+          "id": "method.retrieval-augmented",
+          "label": "检索增强"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "检索增强",
+      "primaryMethodId": "method.retrieval-augmented",
+      "primaryTask": "视频到声音生成",
+      "primaryTaskId": "task.video-to-audio",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Dept. of AI and"
+      ],
+      "name": "Hyeonwoo Park"
+    },
+    {
+      "affiliations": [
+        "Dept. of AI and",
+        "Dept. of EECS, Gwangju Institute of Science and Technology, Gwangju 61005, Korea",
+        "AunionAI Co., Ltd., Gwangju 61005, Korea"
+      ],
+      "name": "Hong Kook Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对整体式系统把声源与房间混入单波形而不可编辑的问题， RoomSFX 以声音事件与声学空间双描述子衔接冻结生成器与房间脉冲响应检索，在 FoleyBench 上以 2.076 的 FD-VGG 最优并在双空间集上以 75.1% 的同空间配对准确率大幅领先，代价是在单嵌入相似度与同步指标及分类分数上落后且依赖手工映射。",
+  "originalTitle": "RoomSFX: Compositional Video-to-Audio Generation with Vision-Grounded Room Impulse Responses and Editable Stems",
+  "pdfUrl": "https://arxiv.org/pdf/2612.09564v1.pdf",
+  "readerTitle": "RoomSFX 以可编辑声轨与视觉依据房间响应实现组合式视频到音频生成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

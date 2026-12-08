@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.08323v1",
+  "abstract": "We analyze speech-to-text translation for Swahili, a low-resource language, translating Swahili speech into English text with cascaded systems in a resource-scarce setting. The pipeline consists of Automatic Speech Recognition (ASR) followed by Machine Translation (MT). We evaluate three ASR models, a pretrained Wav2vec~2.0 model and two models from the Google Cloud Speech-to-Text API, reporting Character Error Rate (CER) and Word Error Rate (WER). Each ASR model is paired with the same MT model \\citep{fan2021beyond}, and the resulting cascaded systems are evaluated with BLEU on the parallel Swahili--English data from the IWSLT 2021 Low-Resource Speech Translation Task \\citep{DBLP:conf/iwslt/2021}. We further discuss our findings and concerns regarding the system outputs, and explain why we chose these systems for processing low-resource languages.",
+  "abstractSha256": "67f685ade2667c0579dafb0ed6bee315bf78e598144ecb7d48b63f45c8de8857",
+  "arxivId": "2612.08323",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.08323v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "语音翻译",
+    "rankBucket": "后50%",
+    "score": 5.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-translation",
+          "label": "语音翻译"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.transfer",
+          "label": "迁移学习"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.low-resource",
+          "label": "低资源"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "迁移学习",
+      "primaryMethodId": "method.transfer",
+      "primaryTask": "语音翻译",
+      "primaryTaskId": "task.speech-translation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Washington"
+      ],
+      "name": "Xinyi Vicky Xiang"
+    },
+    {
+      "affiliations": [
+        "University of Washington"
+      ],
+      "name": "Tianran Liu"
+    },
+    {
+      "affiliations": [
+        "University of Washington"
+      ],
+      "name": "Yige Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对斯瓦希里语到英语缺乏语音到译文平行数据的难题，本文用冻结的谷歌语音识别加 M2M100 构成级联系统并在 IWSLT 有效集上评测，理想转写下翻译仍具相当能力而级联后分数明显回落且第三方微调路线完全失效，代价是误差逐级传递、医学术语丢失与说话人敏感。",
+  "originalTitle": "Speech-to-Text Translation for Swahili",
+  "pdfUrl": "https://arxiv.org/pdf/2612.08323v1.pdf",
+  "readerTitle": "斯瓦希里语到英语级联式语音翻译的实测剖析",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

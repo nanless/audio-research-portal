@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.08285v1",
+  "abstract": "Studies of human behavior in rich, virtual environments, particularly those concerned with emotional and behavioral contagion, are typically analyzed through aggregated measures that discard most of what participants actually did: what they attended to, how they reacted to their surroundings, and why. To recover that detail at scale, we present a three-stage multimodal LLM framework. In the first stage, the model is given an example analysis written by the researcher, a brief guidance text, and keyframes establishing the setting, and from these the model writes its own analysis prompt: an explicit, human-readable instrument the researcher can inspect and edit. In the second stage, this instrument is applied to every video in the dataset, producing timestamped behavioral analyses of the kind a researcher would write. In the third stage, the analyses are clustered into rich behavioral categories read out of the data rather than fixed in advance. We evaluated the approach on simulated emergency-response videos, treating the system as a third coder alongside two trained human coders. The system's codes agreed with the human coders at $κ= 0.679$ and $κ= 0.609$, against $κ= 0.790$ between the two coders themselves. Additionally, the approach discovered meaningful behavior categories that were not part of the coding system.",
+  "abstractSha256": "4e32d8c95fcd693f0d05055391cdd5e960b3b1dba487c6bee8d8c07190ec9efe",
+  "arxivId": "2612.08285",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.08285v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "提示学习",
+    "primaryTask": "音视频理解",
+    "rankBucket": "后50%",
+    "score": 5.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-understanding",
+          "label": "音视频理解"
+        },
+        {
+          "facet": "method",
+          "id": "method.prompt-learning",
+          "label": "提示学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "method",
+          "id": "method.human-evaluation",
+          "label": "人类参与评测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "提示学习",
+      "primaryMethodId": "method.prompt-learning",
+      "primaryTask": "音视频理解",
+      "primaryTaskId": "task.av-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Northeastern University, Boston, Massachusetts, USA"
+      ],
+      "name": "Betul Dincer"
+    },
+    {
+      "affiliations": [
+        "Northeastern University, Boston, Massachusetts, USA"
+      ],
+      "name": "Stacy Marsella"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对虚拟环境中聚合指标丢失注视与转向细节的问题，本文提出三阶段多模态流程从一篇示范归纳可编辑分析配方并对 50 个录像生成带时间戳分析，在九字段编码上达到与第一名编码员 κ = 0.679、与第二名编码员 κ = 0.609 的一致性，代价是平均每个录像约 0.1186 美元与 215 秒本地观察时间且结论仅限短片段单域验证。",
+  "originalTitle": "Multi-modal LLMs for Nuanced Analysis of Human Behavior in Virtual Environments",
+  "pdfUrl": "https://arxiv.org/pdf/2612.08285v1.pdf",
+  "readerTitle": "用可编辑配方把虚拟枪击录像变成逐人行为分析",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,112 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.09747v1",
+  "abstract": "Recent advances in omni-modal large language models (Omni LLMs) offer unprecedented opportunities for learning unified representations across text, images, videos, and audio. However, how to effectively transfer their capabilities into general-purpose embedding models remains underexplored. We introduce Omni2Vec, the first fully open framework for transforming Omni LLMs into unified embedding models for any-to-any multimodal retrieval. Our training recipe combines balanced data exposure, source-homogeneous batching, and multi-positive contrastive learning to accommodate heterogeneous retrieval tasks. Using approximately three million training exposures exclusively from public datasets, Omni2Vec achieves an overall score of 54.7 across 190 tasks on MMEB-V3, outperforming all baselines in our public-data and comparable-scale evaluation. Through systematic experiments, we characterize the interplay between data and model scaling and identify effective strategies for training omni-modal embeddings, including KL distillation, which yields a 3.27-point improvement on video tasks under a matched training budget. Comparisons with models trained on substantially larger corpora suggest considerable potential for further scaling. Beyond semantic alignment, we demonstrate that target-modality preferences can be effectively controlled through lightweight query calibration without modifying the encoder or candidate index. We release the complete training and evaluation pipeline, including data construction recipes, training data, training logs, intermediate checkpoints, model weights, and comprehensive evaluation results, providing a fully reproducible foundation for future research on omni-modal embeddings. Code and models are available at https://github.com/EIT-NLP/Omni2Vec",
+  "abstractSha256": "3dc124a9e84d3a463092a06261e02a70e6b9bd26a7b03f0db4281ac22f572dbb",
+  "arxivId": "2612.09747",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.09747v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "统一多模态检索",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.unified-multimodal-retrieval",
+          "label": "统一多模态检索"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对比学习",
+      "primaryMethodId": "method.contrastive",
+      "primaryTask": "统一多模态检索",
+      "primaryTaskId": "task.unified-multimodal-retrieval",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Eastern Institute of Technology, Ningbo",
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Xuan Lu"
+    },
+    {
+      "affiliations": [
+        "Eastern Institute of Technology, Ningbo"
+      ],
+      "name": "Haohang Huang"
+    },
+    {
+      "affiliations": [
+        "Tongji University"
+      ],
+      "name": "Qiang Li"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Weixiong Lin"
+    },
+    {
+      "affiliations": [
+        "Eastern Institute of Technology, Ningbo"
+      ],
+      "name": "Anhao Zhao"
+    },
+    {
+      "affiliations": [
+        "Eastern Institute of Technology, Ningbo",
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Junlong Tong"
+    },
+    {
+      "affiliations": [
+        "University of British Columbia"
+      ],
+      "name": "Yuxuan Zhang"
+    },
+    {
+      "affiliations": [
+        "Google AI Research"
+      ],
+      "name": "Rui Meng"
+    },
+    {
+      "affiliations": [
+        "Eastern Institute of Technology, Ningbo"
+      ],
+      "name": "Xiaoyu Shen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对任意模态间检索中语义相关与输出模态要求经常冲突的问题，Omni2Vec 用多正例对比学习把 Qwen2.5-Omni 转成统一嵌入器并用固定判别方向校准查询，在 MMEB-V3 190 个任务上以约 3,000,000 次公开数据训练得到 54.7 分的总分领先同规模公开对比，并在 OmniSET 上把模态条件检索从 0.70% 提升到 77.64%，代价是图像与视频仍落后更大规模模型且强校准会损伤语义排序。",
+  "originalTitle": "Omni2Vec: From Omni-Modal Language Models to Unified Embeddings",
+  "pdfUrl": "https://arxiv.org/pdf/2612.09747v1.pdf",
+  "readerTitle": "Omni2Vec 把全模态大模型转成统一检索向量",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

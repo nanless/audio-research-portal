@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.07578v1",
+  "abstract": "Full-duplex spoken dialogue models must continuously coordinate speaking and listening, yet current systems suffer contradictory turn-taking failures across architectures and conversational phases. Probing frozen hidden states across four paradigms (MiniCPM-o~4.5, Freeze-Omni, Moshi, and 13B Lychee-FD), we uncover a universal Representation--Execution Gap: internal activations already cleanly separate genuine turn transitions from distractions during both model and user speech, yet native decoders project this awareness into opposite execution errors. To close this gap, we introduce BRIDGE (Bidirectional Readout Interface for Duplex Gated Execution), which reads each step's frozen hidden state and temporal change via two learnable lightweight gates---a speaking gate that yields on real interruptions and shields floor-holding speech, and a listening gate that blocks bystander distractors while waking speech on turn-ends and urgent cues, passing neutral frames untouched---mapped directly to native Speak<->Listen actions. Evaluated across the full DuplexAct benchmark on all four backbones, BRIDGE consistently improves turn-taking execution, joint task accuracy, and timing alignment across both conversational halves and generalizes zero-shot to unseen pragmatic conditions.",
+  "abstractSha256": "46c4e55c24092683dcda685a58cff8a96d053a3d64cccab0e31d2ba416ab60d3",
+  "arxivId": "2612.07578",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.07578v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "全双工语音交互",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.full-duplex",
+          "label": "全双工语音交互"
+        },
+        {
+          "facet": "task",
+          "id": "task.turn-taking",
+          "label": "轮次切换"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "method",
+          "id": "method.tool-augmentation",
+          "label": "工具增强与约束解码"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "表示探测",
+      "primaryMethodId": "method.representation-probing",
+      "primaryTask": "全双工语音交互",
+      "primaryTaskId": "task.full-duplex",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tencent; CityU, Hong Kong; SLAI; CityU, Dongguan; PKU"
+      ],
+      "name": "Haoyu Zhang"
+    },
+    {
+      "affiliations": [
+        "Tencent; CityU, Hong Kong; SLAI; CityU, Dongguan; PKU"
+      ],
+      "name": "Jiajun Deng"
+    },
+    {
+      "affiliations": [
+        "Tencent; CityU, Hong Kong; SLAI; CityU, Dongguan; PKU"
+      ],
+      "name": "Zongxian Yang"
+    },
+    {
+      "affiliations": [
+        "Tencent; CityU, Hong Kong; SLAI; CityU, Dongguan; PKU"
+      ],
+      "name": "Yulong Chen"
+    },
+    {
+      "affiliations": [
+        "Tencent; CityU, Hong Kong; SLAI; CityU, Dongguan; PKU"
+      ],
+      "name": "Zinco J"
+    },
+    {
+      "affiliations": [
+        "Tencent; CityU, Hong Kong; SLAI; CityU, Dongguan; PKU"
+      ],
+      "name": "Yifan Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文发现四种全双工主干的冻结隐状态已能以 0.911 至 0.995 的曲线下面积分离让出与保持意图而原生解码器呈现极性相反的执行失灵，并提出冻结主干的说话门与聆听门双门控 BRIDGE 在 4,691 个对话上一致提升联合成功率而以停止延迟增加与语义生成上限为代价。",
+  "originalTitle": "Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2612.07578v1.pdf",
+  "readerTitle": "潜表示已知而解码丢失的全双工轮流差距与冻结双门控修复",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

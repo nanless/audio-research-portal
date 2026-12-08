@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.07894v1",
+  "abstract": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific information is absent. When a modality is unobserved, the target representation is not uniquely identifiable, making naive latent prediction prone to degenerate or collapsed solutions. We propose Cross-modal Embedding Prediction and Alignment (CEPA), a framework that addresses missing modalities through task-driven latent representation imputation rather than raw input synthesis. CEPA employs masked representation learning with data-driven masking patterns and a context-conditional distribution alignment objective that stabilizes latent prediction and mitigates representation collapse. We evaluate CEPA on the MIMIC multimodal benchmark spanning EHR time-series, chest X-rays, and radiology reports, across three clinical prediction tasks under controlled missing-modality patterns, and on the CMU-MOSEI sentiment benchmark. CEPA achieves comparable or better performance than prior missing-modality methods, with ablations confirming the contribution of adaptive masking and context-conditional alignment. Code is available at https://github.com/jungwon-choi/CEPA.",
+  "abstractSha256": "e6272bbfcce2a3af1057d785afd2baa0f05ef504de47c12cc92ce6d9d54c69da",
+  "arxivId": "2612.07894",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.07894v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "多模态情感极性分析",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.multimodal-sentiment",
+          "label": "多模态情感极性分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.self-supervised",
+          "label": "自监督学习"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "多模态情感极性分析",
+      "primaryTaskId": "task.multimodal-sentiment",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Kim Jaechul Graduate School of AI, KAIST"
+      ],
+      "name": "Jungwon Choi"
+    },
+    {
+      "affiliations": [
+        "Kim Jaechul Graduate School of AI, KAIST"
+      ],
+      "name": "Juho Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多模态中模态缺失导致目标表示不可辨识与逐点重建塌缩的问题， CEPA 以自适应掩码的潜空间预测替代原始合成并以上下文条件特征函数对齐约束分布，在 MIMIC 三项任务与 CMU-MOSEI 七子集平均上取得均值最优，而代价是训练耗时增加约 0.8 倍且高度缺失与极小批量下仍回落至单模态瓶颈。",
+  "originalTitle": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+  "pdfUrl": "https://arxiv.org/pdf/2612.07894v1.pdf",
+  "readerTitle": "缺失模态下跨模态嵌入预测与上下文条件分布对齐",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

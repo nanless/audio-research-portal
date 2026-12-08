@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.07782v1",
+  "abstract": "Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visual primitives, simplifying dynamic scenes into a flattened set of trivial triplets that fail to capture the rich information of real-world multimodal media. To overcome these limitations, we introduce the Expressive Multimodal Graph (EMG) generation task. EMG extracts structured, high-order knowledge such as named entities, conversations, claims, and events across real-world videos of various length. To allow for better expressiveness beyond flattened scene graphs, we build EMG as an expressive hierarchical graph, where nodes store entity attributes and encapsulate nested subgraphs for complex structures such as conversations and events. To benchmark this task, we curate EMG-5K, comprising 5K videos annotated with fine-grained EMGs via an agentic pipeline under automated quality verification, alongside EMG-score, a new metric that evaluates underlying semantic fidelity rather than recall-based metrics. Finally, we present StreamEMG, a Multimodal Large Language Model (MLLM)-based streaming architecture that scales to arbitrary video durations by iteratively updating an external graph memory, optimized via multi-turn reinforcement learning with dense per-step rewards. Built on this framework, our 2B StreamEMG achieves 23.6 EMG-score, outperforming zero-shot Qwen3.5-27B (5.3) by more than 4x, establishing a strong baseline towards realistic scene graph generation.",
+  "abstractSha256": "33088be0256013dc92341c9e02b116d15c64688e88b3392ff79de16578727558",
+  "arxivId": "2612.07782",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.07782v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "强化学习",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-understanding",
+          "label": "音视频理解"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "强化学习",
+      "primaryMethodId": "method.reinforcement",
+      "primaryTask": "音视频理解",
+      "primaryTaskId": "task.av-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Central Florida"
+      ],
+      "name": "Xuanming Cui"
+    },
+    {
+      "affiliations": [
+        "DSO National Laboratories"
+      ],
+      "name": "Chionh Wei Peng"
+    },
+    {
+      "affiliations": [
+        "DSO National Laboratories"
+      ],
+      "name": "Adriel Kuek"
+    },
+    {
+      "affiliations": [
+        "University of Central Florida"
+      ],
+      "name": "Ser Nam Lim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对传统场景图仅覆盖短片段琐碎视觉三元组而无法表达具名人物言论来源与事件的问题，论文提出分层多模态图与 EMG-5K 基准及 StreamEMG 流式编辑加多轮强化方法，在测试集以 2B 参数取得 EMG-Score 23.9 分超越分块有监督 19.4 分与零样本大模型的四倍以上，代价是长视频记忆误差累积且严重依赖语音与有界记忆。",
+  "originalTitle": "EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.07782v1.pdf",
+  "readerTitle": "长视频多模态结构化理解：表述性分层图与流式生成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

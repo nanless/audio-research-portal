@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.07711v1",
+  "abstract": "Motion sensors and accelerometers in smart phones and embedded systems use as low as 5 Hz sampling rate to prevent eavesdropping and side channel attacks. However, recent Watch the Rhythm paper, for the first time, shows that attackers can still do semantic inference, such as digit classification, scene recognition, etc., from as low as 5 Hz sampling rate. At an extremely low sampling rate of 5 Hz, many distinct high-rate signals exhibit nearly identical 5 Hz observations. This falls under the many-to-one mapping problem, which introduces label/class ambiguity and causes information-loss under uncertainty. However, recent paper does not use any dedicated uncertainty-aware module in its classical prediction model to provide a guarded correction as a feedback under uncertainty. To provide uncertainty-aware feedback to classical predictors/classifiers, we seek solutions in quantum uncertainty algorithms as quantum algorithms may provide an efficient way to model measurement uncertainty through the probabilistic and entangled structure of the quantum state. We quantify the uncertainty effect using the Born entropy and design Quantum Measurement Uncertainty for SEmantic Leakage (Q-MUSE) to describe measurement spread or uncertainty that exist in 5-Hz sensor stream. Then, this uncertainty is fused with the evidential vacuity to provide a feedback to classical models/predictors for a guarded correction. Q-MUSE is extensively tested on activity, emotion, gender, speaker, digit, and command classification tasks. We show that Q-MUSE outperforms diverse classical models and Watch the Rhythm paper. This indicates that the uncertainty feedback from the Q-MUSE provides enough inductive bias to classical models for guarded correction under uncertainty at 5 Hz sensor stream.",
+  "abstractSha256": "c2c8ec3bf025922b819bebaeb805d6eb396974e36ec3caf03103b1fdc73adfb9",
+  "arxivId": "2612.07711",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.07711v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "不确定性估计与校准",
+    "primaryTask": "音频隐私攻击与防御",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.privacy-attack-defense",
+          "label": "音频隐私攻击与防御"
+        },
+        {
+          "facet": "task",
+          "id": "task.speaker-identification",
+          "label": "说话人识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.uncertainty-estimation",
+          "label": "不确定性估计与校准"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-combination",
+          "label": "模型融合"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "不确定性估计与校准",
+      "primaryMethodId": "method.uncertainty-estimation",
+      "primaryTask": "音频隐私攻击与防御",
+      "primaryTaskId": "task.privacy-attack-defense",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "George Mason University, Fairfax, Virginia, United States"
+      ],
+      "name": "Tarikul Islam Tamiti"
+    },
+    {
+      "affiliations": [
+        "George Mason University, Fairfax, Virginia, United States"
+      ],
+      "name": "Sajid Fardin Dipto"
+    },
+    {
+      "affiliations": [
+        "Rajshahi University of Engineering and Technology, Rajshahi, Bangladesh"
+      ],
+      "name": "Jannat Jahan Pretosi"
+    },
+    {
+      "affiliations": [
+        "Rajshahi University of Engineering and Technology, Rajshahi, Bangladesh"
+      ],
+      "name": "Hridoy Kundu"
+    },
+    {
+      "affiliations": [
+        "George Mason University, Fairfax, Virginia, United States"
+      ],
+      "name": "Anomadarshi Barua"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对 5 Hz 极低采样下多对一映射带来的标签歧义问题提出 Q-MUSE, 用五量子比特仿真电路的玻恩熵与证据缺失量融合为不确定性反馈并经验证集控制器对经典专家做守卫修正, 在九任务固定划分主榜上取得 HARSense 97.30% 与 HTAD 60.48% 等首位结果, 代价是全部量子输出来自经典状态向量仿真且高准确率不保证校准与最弱类召回.",
+  "originalTitle": "Q-MUSE: Auditing Semantic Leakage from 5 Hz Sensor Interfaces with Measurement-Aware Uncertainty",
+  "pdfUrl": "https://arxiv.org/pdf/2612.07711v1.pdf",
+  "readerTitle": "5 Hz 传感器为何仍泄露语义与测量不确定性如何守卫修正",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

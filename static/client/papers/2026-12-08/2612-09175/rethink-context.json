@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.09175v1",
+  "abstract": "Speech pretraining is an active field of research driving progress in speech recognition, speaker identification, speaker diarization and many other speech tasks. In the current literature, the datasets used for pretraining are largely clean, single-speaker recordings. Pretraining for real-world, multi-speaker scenarios is usually done on simulated mixtures built from single-speaker recordings and, crucially, the trained model uses these single-speaker recordings as references during pretraining, a requirement that real multi-speaker recordings cannot meet. We present Mocktail2Vec, which does not require access to single-speaker recordings during training, opening the door to large-scale pretraining on in-the-wild multi-speaker recordings. Given a masked sum of two observed mixtures, a multi-stream student must produce representations that can be regrouped into an EMA teacher's representations of each observed mixture. This encourages the model to disentangle concurrent sources without ever seeing them in isolation. Trained on mixtures only, Mocktail2Vec-M achieves state-of-the-art results on three TS-SUPERB tasks (personalized speech enhancement, personalized voice activity detection and greedy-decoded target-speaker ASR) and on multi-speaker ASR among base-size models, and matches the state of the art on speaker diarization, outperforming large models. When curated single-speaker recordings are also available, the same objective can use them alongside mixtures: Mocktail2Vec-MS sets a new state of the art on speaker diarization and further improves target-speaker and multi-speaker ASR.",
+  "abstractSha256": "e838c44805bfc67c7081d13d2528c5b1424122a5ad5433d74862160ff9f45563",
+  "arxivId": "2612.09175",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.09175v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "多说话人语音识别",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.multi-talker-asr",
+          "label": "多说话人语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.target-speaker",
+          "label": "目标说话人提取"
+        },
+        {
+          "facet": "task",
+          "id": "task.diarization",
+          "label": "说话人分离标注"
+        },
+        {
+          "facet": "method",
+          "id": "method.self-supervised",
+          "label": "自监督学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "自监督学习",
+      "primaryMethodId": "method.self-supervised",
+      "primaryTask": "多说话人语音识别",
+      "primaryTaskId": "task.multi-talker-asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science, Technion – Israel Institute of Technology, Haifa, Israel"
+      ],
+      "name": "Yazan Othman"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, Technion – Israel Institute of Technology, Haifa, Israel"
+      ],
+      "name": "Yuval Sieradzki"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, Technion – Israel Institute of Technology, Haifa, Israel"
+      ],
+      "name": "Assaf Schuster"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对重叠语音预训练依赖干净单人录音的问题，Mocktail2Vec 用混合之混合在教师表征空间做流重组，仅用混合数据就在目标说话人增强、个性化检测与多说话人识别上取得基线尺寸最优，同时以已知总说话人数与仿真数据为代价。",
+  "originalTitle": "Mocktail2Vec: Speech Pretraining Without Isolated Sources",
+  "pdfUrl": "https://arxiv.org/pdf/2612.09175v1.pdf",
+  "readerTitle": "不看干净单人语音如何学会分离鸡尾酒会语音",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

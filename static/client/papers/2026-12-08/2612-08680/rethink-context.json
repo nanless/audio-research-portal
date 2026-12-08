@@ -1,0 +1,69 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.08680v1",
+  "abstract": "Multi-pitch estimation for vocal ensembles aims to track and estimate the fundamental frequency for each singer in a vocal ensemble. However, most existing models either predict an unordered set of pitches or assign outputs to fixed roles, typically soprano, alto, tenor and bass (SATB), limiting their applicability to ensembles with varying vocal compositions. In this paper, we present M0TET, a role-agnostic multi-pitch estimation model for vocal ensembles that accommodates varying vocal compositions without assigning fixed roles to the output stems. Given an audio mixture, M0TET predicts five output slots, each consisting of a pitch trajectory, a voicing activity, and a timbre embedding. To increase the separability of the timbre embedding, we introduce a new Slot-Batch Contrastive Loss (SBCL) that pulls the timbre embedding of each voiced frame toward the mean embedding of its own slot and pushes it away from all other mean embeddings of other active slots in the minibatch. Averaged over six training seeds at a 50-cent tolerance, M0TET achieves a per-voice pitch F1 of 0.850 on jaCappella, 0.932 on Cantoria, 0.871 on ACappellaSet, and 0.813 on the held-out Dagstuhl ChoirSet, while its reference-free slot clustering matches the oracle voice assignment to within 0.002 pitch F1 on jaCappella.",
+  "abstractSha256": "5c0c7611bdcba86e6cdccec7f3ada584e28c80aaf5acf10c04a25472cd16268b",
+  "arxivId": "2612.08680",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.08680v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "音高与旋律提取",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.pitch-melody",
+          "label": "音高与旋律提取"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.conformer",
+          "label": "Conformer"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对比学习",
+      "primaryMethodId": "method.contrastive",
+      "primaryTask": "音高与旋律提取",
+      "primaryTaskId": "task.pitch-melody",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Michigan",
+        "Yonsei University"
+      ],
+      "name": "Junyoung Koh"
+    },
+    {
+      "affiliations": [
+        "University of Michigan"
+      ],
+      "name": "Hao-Wen Dong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对合唱多音高估计中人数可变与身份归属难以兼顾的问题，M0TET 以 5 个可互换槽位结合话语级置换不变匹配与槽批对比损失实现按声道估计，在三个阿卡贝拉集与 Dagstuhl 人工参考上取得归属系统中最优按声道音高 F1 ，代价是密集流行合唱与细粒度歌手区分仍明显退化且无参考部署依赖离线聚类。",
+  "originalTitle": "M0TET: Role-agnostic Multi-pitch Estimation for Vocal Ensembles",
+  "pdfUrl": "https://arxiv.org/pdf/2612.08680v1.pdf",
+  "readerTitle": "无固定角色槽预测实现可变人数合唱多音高估计",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

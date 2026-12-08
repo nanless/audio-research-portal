@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.08287v1",
+  "abstract": "A voice activity detector decides which parts of a recording contain speech, and many speech recognition and voice agent pipelines start with one. We present Saidzoda-Tajik-MarbleNet-VAD, a MarbleNet voice activity detector with 89.2K parameters trained from random weights with NVIDIA NeMo on Tajik read speech and on MUSAN noise and music. It classifies 630 ms segments. We found no other published detector trained on Tajik speech and no published evaluation of Silero VAD on Tajik alone. On 3,498 test segments, half speech from 8 held-out speaker clusters and half background, it reaches an F1 of 99.8 with 7 errors, while the widely used Silero VAD reaches 97.2 with 98 errors on the same segments. This test is narrow, and the comparison favours our model. The speech labels come from a pipeline that itself used Silero VAD and a signal-to-noise gate on whole recordings, not from people. The background segments are MUSAN noise and music only, with no silence and no other speech. Silero, built for streams, is run here on short isolatedsegments. The result shows that a very small model learns this Tajik data well; it does not show that it is a better detector than Silero on real calls, which we did not test. We release the model and describe the test that is still needed.",
+  "abstractSha256": "99e3e2c57e6c87c7c615dd5da1411e6784f718405002a9ba0914b0e06abb41fc",
+  "arxivId": "2612.08287",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.08287v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "CNN",
+    "primaryTask": "语音活动检测",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.vad",
+          "label": "语音活动检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.cnn",
+          "label": "CNN"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.model-weights",
+          "label": "模型权重"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "CNN",
+      "primaryMethodId": "method.cnn",
+      "primaryTask": "语音活动检测",
+      "primaryTaskId": "task.vad",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Saidzoda AI Lab, Saidzoda Engineering Company, Dushanbe, Tajikistan"
+      ],
+      "name": "Tohir Saidzoda"
+    },
+    {
+      "affiliations": [
+        "Saidzoda AI Lab, Saidzoda Engineering Company, Dushanbe, Tajikistan"
+      ],
+      "name": "Madina Abdusalomzoda"
+    },
+    {
+      "affiliations": [
+        "Saidzoda AI Lab, Saidzoda Engineering Company, Dushanbe, Tajikistan"
+      ],
+      "name": "Abubakr Abdullozoda"
+    },
+    {
+      "affiliations": [
+        "Saidzoda AI Lab, Saidzoda Engineering Company, Dushanbe, Tajikistan"
+      ],
+      "name": "Amin Jalilov"
+    },
+    {
+      "affiliations": [
+        "Saidzoda AI Lab, Saidzoda Engineering Company, Dushanbe, Tajikistan"
+      ],
+      "name": "Jonibek Kishvarov"
+    },
+    {
+      "affiliations": [
+        "Saidzoda AI Lab, Saidzoda Engineering Company, Dushanbe, Tajikistan"
+      ],
+      "name": "Rahmonali Sharopov"
+    },
+    {
+      "affiliations": [
+        "Saidzoda AI Lab, Saidzoda Engineering Company, Dushanbe, Tajikistan"
+      ],
+      "name": "Mariyamkhon Shodyeva"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对塔吉克语缺少专用语音活性检测器的问题，原文从随机权重训练 89.2K 个参数的 MarbleNet 切块分类器，在 3,498 个留出簇切块上以 7 个错误达到 F1 99.8% 超过同段 Silero VAD 的 98 个错误与 97.2%，但该结论仅在机器标注、纯噪声音乐背景与孤立短窗的窄测试下成立。",
+  "originalTitle": "Saidzoda-Tajik-MarbleNet-VAD: A Voice Activity Detector with 89.2K Parameters for Tajik Read Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2612.08287v1.pdf",
+  "readerTitle": "极小切块分类器在塔吉克语朗读上的窄测试领先与外推边界",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

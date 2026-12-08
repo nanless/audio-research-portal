@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.08687v1",
+  "abstract": "The Face-voice Association across LAnguages and Gender (FLAG) 2027 challenge requires face-voice association models to generalize to languages unheard during training without relying on gender cues. For this target, we build shared face-voice embedding spaces on pretrained face and speech encoders, using two types of branches: one learns embedding heads with a bidirectional cross-modal contrastive loss, while the other fits canonical correlation analysis (CCA) projections to identity prototypes in closed form, without backpropagation. Under the gender-constrained protocol, iterative nullspace projection (INLP) is applied to remove gender directions from the embeddings, and branch distances are averaged with equal weights. Our system ranks fourth with an average equal error rate (EER) of 16.25%. Code: https://github.com/CUGfreshman/FLAG-2027-VIPL_LR-TEAM-SYSTEM.",
+  "abstractSha256": "67e9311c963c5ad8ce82291cc0d3c44a6cc0b25f8641cedfdc97628af9d6e6d3",
+  "arxivId": "2612.08687",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.08687v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "人脸与声音身份关联",
+    "rankBucket": "前50%",
+    "score": 6.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.face-voice-association",
+          "label": "人脸与声音身份关联"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.cross-lingual",
+          "label": "跨语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "人脸与声音身份关联",
+      "primaryTaskId": "task.face-voice-association",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Shuokun Cheng"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Shuang Yang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Yuheng Fan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Shiguang Shan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "面对训练未见语言与同性别负样本的脸-声验证难题，混合对齐方法在冻结编码器上结合可训练嵌入头与五个闭式典型相关分析分支并等权平均距离，将总体 EER 从 35.32% 降至 16.25%，代价是六路编码器并行推理开销与性别约束孟加拉语下仍高达 23.18% 的剩余误差。",
+  "originalTitle": "HAPE: Hybrid Alignment of Pretrained Encoders for Face-Voice Association Across Languages and Gender",
+  "pdfUrl": "https://arxiv.org/pdf/2612.08687v1.pdf",
+  "readerTitle": "冻结编码器上的混合对齐实现跨语言脸-声验证",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
