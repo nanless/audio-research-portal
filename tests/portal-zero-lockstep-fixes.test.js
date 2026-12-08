@@ -191,6 +191,7 @@ test('render_katex_formula.html heals legacy LaTeX/LaTeXML patterns at display t
   fs.writeFileSync(path.join(tmp, 'hugo.yaml'), 'baseURL: https://example.test/\ndisableKinds: [section, taxonomy, term, RSS, sitemap, robotsTXT, "404"]\n');
 
   const healCases = [
+    { name: 'latexml-scaled-superscript', type: 'block', tex: 'Z^{\\lx@scalerel@obj{(m)}}' },
     { name: 'color-rgb', type: 'block', tex: '{\\color[rgb]{0.5,0.5,0.5}\\mathrm{I}}({\\color[rgb]{0,1,1}\\mathbf{P}})' },
     { name: 'vskip', type: 'block', tex: 'k^{*}=\\arg\\min_{k\\in\\{1,\\ldots,5\\}}\\left\\|\\mathbf{p}-\\hat{\\mathbf{c}}_{t,k}\\right\\|_{2}.\\vskip-5.0pt' },
     { name: 'double-escaped-hat-mathbb', type: 'inline', tex: '\\\\hat\\{D\\} + \\\\mathbb\\{R\\} \\+ 1' },
@@ -251,6 +252,9 @@ test('render_katex_formula.html heals legacy LaTeX/LaTeXML patterns at display t
       }
     }
   }
+  const scaled = outputs.find(output => output.name === 'latexml-scaled-superscript');
+  assert.match(scaled.html, /<msup><mi>Z<\/mi><mrow><mo[^>]*>\(<\/mo><mi>m<\/mi><mo[^>]*>\)<\/mo><\/mrow><\/msup>/);
+  assert.ok(scaled.html.includes('<annotation encoding="application/x-tex">Z^{\\lx@scalerel@obj{(m)}}</annotation>'));
   for (const c of fallbackCases) {
     const out = outputs.find(x => x.name === c.name);
     assert.match(out.html, /<code class="math-fallback">/, `${c.name} must remain honest math-fallback`);
