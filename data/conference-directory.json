@@ -1,9 +1,9 @@
 {
   "contract": "conference-directory-metadata-v1",
-  "checkedAt": "2026-11-29",
+  "checkedAt": "2026-12-09",
   "inventory": {
-    "blogMain": "dda95ac97471eb2628a0794fc7db7e1fb918b0c8",
-    "conferenceEditionCount": 40,
+    "blogMain": "e17763ba80babc7974e0658634f37a18d1e68a0c",
+    "conferenceEditionCount": 42,
     "allYears": [
       2026
     ],
@@ -775,6 +775,120 @@
         "verificationStatus": "document-read",
         "checkedAt": "2026-09-30",
         "pageNumber": null,
+        "sourceSha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+        "officialAttachmentUrl": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+        "sourceType": "ccf-authored-formal-document-public-copy"
+      }
+    },
+    {
+      "id": "eccv-2026",
+      "venueId": "eccv",
+      "name": "ECCV",
+      "fullName": "European Conference on Computer Vision",
+      "year": 2026,
+      "editionNumber": 19,
+      "aliases": [
+        "ECCV",
+        "ECCV 2026",
+        "European Conference on Computer Vision"
+      ],
+      "summaryPath": "/posts/conference-eccv-2026/",
+      "categoryPath": "/categories/eccv-2026-论文/",
+      "links": [
+        {
+          "label": "会议总览",
+          "path": "/posts/conference-eccv-2026/",
+          "scope": "blog-summary"
+        },
+        {
+          "label": "论文导读",
+          "path": "/categories/eccv-2026-论文/",
+          "scope": "blog-guides"
+        }
+      ],
+      "description": "欧洲计算机视觉会议。本站专题收录音视频理解、语音驱动生成与其他音频相关研究。",
+      "domainPosition": "欧洲计算机视觉会议。本站专题收录音视频理解、语音驱动生成与其他音频相关研究。",
+      "domainSourceUrl": "https://eccv.ecva.net/",
+      "event": {
+        "startDate": "2026-09-08",
+        "endDate": "2026-09-12",
+        "status": "confirmed",
+        "location": "瑞典·马尔默",
+        "sourceUrl": "https://eccv.ecva.net/",
+        "checkedAt": "2026-12-07",
+        "scope": "official-event-range",
+        "mainConferenceStartDate": "2026-09-10",
+        "mainConferenceEndDate": "2026-09-12"
+      },
+      "ranking": {
+        "scheme": "CCF",
+        "grade": "B",
+        "edition": "第七版（2026年，4月9日更新）",
+        "field": "人工智能",
+        "sourceUrl": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+        "catalogSourceUrl": "https://raw.githubusercontent.com/LovenSar/CCF_RANK/main/%E7%AC%AC%E4%B8%83%E7%89%88%E4%B8%AD%E5%9B%BD%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%AD%A6%E4%BC%9A%E6%8E%A8%E8%8D%90%E5%9B%BD%E9%99%85%E5%AD%A6%E6%9C%AF%E4%BC%9A%E8%AE%AE%E5%92%8C%E6%9C%9F%E5%88%8A%E7%9B%AE%E5%BD%95%EF%BC%88%E6%AD%A3%E5%BC%8F%E7%89%88%EF%BC%89-CCF-ABC.pdf",
+        "scope": "main-conference-full-regular-paper",
+        "note": "以第七版正式目录公开副本第 58 页为据。适用范围为主会正式长文，Findings、短文和研讨会不据会议名继承档次。",
+        "verificationStatus": "document-read",
+        "checkedAt": "2026-12-07",
+        "pageNumber": 58,
+        "sourceSha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+        "officialAttachmentUrl": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+        "sourceType": "ccf-authored-formal-document-public-copy"
+      }
+    },
+    {
+      "id": "emnlp-2026",
+      "venueId": "emnlp",
+      "name": "EMNLP",
+      "fullName": "Conference on Empirical Methods in Natural Language Processing",
+      "year": 2026,
+      "editionNumber": null,
+      "aliases": [
+        "EMNLP",
+        "EMNLP 2026",
+        "Conference on Empirical Methods in Natural Language Processing"
+      ],
+      "summaryPath": "/posts/conference-emnlp-2026/",
+      "categoryPath": "/categories/emnlp-2026-论文/",
+      "links": [
+        {
+          "label": "会议总览",
+          "path": "/posts/conference-emnlp-2026/",
+          "scope": "blog-summary"
+        },
+        {
+          "label": "论文导读",
+          "path": "/categories/emnlp-2026-论文/",
+          "scope": "blog-guides"
+        }
+      ],
+      "description": "自然语言处理实证方法会议。本站专题收录语音、音频理解与相关多模态研究，包含经筛选的主会和 Findings 论文。",
+      "domainPosition": "自然语言处理实证方法会议。本站专题收录语音、音频理解与相关多模态研究，包含经筛选的主会和 Findings 论文。",
+      "domainSourceUrl": "https://2026.emnlp.org/",
+      "event": {
+        "startDate": "2026-10-24",
+        "endDate": "2026-10-29",
+        "status": "confirmed",
+        "location": "匈牙利·布达佩斯",
+        "sourceUrl": "https://2026.emnlp.org/program/",
+        "checkedAt": "2026-12-07",
+        "scope": "official-event-range",
+        "mainConferenceStartDate": "2026-10-25",
+        "mainConferenceEndDate": "2026-10-27"
+      },
+      "ranking": {
+        "scheme": "CCF",
+        "grade": "B",
+        "edition": "第七版（2026年，4月9日更新）",
+        "field": "人工智能",
+        "sourceUrl": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+        "catalogSourceUrl": "https://raw.githubusercontent.com/LovenSar/CCF_RANK/main/%E7%AC%AC%E4%B8%83%E7%89%88%E4%B8%AD%E5%9B%BD%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%AD%A6%E4%BC%9A%E6%8E%A8%E8%8D%90%E5%9B%BD%E9%99%85%E5%AD%A6%E6%9C%AF%E4%BC%9A%E8%AE%AE%E5%92%8C%E6%9C%9F%E5%88%8A%E7%9B%AE%E5%BD%95%EF%BC%88%E6%AD%A3%E5%BC%8F%E7%89%88%EF%BC%89-CCF-ABC.pdf",
+        "scope": "main-conference-full-regular-paper",
+        "note": "以第七版正式目录公开副本第 58 页为据。适用范围为主会正式长文，Findings、短文和研讨会不据会议名继承档次。",
+        "verificationStatus": "document-read",
+        "checkedAt": "2026-12-07",
+        "pageNumber": 58,
         "sourceSha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
         "officialAttachmentUrl": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
         "sourceType": "ccf-authored-formal-document-public-copy"
