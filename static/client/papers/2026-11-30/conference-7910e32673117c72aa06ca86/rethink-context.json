@@ -1,0 +1,61 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "声源定位",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The MIx Group, School of Computer Science, University of Birmingham, UK"
+      ],
+      "name": "Han Hu"
+    },
+    {
+      "affiliations": [
+        "The MIx Group, School of Computer Science, University of Birmingham, UK"
+      ],
+      "name": "Dongheng Lin"
+    },
+    {
+      "affiliations": [
+        "The MIx Group, School of Computer Science, University of Birmingham, UK"
+      ],
+      "name": "Yuqi Hou"
+    },
+    {
+      "affiliations": [
+        "The MIx Group, School of Computer Science, University of Birmingham, UK"
+      ],
+      "name": "Haotian LI"
+    },
+    {
+      "affiliations": [
+        "The MIx Group, School of Computer Science, University of Birmingham, UK"
+      ],
+      "name": "Hyung Jin Chang"
+    },
+    {
+      "affiliations": [
+        "The MIx Group, School of Computer Science, University of Birmingham, UK"
+      ],
+      "name": "Jianbo Jiao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对双声源下先分离还是先定位的循环依赖，本文利用对比学习自然出现的主导源偏置先定位一源再以其为先验解耦另一源，在双源基准上取得自监督最优定位质量并引入像素级掩膜评测，代价是仅验证双源且依赖两阶段渐进训练与合成拼接评测。",
+  "originalTitle": "Whence the Voice? Self-supervised Dual-source Audio-Visual Localisation via Selective Convergence",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4648",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6849.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "选择性收敛如何破解双声源视听定位的循环依赖",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4648",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "1c50b20c135bc79f110b567bb09bb861844eaa8f1447734ef834fdaf046de004"
+}

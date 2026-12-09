@@ -1,0 +1,92 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Peking University, Beijing, China",
+        "Kling Team, Kuaishou Technology, Beijing, China"
+      ],
+      "name": "Kaiqi Liu"
+    },
+    {
+      "affiliations": [
+        "Kling Team, Kuaishou Technology, Beijing, China"
+      ],
+      "name": "Yunyao Mao"
+    },
+    {
+      "affiliations": [
+        "Peking University, Beijing, China"
+      ],
+      "name": "Ziqi Cai"
+    },
+    {
+      "affiliations": [
+        "Institute of Automation, Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Zheng Geng"
+    },
+    {
+      "affiliations": [
+        "Sun Yat-sen University, Shenzhen, China"
+      ],
+      "name": "Jing Wang"
+    },
+    {
+      "affiliations": [
+        "Kling Team, Kuaishou Technology, Beijing, China"
+      ],
+      "name": "Qiulin Wang"
+    },
+    {
+      "affiliations": [
+        "Kling Team, Kuaishou Technology, Beijing, China"
+      ],
+      "name": "Xintao Wang"
+    },
+    {
+      "affiliations": [
+        "Kling Team, Kuaishou Technology, Beijing, China"
+      ],
+      "name": "Pengfei Wan"
+    },
+    {
+      "affiliations": [
+        "Kling Team, Kuaishou Technology, Beijing, China"
+      ],
+      "name": "Kun Gai"
+    },
+    {
+      "affiliations": [
+        "Peking University, Beijing, China"
+      ],
+      "name": "Shuchen Weng"
+    },
+    {
+      "affiliations": [
+        "Peking University, Beijing, China"
+      ],
+      "name": "Boxin Shi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多镜头音画生成的时间错位、可控性不足与脚本不完整，MAVIN 以边界感知注意力、分层文本与身份传播结合多智能体脚本流程，在 1,000 条评测上取得 FVD 231.6 与 STA 0.9897 等优势，代价是限 15 秒与至多 3 人且仍需人工后处理。",
+  "originalTitle": "MAVIN: Multi-Shot Audio-Visual Generation with Customized Narrative Control",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-6109",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/3830.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多镜头音画联合生成如何实现边界对齐与身份定制",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/spotlight/6109",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6eb411d3ddf3b4e5db438da47666d41f54b1ea38fe0bc34b8573b7b6ed6d1f1a"
+}

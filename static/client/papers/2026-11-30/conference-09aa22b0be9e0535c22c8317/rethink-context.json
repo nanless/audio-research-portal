@@ -1,0 +1,49 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "ARC Lab, Tencent, China"
+      ],
+      "name": "JUNFU PU"
+    },
+    {
+      "affiliations": [
+        "ARC Lab, Tencent, China"
+      ],
+      "name": "Yuxin Chen"
+    },
+    {
+      "affiliations": [
+        "ARC Lab, Tencent, China"
+      ],
+      "name": "Teng Wang"
+    },
+    {
+      "affiliations": [
+        "ARC Lab, Tencent, China"
+      ],
+      "name": "Ying Shan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长影视视频难以生成带时间戳、分场分事件的细粒度剧本问题，OmniScript 以音频视觉深度叠加注入加先推理后解码与四阶段训练实现音视频一体转写，在 5 分钟基准以 8B 参数取得 37.7% 的事件 Overall 与 69.3% 的时间定位并在 30 分钟保持韧性，代价是 2 分钟约 4,000 词元的自回归开销与对自建基准及大语言模型评测的依赖。",
+  "originalTitle": "OmniScript: Towards Audio-Visual Script Generation for Long-Form Cinematic Video",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-6045",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9919.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "长片视频如何转写为带时间戳的分场剧本",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/oral/6045",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b7ece1f83c7be152971e38db7a7f0baa1feb311b6774a33dffa36e54333c7031"
+}

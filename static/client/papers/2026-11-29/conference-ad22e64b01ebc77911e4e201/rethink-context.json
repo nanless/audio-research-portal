@@ -1,0 +1,91 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "动态计算与早退",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shenzhen Graduate School, Peking University, China"
+      ],
+      "name": "Juncheng Ma"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Graduate School, Peking University, China"
+      ],
+      "name": "Yuxuan Du"
+    },
+    {
+      "affiliations": [
+        "Shanghai AI Laboratory, China"
+      ],
+      "name": "Sun Yanan"
+    },
+    {
+      "affiliations": [
+        "Shanghai AI Laboratory, China"
+      ],
+      "name": "Zhening Xing"
+    },
+    {
+      "affiliations": [
+        "Tencent Hunyuan, China"
+      ],
+      "name": "Changlin Li"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Graduate School, Peking University, China"
+      ],
+      "name": "Zhenyu Tang"
+    },
+    {
+      "affiliations": [
+        "vivo, China"
+      ],
+      "name": "Bo Li"
+    },
+    {
+      "affiliations": [
+        "vivo, China"
+      ],
+      "name": "Peng-Tao Jiang"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Graduate School, Peking University, China"
+      ],
+      "name": "Li Yuan"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Graduate School, Peking University, China"
+      ],
+      "name": "Daquan Zhou"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Graduate School, Peking University, China"
+      ],
+      "name": "Yonghong Tian"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对扩散肖像动画中音频高频局部控制与视觉低频背景的不对称，SyncCache 以人体加权探测与音频视觉解耦缓存实现免训练加速，在 HunyuanVideo-Avatar 上达 4.12× 与 Wan-S2V 上达 3.75×，代价是仍缺人工听测且依赖单样本离线标定与显存预算折中。",
+  "originalTitle": "SyncCache: Exploiting Asymmetric Dynamics for Fast Audio-Driven Portrait Animation",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-3830",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/3303.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "利用空间与模态非对称加速音频驱动肖像动画",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/3830",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a0487fda9de358c5464f34f054483e0c3eb5d5e9ab168e900eba28e96173f94a"
+}

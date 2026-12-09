@@ -1,0 +1,72 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "音乐驱动演奏动作生成",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Wangxuan Institute of Computer Technology, Peking University"
+      ],
+      "name": "Xinhao Cai"
+    },
+    {
+      "affiliations": [
+        "School of Electronics Engineering and Computer Science, Peking University"
+      ],
+      "name": "Yixuan Sun"
+    },
+    {
+      "affiliations": [
+        "Wangxuan Institute of Computer Technology, Peking University"
+      ],
+      "name": "Minghang Zheng"
+    },
+    {
+      "affiliations": [
+        "National Institute of Health Data Science, Peking University",
+        "State Key Laboratory of General Artificial Intelligence, Peking University"
+      ],
+      "name": "Qingchao Chen"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory of General Artificial Intelligence, Peking University",
+        "Beijing Institute for General Artificial Intelligence"
+      ],
+      "name": "Xin Jin"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory of General Artificial Intelligence, Peking University",
+        "Beijing Institute for General Artificial Intelligence",
+        "School of Intelligence Science and Technology, Peking University"
+      ],
+      "name": "Song-Chun Zhu"
+    },
+    {
+      "affiliations": [
+        "Wangxuan Institute of Computer Technology, Peking University",
+        "State Key Laboratory of General Artificial Intelligence, Peking University"
+      ],
+      "name": "Yang Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对端到端音乐舞蹈生成缺乏段落级结构连贯性与可编辑性的问题，本文提出先由离散扩散规划器面向完整音乐输出原子动作符号乐谱再由连续扩散补全器重建动作并合成过渡的两阶段框架，在 AIST++ 上以 25.26 的运动误差、0.2470 的节拍分数与 26.6 的结构分数领先所有对比方法，代价是依赖离线构建的原子动作词表、外部视觉语言模型与两步推理流程。",
+  "originalTitle": "Music-to-Dance Generation via Atomic Movements",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-5601",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/11622.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "以原子动作为词表重写音乐到舞蹈的生成与编辑流程",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/5601",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "7a2ca7d1877edef5984c0ac8d6dfdf01a4512e5021cdb7a264d446d01aa9315b"
+}

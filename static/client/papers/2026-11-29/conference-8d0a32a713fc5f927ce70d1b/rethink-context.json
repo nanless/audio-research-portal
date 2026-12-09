@@ -1,0 +1,55 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "LoRA",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前25%",
+    "score": 7.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tel Aviv University"
+      ],
+      "name": "Aviad Dahan"
+    },
+    {
+      "affiliations": [
+        "Tel Aviv University"
+      ],
+      "name": "Moran Yanuka"
+    },
+    {
+      "affiliations": [
+        "Tel Aviv University"
+      ],
+      "name": "Noa Kraicer"
+    },
+    {
+      "affiliations": [
+        "Tel Aviv University"
+      ],
+      "name": "Lior Wolf"
+    },
+    {
+      "affiliations": [
+        "Tel Aviv University"
+      ],
+      "name": "RAJA GIRYES"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对参考与目标环境不同时级联链路照搬参考声学的问题，ID-LoRA 以负时间位置加身份引导在冻结的 LTX-2 主干上实现单次联合生成，在困难跨视频上以 73.1% 的人工偏好与 0.086 的说话人相似度增益超越最强对手，代价是仅验证单说话人且乐器类交互声仍落败。",
+  "originalTitle": "ID-LoRA: Identity-Driven Audio-Video Personalization with In-Context LoRA",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-3277",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/743.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "联合一次生成长相与嗓音：ID-LoRA 音视频个性化解读",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/3277",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e39fa4c868d3904cd455314d678262863c7e8078f6a7658d94cf85a88ffba0ea"
+}

@@ -1,0 +1,62 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 7.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "FAIR at Meta, New York, USA",
+        "New York University, New York, USA"
+      ],
+      "name": "Revant Teotia"
+    },
+    {
+      "affiliations": [
+        "FAIR at Meta, Paris, France"
+      ],
+      "name": "Adrien Bardes"
+    },
+    {
+      "affiliations": [
+        "FAIR at Meta, Montreal, Canada"
+      ],
+      "name": "Michael Rabbat"
+    },
+    {
+      "affiliations": [
+        "New York University, New York, USA"
+      ],
+      "name": "Sumit Chopra"
+    },
+    {
+      "affiliations": [
+        "FAIR at Meta, New York, USA"
+      ],
+      "name": "Matthew Muckley"
+    },
+    {
+      "affiliations": [
+        "FAIR at Meta, Montreal, Canada"
+      ],
+      "name": "Nicolas Ballas"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "MJEPA 用一个共享编码器与纯 L1 预测目标解决双编码器复杂损失难以协同的问题，关键证据是跨模态预测将 AudioSet-20K 冻结平均精度均值从共享无对齐的 32.38 提升至 45.44，并以无对比目标实现接近对比方法的检索召回率，代价是九项损失与大规模视频数据依赖且未报告方差与部署开销。",
+  "originalTitle": "MJEPA: A Simple and Scalable Joint-Embedding Predictive Architecture for Audio-Visual Learning",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-5500",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/11015.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "单一共享编码器如何靠预测目标实现音视频互益",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/5500",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "04c054c2f5ad0b54b9232daabebe75083988909a74c9fdae14e20221e7855821"
+}

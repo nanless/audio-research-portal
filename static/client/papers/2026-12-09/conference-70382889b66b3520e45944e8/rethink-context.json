@@ -1,0 +1,49 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Gaoling School of Artificial Intelligence, Renmin University of China"
+      ],
+      "name": "Xihua Wang"
+    },
+    {
+      "affiliations": [
+        "Gaoling School of Artificial Intelligence, Renmin University of China"
+      ],
+      "name": "Yinbo Wang"
+    },
+    {
+      "affiliations": [
+        "Gaoling School of Artificial Intelligence, Renmin University of China"
+      ],
+      "name": "Jingchao Zhang"
+    },
+    {
+      "affiliations": [
+        "Gaoling School of Artificial Intelligence, Renmin University of China"
+      ],
+      "name": "Ruihua Song"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对配对数据稀缺与一对多含混导致的声学质量受限与生成检索割裂，Meric 以冻结多模态嵌入到 512 维音乐语义锚的扩散映射解耦理解与合成，在四组视觉生成与两组文本生成上取得最低分布距离并在艺术检索上反超通用对比模型，代价是自然图像检索与部分语义评分仍落后于级联与预训练对比路线且艺术检索绝对值偏低。",
+  "originalTitle": "Meric: A Unified Framework for Multimodal Music Generation and Retrieval via Representation Space Anchoring",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-3607",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2169.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "以共享语义锚点统一多模态音乐生成与检索",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/3607",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "df98c3859d3d95c58c09e1ae0d9f9cb3322ddcd23dc9beeb6fdcbbdbc659d4e9"
+}

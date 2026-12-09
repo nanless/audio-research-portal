@@ -1,0 +1,73 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "音频时间定位",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Renmin University of China, Beijing, China"
+      ],
+      "name": "Yijing Chen"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China, Beijing, China"
+      ],
+      "name": "Yihan Wu"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China, Beijing, China"
+      ],
+      "name": "Kaisi Guan"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China, Beijing, China"
+      ],
+      "name": "Wenhui Tan"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China, Beijing, China"
+      ],
+      "name": "Yuchen Ren"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China, Beijing, China"
+      ],
+      "name": "Yuyue Wang"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China, Beijing, China"
+      ],
+      "name": "Ruihua Song"
+    },
+    {
+      "affiliations": [
+        "Baichuan Inc., Beijing, China"
+      ],
+      "name": "Liyun Ru"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把视听时间感知形式化为视频音频时间三元之间的六向定位与描述任务，提出以文本时间戳交错建模加两阶段微调与强化学习实现的 ChronusOmni ，在 ChronusAV 与 LongVALE 上以平均 17.3% 与 28.8% 的相对增益领先次优结果，代价是依赖自建大规模标注与仅用自动指标评价描述质量。",
+  "originalTitle": "ChronusOmni: Improving Time Awareness of Omni-Modal Large Language Models",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4007",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4065.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "视听时间对齐的三元任务与交错建模 ChronusOmni 解读",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4007",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "985991ea77100f7dcbf8c27a7e85d34ee1dd7691dcbc750971e7191be9a84935"
+}

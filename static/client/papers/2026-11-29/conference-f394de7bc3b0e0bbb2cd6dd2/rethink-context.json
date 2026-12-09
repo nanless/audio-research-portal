@@ -1,0 +1,104 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences, China",
+        "Tencent, China"
+      ],
+      "name": "Zhaoyang Wei"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences, China"
+      ],
+      "name": "Zipeng Wang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, China"
+      ],
+      "name": "Yushe Cao"
+    },
+    {
+      "affiliations": [
+        "Tencent, China"
+      ],
+      "name": "Chenhui Qiang"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences, China"
+      ],
+      "name": "Shuaibing Cheng"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences, China"
+      ],
+      "name": "Xuesong Yang"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences, China"
+      ],
+      "name": "Sen Nie"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences, China"
+      ],
+      "name": "Bowen Jiang"
+    },
+    {
+      "affiliations": [
+        "Tencent, China"
+      ],
+      "name": "Wenchao Ding"
+    },
+    {
+      "affiliations": [
+        "Tencent, China"
+      ],
+      "name": "Yanchao Hao"
+    },
+    {
+      "affiliations": [
+        "Tencent, China"
+      ],
+      "name": "Zheng Wei"
+    },
+    {
+      "affiliations": [
+        "Tencent, China"
+      ],
+      "name": "Xuehui Yu"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences, China"
+      ],
+      "name": "Zhenjun Han"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长视频评测重视觉轻听觉与密集采样带来词元爆炸的问题，论文构建 784 个视频与 4,000 道题的视听耦合基准并提出音频文本双路分层压缩， Gemini-2.5-Pro 仅获 73.2 分而本方法以 44.5 分超越同级开源模型并达 101.5% 的相对性能，代价是需额外训练选择器且证据判断仍依赖模型而非人工听测。",
+  "originalTitle": "Video-HolmesV2: Can MLLMs Reason with Spatio-Temporal Audio-Visual Evidence in Long Videos?",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4938",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8113.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "长视频为何听不见：视听证据推理与固定预算压缩解读",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4938",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "1a4bff47ee29ab76f199df1c5ea11212791c8a0ab7f125b31045814fb82e1d29"
+}

@@ -1,0 +1,73 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "唇读",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Beijing Technology and Business University, China"
+      ],
+      "name": "Lin Chen"
+    },
+    {
+      "affiliations": [
+        "Beijing Technology and Business University, China"
+      ],
+      "name": "Jingping Fang"
+    },
+    {
+      "affiliations": [
+        "Beijing Technology and Business University, China"
+      ],
+      "name": "Hairui Liu"
+    },
+    {
+      "affiliations": [
+        "Xidian University, China"
+      ],
+      "name": "Chenyang Xu"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, China"
+      ],
+      "name": "Junhao Chen"
+    },
+    {
+      "affiliations": [
+        "Beijing Technology and Business University, China"
+      ],
+      "name": "Xiaorui Li"
+    },
+    {
+      "affiliations": [
+        "The University of Sydney, Australia"
+      ],
+      "name": "Weidong Cai"
+    },
+    {
+      "affiliations": [
+        "Beijing Technology and Business University, China"
+      ],
+      "name": "Xiaoming Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多人遮挡与帧间信息丢失导致的唇语难题，LipsFlow 以跟踪切分加可学习事件流与说话人条件直线流匹配实现转写，在 DVS-Lip 上以 22.3% 的 WER 与 240 ms 延迟达到展示行内最优精度与实时速度，代价是依赖同步音频做主动标注且严重遮挡仍有退化。",
+  "originalTitle": "A First Exploration of Neuromorphic OT-CFM for Multi-Speaker VSR",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-3216",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/408.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "神经形态事件流与直线流匹配如何实现多人实时唇语识别",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/3216",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "1918e2588b63d23859fd81a62744358361b9e635a62278d1e446af69dc8b42dd"
+}

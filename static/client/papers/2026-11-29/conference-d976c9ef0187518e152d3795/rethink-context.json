@@ -1,0 +1,56 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "检索增强",
+    "primaryTask": "语音驱动手势生成",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Alibaba Group"
+      ],
+      "name": "Jianfang Li"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group",
+        "The University of Tokyo"
+      ],
+      "name": "Xiangyue Zhang"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Jiaxu Zhang"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China"
+      ],
+      "name": "Kaixing Yang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group"
+      ],
+      "name": "Steven Hoi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对流式逐段生成因缺乏前向约束而在分钟级累积分布漂移的问题，StreamTalk 以每段单尾帧检索锚定加缓存中点精修的闭环与独立随机遮罩训练在 BEAT2 单人与多人设定上取得 FGD 0.383 与 0.293 的最低值并在约 1,800 帧内保持稳定，代价是依赖按说话人分区的训练动作库与两遍推理开销。",
+  "originalTitle": "StreamTalk: Streaming Co-Speech Gesture Generation with Key-Pose Anchoring",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-3204",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/359.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "以单尾帧检索锚定抑制长时漂移的流式随语音手势生成",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/3204",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ba74263f17ea1dc1b6b217a5410393473347fc5a2b7ce93dd061e669f194e85f"
+}

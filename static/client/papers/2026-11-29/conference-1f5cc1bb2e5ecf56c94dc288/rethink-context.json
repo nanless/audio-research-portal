@@ -1,0 +1,55 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "前50%",
+    "score": 6.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "CVPR Lab, Indian Institute of Technology Ropar, India"
+      ],
+      "name": "Sania Bano"
+    },
+    {
+      "affiliations": [
+        "Østfold University College, Norway"
+      ],
+      "name": "Shahzad Ahmad"
+    },
+    {
+      "affiliations": [
+        "CVPR Lab, Indian Institute of Technology Ropar, India"
+      ],
+      "name": "Santosh Kumar Vipparthi"
+    },
+    {
+      "affiliations": [
+        "Østfold University College, Norway"
+      ],
+      "name": "Sukalpa Chanda"
+    },
+    {
+      "affiliations": [
+        "CVPR Lab, SCSS, Trinity College Dublin, Ireland"
+      ],
+      "name": "Subrahmanyam Murala"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多模态情绪数据中性主导与跨片复用导致的少数情绪崩塌，论文以 306,544 个说话片段经阈值过滤与专家核验构建 30,000 个相对均衡的 SpEmoC 基准，使 EMOE 等模型的宏平均 F1 提升 30 个点以上并将不均衡差距收窄至 0.05 至 3.28，代价是英语影视域限定、人口分布仍偏斜且跨库绝对性能仍大幅衰减。",
+  "originalTitle": "SpEmoC: A Balanced Speaker-Segment Multimodal Emotion Benchmark",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4511",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6281.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "以说话片段与均衡标注改善多模态情绪识别的迁移稳定性",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4511",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "c36afbcb10a17777e39dfac90b45bbd7b9228461e75f034d83fb6b918de8d5bf"
+}

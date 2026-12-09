@@ -1,0 +1,49 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "ARC Lab, Tencent, China"
+      ],
+      "name": "JUNFU PU"
+    },
+    {
+      "affiliations": [
+        "ARC Lab, Tencent, China"
+      ],
+      "name": "Yuxin Chen"
+    },
+    {
+      "affiliations": [
+        "ARC Lab, Tencent, China"
+      ],
+      "name": "Teng Wang"
+    },
+    {
+      "affiliations": [
+        "ARC Lab, Tencent, China"
+      ],
+      "name": "Ying Shan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长影视转带时间戳分场剧本的难题，OmniScript 以 8B 音视多层注入加思维链与分段奖励训练，在 5 分钟事件任务上以 37.7 分与 69.3 分定位超过 235B 级开源基线并接近闭源旗舰，但优势依赖自建密集基准与宽松定位阈值且长输出代价高昂。",
+  "originalTitle": "OmniScript: Towards Audio-Visual Script Generation for Long-Form Cinematic Video",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-5312",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9919.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "长视频如何转成带时间戳的分场剧本：OmniScript 解读",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/5312",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b7ece1f83c7be152971e38db7a7f0baa1feb311b6774a33dffa36e54333c7031"
+}

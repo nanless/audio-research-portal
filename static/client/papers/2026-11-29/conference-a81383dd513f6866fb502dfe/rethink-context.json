@@ -1,0 +1,68 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Transformer",
+    "primaryTask": "语音配音",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute of Computing Technology, Chinese Academy of Sciences, Beijing, China",
+        "University of Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Gaoxiang Cong"
+    },
+    {
+      "affiliations": [
+        "Institute of Computing Technology, Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Liang Li"
+    },
+    {
+      "affiliations": [
+        "Fudan University, Shanghai, China"
+      ],
+      "name": "Jiaxin Ye"
+    },
+    {
+      "affiliations": [
+        "Hangzhou Dianzi University, Hangzhou, China"
+      ],
+      "name": "Zhedong Zhang"
+    },
+    {
+      "affiliations": [
+        "Fudan University, Shanghai, China"
+      ],
+      "name": "Hongming Shan"
+    },
+    {
+      "affiliations": [
+        "Macquarie University, Sydney, Australia"
+      ],
+      "name": "Yuankai Qi"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Qingming Huang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对影视配音中参考音频干扰对齐与显式时长对齐损伤自然度的问题，CoSyncDiT 以听看说三阶段渐进引导流匹配去噪轨迹并辅以语义与帧级对齐联合正则，在 CelebV-Dub 与跨域 CinePile-Dub 上取得多项最优，其代价是 22 层变换器加 32 步欧拉求解的推理开销与部分字错率指标仍非第一。",
+  "originalTitle": "CoSyncDiT: Cognitive Synchronous Diffusion Transformer for Movie Dubbing",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-3458",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1527.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "配音演员先听后看再开口：CoSyncDiT 如何分阶段实现音色克隆与唇形同步",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/3458",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e1d1d934547c6fa60a367027dafa35245c6dab9d6ea319c1beb1f54538740a98"
+}

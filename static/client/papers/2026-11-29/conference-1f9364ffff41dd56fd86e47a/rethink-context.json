@@ -1,0 +1,50 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "视频到声音生成",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Sony AI, Tokyo, Japan"
+      ],
+      "name": "Akio Hayakawa"
+    },
+    {
+      "affiliations": [
+        "Sony AI, Tokyo, Japan"
+      ],
+      "name": "Masato Ishii"
+    },
+    {
+      "affiliations": [
+        "Sony AI, Tokyo, Japan"
+      ],
+      "name": "Takashi Shibuya"
+    },
+    {
+      "affiliations": [
+        "Sony AI, Tokyo, Japan",
+        "Sony Group Corporation, Tokyo, Japan"
+      ],
+      "name": "Yuki Mitsufuji"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对单次视频转音频漏掉事件只能整轨重做且显著声音反复出现的问题，本文提出否定式音频引导的分步合成，冻结 MMAudio-S-16k 主干并新增音频分支迭代排斥已生成声音，在 15,221 个视频上将单轨间 CLAP 音频相似度从 79.75 降至 71.38 且文本对齐从 28.36 升至 28.91，代价是需多步采样与混合且单轨质量从 12.47 变为 12.01、视听对齐从 27.76 变为 26.67 略有回落。",
+  "originalTitle": "Step-by-Step Video-to-Audio Synthesis via Negative Audio Guidance",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4191",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4871.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "分步补全缺失事件：否定式音频引导的视频转音频合成",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4191",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "69d410057d83585b8a674c7391836a97fc35dca885da6cda2873a51c8ca00eb7"
+}

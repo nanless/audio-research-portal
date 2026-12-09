@@ -1,0 +1,67 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "音乐驱动演奏动作生成",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Yonsei University, Seoul, Republic of Korea"
+      ],
+      "name": "Jungsu Kim"
+    },
+    {
+      "affiliations": [
+        "Yonsei University, Seoul, Republic of Korea"
+      ],
+      "name": "Jungwoo Huh"
+    },
+    {
+      "affiliations": [
+        "Yonsei University, Seoul, Republic of Korea"
+      ],
+      "name": "Jeongwook Choi"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University, Taipei, Taiwan"
+      ],
+      "name": "Wen-Huang Cheng"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University, Taipei, Taiwan"
+      ],
+      "name": "Jian-Yu Jiang-Lin"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Weisi Lin"
+    },
+    {
+      "affiliations": [
+        "Yonsei University, Seoul, Republic of Korea"
+      ],
+      "name": "Sanghoon Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "HiChor 按 4 拍切分流行音乐并依次做节拍感知生成能量感知增强与全局合理性增强，用大语言模型把语义文本转成低层特征目标后调节扩散步数实现风格化，在 EvalPop 上以 6.44 乐句多样性 0.366 节拍对齐 0.642 乐句能量对齐与 45.32 运动学自然度领先可比方法，但 0.558 全局能量对齐不及 MEGADance 的 0.581 且 18.20 几何自然度不及 EDGE 的 18.08。",
+  "originalTitle": "HiChor: Hierarchical Choreography Generation from Pop Music with Choreographic Primitives",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4335",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5442.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "分层扩散如何从流行音乐生成结构化编舞",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4335",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0a09710726a815c0f3cd671acfbeac7e975c0a1144dde280a53e98e60e6323cf"
+}

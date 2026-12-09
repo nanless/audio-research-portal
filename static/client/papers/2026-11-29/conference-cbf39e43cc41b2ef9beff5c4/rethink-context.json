@@ -1,0 +1,43 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "可见活跃说话人检测",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jin Hong"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jisoo Park"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Junseok Kwon"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对干净训练模型在噪声遮挡及双流联合损坏下易学到模态捷径而失效的问题，C3ASD 以说话帧余弦对齐、轨迹感知对比与高置信蒸馏三项一致性约束正则化轻量双流表示，在保持 AVA 域内 93.8% 平均精度均值与轻量规模的同时，在对象遮挡与严重信噪比联合损坏下获得约 1 至 2 个百分点的提升，代价是增益集中于重损坏条件而干净与轻度像素化改进微弱且未报告方差与部署延迟。",
+  "originalTitle": "C3ASD: Multi-Level Consistency-Driven Representation Learning for Robust Active Speaker Detection",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4432",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5877.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "三层一致性如何让说话人检测扛住噪声与遮挡",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4432",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "17ce50b0723d323dc5fb56ce86d0b53ad1f77cffa797f42a4982998fad83161a"
+}

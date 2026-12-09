@@ -1,0 +1,102 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "NLPR, MAIS, Institute of Automation, Chinese Academy of Sciences",
+        "School of Artificial Intelligence, University of Chinese Academy of Sciences",
+        "Kling Team, Kuaishou Technology"
+      ],
+      "name": "Xinlong Chen"
+    },
+    {
+      "affiliations": [
+        "Kling Team, Kuaishou Technology"
+      ],
+      "name": "Weihong Lin"
+    },
+    {
+      "affiliations": [
+        "Kling Team, Kuaishou Technology"
+      ],
+      "name": "Jingyun Hua"
+    },
+    {
+      "affiliations": [
+        "Peking University"
+      ],
+      "name": "Linli Yao"
+    },
+    {
+      "affiliations": [
+        "NLPR, MAIS, Institute of Automation, Chinese Academy of Sciences",
+        "School of Artificial Intelligence, University of Chinese Academy of Sciences"
+      ],
+      "name": "Yue Ding"
+    },
+    {
+      "affiliations": [
+        "Peking University"
+      ],
+      "name": "Bozhou Li"
+    },
+    {
+      "affiliations": [
+        "Peking University"
+      ],
+      "name": "Bohan Zeng"
+    },
+    {
+      "affiliations": [
+        "Peking University"
+      ],
+      "name": "Yang Shi"
+    },
+    {
+      "affiliations": [
+        "NLPR, MAIS, Institute of Automation, Chinese Academy of Sciences",
+        "School of Artificial Intelligence, University of Chinese Academy of Sciences"
+      ],
+      "name": "Qiang Liu"
+    },
+    {
+      "affiliations": [
+        "Kling Team, Kuaishou Technology"
+      ],
+      "name": "Yuanxing Zhang"
+    },
+    {
+      "affiliations": [
+        "Kling Team, Kuaishou Technology"
+      ],
+      "name": "Pengfei Wan"
+    },
+    {
+      "affiliations": [
+        "NLPR, MAIS, Institute of Automation, Chinese Academy of Sciences",
+        "School of Artificial Intelligence, University of Chinese Academy of Sciences"
+      ],
+      "name": "Liang Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对视听描述长期讲不准谁说了什么的问题，DiaDem 以 70,000 条互补合成对话描述加 15,000 条通用描述做监督微调再加 3,000 条人工标注的难度划分两阶段强化学习，在 1,039 段基准总体上以 65.9 与 79.3 超过闭源最强的 63.6 与 74.8，同时在用户生成内容均值上以 75.6 领先，代价是在三人以上与重叠语音等极难子集仍略逊且依赖闭源裁判与不超过 20 s 的短片段假设。",
+  "originalTitle": "DiaDem: Advancing Dialogue Descriptions in Audiovisual Video Captioning for Multimodal Large Language Models",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-3456",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1522.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "谁说了什么：DiaDem 让视听描述讲准对话",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/3456",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e7d8e2683663661baeb2b6ab60037c4196aefb46adeb427fc9f54e058be0c77d"
+}

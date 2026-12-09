@@ -1,0 +1,53 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "语音驱动手势生成",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Max Planck Institute for Psycholinguistics",
+        "Donders Institute for Brain Cognition and Behaviour",
+        "Utrecht University"
+      ],
+      "name": "Lanmiao Liu"
+    },
+    {
+      "affiliations": [
+        "Max Planck Institute for Psycholinguistics",
+        "Donders Institute for Brain Cognition and Behaviour"
+      ],
+      "name": "Esam Ghaleb"
+    },
+    {
+      "affiliations": [
+        "Max Planck Institute for Psycholinguistics",
+        "Donders Institute for Brain Cognition and Behaviour"
+      ],
+      "name": "asli ozyurek"
+    },
+    {
+      "affiliations": [
+        "Utrecht University"
+      ],
+      "name": "Zerrin Yumak"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对整体语音手势只具节奏而缺乏稀疏语义表达与跨部位一致的问题， HolisticSemGes 以语义感知复合对齐加对比流匹配学习躲避错配轨迹的速度场，在 BEAT2 与 SHOW 上同时取得更优的真实感节拍一致性与多样性，代价是两阶段长时间训练与未验证的实时部署条件。",
+  "originalTitle": "HolisticSemGes: Semantic Grounding of Holistic Co-Speech Gesture Generation with Contrastive Flow-Matching",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-3630",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2271.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "用错配样本教会流匹配生成语义一致的全身语音手势",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/3630",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b116114bcc4065e39ff857816018fb2131940617769550d5e98d197b42dcf0e0"
+}

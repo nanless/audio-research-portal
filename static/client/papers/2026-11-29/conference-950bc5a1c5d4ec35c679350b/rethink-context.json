@@ -1,0 +1,91 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音频驱动视频生成",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Renmin University of China, Beijing, China"
+      ],
+      "name": "Kaixing Yang"
+    },
+    {
+      "affiliations": [
+        "AMAP, Alibaba Group, Beijing, China"
+      ],
+      "name": "Jiashu Zhu"
+    },
+    {
+      "affiliations": [
+        "Malou Tech Inc, Plano, Texas, USA"
+      ],
+      "name": "Xulong Tang"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China, Beijing, China"
+      ],
+      "name": "Ziqiao Peng"
+    },
+    {
+      "affiliations": [
+        "Wuhan University, Wuhan, China"
+      ],
+      "name": "Xiangyue Zhang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China"
+      ],
+      "name": "Chubin Chen"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China, Beijing, China"
+      ],
+      "name": "Puwei Wang"
+    },
+    {
+      "affiliations": [
+        "AMAP, Alibaba Group, Beijing, China"
+      ],
+      "name": "Jiahong Wu"
+    },
+    {
+      "affiliations": [
+        "AMAP, Alibaba Group, Beijing, China"
+      ],
+      "name": "Xiangxiang Chu"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China"
+      ],
+      "name": "Hongyan Liu"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China, Beijing, China"
+      ],
+      "name": "Jun He"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音乐驱动舞蹈视频难以兼顾动作表现力与画面保真度的问题，OmniDance 以深度感知的音乐文本分工、由易到难的三阶段课程与按时间步分工的制导将音乐注入文本转视频基础模型，在 CIPE-Dance 上联合驱动取得成像质量 67.77 与整体一致性 13.08 的领先，代价是单条 5 秒需数分钟且依赖单人稳定短片段假设。",
+  "originalTitle": "OmniDance: Multimodal Driven Dance Video Generation with Large-scale Internet Data",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-6108",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5047.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "音乐与文本如何共同驱动高保真舞蹈视频生成",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/spotlight/6108",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "120dd8cec8fc23141512dc785ac857eec97c86425d7d3ea40ca754493911c1a9"
+}

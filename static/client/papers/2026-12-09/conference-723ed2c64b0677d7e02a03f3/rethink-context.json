@@ -1,0 +1,74 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Renmin University of China",
+        "Apple"
+      ],
+      "name": "Kaisi Guan"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China"
+      ],
+      "name": "Xihua Wang"
+    },
+    {
+      "affiliations": [
+        "Apple"
+      ],
+      "name": "Zhengfeng Lai"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China"
+      ],
+      "name": "Xin Cheng"
+    },
+    {
+      "affiliations": [
+        "Apple"
+      ],
+      "name": "Peng Zhang"
+    },
+    {
+      "affiliations": [
+        "Apple"
+      ],
+      "name": "Xiaojiang Liu"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China"
+      ],
+      "name": "Ruihua Song"
+    },
+    {
+      "affiliations": [
+        "Apple"
+      ],
+      "name": "Meng Cao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对文本到发声视频中共享描述干扰与双塔交互不清的问题，提出语义锚点改写与双向交叉注意桥接，在三套拟音集上多数指标与人工五维均居首，代价是结论限于 5.4 秒拟音短片且未验证语音音乐与部署延迟。",
+  "originalTitle": "Taming Text-to-Sounding Video Generation via Advanced Modality Condition and Interaction",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-3459",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1528.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "解耦文本条件与双向桥接如何实现同步发声视频生成",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/3459",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2ea6f2f596f7f3244a724e44726e46022b2e5463852ea4c205517108ed49f611"
+}

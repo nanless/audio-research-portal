@@ -1,0 +1,74 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "向量量化",
+    "primaryTask": "语音驱动手势生成",
+    "rankBucket": "前50%",
+    "score": 6.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Peking University",
+        "ByteDance"
+      ],
+      "name": "Xinghan Wang"
+    },
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Ming Zhou"
+    },
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Yanbo Zheng"
+    },
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Youjiang Xu"
+    },
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Yuan Zhang"
+    },
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Mingyuan Gao"
+    },
+    {
+      "affiliations": [
+        "Peking University"
+      ],
+      "name": "Nan Zhuang"
+    },
+    {
+      "affiliations": [
+        "Peking University"
+      ],
+      "name": "Yadong Mu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对边说话边做事时手势干扰动作语义且缺乏对应数据的问题，CtrlCoMo 以 Pyramid-VQ 按时间分辨率分离全局动作与局部手势并结合文本与语音由粗到细生成与强度控制，在 CoHuMo 上取得 FGD 22.27 与前一位检索精度 0.373 的组内最优，代价是依赖双条件齐备与大规模拟合数据且未验证实时部署与人工感知效果。",
+  "originalTitle": "CtrlCoMo: Controllable Co-Speech Motion Generation with Gesture–Action Disentanglement",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-5059",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8648.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "边说话边做事的动作可控生成：手势与动作解耦及大规模伴随语音数据集",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/5059",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "745ae8340df23e4102f7046312a6f582e663e0119e9197bc5fe8c0e318a8eeb8"
+}

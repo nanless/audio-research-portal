@@ -1,0 +1,37 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Dept. of Computer Science and Engineering, Korea University, Seoul, South Korea"
+      ],
+      "name": "SungHun Kim"
+    },
+    {
+      "affiliations": [
+        "Dept. of Computer Science and Engineering, Korea University, Seoul, South Korea"
+      ],
+      "name": "Seung Baek"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对深层串行融合易丢失跨模态线索的问题，Q-TriM 以单层并行的三模态与跨模态注意力加问题引导筛选实现融合，在 MUSIC-AVQA 上达到 77.68% 总体准确率并在 MUSIC-AVQA-R 上达到 70.89%，代价是均衡训练下均衡测试以 76.29% 微弱落后且缺乏方差与人工评估。",
+  "originalTitle": "Q-TriM: Question-Guided Tri-Modal Attention for Audio–Visual Question Answering",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4713",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7145.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "浅层并行三模态注意力如何回答音乐视听问题",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4713",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "36569514bb807a6ebb63e70027df05f8e45cadec215c111087a4961806b4fe9e"
+}

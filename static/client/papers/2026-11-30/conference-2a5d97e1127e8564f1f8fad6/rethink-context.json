@@ -1,0 +1,79 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音视频发声对象分割",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tsinghua Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Jingqi Tian"
+    },
+    {
+      "affiliations": [
+        "Peking University, China"
+      ],
+      "name": "Yiheng Du"
+    },
+    {
+      "affiliations": [
+        "Tsinghua Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Haoji Zhang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Yuji Wang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Isaac Ning Lee"
+    },
+    {
+      "affiliations": [
+        "Tsinghua Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Xulong Bai"
+    },
+    {
+      "affiliations": [
+        "Tsinghua Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Tianrui Zhu"
+    },
+    {
+      "affiliations": [
+        "Tsinghua Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Jingxuan Niu"
+    },
+    {
+      "affiliations": [
+        "Tsinghua Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Yansong Tang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多源混叠压制弱源与音视错位误激活的问题，DDAVS 以固定原型库约束可学习查询并仅在深层做双向交叉注意，在 AVSBench 与 VPO 多源子集上取得领先，代价是依赖单源原型收集且未验证开域流式部署。",
+  "originalTitle": "Delayed Bidirectional Alignment via Disentangled Audio Semantics for Audio-Visual Segmentation",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4151",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4692.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "解纠缠音频语义支撑的延迟双向对齐用于音视分割",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4151",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d5081520c3765b2d2a0453a94fe658bcde6520965cdb773005e7bb795e98e4ae"
+}

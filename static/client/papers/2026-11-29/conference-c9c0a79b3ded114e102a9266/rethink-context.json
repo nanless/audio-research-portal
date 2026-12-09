@@ -1,0 +1,67 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "视频到声音生成",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "FPT Software AI Center, Vietnam"
+      ],
+      "name": "Thanh V. T. Tran"
+    },
+    {
+      "affiliations": [
+        "FPT Software AI Center, Vietnam"
+      ],
+      "name": "Ngoc-Son Nguyen"
+    },
+    {
+      "affiliations": [
+        "FPT Software AI Center, Vietnam"
+      ],
+      "name": "Luong Tran"
+    },
+    {
+      "affiliations": [
+        "FPT Software AI Center, Vietnam"
+      ],
+      "name": "Long-Khanh Pham"
+    },
+    {
+      "affiliations": [
+        "NVIDIA Corporation, USA"
+      ],
+      "name": "Paarth Neekhara"
+    },
+    {
+      "affiliations": [
+        "NVIDIA Corporation, USA"
+      ],
+      "name": "Shehzeen Hussain"
+    },
+    {
+      "affiliations": [
+        "FPT Software AI Center, Vietnam"
+      ],
+      "name": "Van Nguyen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对无声视频配音需同时保证语义与同步而现有路线或丢时间线索或依赖多阶段对齐器的问题，Flowley 以单阶段流模型内置渐进式软掩码注意力并辅以 SoundCap 重写字幕，在 VGGSound 上取得分布质量语义最佳且人工偏好占优，代价是对齐准确率仍次于特定对照且零样本语义差距明显。",
+  "originalTitle": "Precise Video-to-Audio Generation with Cross-Modal Alignment in Latent Space",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4130",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4611.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "无声视频如何生成同步且语义相符的声音",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4130",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "caacf739c082382fa096e5d546d4eb578dfedb5d08695824f52aa78e38cbbfd3"
+}

@@ -1,0 +1,79 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "混合专家模型",
+    "primaryTask": "伪造片段定位",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jingchen Ni"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Cangjin Yu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Zytang Jiang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Quan Zhang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Keyu Lv"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Shannan Yan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Linyue Pan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Ke Zhang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Chun Yuan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把时间伪造定位定义为未剪辑序列的逐时刻分类与边界回归，用双向 RWKV、多粒度可解释路由与仅训练期跨粒度一致性实现线性复杂度建模，在三个数据集的严格阈值上取得增益，代价是分支参数与耗时上升且部分宽松阈值并未胜出。",
+  "originalTitle": "MG-RWKV: Multi-Grained Context-Aware RWKV for Temporal Forgery Localization",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4624",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6740.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多粒度 RWKV 如何在长序列中同时看清全局真值与局部伪造边界",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4624",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2cc338e604db87ce2276b2683cf9f9b610df88d2aa8f8c396253edeb77567963"
+}

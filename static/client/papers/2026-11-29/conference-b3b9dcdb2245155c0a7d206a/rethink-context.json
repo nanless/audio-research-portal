@@ -1,0 +1,62 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自回归模型",
+    "primaryTask": "音乐驱动演奏动作生成",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Zeyu Ling"
+    },
+    {
+      "affiliations": [
+        "ByteDance, Hangzhou, China"
+      ],
+      "name": "Bo Han"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Shiyang Li"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences, Hangzhou, China"
+      ],
+      "name": "Jikang Cheng"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences, Hangzhou, China"
+      ],
+      "name": "Hongdeng Shen"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University, Hangzhou, China",
+        "Zhejiang Lab, Hangzhou, China"
+      ],
+      "name": "Changqing Zou"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对动作建模按任务拆分为专用系统的碎片化问题，模型 VersatileMotion 以因果时空分词器 VerMoVQ 加共享词表自回归统一九种生成与理解任务，在七项基准上超越专用基线，代价是依赖世界坐标统一表示与大规模多模态语料且缺乏延迟与人工评测验证。",
+  "originalTitle": "VersatileMotion: A Unified Framework for Motion Synthesis and Comprehension",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-3374",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1172.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "统一动作合成与理解：共享词表自回归如何装下九种任务",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/3374",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "5d36bc1d1b8286958617f66d36f07308902b772c545aea49c32a02438fa76ff0"
+}

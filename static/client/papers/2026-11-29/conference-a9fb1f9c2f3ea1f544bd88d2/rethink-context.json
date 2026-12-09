@@ -1,0 +1,55 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "视频动作识别",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Amsterdam, The Netherlands"
+      ],
+      "name": "Aritra Bhowmik"
+    },
+    {
+      "affiliations": [
+        "King Abdullah University of Science and Technology, Saudi Arabia"
+      ],
+      "name": "Carlos Hinojosa"
+    },
+    {
+      "affiliations": [
+        "King Abdullah University of Science and Technology, Saudi Arabia"
+      ],
+      "name": "Fida Mohammad Thoker"
+    },
+    {
+      "affiliations": [
+        "King Abdullah University of Science and Technology, Saudi Arabia"
+      ],
+      "name": "Bernard Ghanem"
+    },
+    {
+      "affiliations": [
+        "University of Amsterdam, The Netherlands"
+      ],
+      "name": "Cees Snoek"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对随机掩码忽视视频时序连续与音频时频结构的问题，论文以预计算的三维绿噪声 Green3D 与正则化蓝噪声 R-BN 替换随机掩码，在 ViT-B 上实现动作识别与音视频分类的一致提升，代价为需按模态选择颜色与预计算存储且未验证流式部署。",
+  "originalTitle": "Structured-Noise Masked Modeling for Video, Audio and Beyond",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-6072",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1989.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "结构化噪声掩码如何适配视频与音频的重建学习",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/spotlight/6072",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "c6a7be45201e68909a080d8f37b27589173d3872fd60f9aeb8768d603106e7e4"
+}

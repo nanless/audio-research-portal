@@ -1,0 +1,62 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "联邦学习",
+    "primaryTask": "病理语音评估",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science, Wuhan University, Wuhan, China"
+      ],
+      "name": "Haoyu Li"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, Wuhan University, Wuhan, China"
+      ],
+      "name": "He Li"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Wenke Huang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, Wuhan University, Wuhan, China"
+      ],
+      "name": "Yujing Rao"
+    },
+    {
+      "affiliations": [
+        "Renmin Hospital of Wuhan University, Wuhan, China"
+      ],
+      "name": "Xiaofen Zong"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, Wuhan University, Wuhan, China",
+        "Taikang Center for Life and Medical Sciences, Wuhan University, Wuhan, China"
+      ],
+      "name": "Mang Ye"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对同一精神科诊断内部存在多峰表现导致粗粒度平均产生语义漂移的问题，FedMental 以服务器端无参数聚类保留类视图多模式原型并以双目标在客户端对齐， 在 Psycare 上达到 46.32% 的总体准确率，较联邦平均高 8.83 个百分点，代价是上传样本级特征子集与额外对齐超参数。",
+  "originalTitle": "FedMental: Topology-Aware Federated Prototype Learning for Polymorphic Multimodal Psychiatry",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4289",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5276.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多态症状下联邦原型为何需要保留拓扑结构",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4289",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8a9dcd9f49db3577f9d265aa1bc63ffa2824aff6c56a42fb873264b529ebc5ec"
+}

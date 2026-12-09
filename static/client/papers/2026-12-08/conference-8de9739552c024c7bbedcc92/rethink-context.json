@@ -1,0 +1,56 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "语音驱动手势生成",
+    "rankBucket": "前50%",
+    "score": 6.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "South China University of Technology",
+        "Joy Future Academy"
+      ],
+      "name": "Yifei Liu"
+    },
+    {
+      "affiliations": [
+        "Joy Future Academy"
+      ],
+      "name": "Qiong Cao"
+    },
+    {
+      "affiliations": [
+        "Peking University"
+      ],
+      "name": "Hongwei Yi"
+    },
+    {
+      "affiliations": [
+        "South China University of Technology"
+      ],
+      "name": "Huaiguang Jiang"
+    },
+    {
+      "affiliations": [
+        "South China University of Technology"
+      ],
+      "name": "Changxing Ding"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对文本与语音并发时缺少对齐数据导致动作失调的问题，MOCO 以按上下身解耦的逐步去噪在每一步分头生成语音上身与文本下身再拼合调和，在 1,000 片段自建基准的文本动作四项上优于加权求和等基线，代价是固定部位划分在手臂语义冲突与坐立脚滑等细节上仍有失真。",
+  "originalTitle": "Multi-Modal Controlled Coherent Motion Generation",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4899",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7905.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语音与文本如何同时驱动连贯全身动作",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4899",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "fa4de538f8167ba01d25d75a0e584f4df75efec35ec35a13cda96e82767e2699"
+}

@@ -1,0 +1,62 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音频理解",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Keio University, Yokohama, Kanagawa 223-8522, Japan"
+      ],
+      "name": "Yusuke Oumi"
+    },
+    {
+      "affiliations": [
+        "Keio University, Yokohama, Kanagawa 223-8522, Japan"
+      ],
+      "name": "Yuto Shibata"
+    },
+    {
+      "affiliations": [
+        "Keio University, Yokohama, Kanagawa 223-8522, Japan",
+        "Tokyo University of Science, Katsushika, Tokyo 125-8585, Japan"
+      ],
+      "name": "Go Irie"
+    },
+    {
+      "affiliations": [
+        "NTT, Inc., Keihanna Science City, Kyoto 619-0237, Japan"
+      ],
+      "name": "Akisato Kimura"
+    },
+    {
+      "affiliations": [
+        "Keio University, Yokohama, Kanagawa 223-8522, Japan"
+      ],
+      "name": "Yoshimitsu Aoki"
+    },
+    {
+      "affiliations": [
+        "Keio University, Yokohama, Kanagawa 223-8522, Japan"
+      ],
+      "name": "Mariko Isogawa"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多人声学信号叠加与相互反射导致难以归因的问题，SoundMHPE 以多尺度编码器分离时频特征并以逐帧查询解码器建模个体与交互，在 6 小时 AMP 数据集上以 106.5 mm 平均误差优于两基线，代价是结论仅在单一房间一至三人及无方差报告前提下成立。",
+  "originalTitle": "Sound-based Multi-Person 3D Pose Estimation",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-3961",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/3848.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "仅用声音估计多人三维姿态的多尺度编码与逐帧查询",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/3961",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "beee1fafed8d8ae8a05fbb0944949544f39eef6a598edc44532350ff4ec66e69"
+}

@@ -1,0 +1,100 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Science and Technology of China, China",
+        "Qwen Applications Business Group of Alibaba, China"
+      ],
+      "name": "Yubo Huang"
+    },
+    {
+      "affiliations": [
+        "Qwen Applications Business Group of Alibaba, China",
+        "Beijing University of Posts and Telecommunications, China"
+      ],
+      "name": "Hailong Guo"
+    },
+    {
+      "affiliations": [
+        "Qwen Applications Business Group of Alibaba, China",
+        "Zhejiang University, China"
+      ],
+      "name": "Fangtai Wu"
+    },
+    {
+      "affiliations": [
+        "Monash University, Australia"
+      ],
+      "name": "Weiqiang Wang"
+    },
+    {
+      "affiliations": [
+        "Qwen Applications Business Group of Alibaba, China"
+      ],
+      "name": "Shijie Huang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University, China"
+      ],
+      "name": "Qijun Gan"
+    },
+    {
+      "affiliations": [
+        "Qwen Applications Business Group of Alibaba, China"
+      ],
+      "name": "Shifeng Zhang"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China, China"
+      ],
+      "name": "Lin Liu"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China, China"
+      ],
+      "name": "Sirui Zhao"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China, China"
+      ],
+      "name": "Enhong Chen"
+    },
+    {
+      "affiliations": [
+        "Qwen Applications Business Group of Alibaba, China"
+      ],
+      "name": "Jiaming Liu"
+    },
+    {
+      "affiliations": [
+        "Qwen Applications Business Group of Alibaba, China"
+      ],
+      "name": "Steven Hoi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对大扩散模型顺序去噪慢与长时漂移的矛盾，Live Avatar 以两阶段因果蒸馏加含噪历史与时间步强制并行流程，在 5 张 H100 GPU 上实现 45.2 FPS 与 1.21 s 首帧延迟并在超过 5 分钟的长视频上保持质量，代价是依赖静态场景先验与多卡及内核优化。",
+  "originalTitle": "Live Avatar: Streaming Real-time Audio-Driven Avatar Generation with Infinite Length",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-6104",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4782.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "流式实时音频驱动数字人如何实现万秒稳定生成",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/spotlight/6104",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "277c4434d11654b7543a1c3e62ff1a5fcd9739d80910c9fb00fe5b4c6a7dd231"
+}

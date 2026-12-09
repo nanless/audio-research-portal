@@ -1,0 +1,74 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "混合专家模型",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Wuhan University"
+      ],
+      "name": "Dongliang Zhu"
+    },
+    {
+      "affiliations": [
+        "Wuhan University"
+      ],
+      "name": "Ruimin Hu"
+    },
+    {
+      "affiliations": [
+        "Great Bay University",
+        "Dongguan Key Laboratory for Intelligence and Information Technology"
+      ],
+      "name": "Zitong Yu"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Xiaobao Guo"
+    },
+    {
+      "affiliations": [
+        "Wuhan University"
+      ],
+      "name": "Mei Wang"
+    },
+    {
+      "affiliations": [
+        "Great Bay University"
+      ],
+      "name": "Shuo Ye"
+    },
+    {
+      "affiliations": [
+        "Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ)"
+      ],
+      "name": "Fei Ma"
+    },
+    {
+      "affiliations": [
+        "Sun Yat-sen University"
+      ],
+      "name": "Xiaochun Cao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对视听说谎检测中模态冲突与个体线索异质性，MoMCE 以提示感知的线索专家混合与模态专家混合分别建模层内多样性与层间权重，并在三个数据集上取得七成指标最优，代价是依赖粗阈值与极端熵目标且未验证部署成本。",
+  "originalTitle": "MoMCE: Mixture of Modality and Cue Experts for Multimodal Deception Detection",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-3964",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/3859.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "模态冲突与线索差异下说谎检测如何按样本加权与分工",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/3964",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "da2fbdb49e8c56b60b7ed0925f7f4afff15c1570e485bff84f1b3a9fc4634ccd"
+}

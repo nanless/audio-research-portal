@@ -1,0 +1,44 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, East China Normal University"
+      ],
+      "name": "Yu Zhang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, East China Normal University"
+      ],
+      "name": "Kaiyuan Shen"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, East China Normal University",
+        "Garabido Intelligence, Shanghai, China"
+      ],
+      "name": "Yang Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对头部具身大语言模型需要同时做到实时生成、统一倾听说话行为与高渲染质量的问题，EmbodiedHead 以单流音频加显式状态调制耦合整流流 Transformer 与可微渲染器，在说话与交互测试中取得渲染与动作优势，代价是节奏同步指标略低于使用对方视觉线索的基线且依赖两阶段训练与统一渲染评估。",
+  "originalTitle": "EmbodiedHead: Real-Time Listening and Speaking Avatar for Conversational Agents",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4476",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6107.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "实时倾听与说话化身如何兼顾因果交互与渲染保真",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4476",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f2bb40a48ba32135c516d367f04fdfa06b9d6ae0d30f4dc150e3b6e6d4308bf1"
+}

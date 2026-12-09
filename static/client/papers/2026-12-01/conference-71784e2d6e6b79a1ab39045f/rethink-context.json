@@ -1,0 +1,55 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自回归模型",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前25%",
+    "score": 7.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "National University of Singapore, Singapore"
+      ],
+      "name": "Wenzheng Zeng"
+    },
+    {
+      "affiliations": [
+        "National University of Singapore, Singapore"
+      ],
+      "name": "Siyi Jiao"
+    },
+    {
+      "affiliations": [
+        "National University of Singapore, Singapore"
+      ],
+      "name": "Chen Gao"
+    },
+    {
+      "affiliations": [
+        "National University of Singapore, Singapore"
+      ],
+      "name": "Hwee Tou Ng"
+    },
+    {
+      "affiliations": [
+        "National University of Singapore, Singapore"
+      ],
+      "name": "Mike Zheng Shou"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对密集视频描述中逐词串行导致的延迟瓶颈，PadCaptioner 通过隐式全局规划重组事件依赖实现分支并行，在 LongVALE 上达到 56.4 分 F1 与 58.5 分 Sim 并实现约 3.8 倍总体加速与约 3.1 倍单步加速，代价是仅验证事件级结构且长事件仍偏粗粒度。",
+  "originalTitle": "Parallelized Autoregressive Decoding for Omni-Modal Dense Video Captioning",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-5745",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12674.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "并行自回归如何兼顾密集视频描述的定位质量与解码效率",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/5745",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "42b11fa52a01b2b19873a8a05b57aafdd3de16d3ee4735268ce99ce1d28b3535"
+}

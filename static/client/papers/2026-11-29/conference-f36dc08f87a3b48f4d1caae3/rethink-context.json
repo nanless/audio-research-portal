@@ -1,0 +1,92 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "语音驱动手势生成",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tsinghua University",
+        "Galbot Inc."
+      ],
+      "name": "Zifan Wang"
+    },
+    {
+      "affiliations": [
+        "Galbot Inc.",
+        "Beijing Institute of Technology"
+      ],
+      "name": "Ziang Ren"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University",
+        "Galbot Inc."
+      ],
+      "name": "Pengyang Shi"
+    },
+    {
+      "affiliations": [
+        "Harbin Institute of Technology"
+      ],
+      "name": "Zirui Wang"
+    },
+    {
+      "affiliations": [
+        "Galbot Inc."
+      ],
+      "name": "Chenghuai Lin"
+    },
+    {
+      "affiliations": [
+        "Galbot Inc."
+      ],
+      "name": "Tianze Wang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University",
+        "Galbot Inc."
+      ],
+      "name": "Zekun Qi"
+    },
+    {
+      "affiliations": [
+        "Harbin Institute of Technology"
+      ],
+      "name": "Liangliang Zhao"
+    },
+    {
+      "affiliations": [
+        "Galbot Inc.",
+        "Peking University"
+      ],
+      "name": "HE WANG"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University",
+        "Galbot Inc.",
+        "Shanghai Qi Zhi Institute"
+      ],
+      "name": "Li Yi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对随 speech 生成贴切手势时数据稀疏、模型只抄历史动作而忽略声音、真机易碰撞的问题，RoboGesture 用分层声音语义对齐加连续扩散生成加实时安全过滤，在 BEAT 与新测试集及 Unitree G1 真机上实现更同步、更贴切、碰撞接近于零的流式交互，代价是依赖千小时级半合成数据与上游语音时延。",
+  "originalTitle": "RoboGesture: Real-Time Semantic-aligned Co-Speech Gestures Generation for Humanoid Interaction",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-5133",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9008.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "让人形机器人边说话边打手势：实时语义对齐与安全执行的完整环路",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/5133",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ac174bb226798cf598b16e1e5a97b1be5a005e3315ca07be64752d17ee2426fd"
+}

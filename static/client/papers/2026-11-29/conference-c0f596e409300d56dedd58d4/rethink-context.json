@@ -1,0 +1,50 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "多模态情感极性分析",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "PCA Lab, School of Computer Science and Engineering, Nanjing University of"
+      ],
+      "name": "Jindi Bao"
+    },
+    {
+      "affiliations": [
+        "PCA Lab, School of Computer Science and Engineering, Nanjing University of"
+      ],
+      "name": "Jianjun Qian"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science and Software Engineering, Hohai University"
+      ],
+      "name": "Mengkai Yan"
+    },
+    {
+      "affiliations": [
+        "PCA Lab, School of Computer Science and Engineering, Nanjing University of",
+        "PCA Lab, School of Intelligence Science and Technology, Nanjing University"
+      ],
+      "name": "Jian Yang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对不确定模态缺失下直接融合会污染完整表示的问题，PRLF 以置信度与费舍尔信息自适应选出主导模态并经 4 轮渐进对齐精炼辅助模态，在三数据集高缺失下衰减最慢，但代价是额外迭代计算且缺乏延迟与统计稳健性报告。",
+  "originalTitle": "Progressive Representation Learning for Multimodal Sentiment Analysis with Incomplete Modalities",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4858",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7751.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "缺失模态下先判可信再逐步对齐的情感分析框架",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4858",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "13094b1d6796bb46c4d7f06bc1634ba07c16dfcb1bcdd5e1f39dd356218bb7c7"
+}

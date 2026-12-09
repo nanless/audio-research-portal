@@ -1,0 +1,43 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "域泛化",
+    "primaryTask": "语音驱动手势生成",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Italian Institute of Technology, Genoa, Italy"
+      ],
+      "name": "Ariel Gjaci"
+    },
+    {
+      "affiliations": [
+        "University of Genoa, Genoa, Italy"
+      ],
+      "name": "Antonio Sgorbissa"
+    },
+    {
+      "affiliations": [
+        "Italian Institute of Technology, Genoa, Italy"
+      ],
+      "name": "Vittorio Murino"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对同一说话人同时出现在训练与测试时文化效应易被个人风格混杂的问题，SICAGE 以 TED4C-L 数据为基础学习说话人无关的文化嵌入并条件化实时扩散生成器 ALaDiT，最强证据是 Fishr 条件在同一生成器下取得真实感 1.03 与文化分类 44.61 的块内最优及人工总体 6.06 对 5.65 与文化匹配 6.16 对 5.81 的显著优势，代价是多样性并非最高且结论依赖粗粒度国家标签与 9 关节点等明确假设。",
+  "originalTitle": "SICAGE: Speaker-Independent Culture-Aware Gesture Generation using TED4C-L Dataset",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4963",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8226.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "说话人无关的文化感知手势生成：数据表示与实时扩散的协同",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4963",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4658ba1a8ed8f3639f2ad2bec47314296bb692de6d44b87bae6128ac38288ebc"
+}

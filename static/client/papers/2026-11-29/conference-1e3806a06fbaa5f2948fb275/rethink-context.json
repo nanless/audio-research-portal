@@ -1,0 +1,43 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "偏好优化",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Ami Baid"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Zihui Xue"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Kristen Grauman"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对视频线索压制真实音频证据导致的幻听问题，本文提出沿输出对比与输入对比双轴构造交换音轨偏好并只微调音频投影层的 ACPO ，在音频字幕 CIDEr （×100 计）由 27.9 提高到 43.6 与音频幻觉 F1 为 80.4（原文未标百分号）上取得领先，代价是视频字幕小幅回落且短促微弱声音仍会漏检。",
+  "originalTitle": "Don't Let the Video Speak: Audio-Contrastive Preference Optimization for Audio-visual Language Models",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4991",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8339.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "不让视频替声音做主：音频对比偏好优化缓解跨模态幻觉",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4991",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "64a33161fb941dba437e194260ddb9bbba60aad1411e9c722e02a6047871ca69"
+}

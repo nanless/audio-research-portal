@@ -1,0 +1,57 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Yonsei University, Seoul, Republic of Korea",
+        "TheFamiliarLab, Toronto, Canada"
+      ],
+      "name": "Mingi Kwon"
+    },
+    {
+      "affiliations": [
+        "Seoul National University, Seoul, Republic of Korea"
+      ],
+      "name": "Joonghyuk Shin"
+    },
+    {
+      "affiliations": [
+        "Yonsei University, Seoul, Republic of Korea",
+        "TheFamiliarLab, Toronto, Canada"
+      ],
+      "name": "Jaeseok Jeong"
+    },
+    {
+      "affiliations": [
+        "Seoul National University, Seoul, Republic of Korea"
+      ],
+      "name": "Jaesik Park"
+    },
+    {
+      "affiliations": [
+        "Yonsei University, Seoul, Republic of Korea"
+      ],
+      "name": "Youngjung Uh"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对说话人头与语音长期分开建模导致的同步缺失，JAM-Flow 以一半联合注意力加旋转位置对齐与非对称遮罩连接 F5-TTS 与 LivePortrait 口部子空间并以修复式流匹配联合训练，在配音说话人相似度取得 0.410 最高值的同时以词错误率与同步客观分让位于专用模型。",
+  "originalTitle": "JAM-Flow: Joint Audio-Motion Synthesis with Flow Matching",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-5470",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10841.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语音与唇动如何在同一流匹配模型中联合生成与相互调节",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/5470",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "25558f99243b9c521cc142aded60ee62c3e99e069ddf095db24b24894d9aff47"
+}

@@ -1,0 +1,45 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "说话人分离标注",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tongyi Lab Alibaba Group"
+      ],
+      "name": "Detao Bai"
+    },
+    {
+      "affiliations": [
+        "Tongyi Lab Alibaba Group"
+      ],
+      "name": "Xihan Wei"
+    },
+    {
+      "affiliations": [
+        "Shenzhen University of Advanced Technology",
+        "Guangdong Provincial Key Laboratory of Computility Microelectronics",
+        "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences"
+      ],
+      "name": "Zhiheng Ma"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对全模态大模型靠静态视觉捷径回避音视对齐的问题，本文提出以自然语言视觉注册为输入的 VR-SDR 范式与双流 HumanOmni-Speaker 模型，用 25 fps 每帧 6 个令牌的视觉增量编码器将说话人定位错误率降至 0.8% 并把困难集整体任务做到 47.1% 与 28.5% ，代价是令牌增加约 38% 与显存耗时同步上升且多人重叠仍显著退化。",
+  "originalTitle": "HumanOmni-Speaker: Identifying Who said What and When",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-6180",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6777.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "谁在何时说了什么：高频视觉增量如何支撑说话人绑定",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/spotlight/6180",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "604b33f9635b69c717be59096123e915dfad86eff164d1428f531b07b7c7745b"
+}

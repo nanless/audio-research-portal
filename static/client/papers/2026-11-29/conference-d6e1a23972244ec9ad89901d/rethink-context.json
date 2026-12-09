@@ -1,0 +1,67 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "光学乐谱识别",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Carlos Penarrubia"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Antonio Rios-Vila"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Eliseo Fuentes-Martinez"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Juan Martinez-Sevilla"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Francisco Castellanos"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "María Alfaro-Contreras"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jorge Calvo-Zaragoza"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对通用视觉编码器难以表示乐谱符号结构的问题，MuSViT 以掩码自编码在 9,700,000 页乐谱上预训练 ViT 编码器，在全页转录与符号检测上大幅超越通用编码器与专用最优方法，代价是两阶段课程预训练依赖与谱表微调仍未超越最优。",
+  "originalTitle": "MuSViT: A Foundation Vision Model for Sheet Music Representation",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4829",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7632.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "MuSViT 面向乐谱图像的基础视觉表示模型",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4829",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "59fa54a509434196f6ddfd7b4fbc01528d2966bbcbfb21c470ce2f39ff954194"
+}

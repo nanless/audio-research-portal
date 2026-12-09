@@ -1,0 +1,73 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 7.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yaofeng Su"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yuming Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Zeyue Xue"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jie Huang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Siming Fu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Haoran Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Haoyang Huang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Nan Duan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对双向联合音画扩散因整段注意力导致首块延迟高达约 197 s 而无法实时的问题，OmniForcing 以 1 秒宏块对齐、全局前缀、音频汇聚词元配合恒等旋转位置编码约束与联合自我强制蒸馏将 LTX-2 蒸馏为块因果流式引擎，在 JavisBench 上以约 5.7 s 完成 5 秒生成并以 0.322 的 CLIP 与 0.392 的 DeSync 接近教师，代价是因果感受野受限带来的轻微一致性差距与对特定编码器帧率的强绑定。",
+  "originalTitle": "OmniForcing: Unleashing Real-time Joint Audio-Visual Generation",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-5147",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9084.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "从离线双流扩散到实时音画流：OmniForcing 因果蒸馏解读",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/5147",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f6906c0799547070cc6ec60873d75cba696c183cd7d39aafedfe348324723da8"
+}

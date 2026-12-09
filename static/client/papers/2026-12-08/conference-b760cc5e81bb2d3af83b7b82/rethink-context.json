@@ -1,0 +1,57 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "一致性模型与少步蒸馏",
+    "primaryTask": "音频驱动三维对象生成",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Electronic and Computer Engineering, Peking University, Shenzhen",
+        "Pengcheng Laboratory, Shenzhen, China"
+      ],
+      "name": "Zhongyuan Zhao"
+    },
+    {
+      "affiliations": [
+        "School of Electronic and Computer Engineering, Peking University, Shenzhen",
+        "Pengcheng Laboratory, Shenzhen, China"
+      ],
+      "name": "Zhihao Li"
+    },
+    {
+      "affiliations": [
+        "Pengcheng Laboratory, Shenzhen, China"
+      ],
+      "name": "Qing Li"
+    },
+    {
+      "affiliations": [
+        "Pengcheng Laboratory, Shenzhen, China"
+      ],
+      "name": "Leidong Fan"
+    },
+    {
+      "affiliations": [
+        "Pengcheng Laboratory, Shenzhen, China"
+      ],
+      "name": "KANGLIN LIU"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对扩散方法多步采样延迟与回归方法过平滑的矛盾，MeanTalker 以双时间变换器渐进学习平均速度并以几何感知双空间约束拉直轨迹，在 TFHP 上以 NFE 1 与 RTF 0.004 实现 LVE 7.88 mm 与主观三项最高，代价是依赖 FLAME 拓扑与参考风格且消融中 FDD 未能最优。",
+  "originalTitle": "MeanTalker: Efficient and Expressive Speech-Driven 3D Facial Animation via Geometric-Aware Mean Flow",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-5577",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/11497.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语音到三维人脸动作的一步生成如何兼顾同步精度与实时性",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/5577",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "66fd817eef70501cc36dbcce71c8e00f8c4e25ef2e381e071333b76fc25122d5"
+}

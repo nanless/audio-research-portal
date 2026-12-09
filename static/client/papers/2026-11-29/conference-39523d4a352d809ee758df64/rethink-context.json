@@ -1,0 +1,61 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "音频编辑",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "LTCI, Télécom Paris, Institut Polytechnique de Paris"
+      ],
+      "name": "Hugo Malard"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Gael Le Lan"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Daniel Wong"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "David Alon"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "YI-CHIAO WU"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Sanjeel Parekh"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对视频引导下失衡混音难以用一对一映射建模的问题，本文提出融合音频感知适配器与展开监督的条件流匹配模型 VisAH-FM ，在 Muddy Mix 上全部六项指标超越判别式基线并在人工听测中获胜，代价是四步迭代与大条件编码器的额外开销。",
+  "originalTitle": "Conditional Flow Matching for Visually-Guided Acoustic Highlighting",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4418",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5822.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "条件流匹配如何实现视觉引导的声学高亮",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4418",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "242c3128eface275c7e7620815233fe970ab70c8e80e0fae5f6c866be5098f8f"
+}

@@ -1,0 +1,38 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型压缩",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University, Shanghai, China",
+        "Tongji University, Shanghai, China"
+      ],
+      "name": "Bingzhou Li"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University, Shanghai, China"
+      ],
+      "name": "Tao Huang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对全模态长序列固定窗口压缩打碎语义转折的问题，DASH 以音频余弦突变为锚点做动态分块与三信号融合，在 25% 保留下追平既有方法 35% 的精度并实现 3.5 倍以上预填充加速，代价是依赖时间共配柔性先验与特定基座验证。",
+  "originalTitle": "DASH: Dynamic Audio-Driven Semantic Chunking for Efficient Omnimodal Token Compression",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4843",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7683.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "音频边界如何引导全模态词元压缩保持叙事连续",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4843",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "5ecc4b11c8a4a0ffff1f90de838c1161f2de0593fd1de54df5c98e7591d4cc3c"
+}

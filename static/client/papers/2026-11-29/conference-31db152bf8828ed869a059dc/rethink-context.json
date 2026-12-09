@@ -1,0 +1,92 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computing, Imperial College London, UK"
+      ],
+      "name": "Junhao Song"
+    },
+    {
+      "affiliations": [
+        "Department of Earth Science & Engineering, Imperial College London, UK"
+      ],
+      "name": "Lluis Guasch"
+    },
+    {
+      "affiliations": [
+        "Mohamed bin Zayed University of Artificial Intelligence, UAE"
+      ],
+      "name": "Xilin He"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, Heriot-Watt University, UK"
+      ],
+      "name": "zhongyu yang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, Northumbria University, UK"
+      ],
+      "name": "Yingfang Yuan"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science & Software Engineering, Shenzhen University, China"
+      ],
+      "name": "Weicheng Xie"
+    },
+    {
+      "affiliations": [
+        "School of Artificial Intelligence, Shenzhen University, China",
+        "Guangdong Provincial Key Laboratory of Intelligent Information Processing, Shenzhen University, China"
+      ],
+      "name": "Linlin Shen"
+    },
+    {
+      "affiliations": [
+        "School of Engineering and Design, Hunan Normal University, China"
+      ],
+      "name": "Lin Haijun"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, University of Oxford, UK"
+      ],
+      "name": "Shizhe Liu"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, Heriot-Watt University, UK"
+      ],
+      "name": "Wei Pang"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, University of Exeter, UK"
+      ],
+      "name": "Siyang Song"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对真实双人互动数据采集昂贵且现有方法依赖预设音频文本或单侧反应的问题，CHAT 以文本对话生成加互动音频精修加互动面部精修从单个提示合成双人音视频，并在 1,000 个样本评测与 60 人主观评测中取得同步与互动指标最优，代价是多模型级联推理缓慢且视觉质量部分指标仅列第二。",
+  "originalTitle": "Conversational Human Audio-visual Talking Dialogue Generation",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4941",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8120.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "单文本提示生成双人互动音视频对话的 CHAT 框架解读",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4941",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0e1bf2ea660812ae4719d8a9046e1e0f5f26b2b1cd084b729fc1da9ddd6a451e"
+}

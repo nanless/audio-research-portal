@@ -1,0 +1,55 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "测试时自适应",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The University of Texas at Dallas, Richardson, TX 75080, USA"
+      ],
+      "name": "Sarthak Kumar Maharana"
+    },
+    {
+      "affiliations": [
+        "Dolby Laboratories, Inc., San Francisco, CA 94103, USA"
+      ],
+      "name": "Akshay Mehra"
+    },
+    {
+      "affiliations": [
+        "Dolby Laboratories, Inc., San Francisco, CA 94103, USA"
+      ],
+      "name": "Bhavya Ramakrishna"
+    },
+    {
+      "affiliations": [
+        "The University of Texas at Dallas, Richardson, TX 75080, USA"
+      ],
+      "name": "Yunhui Guo"
+    },
+    {
+      "affiliations": [
+        "Dolby Laboratories, Inc., San Francisco, CA 94103, USA"
+      ],
+      "name": "Guan-Ming Su"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对无源数据的声画连续测试时适应问题，利用融合层参数的跨任务可迁移性提出带共享缓冲的选择性检索方法，在单模态与双模态破坏下提升准确率并把源域遗忘控制在 2.9% 以内，代价是需要维护统计量与缓冲合并开销。",
+  "originalTitle": "Audio-Visual Continual Test-Time Adaptation without Forgetting",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4051",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4294.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "连续变化的声画环境中如何适应而不遗忘源知识",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4051",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "5e28ef0c0780e60be6e0863f1735609e42aabcd5412bade4b2864bb6625df32f"
+}

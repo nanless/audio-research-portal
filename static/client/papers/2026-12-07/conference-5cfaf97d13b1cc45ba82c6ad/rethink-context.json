@@ -1,0 +1,79 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "一致性模型与少步蒸馏",
+    "primaryTask": "音乐驱动演奏动作生成",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Renmin University of China, Beijing, China"
+      ],
+      "name": "Kaixing Yang"
+    },
+    {
+      "affiliations": [
+        "Malou Tech Inc, Plano, Texas, USA"
+      ],
+      "name": "Xulong Tang"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China, Beijing, China"
+      ],
+      "name": "Ziqiao Peng"
+    },
+    {
+      "affiliations": [
+        "Wuhan University, Wuhan, China"
+      ],
+      "name": "Xiangyue Zhang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China"
+      ],
+      "name": "Chubin Chen"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China, Beijing, China"
+      ],
+      "name": "xukun zhou"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China, Beijing, China"
+      ],
+      "name": "Puwei Wang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China"
+      ],
+      "name": "Hongyan Liu"
+    },
+    {
+      "affiliations": [
+        "Renmin University of China, Beijing, China"
+      ],
+      "name": "Jun He"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "FlowerDance 针对音乐到舞蹈生成在严格效率预算下难以兼顾质量与速度的问题，以 MeanFlow 少步采样加物理一致性约束协同轻量双向 Mamba 非自回归架构，在 FineDance 上取得 FIDk 29.73 与 BAS 0.232 并以 63M 参数达到 10,240 帧下 4,145 FPS 的效率，代价是单步生成仍会崩溃且部分几何指标未居首位。",
+  "originalTitle": "FlowerDance: MeanFlow for Efficient and Refined 3D Dance Generation",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4239",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5049.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "FlowerDance 以区间平均速度与双向状态空间实现高效精致的音乐到舞蹈生成",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4239",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "486d16306d602dc4554d7650116da8dcbe642a691f2fb20bb85711a0a56abddf"
+}

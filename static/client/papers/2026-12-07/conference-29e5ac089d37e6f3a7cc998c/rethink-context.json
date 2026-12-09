@@ -1,0 +1,98 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "音频理解",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications, Beijing, P.R. China"
+      ],
+      "name": "Zicheng Kong"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications, Beijing, P.R. China"
+      ],
+      "name": "Dehua Ma"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications, Beijing, P.R. China",
+        "ShiFang Technology Inc., Hangzhou, P.R. China"
+      ],
+      "name": "Zhenbo Xu"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications, Beijing, P.R. China"
+      ],
+      "name": "Anwen Yang"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications, Beijing, P.R. China"
+      ],
+      "name": "Yiwei Ru"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, P.R. China"
+      ],
+      "name": "Haoran Wang"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications, Beijing, P.R. China"
+      ],
+      "name": "Zixuan Zhou"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications, Beijing, P.R. China"
+      ],
+      "name": "Fuqing Bie"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications, Beijing, P.R. China"
+      ],
+      "name": "Liuyu Xiang"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications, Beijing, P.R. China"
+      ],
+      "name": "Huijia Wu"
+    },
+    {
+      "affiliations": [
+        "Institute of Artificial Intelligence (TeleAI), China Telecom, P.R. China"
+      ],
+      "name": "Jian Zhao"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications, Beijing, P.R. China"
+      ],
+      "name": "Zhaofeng He"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多模态奖励模型信号粗糙且音频监督稀缺的问题，Omni-RRM 以双教师一致性自动合成 41.0k 条五维度解释监督并经监督微调加组相对策略优化精炼，在视频 80.2% 与音频 66.8% 等 5 基准均值 70.4% 接近专有模型，代价是结构化解码与锦标赛比较带来额外推理开销且图像首列仍未登顶。",
+  "originalTitle": "Omni-RRM: Advancing Omni Reward Modeling via Automatic Rubric-Grounded Preference Synthesis",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4833",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7646.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "基于评分细则的多模态奖励模型：自动合成偏好与两阶段精炼",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4833",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "33cf015bc9e9f8f10ea22a1554d7eda84549b8c01d46e355dd1bd56e47d9f645"
+}

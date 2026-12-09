@@ -1,0 +1,86 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自回归模型",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前25%",
+    "score": 7.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Chengyao Wang"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Zhisheng Zhong"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Bohao PENG"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Senqiao Yang"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Yuqi Liu"
+    },
+    {
+      "affiliations": [
+        "Hong Kong University of Science and Technology"
+      ],
+      "name": "Haokun GUI"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Bin Xia"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Jingyao Li"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Bei Yu"
+    },
+    {
+      "affiliations": [
+        "Hong Kong University of Science and Technology",
+        "SmartMore"
+      ],
+      "name": "Jiaya Jia"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对文本与语音速率失配导致的长理解失 coherence 与长生成漂移，MGM-Omni 以多模态大模型加语音模型的双轨结构配合双编码器与分块并行解码，在约 400,000 小时音频上实现 60 分钟级理解与 10 分钟级零样本克隆，代价是并行加速带来轻微错率上升且尚缺人工听测与极长交互验证。",
+  "originalTitle": "MGM-Omni: Scaling Omni LLMs to Personalized Long-Horizon Speech",
+  "paperId": "conference:eccv:2026:conference-paper-id:eccv2026-4836",
+  "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7663.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "MGM-Omni：用脑嘴分轨实现长时理解与个性化长语音生成",
+  "recordUrl": "https://eccv.ecva.net/virtual/2026/poster/4836",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "12176c1de8fe73449c02fb74c24a7a3f5200c0c3bd6feca520ba417a80ca1375"
+}
