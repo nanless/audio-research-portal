@@ -474,10 +474,15 @@ test('P2 Blog UI enhances executive abstract, compact authors, collapsible third
   assert.ok(!partialRoadmapOutsideCode.includes('**'), 'escaped double star must split via <span>*</span>* so hugo --minify never emits **');
   assert.ok(partialRoadmapOutsideCode.includes('＄100'), 'roadmap link displays fullwidth ＄100 for source-escaped \\$100 heading');
 
-  // Mixed resources: primary kept in .primary-resources-list, 3 third-party folded into details.third-party-resources
+  // Mixed resources: primary + 论文所列链接 kept directly visible in .primary-resources-list, only explicit 第三方资源 folded
   assert.match(explicitHtml, /class=["']?primary-resources-list["']?/);
-  assert.match(explicitHtml, /<details class=["']?third-party-resources["']?><summary>论文提及的参考基线与第三方链接（共 3 项）<\/summary>/);
+  const primaryListHtml = explicitHtml.match(/<ul class=["']?primary-resources-list["']?[^>]*>[\s\S]*?<\/ul>/)?.[0] || '';
+  assert.match(primaryListHtml, /论文所列链接：/);
+  assert.match(explicitHtml, /<details class=["']?third-party-resources["']?><summary>论文提及的参考基线与第三方链接（共 2 项）<\/summary>/);
   assert.doesNotMatch(explicitHtml, /<details[^>]*class=["']?third-party-resources["']?[^>]*\bopen\b/);
+  // Duplicate opening English title blockquote is suppressed inside #article-body (already shown in page hero)
+  const explicitBody = explicitHtml.match(/<div[^>]*id=["']?article-body["']?[^>]*>([\s\S]*?)<\/div>\s*<\/div>/)?.[1] || '';
+  assert.doesNotMatch(explicitBody, /英文题目：/);
 
   // Explicit `paper_digest_reader_sections` (both camelCase `roleLabel` and `kind: limitation` fallback!)
   assert.match(explicitHtml, /class=["']?reader-section-roadmap["']?/);

@@ -1646,9 +1646,8 @@ body, body.list {
   border-radius: 0;
 }
 
-.research-article .audio-spec-quick-card {
+.research-main .post-content a.audio-spec-jump-pill {
   box-shadow: var(--rw-shadow-xs);
-  border-radius: var(--rw-radius-xs) var(--rw-radius-xs) var(--rw-radius-md) var(--rw-radius-md);
 }
 
 .research-article .reader-section-roadmap {
@@ -2036,14 +2035,14 @@ body, body.list {
 }
 
 /* --------------------------------------------------------------------------
-   4. Daily Edition Controls Flush 4-Column Row
+   4. Daily & Conference Edition Controls Flush 5-Column Row
    -------------------------------------------------------------------------- */
-@media (min-width: 901px) {
+@media (min-width: 1060px) {
   .daily-edition__controls {
     display: grid;
-    grid-template-columns: minmax(220px, 1.8fr) minmax(135px, 1fr) minmax(135px, 1fr) auto;
+    grid-template-columns: minmax(190px, 1.55fr) repeat(3, minmax(115px, 1fr)) auto;
     align-items: end;
-    gap: 12px;
+    gap: 10px 12px;
   }
   .daily-edition__controls > #daily-edition-clear {
     white-space: nowrap;

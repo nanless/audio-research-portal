@@ -1,22 +1,26 @@
 {{- $metadata := partial "research_metadata.html" . -}}
-{{- if eq $metadata.pageType "daily" -}}
-<section class="daily-edition" id="daily-edition-tools" data-page-type="daily" data-pagefind-ignore="all" aria-labelledby="daily-edition-title" hidden>
+{{- $isDaily := eq $metadata.pageType "daily" -}}
+{{- $isConf := eq $metadata.pageType "conference" -}}
+{{- if or $isDaily $isConf -}}
+{{- $scope := cond $isConf "本届" "本期" -}}
+<section class="daily-edition" id="daily-edition-tools" data-page-type="{{ $metadata.pageType }}" data-pagefind-ignore="all" aria-labelledby="daily-edition-title" hidden>
   <div class="daily-edition__header">
-    <div><p class="daily-edition__eyebrow">本期全量目录</p><h2 id="daily-edition-title">本期论文检索</h2></div>
-    <a class="rw-action" href="#article-body">连续阅读完整日报 ↓</a>
+    <div><p class="daily-edition__eyebrow">{{ $scope }}全量目录</p><h2 id="daily-edition-title">{{ $scope }}论文检索</h2></div>
+    <a class="rw-action" href="#article-body">{{ if $isConf }}连续阅读完整汇总 ↓{{ else }}连续阅读完整日报 ↓{{ end }}</a>
   </div>
-  <p class="daily-edition__intro">查找本期全部论文，直达正文或独立长文。</p>
+  <p class="daily-edition__intro">按关键词、研究方向或阅读分档检索{{ $scope }}全部论文，直达正文或独立长文。</p>
   <div class="daily-edition__controls">
-    <label class="daily-edition__field" for="daily-edition-query"><span>搜索本期</span><input id="daily-edition-query" type="search" placeholder="题目、方向或 arXiv 编号" autocomplete="off" maxlength="200" aria-controls="daily-edition-results"></label>
+    <label class="daily-edition__field" for="daily-edition-query"><span>搜索{{ $scope }}</span><input id="daily-edition-query" type="search" placeholder="{{ if $isConf }}题目、方向、英文名或论文编号{{ else }}题目、方向或 arXiv 编号{{ end }}" autocomplete="off" maxlength="200" aria-controls="daily-edition-results"></label>
     <label class="daily-edition__field" id="daily-edition-task-field" for="daily-edition-task"><span>研究方向</span><select id="daily-edition-task" aria-controls="daily-edition-results"><option value="">全部方向</option></select></label>
-    <label class="daily-edition__field" for="daily-edition-sort"><span>排列方式</span><select id="daily-edition-sort" aria-controls="daily-edition-results"><option value="original">本期原顺序</option><option value="score">本站评分降序</option></select></label>
+    <label class="daily-edition__field" id="daily-edition-tier-field" for="daily-edition-tier"><span>阅读分档</span><select id="daily-edition-tier" aria-controls="daily-edition-results"><option value="">全部分档</option><option value="high">精读必看（≥8.0）</option><option value="focus">重点关注（7.0–7.9）</option><option value="skim">速览参考（&lt;7.0）</option></select></label>
+    <label class="daily-edition__field" for="daily-edition-sort"><span>排列方式</span><select id="daily-edition-sort" aria-controls="daily-edition-results"><option value="original">{{ $scope }}原顺序</option><option value="score">本站评分降序</option></select></label>
     <button class="rw-action" id="daily-edition-clear" type="button">恢复全部</button>
   </div>
   <p class="daily-edition__status" id="daily-edition-status" role="status" aria-live="polite" aria-atomic="true"></p>
   <details class="daily-edition__directory" id="daily-edition-directory">
-    <summary class="daily-edition__summary" id="daily-edition-summary">浏览本期完整目录</summary>
-    <ol class="daily-edition__list" id="daily-edition-results" aria-label="本期论文检索结果"></ol>
-    <p class="daily-edition__empty" id="daily-edition-empty" hidden>本期没有匹配的论文。请换个关键词，或选择“恢复全部”。</p>
+    <summary class="daily-edition__summary" id="daily-edition-summary">浏览{{ $scope }}完整目录</summary>
+    <ol class="daily-edition__list" id="daily-edition-results" aria-label="{{ $scope }}论文检索结果"></ol>
+    <p class="daily-edition__empty" id="daily-edition-empty" hidden>{{ $scope }}没有匹配的论文。请换个关键词，或选择“恢复全部”。</p>
     <button class="rw-action daily-edition__more" id="daily-edition-more" type="button" aria-controls="daily-edition-results" hidden>显示更多论文</button>
   </details>
 </section>

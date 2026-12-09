@@ -57,6 +57,11 @@ test('reader presentation preserves heading anchors and code, and repairs only t
   assert.equal((real.displayed.match(/<p class="compact-authors-line">/g) || []).length, 1);
   assert.equal((real.displayed.match(/<p class="compact-authors-note">/g) || []).length, 1);
   assert.equal((real.displayed.match(/<div class="scoring-audit-card">/g) || []).length, 1);
+  assert.doesNotMatch(real.displayed, /英文题目：/, 'duplicate opening English title matching header title is suppressed');
+  const expectedWithoutDupTitle = expected.replace(
+    /<blockquote>\n<p>英文题目：<em>CrossPhon-Tonal: Streamlining Cross-language Modeling for Forced Alignment in Low-resource Tonal Languages<\/em><\/p>\n<\/blockquote>\n/,
+    ''
+  );
   const unwrappedReal = real.displayed
     .replace(
       /<p class="compact-authors-line"><strong>论文作者：<\/strong>Hongchen Wu · Yixin Gu<\/p>\n<p class="compact-authors-note">注：原论文会议 PDF 未提供可逐人可靠绑定的机构上标。<\/p>/,
@@ -66,7 +71,7 @@ test('reader presentation preserves heading anchors and code, and repairs only t
     .replace(/<div class="scoring-audit-card">\n([\s\S]*?)\n<\/div>/, '$1')
     .replace(/\n<div class="reader-section-roadmap">\n[\s\S]*?\n<\/div>/, '')
     .replace(/<p class="reader-section-kicker"><span class="reader-role-pill">[^<]+<\/span><\/p>\n/g, '');
-  assert.equal(unwrappedReal, expected);
+  assert.equal(unwrappedReal, expectedWithoutDupTitle);
   for (const file of ['posts/other.md', 'posts/drift.md']) {
     const r = read(file);
     assert.match(r.displayed, /href="0,0,0"/);
@@ -107,6 +112,7 @@ test('reader presentation preserves heading anchors and code, and repairs only t
   const changed = read(key);
   assert.equal(changed.rawSHA, real.rawSHA);
   assert.match(changed.displayed, /href="0,0,0"/);
+  assert.match(changed.displayed, /英文题目：/, 'English title is preserved when header title differs');
 });
 
 test('an empty paper has a real body destination and honest source-only download labels', t => {

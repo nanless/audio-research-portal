@@ -152,7 +152,7 @@ test('Track 13.2: compacts conference PDF unbound authors (3 inline, 10 folded) 
   assert.match(apdf, /<p class="compact-authors-note">注：原论文 PDF 未提供可逐人可靠绑定的机构上标。<\/p>/);
 });
 
-test('Track 13.2: historical direct conference page with 论文资源 gets Demo CTA + folded third-party resources + quick spec card', () => {
+test('Track 13.2: historical direct conference page with 论文资源 gets Demo CTA + 1-line spec jump pill + direct 论文所列链接 + folded explicit 第三方资源', () => {
   const rendered = renderFixturePosts({
     'posts/hist-direct-conf.md': [
       '---',
@@ -170,8 +170,9 @@ test('Track 13.2: historical direct conference page with 论文资源 gets Demo 
       '## 🔗 论文资源',
       '',
       '- 演示资源：<https://example.org/audio-demo/>（链接可访问（HTTP 200）；含 6 条试听样本（已验证可访问））',
-      '- 论文所列链接：<https://github.com/baseline/repo-a>（链接可访问（HTTP 200））',
-      '- 论文所列链接：<https://github.com/baseline/repo-b>（链接可访问（HTTP 200））',
+      '- 论文所列链接：<https://github.com/author/causal-se>（链接可访问（HTTP 200））',
+      '- 第三方资源：<https://github.com/baseline/repo-a>（链接可访问（HTTP 200））',
+      '- 第三方资源：<https://github.com/baseline/repo-b>（链接可访问（HTTP 200））',
       '',
       '## 🧭 深度解读',
       '',
@@ -188,10 +189,15 @@ test('Track 13.2: historical direct conference page with 论文资源 gets Demo 
   });
 
   const body = extractArticleContent(rendered['posts/hist-direct-conf.md']);
-  assert.match(body, /class="audio-spec-quick-card"/);
+  assert.match(body, /class="audio-spec-quick-bar"/);
+  assert.doesNotMatch(body, /audio-spec-quick-card|audio-spec-grid/);
   assert.match(body, /class="audio-demo-cta-btn" href="https:\/\/example\.org\/audio-demo\/"/);
   assert.match(body, /含 6 条试听样本（已验证可访问）/);
-  assert.match(body, /<dt>音频信号与流式规格<\/dt><dd>16 kHz、10 ms 帧移、RTF 0\.07。<\/dd>/);
+  assert.match(body, /class="audio-spec-jump-pill" href="#-关键实现与复现规格">⚙️ 跳至 2 项复现规格 ↓<\/a>/);
+  assert.match(body, /class="implementation-specs-card"/);
+  assert.match(body, /<strong>音频信号与流式规格<\/strong>：16 kHz、10 ms 帧移、RTF 0\.07。/);
+  const primaryList = body.match(/<ul class="primary-resources-list">[\s\S]*?<\/ul>/)?.[0] || '';
+  assert.match(primaryList, /论文所列链接：/, '论文所列链接 must remain directly visible, never mislabeled as 第三方链接');
   assert.match(body, /<details class="third-party-resources"><summary>论文提及的参考基线与第三方链接（共 2 项）<\/summary>/);
   // Strictly v1.4.6 allowlist: no forbidden tags or HTML comments
   assert.doesNotMatch(body, /<(?:aside|section|article|button|svg|script|style|iframe)\b/i);

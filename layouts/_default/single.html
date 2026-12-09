@@ -2,7 +2,8 @@
 {{- $metadata := partial "research_metadata.html" . }}
 {{- $isDaily := eq $metadata.pageType "daily" }}
 {{- $isTask := $metadata.isConferenceTask }}
-{{- $isConferenceSummary := and (eq $metadata.pageType "conference") (not $isTask) }}
+{{- $isConference := eq $metadata.pageType "conference" }}
+{{- $isConferenceSummary := and $isConference (not $isTask) }}
 {{- $isPaper := eq $metadata.pageType "paper" }}
 {{- $isResearchPage := eq .Section "posts" }}
 {{- $hasVerifiedTags := gt (len (partial "tag_valid_records.html" .)) 0 }}
@@ -113,7 +114,7 @@
 
     <div class="research-main">
       {{- if $isDaily }}{{ partial "daily_podcast_player.html" . }}{{ end }}
-      {{- if $isDaily }}{{ partial "daily_edition_tools.html" . }}{{ end }}
+      {{- if or $isDaily $isConference }}{{ partial "daily_edition_tools.html" . }}{{ end }}
       {{- if $isPaper }}{{ partial "paper_toolbar.html" . }}{{ end }}
       {{- $isHidden := (.Param "cover.hiddenInSingle") | default (.Param "cover.hidden") | default false }}
       {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $isHidden) }}
@@ -226,9 +227,11 @@
 <script defer src="{{ $figureScript.RelPermalink }}" integrity="{{ $figureScript.Data.Integrity }}" crossorigin="anonymous"></script>
 {{- $tableScript := resources.Get "js/table-workbench.js" | minify | fingerprint }}
 <script defer src="{{ $tableScript.RelPermalink }}" integrity="{{ $tableScript.Data.Integrity }}" crossorigin="anonymous"></script>
-{{- if $isDaily }}
+{{- if or $isDaily $isConference }}
 {{- $dailyScript := resources.Get "js/daily-edition.js" | minify | fingerprint }}
 <script defer src="{{ $dailyScript.RelPermalink }}" integrity="{{ $dailyScript.Data.Integrity }}" crossorigin="anonymous"></script>
+{{- end }}
+{{- if $isDaily }}
 {{- $podcastScript := resources.Get "js/podcast-player.js" | minify | fingerprint }}
 <script defer src="{{ $podcastScript.RelPermalink }}" integrity="{{ $podcastScript.Data.Integrity }}" crossorigin="anonymous"></script>
 {{- end }}

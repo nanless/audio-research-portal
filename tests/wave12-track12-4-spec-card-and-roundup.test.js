@@ -139,6 +139,7 @@ test('Track 12.4: Audio quick-spec card, Demo CTA, collapsible 8+ authors, Daily
       '- **音频信号与流式规格**：采样率 `24kHz`，帧率 50 Hz，预算约 \\$100，支持 \\*\\*流式\\*\\* 推理与隐状态维度 \\(d_{\\text{model}} = 512\\)。',
       '- **训练数据与规模**：LibriTTS-R 585 小时。',
       '- **模型参数与结构**：约 95M 参数。',
+      '- **开源产物与协议状态**：代码仓库见 <https://github.com/audiolab/streamcodec>（Apache-2.0）。',
       ''
     ].join('\n'));
 
@@ -306,39 +307,43 @@ test('Track 12.4: Audio quick-spec card, Demo CTA, collapsible 8+ authors, Daily
     shardIndex(buildDir);
     exportDesktopDetails(buildDir, tmpRoot);
 
-    // 1. Paper A assertions
+    // 1. Paper A assertions: 1-line quick bar (Demo CTA + anchor jump pill to real specs card preserving <a href>)
     const fullHtml = fs.readFileSync(path.join(buildDir, 'posts/2026-11-24-paper-full-spec-2611-91001/index.html'), 'utf8');
-    assert.match(fullHtml, /class=["']?audio-spec-quick-card["']?/);
+    assert.match(fullHtml, /class=["']?audio-spec-quick-bar["']?/);
+    assert.doesNotMatch(fullHtml, /audio-spec-quick-card|audio-spec-grid/, 'cloned top spec card must be replaced by 1-line jump pill');
     assert.match(fullHtml, /class=["']?audio-demo-cta-btn["']?/);
     assert.match(fullHtml, /href=["']https:\/\/audiolab\.github\.io\/streamcodec\/\?v=1&amp;lang=zh["']/);
     assert.match(fullHtml, /含 6 条试听样本（已验证可访问）/);
-    assert.match(fullHtml, /<dl class=["']?audio-spec-grid["']?/);
-    assert.match(fullHtml, /<dt>音频信号与流式规格<\/dt>/);
-    assert.match(fullHtml, /<code>24kHz<\/code>/);
-    assert.match(fullHtml, /＄100/);
-    assert.match(fullHtml, /<span class=["']?katex["']?><span class=["']?katex-mathml["']?><math\b[^>]*>[\s\S]*?<annotation encoding="application\/x-tex">d_\{\\text\{model\}\} = 512<\/annotation>/, 'inline LaTeX in implementationSpecs must render via KaTeX SSR without plainify corruption');
+    assert.match(fullHtml, /class=["']?audio-spec-jump-pill["']?[^>]*href=["']?#[^"'>\s]+["']?[^>]*>⚙️ 跳至 4 项复现规格 ↓<\/a>/);
+    const jumpHref = fullHtml.match(/class=["']?audio-spec-jump-pill["']?[^>]*href=["']?#([^"'>\s]+)["']?/)?.[1];
+    assert.ok(jumpHref && fullHtml.includes(`id=${jumpHref}`) || fullHtml.includes(`id="${jumpHref}"`), 'jump pill must target real implementation specs heading ID');
+    const implCard = fullHtml.match(/<div class=["']?implementation-specs-card["']?[^>]*>[\s\S]*?<\/ul>\s*<\/div>/)?.[0] || '';
+    assert.ok(implCard, 'real implementation-specs-card must exist');
+    assert.match(implCard, /<code>24kHz<\/code>/);
+    assert.match(implCard, /href=["']?https:\/\/github\.com\/audiolab\/streamcodec["']?/, 'real implementation-specs-card must preserve <a href> links intact');
+    assert.match(implCard, /<span class=["']?katex["']?><span class=["']?katex-mathml["']?><math\b[^>]*>[\s\S]*?<annotation encoding="application\/x-tex">d_\{\\text\{model\}\} = 512<\/annotation>/, 'inline LaTeX in implementationSpecs must render via KaTeX SSR');
     assert.doesNotMatch(fullHtml, /href=["']https:\/\/short\.example\/s1["'][^>]*class=["']?audio-demo-cta-btn/, 'CTA must lift final redirected URL, not pre-redirect URL');
-    assert.match(fullHtml, /class=["']?implementation-specs-card["']?/);
     assert.match(fullHtml, /<details class=["']?compact-authors-details["']?><summary>论文作者（共 9 位，点击展开全部）<\/summary>/);
     assert.match(fullHtml, /class=["']?compact-authors-line["']?/);
 
     const demoOnlyHtml = fs.readFileSync(path.join(buildDir, 'posts/2026-11-24-paper-demo-only-2611-91004/index.html'), 'utf8');
-    assert.match(demoOnlyHtml, /<p class=["']?audio-spec-quick-title["']?><strong>在线试听演示<\/strong><\/p>/);
+    assert.match(demoOnlyHtml, /class=["']?audio-spec-quick-bar["']?/);
     assert.match(demoOnlyHtml, /href=["']?https:\/\/audiolab\.github\.io\/only-demo\/["']?/);
+    assert.doesNotMatch(demoOnlyHtml, /audio-spec-jump-pill/, 'demo-only paper without specs must not emit spec jump pill');
 
-    // CSS specificity & PaperMod override checks (P0-5, P0-6, P1-9, P2-4)
+    // CSS specificity & PaperMod override checks
     const portalCss = fs.readFileSync(path.join(BLOG_ROOT, 'assets/css/extended/zzzz-research-portal.css'), 'utf8');
     assert.match(portalCss, /\.research-main \.post-content a\.audio-demo-cta-btn\b/);
-    assert.match(portalCss, /\.audio-spec-item dt\s*\{[^}]*width:\s*auto;/);
-    assert.match(portalCss, /\.audio-spec-item dd\s*\{[^}]*width:\s*auto;[^}]*padding-inline-start:\s*0;/);
+    assert.match(portalCss, /\.research-main \.post-content a\.audio-spec-jump-pill\b/);
+    assert.match(portalCss, /\.research-article \.audio-spec-quick-bar\b/);
     assert.match(portalCss, /\.research-main \.post-content \.digest-spotlight-card > blockquote:first-of-type\b/);
     assert.match(portalCss, /break-inside:\s*avoid/);
 
     // 2. Paper B & C fail-closed assertions
     const noSpecHtml = fs.readFileSync(path.join(buildDir, 'posts/2026-11-24-paper-no-spec-2611-91002/index.html'), 'utf8');
-    assert.doesNotMatch(noSpecHtml, /audio-spec-quick-card|audio-demo-cta-btn|implementation-specs-card/);
+    assert.doesNotMatch(noSpecHtml, /audio-spec-quick-bar|audio-spec-jump-pill|audio-demo-cta-btn|implementation-specs-card/);
     const insecureHtml = fs.readFileSync(path.join(buildDir, 'posts/2026-11-24-paper-insecure-demo-2611-91003/index.html'), 'utf8');
-    assert.doesNotMatch(insecureHtml, /audio-spec-quick-card|audio-demo-cta-btn/);
+    assert.doesNotMatch(insecureHtml, /audio-spec-quick-bar|audio-spec-jump-pill|audio-demo-cta-btn/);
 
     // 3. Daily Roundup 2.0 Index assertions
     const indexHtml = fs.readFileSync(path.join(buildDir, 'posts/2026-11-24/index.html'), 'utf8');
@@ -408,13 +413,13 @@ test('Track 12.4: Audio quick-spec card, Demo CTA, collapsible 8+ authors, Daily
         'assert gate.format_gate_is_current_api_reader(fm), "Paper E must actually enter current_api_reader Hugo gate"',
         'issues = gate.validate_hugo_rendered_html_gate(build_dir, [{"path": str(gate_paper), "frontmatter": fm, "body": body}])',
         'assert issues == [], f"markdown_hugo_gate failed: {issues}"',
-        '# Also directly verify Paper A quick-spec-card fragment has zero math/emphasis issues ($100 -> ＄100, ** -> <span>*</span>*)',
+        '# Also directly verify Paper A quick-bar fragment has zero math/emphasis issues',
         'paper_a_html = Path(sys.argv[4]).read_text("utf-8")',
-        'm = re.search(r\'<div class="?audio-spec-quick-card"?[^>]*>.*?</dl>\\s*</div>\', paper_a_html, flags=re.S)',
-        'assert m, "audio-spec-quick-card must exist in Paper A HTML"',
-        'card_issues = gate.math_and_emphasis_issues(m.group(0), "paper-a-quick-card", rendered_html=True)',
-        'assert card_issues == [], f"quick-spec-card math/emphasis issues: {card_issues}"',
-        'assert "**" not in m.group(0), "quick-spec-card must not leak **"'
+        'm = re.search(r\'<div class="?audio-spec-quick-bar"?[^>]*>.*?</div>\', paper_a_html, flags=re.S)',
+        'assert m, "audio-spec-quick-bar must exist in Paper A HTML"',
+        'card_issues = gate.math_and_emphasis_issues(m.group(0), "paper-a-quick-bar", rendered_html=True)',
+        'assert card_issues == [], f"quick-bar math/emphasis issues: {card_issues}"',
+        'assert "**" not in m.group(0), "quick-bar must not leak **"'
       ].join('\n');
       execFileSync('python3', [
         '-c', py, gateScript, buildDir,

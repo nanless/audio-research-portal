@@ -211,8 +211,12 @@ test('Chinese composition input waits for committed text before changing the dir
   assert.equal(f2.nodes['daily-edition-directory'].open, true);
   assert.equal(f2.nodes['daily-edition-results'].children.length, 1);
 });
-test('conference and incomplete/ambiguous editions keep their original page with enhancement hidden', () => {
-  assert.equal(browser({ kind: 'conference' }).mounted, null);
+test('conference editions mount cleanly while non-edition types and incomplete/ambiguous editions stay hidden', () => {
+  const conf = browser({ kind: 'conference' });
+  assert.ok(conf.mounted, 'conference aggregate should mount interactive filter bar');
+  assert.equal(conf.nodes['daily-edition-tools'].hidden, false);
+  assert.equal(conf.nodes['daily-edition-summary'].textContent, '浏览本届完整目录 · 共65篇');
+  assert.equal(browser({ kind: 'paper' }).mounted, null);
   const body = fixture(3); body.parts[0].textContent = 'Unknown count'; const f = browser({ body });
   assert.equal(f.mounted, null); assert.equal(f.nodes['daily-edition-tools'].hidden, true);
 });
