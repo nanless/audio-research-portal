@@ -1,0 +1,81 @@
+{
+  "abstract": "While audio large language models have achieved remarkable progress in auditory perception, they still lag behind text-based large language models in deep logical reasoning capabilities. This performance disparity primarily stems from the scarcity of high-quality audio reasoning data. To bridge this modality gap, we propose a novel cross-modal on-policy distillation framework. Our approach leverages a powerful text model as a teacher to provide dynamic correction and guidance to the audio foundational model during on-policy exploration. Furthermore, we construct a three-tier symmetric dataset encompassing logical reasoning, complex audio reasoning, and speech dialogue. By dynamically aligning the student model’s reasoning trajectories within the high-noise auditory space with the teacher model’s prior knowledge in the clean text space, our method effectively distills robust reasoning capabilities into the audio domain. Extensive experiments demonstrate that our model achieves substantial improvements on the audio and speech understanding benchmarks, paving a new path for comprehensive audio-language understanding.",
+  "abstractSha256": "bb4f21880a067922b8daaeaaaa9b87cc8aa6c98eb5ed99e2bbc306f7a5d15173",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "音频推理",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Zhejiang University",
+        "Tencent Hunyuan"
+      ],
+      "name": "Dongjie Fu"
+    },
+    {
+      "affiliations": [
+        "Tencent Hunyuan"
+      ],
+      "name": "Di Cao"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Zihan Zhang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Wenxu Jia"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Yifu Chen"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University",
+        "Tencent Hunyuan"
+      ],
+      "name": "Shengpeng Ji"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Yu Zhang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Xize Cheng"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Tao Jin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音频大语言模型缺少推理数据与离线蒸馏存在暴露偏差的问题，X3-OPD 以三层对称语料与在线词级别教师打分实现跨模态蒸馏，在 BIG Bench Audio 上达到 93.6 分并把域外遗忘控制在 2.3 分以内，代价是在纯音乐与部分感知轴上仍略低于基座且训练依赖 32 张 H20 显卡与 235B 量级冻结教师。",
+  "originalTitle": "X3-OPD: Distilling Reasoning into Large Audio-Language Models via On-Policy Alignment",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1917",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1917.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "跨模态在线蒸馏如何把文本推理能力迁移到音频大语言模型",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1917/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6650f9f73eb1f43322adb689a7310c5eff1d298821c4cd93085ef94f0ac99b1a"
+}

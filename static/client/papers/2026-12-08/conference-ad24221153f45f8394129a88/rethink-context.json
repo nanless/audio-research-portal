@@ -1,0 +1,81 @@
+{
+  "abstract": "Video emotion understanding is commonly studied as an offline classification problem, where the complete video segment is available before prediction.Real-time interaction, however, requires emotion decisions from incomplete and evolving evidence.This paper studies streaming video emotion understanding as a reliability-aware decision process over evolving emotion beliefs. In this setting, a single confident prefix prediction can still be unreliable when the underlying belief trajectory is unstable or repeatedly switches across emotion classes. We propose TRACE, a trajectory-aware reliability framework that forms low-latency emotion beliefs from streaming audio prefixes, estimates reliability from confidence, entropy, stability, and class-switching patterns, and selectively invokes contextual belief reinterpretation with visual, textual, and neighboring-utterance evidence. TRACE keeps stable cases in the low-latency online pathway while allocating stronger multimodal reasoning to uncertain cases that remain ambiguous. Experiments on StreamMER, MELD, and MER2024 show that TRACE improves the accuracy-cost trade-off, retaining most full-context gains while reducing unnecessary contextual reasoning.",
+  "abstractSha256": "d41c708a7ee5a2aa240f4da042f92712ebfd5b30b4c7930d04c2f5dbaf60ed92",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "不确定性估计与校准",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "前25%",
+    "score": 7.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Zhejiang University",
+        "Ant Group"
+      ],
+      "name": "Qingsong Wang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Qigong Lei"
+    },
+    {
+      "affiliations": [
+        "Ant Group"
+      ],
+      "name": "Zitong Wang"
+    },
+    {
+      "affiliations": [
+        "Ant Group"
+      ],
+      "name": "Bohan Yu"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Zhiang Dong"
+    },
+    {
+      "affiliations": [
+        "Ant Group"
+      ],
+      "name": "Jian Liu"
+    },
+    {
+      "affiliations": [
+        "Ant Group"
+      ],
+      "name": "Weiqiang Wang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University",
+        "Innovation and Management Center, School of Software Technology (Ningbo), Zhejiang University"
+      ],
+      "name": "Chang Yao"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Jingyuan Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对流式视频中单点高置信仍可能因轨迹不稳定而不可靠的问题，TRACE 以音频前缀信念跟踪结合风险增益门控实现按需多模态重解释，在 StreamMER 上以 55.58% 的重解释率达到 69.47% 准确率而接近 70.18% 的全量水平，代价是仍需约半数以上调用且对领域偏移与极严格延迟敏感。",
+  "originalTitle": "Emotion Understanding in Streaming Video with Trajectory-Aware Reliability",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.554",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.554.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "流式视频情绪理解中轨迹感知可靠性的路由决策",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.554/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "9944f6c82d2c2b85d250fc754fed7af97a7c753cd4cbf1237d03ba2c7b21f1f0"
+}

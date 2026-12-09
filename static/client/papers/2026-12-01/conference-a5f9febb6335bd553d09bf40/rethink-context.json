@@ -1,0 +1,79 @@
+{
+  "abstract": "The rapid maturation of zero-shot Text-to-Speech (TTS) models has turned high-quality voice cloning into a widely available capability, raising acute concerns over unauthorised replication, fine-tuning and resale of proprietary speech models. Yet ownership verification for TTS remains largely open: speech is a continuous waveform whose perturbations are easily destroyed by routine signal processing, and the human auditory system imposes a much tighter perceptual budget than vision. We present TTS-Guard, a black-box ownership verification framework for TTS models built on adversarial speaker-pair fingerprints. TTS-Guard(i) selects key speaker pairs in a dual embedding space for architecture-agnostic stealth;(ii) optimises a perturbation through an adaptive curriculum of shadow models covering fine-tuning, pruning, quantisation and distillation; and (iii) aggregates black-box queries into a calibrated Verification Confidence Score. On five mainstream TTS systems, TTS-Guard reaches an average Fingerprint Success Rate of 96.4% at a False Positive Rate of 5.8%, while preserving intelligibility and naturalness. The fingerprint remains effective against ten audio attacks, six model modifications, and two state-of-the-art adversarial purifiers.",
+  "abstractSha256": "794afe3d3bfcd4f5f0ec5305957fb3eec01cead37a94fa111667626c3c10dd0f",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对抗攻击构造",
+    "primaryTask": "语音合成",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Zhejiang University",
+        "Binjiang Institute of Zhejiang University"
+      ],
+      "name": "Xubin Yue"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University",
+        "Binjiang Institute of Zhejiang University"
+      ],
+      "name": "Zhenhua Xu"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University",
+        "Binjiang Institute of Zhejiang University"
+      ],
+      "name": "Zhebo Wang"
+    },
+    {
+      "affiliations": [
+        "Hangzhou International Innovation Institute, Beihang University"
+      ],
+      "name": "Mengting Li"
+    },
+    {
+      "affiliations": [
+        "China University of Petroleum (Beijing)"
+      ],
+      "name": "Zijie Zhou"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University",
+        "Binjiang Institute of Zhejiang University"
+      ],
+      "name": "Wenpeng Xing"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University",
+        "Binjiang Institute of Zhejiang University"
+      ],
+      "name": "Dezhang Kong"
+    },
+    {
+      "affiliations": [
+        "Binjiang Institute of Zhejiang University",
+        "Zhejiang University"
+      ],
+      "name": "Meng Han"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对零样本语音合成检查点被微调剪枝量化蒸馏后难以黑盒确权的问题， TTS-Guard 以双空间关键说话人对加课程化影子优化构造行为指纹，在 5 个系统上达 96.4% 成功率与 5.8% 单查询误报并经多查询校准至 0.5% 以下，代价是风格迁移与超 200 小时自适应擦除仍可削弱指纹且评测仅限英语。",
+  "originalTitle": "TTS-Guard: Black-Box Ownership Verification of Text-to-Speech Models via Adaptive Adversarial Speaker-Pair Fingerprints",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.236",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.236.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "黑盒语音模型确权如何用对抗说话人对指纹实现",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.236/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6779a049b6bcca6c414b889ecee65abc0cd71c3213ff265327360c8a53d68b86"
+}

@@ -1,0 +1,70 @@
+{
+  "abstract": "Computational mental health screening using multimodal speech and text has shown great promise. However, existing models often assume all clinical speech protocols carry equivalent evidentiary validity. In reality, heterogeneous protocols, from free interviews to fixed reading tasks, support fundamentally different evidence. Forcing uniform reasoning flattens these boundaries, causing models to hallucinate symptoms from irrelevant text or overclaim support. Even advanced long chain-of-thought LLMs fail to resolve this issue, as free-form reasoning can exacerbate boundary violations. To address this, we reformulate multimodal screening as an evidence-bounded reasoning problem. We introduce the Evidence Package Benchmark, integrating 1,870 packages across six heterogeneous sources with explicit modality masks and evidence permissions. We further propose EviBound, a protocol-aware evidence control framework. Unlike direct LLM prompting, EviBound uses a profile-aware planner to restrict reasoning scope, orchestrates evidence tools via five-way acoustic consensus, and enforces a boundary critic to suppress unsupported claims. Empirical results show EviBound achieves a held-out test Depression AUROC of 0.8658, exceeding the strongest direct omni-modal baseline by +0.0811 AUROC while maintaining zero claim violations. Our work moves beyond unconstrained accuracy toward evidence-consistent, protocol-aware systems for safer clinical NLP research.",
+  "abstractSha256": "b976953275842297c9295046569580986ed6574d0ea78fea23fc4020d07ebb76",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "会话抑郁风险筛查",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications",
+        "Harbin Institute of Technology",
+        "Renyixun Health Technology Co., Ltd."
+      ],
+      "name": "Chengyuan Gao"
+    },
+    {
+      "affiliations": [
+        "GDIIST"
+      ],
+      "name": "Jiang WU"
+    },
+    {
+      "affiliations": [
+        "Renyixun Health Technology Co., Ltd."
+      ],
+      "name": "Tao Lu"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Jiayan Guo"
+    },
+    {
+      "affiliations": [
+        "GDIIST"
+      ],
+      "name": "Mingkun Xu"
+    },
+    {
+      "affiliations": [
+        "Harbin Institute of Technology"
+      ],
+      "name": "Tianyi Zang"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications",
+        "Renyixun Health Technology Co., Ltd."
+      ],
+      "name": "Shangyang Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对异质语音协议证据效力不等却被统一推理抹平的问题，EviBound 以画像感知规划、五路声学共识与只读边界验证实现证据受控筛查，在留出抑郁任务上达到 AUROC 为 0.8658 且零违规，而代价是焦虑任务高度集中、受限协议样本极少且与最强声学主干的预测差距在统计上不可区分。",
+  "originalTitle": "Evidence-Bounded Mental Health Reasoning from Heterogeneous Speech Protocols",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.686",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.686.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "证据边界约束下的异质语音心理健康筛查：EviBound 框架解读",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.686/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "13acc1507949a25d9bb4d778a9ca5e3af8b03e3b6b5c042785ae474ef02f13af"
+}

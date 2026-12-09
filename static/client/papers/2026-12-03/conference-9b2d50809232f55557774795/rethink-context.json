@@ -1,0 +1,55 @@
+{
+  "abstract": "Audio large language models (AudioLLMs) enable instruction following over speech and general audio, but progress is limited by the scarcity of diverse, conversational, and instruction-aligned speech-text data. This gap is particularly pronounced for persona-grounded and dialectal interactions, where collecting real multi-speaker recordings remains costly and slow. We introduce MENASpeechBank, a reference speech bank comprising ∼18K high-quality utterances from 124 speakers spanning multiple MENA countries, covering English, Modern Standard Arabic (MSA), and regional Arabic varieties. We develop a controllable data pipeline that (i) constructs persona profiles enriched with World Values Survey (WVS) inspired attributes, (ii) defines a taxonomy driven ∼5Kconversational scenarios, (iii) matches personas to scenarios via semantic similarity, (iv) generates ∼417K role-play conversations with an LLM where the user speaks as the persona and the assistant behaves as a helpful agent, and (v) produces speaker-conditioned user-turn audio (synthetic) from reference recordings to preserve speaker diversity. We evaluate synthetic and human recorded conversations and provide an analysis. We will make the MENASpeechBank available for the community.(https://huggingface.co/datasets/QCRI/MenaSpeechBank)",
+  "abstractSha256": "540f3d045190a9151f61285f039b7098a591b1192f17789aee2914cd9660cb12",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Qatar Computing Research Institute, Qatar"
+      ],
+      "name": "Zien Sheikh Ali"
+    },
+    {
+      "affiliations": [
+        "Qatar Computing Research Institute, Qatar"
+      ],
+      "name": "Hunzalah Hassan Bhatti"
+    },
+    {
+      "affiliations": [
+        "Qatar Computing Research Institute, Qatar"
+      ],
+      "name": "Rabindra Nath Nandi"
+    },
+    {
+      "affiliations": [
+        "Qatar Computing Research Institute, Qatar"
+      ],
+      "name": "Shammur Absar Chowdhury"
+    },
+    {
+      "affiliations": [
+        "Qatar Computing Research Institute, Qatar"
+      ],
+      "name": "Firoj Alam"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对中东多方言人物一致多轮语音数据稀缺问题，构建从参考语音经世界价值观调查人物与分类场景到语音克隆的完整流程，并在 206 组对话上显示转写链路 GPT 组合会话级达 0.845 而微调大幅提升开源模型，但结论仅在现代标准阿拉伯语合成用户轮与小规模子集条件下成立。",
+  "originalTitle": "MENASpeechBank: A Reference Voice Bank with Persona-Conditioned Multi-Turn Conversations for SpeechLLMs",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2700",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2700.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "人物画像与场景约束如何支撑中东多轮语音评测",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2700/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "63ebd89df2e0a21eb4e76c5a50b4a8c4e6b83500845b64ae3a2c8a8a4b56b051"
+}

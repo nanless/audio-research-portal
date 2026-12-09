@@ -1,0 +1,88 @@
+{
+  "abstract": "We present AnyCap, a plug-and-play framework that brings instruction alignment to omni-modal captioning. Captions offer a unified language interface for multimodal learning, and users increasingly expect instruction-driven control over their content and style. Current caption models lack explicit instruction supervision and are weak at instruction following, while directly tuning them can degrade general language ability. Achieving instruction alignment in an omni-modal setting is harder still, as each modality calls for separate models and custom designs. To address these challenges, AnyCap leverages a multimodal revision-based refinement paradigm that refines uncontrolled captions from existing models to instruction-aligned ones, without re-training base models. By processing multi-modality features in a unified framework, it enables one model to serve images, videos, and audio. To address the lack of instruction-based data, we construct AnyCapData, a large-scale, high-quality corpus spanning three modalities with 28 well-designed instruction types, each with multiple instruction samples. For evaluation, we address the limitations of current metrics for instruction-oriented captioning by designing AnyCapEval. Its key insight is to decouple evaluation into content and style for fine-grained assessment. Extensive experiments show that on AnyCapEval and diverse public benchmarks, AnyCap consistently improves both caption quality and instruction adherence for both open-source and API-based models. Notably, AnyCap-8B boosts GPT-4o’s content scores by 46% and style scores by 12%. Our code and models will be made publicly available.",
+  "abstractSha256": "b248db7f034b158907c5538dec0b7fd9d4327e31b87d9429aba4d8796b9b1945",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音频字幕生成",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tsinghua University",
+        "Shanghai AI Laboratory"
+      ],
+      "name": "Yiming Ren"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Zhiqiang Lin"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Yu Li"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Meng Gao"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Junjie Wang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Zicheng Lin"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University",
+        "Shanghai AI Laboratory"
+      ],
+      "name": "Jifeng Dai"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Yujiu Yang"
+    },
+    {
+      "affiliations": [
+        "Shanghai AI Laboratory",
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Wenhai Wang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Ruihang Chu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "AnyCap 用冻结基座加轻量修订统一服务图像视频与音频，以 28 种指令三元组与内容风格解耦评测证明内容提升最大约 46 % 而风格提升较小，代价是依赖数据配比与模型评测。",
+  "originalTitle": "AnyCap: Omni-Modal Captioning with Instruction Alignment",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1355",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1355.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "指令对齐的全模态描述：修订精修统一图像视频与音频",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1355/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "9bc252f10d94b677cd73441d29d80980743ee841894168f28e47b4488c8d7855"
+}

@@ -1,0 +1,55 @@
+{
+  "abstract": "Existing referring Audio-Visual Segmentation (Ref-AVS) benchmarks primarily focus on explicit expressions whose referents can be resolved through direct visual, acoustic, or linguistic correspondence. Consequently, they provide limited coverage of implicit references that require multi-step reasoning over multimodal evidence. To bridge this gap, we introduce Reasoning Ref-AVS, a new task that requires models to infer the referred object from audio-visual-language cues before generating its segmentation mask. We further construct ReAVS, a comprehensive dataset with manually annotated referring expressions, multimodal cues, object masks, and reasoning chains, covering diverse reasoning spanning diverse reasoning patterns. Evaluations of representative Ref-AVS models on ReAVS reveal substantial performance degradation when direct cross-modal correspondence is insufficient, exposing a clear gap between multimodal recognition and referent reasoning. Motivated by these challenges, we propose Re2Seg, an omni-modal framework that performs object-centric evidence encoding, multi-hop reasoning, and reasoning-conditioned mask decoding. Experiments demonstrate that Re2Seg achieves stronger segmentation performance under reasoning-intensive references and provides interpretable object-inference traces. These results highlight the importance of learning to reason before masking for bridging the gap between multimodal recognition and referring segmentation.",
+  "abstractSha256": "81711e5650b36869cd1101c8e62f7a6788c31e4977b2f6c22bb7560a30f28a78",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音视频发声对象分割",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "State Key Laboratory of Networking and Switching Technology, Beijing University of Posts and Telecommunications"
+      ],
+      "name": "Zhixuan Wu"
+    },
+    {
+      "affiliations": [
+        "Southeast University"
+      ],
+      "name": "Ye Ni"
+    },
+    {
+      "affiliations": [
+        "Huaqiao University"
+      ],
+      "name": "Yiming Chen"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory of Networking and Switching Technology, Beijing University of Posts and Telecommunications"
+      ],
+      "name": "Wenyuan Gu"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory of Networking and Switching Technology, Beijing University of Posts and Telecommunications"
+      ],
+      "name": "Bo Cheng"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文提出需多步视听语言推理才能定位目标的推理型指代任务与 ReAVS 基准，并给出先编码实体证据再生成推理链后条件解码的 Re2Seg 在总体与跨数据集上提升分割与推理一致性代价是约一成延迟与离线假设。",
+  "originalTitle": "Learning to Reason Before Masking for Referring Audio-Visual Segmentation",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.238",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.238.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "先推理后分割：隐式指代音频视觉分割任务与方法",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.238/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e1d014a3acc430561e2c63d19bb585c4c87223617be7983cf17cd4c7ab6a6bc3"
+}

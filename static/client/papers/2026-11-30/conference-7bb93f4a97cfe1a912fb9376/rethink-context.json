@@ -1,0 +1,61 @@
+{
+  "abstract": "Vocal behavior provides important signals for speech-based depression detection, but its interpretation often depends on what is being said and how it functions in context. However, existing methods typically treat acoustic cues as context-independent markers, making it difficult to distinguish vocal form from its context-dependent communicative function. We propose ParaCalib, a framework that semantically calibrates paralinguistic behavior by interpreting vocal patterns relative to utterance-level semantic context and inferred communicative function and representing them in a comparable state space. Concretely, ParaCalib uses an Audio-Language Model (ALM) to generate contextualized vocal descriptions and an LLM-based Paralinguistic State Extractor (PSE) to map these descriptions into a structured Semantically Calibrated Paralinguistic (SC-Para) representation. ParaCalib achieves the highest mean Macro-F1 among the evaluated methods, reaching 71.9% on DAIC-WOZ and 90.5% on MODMA. Our controlled analysis provides direct evidence of semantic calibration at the PSE stage: under a fixed caption-level acoustic description, varying the accompanying semantic context changes the inferred depression-related paralinguistic evidence. Our exploratory analysis further identifies recurring configurations of paralinguistic states associated with depression labels rather than a single uniformly dominant state.",
+  "abstractSha256": "ea431bd6225d954471d8b79e8057acec68ee5177b80f104aa265a2287edb0485",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "会话抑郁风险筛查",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Yuxin Li"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Yifei Li"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Yi-Wen Chao"
+    },
+    {
+      "affiliations": [
+        "University of New South Wales, Sydney, Australia"
+      ],
+      "name": "Xiangyu Zhang"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Eng Siong Chng"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Cuntai Guan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对同一声音形式在不同语义情境下可对应不同交际功能而传统方法直接映射声学形式的问题，ParaCalib 用冻结音频语言模型生成情境化描述并经冻结大语言模型映射为七维可比状态再做注意力聚合，在 DAIC-WOZ 上达到 71.9% 与在 MODMA 上达到 90.5% 的平均 Macro-F1，但每条话语需 3.0 秒与 87.5 GiB 峰值显存且在加噪下明显下降。",
+  "originalTitle": "ParaCalib: Semantically Calibrated Paralinguistic Modeling for Depression Detection",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1284",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1284.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语义情境如何改变抑郁语音的解释",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1284/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "17e0713e2a0e0e08f68d094da79ec163e063b78b99af31a39c036ba1c6e886f6"
+}

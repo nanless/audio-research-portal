@@ -1,0 +1,49 @@
+{
+  "abstract": "Recent advancements in Large Language Models (LLMs) have shown promising results in music understanding and generation tasks. However, existing works remain confined to Western tonal traditions, offering little insight into whether current LLMs can handle structurally distinct low-resource musical traditions. We present the first systematic evaluation of LLM competence in South Asian classical music, a tradition governed by raga, tala-based melodic constraints that impose fundamentally different structural principles from Western harmony-driven music. We ground our evaluation in Hindustani classical theory and Bengali classical forms, including Rabindra and Nazrul Sangeet – representative low-resource traditions within South Asian classical music. For music understanding evaluation, we introduce a 504-question-answer benchmark spanning raga grammar, cultural knowledge, and symbolic notation reasoning, evaluating 33 LLMs where frontier models such as Gemini 2.5 Pro achieve 85-90% accuracy, while most open-source models remain in the 23-40% range. For music generation, we design a five-level controlled prompting framework and find that even the strongest model produces stylistically faithful outputs only 40% of the time. These results reveal that structural validity and stylistic faithfulness in music generation are distinct objectives and highlight an open challenge for culturally grounded music modeling.",
+  "abstractSha256": "adfb81fd29b16d5b63f40f02b245ed6c5f36bf78fb2954f8827becce36cb9629",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Central Florida"
+      ],
+      "name": "Faria Binte Kader"
+    },
+    {
+      "affiliations": [
+        "Auburn University"
+      ],
+      "name": "Mohtasim Hadi Rafi"
+    },
+    {
+      "affiliations": [
+        "University of Central Florida"
+      ],
+      "name": "Shah Wasif Sazzad"
+    },
+    {
+      "affiliations": [
+        "University of Central Florida"
+      ],
+      "name": "Santu Karmaker"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对通用语言模型能否处理拉格与塔拉约束的南亚低资源音乐，本文以 504 道基准与五级提示评测 33 个模型，发现 Gemini 2.5 Pro 理解达 90.8% 而多数开源模型仅处 23-40% 且最强生成风格忠实仅 40%，代价是自动指标失效与记谱表达上限。",
+  "originalTitle": "Exploring LLMs for South Asian Music Understanding and Generation",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.626",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.626.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "拉格与塔拉约束下语言模型的南亚音乐理解与生成评测",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.626/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f8ff88862893321ede18c0b14fef8365717b0d1cf49bec4d3ee5ec108e6145c8"
+}

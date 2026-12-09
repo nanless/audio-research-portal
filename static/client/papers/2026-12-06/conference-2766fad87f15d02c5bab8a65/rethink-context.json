@@ -1,0 +1,55 @@
+{
+  "abstract": "Multimodal large language models (MLLMs) are increasingly used as evaluators, yet their reliability in professional assessment tasks that require expert judgment remains unclear. We investigate this challenge in the context of assessing psychotherapeutic interpersonal skills and introduce MIS-Bench, a Multimodal Interpersonal Skills (MIS) benchmark comprising 996 psychotherapy response videos annotated across 8 dimensions of Facilitative Interpersonal Skills. Across 9 MLLMs with multiple modality and prompting settings, we find that current models show only modest agreement with human experts, inconsistent gains from multimodal input, and limited benefits from reasoning-based prompting. To mitigate this gap, we propose MIS-RAFT, a regression-aware fine-tuning method inspired by RAFT and tailored to fine-grained interpersonal skill scoring at one-decimal precision. MIS-RAFT addresses the mismatch between autoregressive token prediction and scalar-valued expert assessment, significantly improving agreement with human ratings. Overall, MIS-Bench reveals a clear gap between general multimodal capability and expert-level interpersonal judgment, while MIS-RAFT offers a promising path toward more reliable model-based assessment.",
+  "abstractSha256": "90d462a10ca0af0a0883eafb2300a8c5368e3c6a01bfb244ec3304bd1fd5496c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "互动亲和度估计",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "NYU Shanghai, New York University"
+      ],
+      "name": "Yuhan Lu"
+    },
+    {
+      "affiliations": [
+        "NYU Shanghai, New York University"
+      ],
+      "name": "Yi Yao"
+    },
+    {
+      "affiliations": [
+        "NYU Shanghai, New York University"
+      ],
+      "name": "Hua Shen"
+    },
+    {
+      "affiliations": [
+        "NYU Shanghai, New York University"
+      ],
+      "name": "Katie Aafjes-van Doorn"
+    },
+    {
+      "affiliations": [
+        "NYU Shanghai, New York University"
+      ],
+      "name": "Zhaonan Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "MIS-Bench 用 996 个治疗师应答视频检验多模态大模型能否复现八维度专家人际评分，发现最强模型平均一致性仅 38.6% 远低于人类 43.0% 至 64.0% 的上限且多模态与思维链增益不稳定而回归感知微调 MIS-RAFT 将平均一致性从 13.8% 提升至 31.1% 代价是言语流畅性仍近零且仅在单一骨干验证。",
+  "originalTitle": "MIS-Bench: Benchmarking Multimodal LLMs for Psychotherapeutic Interpersonal Skills Assessment",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1483",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1483.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多模态大模型能否复现心理治疗人际技能的专家评分",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1483/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "614c760770c2e73146ebe5734eb1d2e9b0c114468029fc54ed1e595cf13ff8e4"
+}

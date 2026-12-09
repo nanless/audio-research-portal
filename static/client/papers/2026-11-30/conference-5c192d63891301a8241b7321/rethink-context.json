@@ -1,0 +1,74 @@
+{
+  "abstract": "Most testbeds for omni-modal models assess multimodal understanding via textual outputs, leaving it unclear whether these models can properly speak their answers. To study this, we introduce OmniACBench, a benchmark for evaluating context-grounded acoustic control in omni-modal models. Given a spoken instruction, a text script, and an image, a model must read the script aloud with an appropriate tone and manner. OmniACBench comprises 3,559 verified instances covering six acoustic features: speech rate, phonation, pronunciation, emotion, global accent, and timbre. Extensive experiments on eight models reveal their limitations in the proposed setting, despite their strong performance on prior textual-output evaluations. Our analyses show that the main bottleneck lies not in processing individual modalities, but in integrating multimodal context for faithful speech generation. Moreover, we identify three common failure modes—weak direct control, failed implicit inference, and failed multimodal grounding—providing insights for developing models that can verbalize responses effectively.",
+  "abstractSha256": "897139603d3ac616ba30d90384ba5e02d01cec58d83932ec935a3935026bef94",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "韵律与风格控制",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Hanyang University"
+      ],
+      "name": "Seunghee Kim"
+    },
+    {
+      "affiliations": [
+        "Seoul National University"
+      ],
+      "name": "Bumkyu Park"
+    },
+    {
+      "affiliations": [
+        "KAIST AI"
+      ],
+      "name": "Kyudan Jung"
+    },
+    {
+      "affiliations": [
+        "NAVER Cloud"
+      ],
+      "name": "Joosung Lee"
+    },
+    {
+      "affiliations": [
+        "NAVER Cloud"
+      ],
+      "name": "Soyoon Kim"
+    },
+    {
+      "affiliations": [
+        "KAIST AI",
+        "NAVER Cloud"
+      ],
+      "name": "Jeonghoon Kim"
+    },
+    {
+      "affiliations": [
+        "Hanyang University"
+      ],
+      "name": "Taeuk Kim"
+    },
+    {
+      "affiliations": [
+        "NAVER Cloud"
+      ],
+      "name": "Hwiyeol Jo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "OmniACBench 用 3,559 个口语指令加文本脚本加图像实例检验模型能否读对词并发出语境恰当的声音，发现八个模型单项能力虽强但整合失败且音色几乎不可控",
+  "originalTitle": "OmniACBench: A Benchmark for Evaluating Context-Grounded Acoustic Control in Omni-Modal Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.919",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.919.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语境如何决定声音：OmniACBench 对全模态语音控制的检验",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.919/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f3c6188b54e628f6483847f227ec3a81e1c764e6f35b83a4de23333f41dea6f9"
+}

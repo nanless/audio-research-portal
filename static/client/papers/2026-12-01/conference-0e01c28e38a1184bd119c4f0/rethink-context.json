@@ -1,0 +1,70 @@
+{
+  "abstract": "Audio-Visual Speech Recognition (AVSR) systems typically consume only the final-layer representation of their modality-specific encoders. In self-supervised (SSL) encoders, lower and upper layers encode acoustic and more abstract linguistic cues respectively, so the most informative layer may differ from token to token. We propose Mixture of Layer-wise Tokens (MoLT), which aggregates the per-layer outputs of the AV-HuBERT encoder per token through an MoE-style router. A sparse top-k MoLT (S-MoLT) selects the most useful layers per token, and Dynamic routing-based MoLT (D-MoLT) replaces the fixed k with a learnable per-token threshold. To align routing with recognition difficulty, we further add a token-difficulty-aware lower-upper preference that biases, rather than overrides, the learned routing: Difficulty-adaptive D-MoLT (DD-MoLT) derives the difficulty signal from one modality, while Cross-modal DD-MoLT (CDD-MoLT) uses the audio-video reliability gap. On LRS3, our models consistently improve WER over a strong MMS-LLaMA baseline across SNR conditions, with the gain widening under severe noise (e.g., 13.85 vs. 17.10% at−15 dB), at negligible overhead.",
+  "abstractSha256": "2dda7801ea07c7b44f4bb5f4cd21b4e83d3c99cb70dcda9dd693cfe8cea906d9",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "混合专家模型",
+    "primaryTask": "音视频语音识别",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Science and Technology (UST), South Korea",
+        "Electronics and Telecommunications Research Institute (ETRI), South Korea"
+      ],
+      "name": "Changhan Oh"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology (UST), South Korea",
+        "Electronics and Telecommunications Research Institute (ETRI), South Korea"
+      ],
+      "name": "Yeeun Jo"
+    },
+    {
+      "affiliations": [
+        "Electronics and Telecommunications Research Institute (ETRI), South Korea"
+      ],
+      "name": "Ran Han"
+    },
+    {
+      "affiliations": [
+        "Electronics and Telecommunications Research Institute (ETRI), South Korea"
+      ],
+      "name": "Jeomja Kang"
+    },
+    {
+      "affiliations": [
+        "Electronics and Telecommunications Research Institute (ETRI), South Korea"
+      ],
+      "name": "Woo Yong Choi"
+    },
+    {
+      "affiliations": [
+        "Electronics and Telecommunications Research Institute (ETRI), South Korea"
+      ],
+      "name": "Hwa Jeon Song"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology (UST), South Korea",
+        "Electronics and Telecommunications Research Institute (ETRI), South Korea"
+      ],
+      "name": "Kiyoung Park"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对仅用末层表示在强噪声下失稳的问题，本文以视觉分支逐 token 层混合与难度引导路由为核心，原文报告 DD-MoLT 取得 6.45, 13.93, and 19.82 % at −5, −10, and −15 dB 而 CDD-MoLT 取得 0.77, 1.16, and 2.28 % at clean, SNR 5, and SNR 0 dB 并在更大训练量下取得 13.85 vs. 17.10% at −15 dB，代价仅为约 6.8M 额外参数与不足 1% 的预填充计算。",
+  "originalTitle": "Dynamic routing-based Mixture of Layer-wise Tokens with Token-Difficulty for Robust Audio-Visual Speech Recognition",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1872",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1872.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "逐 token 选择视觉编码器层以提升噪声下音视频语音识别",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1872/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "c7de72faa30366e6933d26483fb7a9ac7c862cd4afdb9a70fba379f5c0648b96"
+}

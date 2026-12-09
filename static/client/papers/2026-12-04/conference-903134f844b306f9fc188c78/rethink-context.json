@@ -1,0 +1,80 @@
+{
+  "abstract": "The rapid advancement of audio and multimodal large language models has unlocked transformative speech understanding capabilities, yet evaluation frameworks remain predominantly English-centric, leaving Southeast Asian (SEA) languages critically underrepresented. We introduce SEA-SpeechBench, to the best of our knowledge, the first large-scale multitask benchmark that evaluates speech understanding in 11 SEA languages through 97,194 samples across 99 evaluation sets and 597 hours of curated audio data. Our benchmark comprises 9 diverse tasks across 3 categories: speech processing (automatic speech recognition, speech translation, spoken question answering), paralinguistic analysis (emotion, gender, age, speaker recognition), and temporal understanding, a novel dimension featuring timestamped content queries and temporal localization within extended audio sequences up to 3 minutes. We implement multilingual prompting in both native SEA languages and English to reflect user interactions with audio-language models. Evaluation of leading open-source and proprietary systems reveals marked performance gaps. Across all models, performance remains underwhelming on temporal understanding, emotion recognition, and speech translation. Prompting in low-resource languages such as Burmese and Tamil lags behind English by up to 41 percentage points. Our findings expose critical model limitations and underscore the need for inclusive model development. The SEA-SpeechBench benchmark is available at https://zwenyu.github.io/SEA-SpeechBench.",
+  "abstractSha256": "72f0853177dcd696dd69b072d5e63847416c6a730591f35878d108c81fadc220",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音频理解",
+    "rankBucket": "前50%",
+    "score": 7.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute of Advanced Intelligence and Computing, A*STAR",
+        "Nanyang Technological University"
+      ],
+      "name": "Jingyi Liao"
+    },
+    {
+      "affiliations": [
+        "Center for AI Safety"
+      ],
+      "name": "Wenyu Zhang"
+    },
+    {
+      "affiliations": [
+        "Institute of Advanced Intelligence and Computing, A*STAR"
+      ],
+      "name": "Zhuohan Liu"
+    },
+    {
+      "affiliations": [
+        "Institute of Advanced Intelligence and Computing, A*STAR"
+      ],
+      "name": "Yingxu He"
+    },
+    {
+      "affiliations": [
+        "Institute of Advanced Intelligence and Computing, A*STAR"
+      ],
+      "name": "Geyu Lin"
+    },
+    {
+      "affiliations": [
+        "Institute of Advanced Intelligence and Computing, A*STAR"
+      ],
+      "name": "Xunlong Zou"
+    },
+    {
+      "affiliations": [
+        "Institute of Advanced Intelligence and Computing, A*STAR"
+      ],
+      "name": "Shuo Sun"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Syed Ali Redha Alsagoff"
+    },
+    {
+      "affiliations": [
+        "Institute of Advanced Intelligence and Computing, A*STAR"
+      ],
+      "name": "AiTi Aw"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对英语中心评测忽视东南亚语言的问题，本文构建覆盖 11 种语言 97,194 个样本 9 项任务的 SEA-SPEECHBENCH 并以双语提示评测多模型，发现时间理解情感识别与翻译普遍偏低且低资源提示落后英语至多 41 个百分点，代价是长音频可用性受限与人工听测缺席。",
+  "originalTitle": "SEA-SpeechBench: A Large-Scale Multitask Benchmark for Speech Understanding Across Southeast Asia",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1934",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1934.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "东南亚多任务语音理解评测的规模任务与差距",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1934/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "77b33b507a9caf8327ffedfa704a92b75ce3629acd340a106ca0219de58945da"
+}

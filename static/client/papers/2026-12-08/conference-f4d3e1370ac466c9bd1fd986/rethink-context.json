@@ -1,0 +1,94 @@
+{
+  "abstract": "While Chain-of-Thought (CoT) reasoning has revolutionized text-based LLMs, its application to the audio modality reveals a counter-intuitive thinking paradox: forcing models to “think” via prompting or post-training often degrades performance compared to direct answering. In this work, we investigate the bottleneck of audio reasoning and reveal a critical insight: the primary constraint is not the model’s logical deduction capability, but its inability to accurately perceive acoustic details. We demonstrate that keeping perceptual cues effectively activates the LALM’s internal reasoning potential. Building on this finding, we propose Audio-ReaPer, a post-training framework and corresponding model designed to unlock Reasoning potential by explicitly fortifying Perception. Our approach reforms the post-training paradigm through three key strategies: (1) utilizing agentic data generation pipeline to synthesize perception-enhanced data for SFT; (2) curating perception-focused data for RLVR; and (3) introducing a novel perceptual density reward during RL to stabilize the learning process and balance observation with deduction. Extensive experiments show that Audio-ReaPer establishes a new state-of-the-art on benchmarks such as MMAU, MMAU-Pro, and MMAR. Notably, our 7B model outperforms previous open-source models by significant margins and surpasses proprietary models like GPT-4o Audio and Gemini 2.5 Flash. The model and code will be open-source to facilitate further research for audio reasoning.",
+  "abstractSha256": "8de91c76673f801e75594d7ba97d21692c8d9d1de140462eab1c17ff1200c458",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "音频推理",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "X-LANCE Lab, Shanghai Jiao Tong University",
+        "Nanyang Technological University",
+        "Shanghai Innovation Institute"
+      ],
+      "name": "Ziyang Ma"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, Shanghai Jiao Tong University"
+      ],
+      "name": "Ruiyang Xu"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, Shanghai Jiao Tong University"
+      ],
+      "name": "Wenming Tu"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Zhenghao Xing"
+    },
+    {
+      "affiliations": [
+        "Qwen Team, Alibaba Group"
+      ],
+      "name": "Yuxuan Wang"
+    },
+    {
+      "affiliations": [
+        "Qwen Team, Alibaba Group"
+      ],
+      "name": "Yunfei Chu"
+    },
+    {
+      "affiliations": [
+        "Qwen Team, Alibaba Group"
+      ],
+      "name": "Jin Xu"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, Shanghai Jiao Tong University"
+      ],
+      "name": "Kai Yu"
+    },
+    {
+      "affiliations": [
+        "Qwen Team, Alibaba Group"
+      ],
+      "name": "Junyang Lin"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Eng Siong Chng"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, Shanghai Jiao Tong University",
+        "Shanghai Innovation Institute"
+      ],
+      "name": "Xie Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文发现强制思考变差源于感知错误占 58.0% 而非逻辑不足，提出 Audio-ReaPer 以稠密描述冷启动、多线索强化与密度区间 0.2 至 0.6 约束，在 MMAR 以 68.5% 超越闭源模型，代价是依赖大容量评估器且未验证部署延迟。",
+  "originalTitle": "Perception Is the Bottleneck for Large Audio Reasoning Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1272",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1272.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "感知是音频推理的瓶颈：Audio-ReaPer 的感知增强训练",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1272/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2d2f0b6116b2f15337e0cb11dc080276c622d5917b523060b5a6afd6b3c01a52"
+}

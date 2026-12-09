@@ -1,0 +1,61 @@
+{
+  "abstract": "Effective spoken AI assistants must decide not only what to say, but also when to say it. Although appropriate AI turn-taking behavior is inherently scenario-dependent, current approaches fall short in complementary ways: human-human speech corpora capture natural timing phenomena but provide little AI-role grounding or scenario-specific norms, while heuristic or prompted synthesis methods inject turn-taking behaviors without grounding them in human preferences. We introduce DuplexGen, a human-calibrated framework that generates synthetic human-AI dialogues with scenario-adaptive turn-taking. DuplexGen transforms text dialogues into spoken-style transcripts, marks candidate intra-utterance action slots, and calibrates LLM predictions using a small set of slot-level human preference annotations. Across six tasks spanning cooperative and competitive interactions, DuplexGen aligns substantially more closely with human preferences than uncalibrated prompting and models trained solely on generic human-human data; furthermore, a full-duplex model trained on DuplexGen-generated data exhibits distinctive, human-preferred turn-taking behaviors across scenarios.",
+  "abstractSha256": "e823b5150e0a1b8027ad84062eb80ef791c6026353b4250b26e048ac41d5b61a",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "轮次切换",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Takyoung Kim"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Kang-wook Kim"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Tony Woo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Julia Hirschberg"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Gunhee Kim"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Dilek Hakkani-Tür"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对全双工助手在不同场景下应采取何种接话策略的问题，提出用少量分槽人类分布标注校准大语言模型以合成场景自适应对话，并以六个任务上更低的分布差异与全双工模型更受人类偏好的多轮表现证明人类校准的必要性，代价是小规模标注依赖与文本主导监督的局限。",
+  "originalTitle": "DuplexGen: Adaptive Synthesis of Human-AI Turn-Taking Dialogues",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2618",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2618.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "人类轮替偏好如何让全双工对话学会分场合接话",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2618/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a4b1fc0dca5e064ecae647d1c76e10a2bc9fd5ead1f3b7a938c0512e8ace747c"
+}

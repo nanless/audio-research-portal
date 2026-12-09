@@ -1,0 +1,37 @@
+{
+  "abstract": "Not all acoustic frames are equally useful for correcting dysarthric ASR errors. In dysarthric speech, acoustic deviations are unevenly distributed across frames, but LLM-based generative error correction systems often inject acoustic features uniformly, under-emphasizing deviant frames and over-correcting reliable ones. We propose a frame-selective acoustic conditioning method driven by a Frame Deviation Score (FDS) and VGate. FDS is a control-referenced per-frame deviation score computed over Whisper encoder frames, and VGate uses standardized per-frame FDS to reweight acoustic value vectors. Across ten personalized TORGO settings, we compare VGate with Plain, an acoustic-adapter baseline without the VGate gating module, and show that VGate is conditional rather than universally beneficial. Three findings support conditional use. (1) Plain residual headroom (the gap between Plain and Oracle@5 WER) and utterance-mean FDS-DIV characterize high-benefit cases, with gains concentrated in ref-preserved and overgeneration cases and the largest improvements driven by insertion control. (2) A development-calibrated FDS-DIV router lowers pooled WER from 19.55% to 18.29% while routing only 20.72% of utterances. (3) Cross-corpus COPAS results and blinded listening further support this conditional-use strategy. Our code is publicly available at https://github.com/doraemon500/FSAC.",
+  "abstractSha256": "fe42d937595bb1eaaf7d5717990762ac9521523fd3dc33c8263303a4d3fc49c4",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Adapter",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Sogang University, South Korea"
+      ],
+      "name": "Gyutae Park"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Sogang University, South Korea"
+      ],
+      "name": "Ji-Hwan Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对构音障碍语音偏离不均匀而均匀声学注入会淹没偏离帧并过度改写可靠帧的问题，本文用控制参照帧偏离分数驱动仅数值门控做逐帧选择，在高残差与双高证据区实现集中改善并以开发集校准路由将汇总词错误率从 19.55% 降至 18.29% 而仅调用 20.72% 门控，代价是低收益区会出现回退且依赖朗读与个性化条件。",
+  "originalTitle": "Not All Acoustic Frames Contribute Equally: Frame-Selective Acoustic Conditioning for Dysarthric ASR Correction",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.409",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.409.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "帧选择声学门控何时改善构音障碍纠错",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.409/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2916a8034becc8ab95ffc443e5bb8479715462a43226f616252d62e52dce9615"
+}

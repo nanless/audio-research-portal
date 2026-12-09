@@ -1,0 +1,65 @@
+{
+  "abstract": "Speech carries more information than just words: a child’s voice, a fearful tone, or a noisy background should all lead a sufficiently competent spoken-dialogue assistant to different replies. Current Speech Language Models (SLMs) can recognize such paralinguistic cues but often ignore them in open-ended dialogue. We observe that a simple paralinguistic instruction scaffold at the inference stage narrows this perception-behavior gap, suggesting that the relevant cues are already latent in the model. Such scaffolds, however, remain brittle under multi-turn context and competing instructions. Therefore, we propose ParaBridge, an on-policy self-distillation method that turns a brittle inference-time scaffold into stable model behavior. During training, the scaffold serves only as a temporary privileged view; the scaffold-free model rolls out its own response, while the scaffolded view supplies dense, full-vocabulary next-token targets along its trajectory. This supervision teaches when non-lexical cues should affect the reply without the need for curated dialogues, human labels, or external reward models. On Qwen3-Omni-thinking, ParaBridge raises scaffold-free VoxSafeBench SAR from 14.6% to 40.3% and improves EchoMind average rating from 3.27 to 3.92. It also preserves general ability, with MMAU-Pro, VoiceBench, and GPQA all within 0.4 points of the original model. Beyond the training distribution, ParaBridge generalizes to unseen paralinguistic cues, transfers from safety-oriented training to empathy-oriented dialogue, and works on a different SLM backbone. Code and checkpoints are available at https://github.com/AmphionTeam/ParaBridge.",
+  "abstractSha256": "a6b71b35a166780162bb86c38bca42d6738c0ea1531a993376602c5c731f289c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 7.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen",
+        "Tencent Hunyuan"
+      ],
+      "name": "Yuxiang Wang"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Qinke Ni"
+    },
+    {
+      "affiliations": [
+        "Tencent Hunyuan",
+        "Tsinghua University"
+      ],
+      "name": "Shengbo Cai"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Wan Lin"
+    },
+    {
+      "affiliations": [
+        "Tencent Hunyuan"
+      ],
+      "name": "Liqiang Zhang"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen",
+        "Shenzhen Loop Area Institute",
+        "Amphion Technology Co., Ltd."
+      ],
+      "name": "Zhizheng Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对语音语言模型能识别儿童音色与情绪等旁语言线索却少用于开放对话的问题，ParaBridge 让同一模型在学生自采样轨迹上用有支架全词表分布做逐词元对称散度蒸馏，在 Qwen3-Omni-thinking 上将无支架 VoxSafeBench 平均 SAR 从 14.64% 提升至 40.33% 且通用能力波动在 0.4 以内，代价是仅验证中英儿童相关轴、单次确定性解码且无人工听测。",
+  "originalTitle": "ParaBridge: Bridging Paralinguistic Perception and Dialogue Behavior in Speech Language Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.235",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.235.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "旁语言感知到对话行为：ParaBridge 的同策略自蒸馏桥接",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.235/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4b8b19857914c4bccc1a5ac4902a11f64aa7fef8c99557c770429f3f67a83d63"
+}

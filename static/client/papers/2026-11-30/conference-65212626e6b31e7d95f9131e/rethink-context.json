@@ -1,0 +1,56 @@
+{
+  "abstract": "Omnimodal embeddings naturally involve both shared representations and modality-specific features across heterogeneous inputs. However, existing omnimodal embedding methods often rely on a single shared parameter space over mixed-modality data, limiting structural separation between universal and modality-specific representations. To address this, we propose Syn-Omni, a unified framework for structured omnimodal adaptation with modality specialization and controlled cross-modal collaboration. Specifically, we introduce Orthogonal Modality-Expert LoRA (OME-LoRA), which decomposes adaptation into a shared LoRA path for universal semantics and modality-expert LoRA paths for modality-aware specialization. Furthermore, Progressive Synergy Routing (PSR) enables experts to first establish modality-specific priors, then gradually interact with other modality-experts for cross-modal synergy. Evaluated across 81 diverse tasks spanning image, video, audio, and audiovisual modalities, Syn-Omni consistently outperforms omnimodal baselines, demonstrating the effectiveness of structured specialization and cross-modal progressive collaboration.",
+  "abstractSha256": "0b0fb8309fb4b0000c4d70f7472bdd0d8029af26b78035d5792986ac4ffc57ad",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "LoRA",
+    "primaryTask": "统一多模态检索",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "KAIST",
+        "Sony Group Corporation"
+      ],
+      "name": "Youngtaek Oh"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Qiyu Wu"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Hiromi Wakaki"
+    },
+    {
+      "affiliations": [
+        "KAIST"
+      ],
+      "name": "Junmo Kim"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Yuki Mitsufuji"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对混合数据单一共享适配难以分离通用语义与模态特性的问题，Syn-Omni 以共享加四路正交专家与渐进协同路由实现结构化协作，在 81 个任务上 3B 总体 49.4% 与 7B 总体 51.6% 超越统一对照且音频视听增益最大，代价是专家分支不可合并带来约 17% 至 18% 的推理延迟增加。",
+  "originalTitle": "Syn-Omni: Structured Specialization and Progressive Collaboration for Omnimodal Embeddings",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1178",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1178.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "结构化专家分工与渐进协同的全模态嵌入",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1178/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "c67b3a33000dac4ab3c470f5fa1b71687c079941bab4f75dd9385f2da1402352"
+}

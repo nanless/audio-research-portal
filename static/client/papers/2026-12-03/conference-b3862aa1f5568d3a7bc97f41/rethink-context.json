@@ -1,0 +1,77 @@
+{
+  "abstract": "Multimodal agents are increasingly evaluated on their ability to search the web, invoke tools, and solve complex tasks autonomously. Yet no existing benchmark systematically evaluates the capability of autonomously searching, parsing, and extracting precise answers from multimodal raw media files as a unified, end-to-end agentic task. We introduce RDQA - Raw Data Question Answering, a benchmark of 1,350 questions across three source modalities (document, video, audio), and 20 real-world task scenarios, where every answer is designed to require source access rather than model knowledge alone. RDQA provides capability-stratified evaluation through 9 capability families organized by modality and cognitive complexity, and introduces the Parametric Leakage Rate (PLR), a process-aware metric that flags correct answers produced without genuine evidence retrieval. We evaluate 12 agent systems spanning 6 backbone models and 2 scaffoldings. Our results show that the the best generic agent reaches only 24.0% adjusted accuracy, while a process-aware baseline (RDQA-Skill) reaches 41.1%. PLR reaches as high as 96.0%, indicating that many ostensibly correct answers are not grounded in retrieved evidence. We release the full dataset, evaluation framework, and a baseline to support future research.",
+  "abstractSha256": "c8e9c8bc94446bf8b8870507b74ea519d03b266c2d4e2c1f604f073d94fa60f6",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "统一多模态检索",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Texas at Arlington"
+      ],
+      "name": "Wentao Gao"
+    },
+    {
+      "affiliations": [
+        "East China Normal University"
+      ],
+      "name": "Shizhou Huang"
+    },
+    {
+      "affiliations": [
+        "Georgia Institute of Technology"
+      ],
+      "name": "Junling Zhuang"
+    },
+    {
+      "affiliations": [
+        "University of Texas at Arlington"
+      ],
+      "name": "Advitya Garg"
+    },
+    {
+      "affiliations": [
+        "University of Texas at Arlington"
+      ],
+      "name": "Mohammad Hasibur Rahman"
+    },
+    {
+      "affiliations": [
+        "University of Texas at Arlington"
+      ],
+      "name": "Mengliang Zhang"
+    },
+    {
+      "affiliations": [
+        "Meta",
+        "Work done independently of the author’s role at Meta",
+        "University of Texas at Arlington"
+      ],
+      "name": "Qin Qin"
+    },
+    {
+      "affiliations": [
+        "Hark",
+        "Work done independently of the author’s role at Meta",
+        "East China Normal University"
+      ],
+      "name": "Yu Yu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对智能体绕过原始文件而拼凑二手信息的问题，RDQA 以 1,350 个必须检索定位的问答与参数泄漏率度量揭示最优通用组合仅 24.0% 调整后准确率，而强制先定位再作答的参照流程可达 41.1%，代价是推理层仍弱且结论依赖实时网页与单次运行。",
+  "originalTitle": "Can Your Agent Read the Source Faithfully? Benchmarking MLLM Agents on Source-Grounded Multimodal Retrieval",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1855",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1855.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "智能体能否忠实读源：原始多模态检索评测",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1855/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0b83f6d159d374d379aed7fa0820f5c224affe55a38eeb2d4f271d325825fe88"
+}

@@ -1,0 +1,44 @@
+{
+  "abstract": "Existing approaches to evasion detection in earnings calls focus on textual transcripts, treating evasion as a single-dimensional phenomenon. We argue that evasion in spoken communication is inherently multidimensional: beyond what executives say, how they say it carries independent and complementary information. To study these dimensions jointly, we introduce DualEvasion, a benchmark for evasion detection across text and audio in earnings call Q A. The benchmark contains 505 annotated question-answer pairs from 60 earnings calls, each with two independent labels: textual evasion (direct vs. evasive) and vocal cues operationalized as speaker confidence (confident vs. unconfident). Our experiments show that state-of-the-art multimodal models struggle to detect vocal confidence, particularly on unconfident responses. Our analysis suggests these models interpret acoustic cues in isolation rather than relative to each speaker’s baseline. Providing speaker-level references yields modest improvements, but a substantial gap with human performance remains.",
+  "abstractSha256": "96d6f186dfd6084960a40b24b82dba852cdd0153e1492ffa474b7d159cac11d9",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Financial Tech Lab, KakaoBank Corp."
+      ],
+      "name": "Mirae Kim"
+    },
+    {
+      "affiliations": [
+        "Financial Tech Lab, KakaoBank Corp.",
+        "Yonsei University"
+      ],
+      "name": "Seonghun Jeong"
+    },
+    {
+      "affiliations": [
+        "Financial Tech Lab, KakaoBank Corp."
+      ],
+      "name": "Youngjun Kwak"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对财报问答中文字是否回避与声音是否迟疑经常不一致的问题，DualEvasion 以 60 场电话会议的 505 个双标签样本证明前沿模型文本检测接近人类而声音迟疑检测明显塌陷，显式说话人基线仅带来小幅提升且市场关联仍属小样本探索。",
+  "originalTitle": "A Shaky Voice Is Not Always a Dodge: Benchmarking Textual and Vocal Evasion Detection in Earnings Calls",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1056",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1056.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "颤抖的声音未必是回避：财报问答中文字与声音回避检测的双通道基准",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1056/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "49b6728a40099ac65c41a83ace7f47fb71a4914d592ccb4900f61167a2665afd"
+}

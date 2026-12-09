@@ -1,0 +1,63 @@
+{
+  "abstract": "Instruction-guided speech editing requires a model to modify specified speech attributes while preserving non-target characteristics. Despite rapid progress in Speech Large Language Models (Speech LLMs), systematic evaluation of this capability remains challenging, as existing benchmarks are fragmented across isolated editing tasks. To bridge this gap, we introduce SpeechEditBench, a bilingual multi-attribute benchmark for instruction-guided speech editing. SpeechEditBench encompasses seven atomic editing tasks, as well as compositional editing tasks that integrate multiple operations within a single instruction. We propose an anchor-based evaluation protocol that separately assesses the edit success of target attributes and the preservation of non-target linguistic content, leading to three metrics: target success, preservation success, and joint success. Using this benchmark, we evaluate mainstream Speech LLMs and specialized speech editing systems. The results reveal three key findings: (1) no single model performs well across all editing dimensions; (2) closed-source Speech LLMs generally outperform open-source models; (3) compositional editing poses a significant challenge, with even the most advanced models struggling to achieve high joint success. SpeechEditBench provides a rigorous diagnostic framework to identify bottlenecks in Speech LLMs, thereby facilitating the development of next-generation models with more precise instruction-guided editing capabilities. Data and code are available at https://github.com/daxintan-cuhk/SpeechEditBench.",
+  "abstractSha256": "b88d30fece8d5d103d1ab3660378e30bc4e8ecfff33772dedfc7b7fa0a68b388",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音编辑",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science, City University of Hong Kong",
+        "City University of Hong Kong Shenzhen Research Institute"
+      ],
+      "name": "Hanlin Zhang"
+    },
+    {
+      "affiliations": [
+        "AI Lab, Leibniz Research Center, Huawei"
+      ],
+      "name": "Daxin Tan"
+    },
+    {
+      "affiliations": [
+        "AI Lab, Leibniz Research Center, Huawei"
+      ],
+      "name": "Dehua Tao"
+    },
+    {
+      "affiliations": [
+        "AI Lab, Leibniz Research Center, Huawei"
+      ],
+      "name": "Xiao Chen"
+    },
+    {
+      "affiliations": [
+        "AI Lab, Leibniz Research Center, Huawei"
+      ],
+      "name": "Haochen Tan"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, City University of Hong Kong",
+        "City University of Hong Kong Shenzhen Research Institute"
+      ],
+      "name": "Linqi Song"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对指令语音编辑需同时改对目标属性并保留非目标内容却缺乏统一评测的问题， SpeechEditBench 以 4,700 个双语样本与目标保持联合锚点协议评测 8 个语音大模型，发现无单模型全优且两元三元组合联合偏低，而语言内容保持失败是主要代价。",
+  "originalTitle": "SpeechEditBench: A Bilingual Multi-Attribute Benchmark for Instruction-Guided Speech Editing",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1151",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1151.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "指令语音编辑的双语多属性基准与锚点评测",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1151/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a30fb7712a9f0884618fb3317b14a45a423909eccd8c2e2cd9b066a487596b5c"
+}

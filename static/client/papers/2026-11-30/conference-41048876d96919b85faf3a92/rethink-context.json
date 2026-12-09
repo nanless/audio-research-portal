@@ -1,0 +1,68 @@
+{
+  "abstract": "In this paper, we study the task of automatic music upmixing, wherein a system predicts spatial mixing parameters from a multi-stem recording. Different from existing methods that rely on task-specific music encoders, we approach this task via audio language model (ALM) post-training, leveraging rich representations from existing ALMs, which encode both music semantics and mixing knowledge. Specifically, we propose a post-training recipe that first employs rejection sampling SFT, followed by reinforcement learning (RL) with verifiable rewards (RLVR) via GRPO. We propose Sphere (Spatial Heuristic Rewards), a deterministic reward suite inspired by music mixing conventions, to guide our post-training. It consists of 6 perceptually-motivated sub-rewards and encourages the output mix to be centered, balanced and spacious. More broadly, our results suggest that expert domain knowledge can be encoded as verifiable rewards and distilled into language models, without task-specific architectures.",
+  "abstractSha256": "4c4fccd687c0c241c2f471b21d37621b47503ce112c9989931761ff41129ac1c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "空间音频生成",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Meta Reality Labs, USA",
+        "Queen Mary University of London, UK"
+      ],
+      "name": "Zixun Guo"
+    },
+    {
+      "affiliations": [
+        "Meta Reality Labs, USA"
+      ],
+      "name": "Calvin Murdock"
+    },
+    {
+      "affiliations": [
+        "Meta Reality Labs, USA"
+      ],
+      "name": "Sanjeel Parekh"
+    },
+    {
+      "affiliations": [
+        "Meta Reality Labs, USA"
+      ],
+      "name": "W. Owen Brimijoin"
+    },
+    {
+      "affiliations": [
+        "Queen Mary University of London, UK"
+      ],
+      "name": "Simon Dixon"
+    },
+    {
+      "affiliations": [
+        "Queen Mary University of London, UK"
+      ],
+      "name": "Joshua Reiss"
+    },
+    {
+      "affiliations": [
+        "Meta Reality Labs, USA"
+      ],
+      "name": "Ishwarya Ananthabhotla"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多分轨双耳上混参数预测不稳定问题，论文以 SPHERE 六项空间启发奖励先过滤教师输出做监督微调再做 GRPO 强化学习，在 618 个测试点上以 4.981 分反超教师并获 440 次中 338 次共 76.8% 的人工偏好，代价是依赖专有头相关传输函数、至多 29 条分轨的上下文上限与 23.5% 超限数据的剔除。",
+  "originalTitle": "SPHERE: Automatic Music Upmixing via Audio Language Model Post-Training with Spatial Heuristics Rewards",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2673",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2673.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "空间启发奖励如何让语言模型学会双耳上混",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2673/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "eae9116d565ce9720bc00defe3e83dd51047a13cf42c34f085618f0d962f24ec"
+}

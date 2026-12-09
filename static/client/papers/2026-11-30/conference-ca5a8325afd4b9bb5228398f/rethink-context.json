@@ -1,0 +1,67 @@
+{
+  "abstract": "Speech Retrieval-Augmented Generation (Speech RAG) systems are increasingly used in real-world settings where spoken queries vary across speakers, emotions, and acoustic conditions. However, current evaluations primarily focus on clean-condition retrieval accuracy, leaving unclear whether these systems remain semantically invariant under paralinguistic variation. We introduce ParaSpeechRAG, a counterfactual robustness benchmark that isolates non-semantic acoustic factors while preserving lexical content. The benchmark spans controlled perturbations across speaker identity, emotion and prosody, additive noise, speaking rate, and codec compression, enabling systematic evaluation of semantic invariance in speech retrieval. We evaluate three retriever families: ASR-based cascades, speech-text multimodal retrievers (CLASP), and general-purpose audio-language models (GLAP). Results reveal a consistent robustness–accuracy trade-off: multimodal retrievers achieve higher performance under clean conditions but are substantially more sensitive to paralinguistic and acoustic perturbations, particularly emotion and noise. In contrast, ASR-based cascades are more robust to these variations due to their text-centric bottleneck, though with reduced expressive capacity. These findings highlight an overlooked dimension of instability in Speech RAG systems and underscore the need for robustness-aware evaluation beyond clean-condition benchmarks.",
+  "abstractSha256": "42dff3f6f7e8953893aa5fc18af534e083d2a7ad7fe2787067ddb48b43df6261",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音频检索",
+    "rankBucket": "前50%",
+    "score": 6.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Alexandre Costa Ferro Filho"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Marcos Paulo C M Queiroz"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Matheus Franco Medeiros"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Gabriel Orlow De Oliveira Sene"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Murilo Alvares Silva"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Diogo Fernandes Costa Silva"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Arlindo Rodrigues Galvão Filho"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对口语检索应只响应词义而不应随说话人与声学表层漂移的问题，构建覆盖五轴多档严重度的反事实基准并对比三家族系统，发现 CLASP 平均池化干净 Recall@1 达 0.954 但在强烈情绪与 5 dB 噪声下回落至转写级联水平，揭示精度与稳健性之间的权衡。",
+  "originalTitle": "ParaSpeechRAG: A Benchmark for Robust Speech Retrieval under Paralinguistic and Acoustic Perturbations",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2581",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2581.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "副语言扰动下语音检索的稳健性权衡解读",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2581/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8f19b9aa8f407be7d59efce0d3415f01edbc714776fa71c9617a24ecf687c9f5"
+}

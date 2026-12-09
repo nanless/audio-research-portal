@@ -1,0 +1,80 @@
+{
+  "abstract": "Sound events have semantic identities, locations, and trajectories, yet existing audio-language models typically encode clips as global event content. Conversely, sound event localization models track source directions over time but offer limited semantic coverage for language reasoning. To bridge this gap, we introduce ST-AudioQA, a spatio-temporal audio QA dataset and benchmark built from first-order ambisonic (FOA) renderings of static and moving sound sources. Each scene provides source identity, activity, direction, distance, and motion metadata, enabling dense trajectory supervision and QA about what is sounding, where it is, how it moves, and how sources relate. We further introduce ST-Audio Encoder, which jointly learns event semantics and time-resolved source trajectories, and ST-AudioLM, which exposes these audio tokens to an LLM for spatio-temporal audio QA. Experiments show that this representation improves the balance between semantic preservation and localization and yields stronger reasoning than static spatial and localization-oriented baselines. Beyond the controlled benchmark, ST-AudioLM shows zero-shot transfer to real recordings, with further gains after light adaptation. Project page: https://st-audiolm.github.io/.",
+  "abstractSha256": "0d125a828389fa87a93258e2bf5474708ebe155784f41052dca773330068bfdf",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "POSTECH"
+      ],
+      "name": "Oh Hyun-Bin"
+    },
+    {
+      "affiliations": [
+        "Sony AI"
+      ],
+      "name": "Kazuki Shimada"
+    },
+    {
+      "affiliations": [
+        "Sony AI"
+      ],
+      "name": "Yuhta Takida"
+    },
+    {
+      "affiliations": [
+        "POSTECH"
+      ],
+      "name": "Kim Sung-Bin"
+    },
+    {
+      "affiliations": [
+        "Sony AI"
+      ],
+      "name": "Toshimitsu Uesaka"
+    },
+    {
+      "affiliations": [
+        "Sony AI"
+      ],
+      "name": "Takashi Shibuya"
+    },
+    {
+      "affiliations": [
+        "Sungkyunkwan University"
+      ],
+      "name": "Kyeongyoon Lee"
+    },
+    {
+      "affiliations": [
+        "KAIST"
+      ],
+      "name": "Tae-Hyun Oh"
+    },
+    {
+      "affiliations": [
+        "Sony AI",
+        "Sony Group Corporation"
+      ],
+      "name": "Yuki Mitsufuji"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以 FOA 合成轨迹与分层问答证明轨迹感知词元能兼顾语义与定位并提升组合推理，代价是蒸馏带来定位损失与运动关系推理仍弱且真实泛化需轻量适配。",
+  "originalTitle": "Spatio-Temporal Audio Language Modeling for Dynamic Sound Sources",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2043",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2043.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "动态声源的身份时间与空间如何绑定推理",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2043/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "7dfb4001e9dafa5c9617132066654920b12d9d605145fc94978c7f313d8cc2fb"
+}

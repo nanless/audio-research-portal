@@ -1,0 +1,43 @@
+{
+  "abstract": "Decoding language from intracortical activity is a sequence transduction problem that stress-tests modern NLP methods: inputs are high-dimensional and nonstationary, alignment to linguistic units is unknown, and training data are orders of magnitude smaller than in standard translation or speech recognition. We study attempted-speech decoding from intracortical recordings as a neural-to-language translation task and ask what contextual sequence-to-sequence modeling contributes beyond the framewise connectionist temporal classification (CTC) pipelines that dominate this domain. We introduce a multitask Transformer encoder–decoder that jointly predicts phonemes, words (via a BART-initialized decoder), and auxiliary acoustic features, together with a day-conditioned calibration module (Neural Hammer Scalpel, NHS) that combines a global affine transform with feature-wise linear modulation to handle session-level distribution shift. On the Willet et al. dataset, our model achieves state-of-the-art phoneme error rate (14.3%); direct word decoding reaches 25.6% WER, falling to 19.4% with rescoring, however still trailing multi-stage systems with heavy language-model refinement. Ablations and held-out-day experiments quantify the contributions of multitask supervision and NHS and the cost of session drift, while attention analyses reveal recurring temporal chunking that phoneme and word decoders consume differently. Together, these results position seq2seq modeling as both a competitive decoder and an interpretable probe for how language evidence is organized in neural inputs.",
+  "abstractSha256": "9882b89ab160063b809aad39c1ec7000f6cb1a7ba5e817f59cd72fb39f8732be",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多任务学习",
+    "primaryTask": "言语神经解码",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tether Evo"
+      ],
+      "name": "Michał Olak"
+    },
+    {
+      "affiliations": [
+        "Tether Evo"
+      ],
+      "name": "Tommaso Boccato"
+    },
+    {
+      "affiliations": [
+        "Tether Evo"
+      ],
+      "name": "Matteo Ferrante"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文把皮层尝试发声看作神经到语言的翻译，用多任务 Transformer 加按天校准在音素错误率上取得 14.3% 的领先，直接词解码 25.6% 经重打分降至 19.4% 但仍落后多阶段系统，代价是依赖已知天标签与离线重打分延迟。",
+  "originalTitle": "Brain Translation: Multitask Sequence-to-Sequence Modeling for Intracortical Attempted Speech Decoding",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2062",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2062.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "脑翻译：多任务序列到序列模型解码皮层尝试发声",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2062/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "25a003ff33b3d3843a21a58bc7edbc4fd43a44101856be11f073e7a8d8f70ae9"
+}

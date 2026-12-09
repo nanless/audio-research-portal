@@ -1,0 +1,55 @@
+{
+  "abstract": "Prosody plays an important role in speech translation, conveying information such as emphasis, emotion, and intent beyond lexical content. However, despite recent progress in expressive speech-to-speech translation (S2ST), little is known about how prosodic patterns are similar/different across languages. Understanding these cross-lingual similarities and differences is crucial for effectively incorporating prosody into expressive S2ST systems. In this work, we present the first fine-grained cross-lingual analysis of prosody using multilingual dubbing data across English-German, English-Spanish, and English-French language pairs. We analyze the similarity of pitch, energy, and temporal feature patterns between source and target speech and investigate the linguistic and alignment-related factors affecting this similarity. Our analysis reveals inherent cross-lingual correlations in prosodic structure between certain languages. The findings provide important insights into the transferability of prosody across languages and offer empirical guidance for future expressive speech-to-speech translation systems.",
+  "abstractSha256": "c81115e2e964287e0462e47e8c16e57bc04370bafdef5f3467d45ad260e10eb1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "语音到语音翻译",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University"
+      ],
+      "name": "Haopeng Xie"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University"
+      ],
+      "name": "Ismail Rasim Ulgen"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University"
+      ],
+      "name": "Sofia Son"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University"
+      ],
+      "name": "Berrak Sisman"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University"
+      ],
+      "name": "Philipp Koehn"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对语音翻译丢失语气的问题，本文用配音剧集构建对齐感知的词级音高能量比较，发现三语言对均呈中等正相关且名词贡献最大，代价是依赖配音近似与欧洲语言范围。",
+  "originalTitle": "Is Prosody Lost in Translation? Fine-Grained Cross-Lingual Prosody Similarity Across Languages",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1253",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1253.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "翻译中韵律是否丢失：跨语言细粒度韵律相似性分析",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1253/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0de56fc30df121472696ade64da9f12d0cc99fc246fedd1412ce9fa9dd4a1a08"
+}

@@ -1,0 +1,37 @@
+{
+  "abstract": "Phonological competence - knowledge of how surface characters encode underlying pronunciation - underpins applications from poetry generation to speech recognition. Although text-only Large Language Models (LLMs) receive no direct phonetic supervision, prior work shows that they nonetheless develop such competence in English. It remains, however, unclear (1) whether this generalizes across languages and scripts and (2) how this text-based phonological knowledge interacts with the audio processing competencies of speech-augmented LLMs (SLLMs). In this work, we introduce mPhonBench, a massively multilingual benchmark that probes text-only and speech-augmented LLMs for phonological knowledge, spanning 10 tasks, 58 diverse languages, and 19 scripts. While mPhonBench is text-centric, we complement its nine text-only tasks with word-level phone recognition (PR) to jointly analyse text- and speech-based phonological knowledge in SLLMs. We evaluate a wide selection of open-weight LLMs on mPhonBench, and find that: (i) mid-sized LLMs match or surpass expert systems on grapheme-to-phoneme conversion (G2P) and generalize beyond memorization; (ii) underrepresented languages incur a performance penalty; (iii) while this penalty can be partially offset via in-context learning with few task examples, models struggle to exploit, in-context provided, general phonological descriptions of languages; and (iv) frontier SLLMs are competitive with expert models on word-level PR, but the capability is not linked to model size, suggesting that training regimes play a key role in developing audio-based phonological competence.",
+  "abstractSha256": "4d3b5dfc80327338984776ca82def5c676a21481389b6340bd71815f0c062a55",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "字素到音素转换",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Center for Artificial Intelligence and Data Science, University of Würzburg"
+      ],
+      "name": "Lennart Keller"
+    },
+    {
+      "affiliations": [
+        "Center for Artificial Intelligence and Data Science, University of Würzburg"
+      ],
+      "name": "Goran Glavaš"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "mPhonBench 以 58 种语言与 10 项任务检验纯文本与语音增强模型的语音知识，发现中型模型在字形音素转写上可比肩专用模型但低资源语言显著落后且维基背景知识难以补偿而词级语音识别能力更依赖训练流程而非参数规模。",
+  "originalTitle": "mPhonBench: Evaluating LLMs On Multilingual Phonology",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2456",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2456.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多语言语音知识评测 mPhonBench 的任务设计与实测结论",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2456/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "83502bcb49d130d4e75f71d89d56deae4325d942c4a2d12bdb447da65cbeb233"
+}

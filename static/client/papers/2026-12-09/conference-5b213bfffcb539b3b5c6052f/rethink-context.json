@@ -1,0 +1,55 @@
+{
+  "abstract": "Large Audio Language Models (LALMs) have demonstrated strong performance across a wide range of audio tasks. As they are increasingly deployed in real-world applications, ensuring their safety alignment has become more important. Although refusal mechanisms serve as a key safeguard by preventing LALMs from responding to harmful requests, they can also lead to over-refusal, where models incorrectly reject benign queries. This issue is especially challenging in the audio domain because speech that appears harmful in isolation may become benign when interpreted together with the surrounding acoustic context, such as background sounds. To study this problem, we introduce AOR-Bench (Audio Over-Refusal Benchmark), the first benchmark for over-refusal specifically designed for LALMs. AOR-Bench contains 3,000 pseudo-harmful audio samples across six scenario categories. Evaluating 12 representative LALMs from six major model families, we find that over-refusal is widespread and uncover several important patterns in their safety judgments. As a preliminary effort to mitigate this issue, we further explore two lightweight strategies (e.g., Chain-of-Thought prompting and activation steering) to reduce over-refusal.",
+  "abstractSha256": "40f6581ee0fe625a765dc05c4e730145d16c852ab3b9b34f78253743d1f1c7da",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "口语理解",
+    "rankBucket": "前50%",
+    "score": 6.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Pennsylvania State University, USA"
+      ],
+      "name": "Jiaxi Yang"
+    },
+    {
+      "affiliations": [
+        "The Pennsylvania State University, USA"
+      ],
+      "name": "Chaewan Chun"
+    },
+    {
+      "affiliations": [
+        "The Pennsylvania State University, USA"
+      ],
+      "name": "Jason S Lucas"
+    },
+    {
+      "affiliations": [
+        "The Pennsylvania State University, USA"
+      ],
+      "name": "Yuchen Yang"
+    },
+    {
+      "affiliations": [
+        "The Pennsylvania State University, USA"
+      ],
+      "name": "Dongwon Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对语音单独有害但结合背景声则良性的伪有害查询，AOR-Bench 以 3,000 条音频评测 12 个模型揭示普遍误拒绝与背景利用不足，并显示思维链可降低误拒绝而激活转向则损害安全对齐。",
+  "originalTitle": "AOR-Bench: Do Large Audio Language Models Over-Refuse Pseudo-Harmful Queries?",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1107",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1107.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "背景声让有害语音变良性时大音频语言模型为何仍误拒绝",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1107/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "681fef10bb30566d8dfdcf8c21e0c119d7e939afb6b3cd10297c91e1eec9ed65"
+}

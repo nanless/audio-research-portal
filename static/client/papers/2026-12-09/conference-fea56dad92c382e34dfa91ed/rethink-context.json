@@ -1,0 +1,56 @@
+{
+  "abstract": "Multimodal Large Language Models (MLLMs) process speech and text jointly, yet whether they exploit prosodic cues for pragmatic inference or rely on surface acoustic patterns has received little systematic investigation. We address this through sarcasm detection, evaluating Qwen2.5-Omni and Qwen3-Omni on Mandarin Chinese and English under five modality conditions that decompose the contributions of lexical content, vocal semantics, and prosodic structure. Adding audio systematically inflates false positives without improving true positive detection. Acoustic error diagnosis reveals that model errors cluster on a shared stereotype of expressive prosody, namely elevated pitch and irregular pausing, that diverges from the actual cues marking sarcasm in both languages. Targeted manipulation of only these two dimensions causally confirms the heuristic, inducing false positive rates of up to 60%. Applying the same manipulation template to Gemini 3 Flash Preview without modification replicates the effect, suggesting that the stereotype extends beyond the Qwen Omni family rather than arising from a single model architecture.",
+  "abstractSha256": "41571e565dba8e64e5b0ee83c2d932dcf6cbccc3257f510d05fe28927d4d4670",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "口语理解",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Magellan Technology Research Institute (MTRI)",
+        "Center for Language and Cognition, University of Groningen, the Netherlands"
+      ],
+      "name": "Yongjian Chen"
+    },
+    {
+      "affiliations": [
+        "Magellan Technology Research Institute (MTRI)"
+      ],
+      "name": "Pengfei Wei"
+    },
+    {
+      "affiliations": [
+        "Magellan Technology Research Institute (MTRI)"
+      ],
+      "name": "Yiqun Sun"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Cognition, University of Groningen, the Netherlands"
+      ],
+      "name": "Zhu Li"
+    },
+    {
+      "affiliations": [
+        "Magellan Technology Research Institute (MTRI)"
+      ],
+      "name": "Lawrence B. Hsieh"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以中英反讽语料和五种模态条件证明加音频微升 F1 却系统性增加误报，误差聚集于高基频与不规则停顿的跨语言夸张韵律刻板印象仅改两维即可因果诱发高达 60.5% 的误报并迁移至另一模型家族。",
+  "originalTitle": "When Models Hear What They Expect: Diagnosing Prosodic Heuristics in Multimodal Sarcasm Detection",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1464",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1464.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "模型听见预期：多模态反讽检测中的韵律刻板印象诊断",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1464/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "de1302a4f06940c00f458d867d84e056efe7a03e61cb4b2695d30dce78e884a0"
+}

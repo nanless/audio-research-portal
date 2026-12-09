@@ -1,0 +1,37 @@
+{
+  "abstract": "Large Audio-Language Models (LALMs) integrate audio perception and language understanding within a unified framework, enabling a wide range of real-world applications. Despite recent advances, evaluation for LALMs remains heavily underspecified relative to real-world requirements: most lack true linguistic and cultural authenticity, while others fail to capture acoustic realism. To bridge this gap, we propose GlobeAudio, a multilingual and multicultural benchmark designed to evaluate naturalistic audio understanding. GlobeAudio consists of 5,637 multiple-choice questions across six typologically diverse languages, expertly crafted by native speakers grounded on naturally occurring audio. In order to do well, models must possess higher-level auditory reasoning skills and culturally grounded interpretation. We systematically evaluate representative closed-source and open-source LALMs, as well as cascaded ASR–LLM pipelines. Our experiments reveal substantial performance gaps under natural acoustic conditions, particularly for open-source models and low-resource languages. These findings highlight critical limitations of current LALMs and underscore the importance of naturalistic audio evaluation for future audio-language systems. GlobeAudio can be found at https://huggingface.co/datasets/iNLP-Lab/GlobeAudio.",
+  "abstractSha256": "40b7ce123a64bb9113f0311ac85dfa15929080bb161e304c2a226bb73dff750a",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音频推理",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "iNLP Lab, Singapore University of Technology and Design"
+      ],
+      "name": "Ryner Tan"
+    },
+    {
+      "affiliations": [
+        "iNLP Lab, Singapore University of Technology and Design"
+      ],
+      "name": "Wenxuan Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对现有评测偏重英语词面内容而脱离真实声学文化条件的不足，GlobeAudio 以 6 种语言 5,637 道母语者编写的自然音频四选一题目统一评测端到端与级联模型，论文报告 Gemini 3.1 Pro Preview 平均准确率为 82.68% 而多数模型集中在 60% 上下，且低资源语言与仅看转写时差距明显，结论成立依赖源语言提示与单字母评分等受控条件并付出无人工听测与无延迟实测等代价。",
+  "originalTitle": "GlobeAudio: A Multilingual Multicultural Benchmark for Naturalistic Evaluation of Large Audio-Language Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1547",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1547.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "GlobeAudio 以自然音频与母语复合问题评测大型音频语言模型",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1547/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "304d2846db900af301ef17903d054f808bc9c9fc5a4367150806770307e83a11"
+}

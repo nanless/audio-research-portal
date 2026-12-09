@@ -1,0 +1,49 @@
+{
+  "abstract": "In online meeting delegation, LLM agents fail to recognize when to speak. With no structured way to track stances, coverage, and floor, they miss the moments where they should contribute. Prompt-only delegates stay silent on 51.4% of the absent participant’s talking opportunities on the AMI corpus. We present CAPA (Collaborative Agent Predictive Architecture), an architecture for online meeting delegation. A Perceiver updates the meeting state from each observed turn. A Predictor forecasts how the conversation will continue. A Controller decides whether to speak and which proposition to surface. A Generator phrases the chosen contribution in the participant’s style. Two judges score the forecast and the action against the next observed turn. A Recalibrator updates the meeting state from those verdicts for future decisions. To evaluate online delegation, we introduce an episode-level protocol that scores whether, when, and what a delegate contributes around the participant’s actual idea units. The protocol’s schema-constrained LLM judges align with human annotations at Cohen’s 𝜅 = 0.71. On 137 AMI meetings, CAPA reduces the silence rate from 51.4% to 2.5%, doubles credited recovery (26.1 → 52.2), and keeps hallucination at 0.6%. The failure mode shifts from omission to selection, with each residual near-miss attributable to a specific module of the architecture. Mechanism ablations identify the meeting state as the lever that closes the recognition gap, where raw-context scaling alone does not.",
+  "abstractSha256": "7c84d21220a529cc6cc96eaf81e8a9625fd0dfc7189949b9f3105261735c628a",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Göttingen, Germany"
+      ],
+      "name": "Muneeb Khan"
+    },
+    {
+      "affiliations": [
+        "University of Göttingen, Germany"
+      ],
+      "name": "Frederic Kirstein"
+    },
+    {
+      "affiliations": [
+        "University of Göttingen, Germany"
+      ],
+      "name": "Terry Ruas"
+    },
+    {
+      "affiliations": [
+        "University of Göttingen, Germany"
+      ],
+      "name": "Bela Gipp"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在线会议委托中提示词代理在半数以上机会沉默，CAPA 以感知行动再校准循环维护显式会议状态，将沉默率从 51.4% 降至 2.5% 并把宽松召回从 26.1% 翻倍至 52.2% 且幻觉保持 0.6% ，代价是未授信尝试升至 45.3% 与偏题小幅上升及单决策约 21 秒与 0.11 美元的延迟成本。",
+  "originalTitle": "Speak for Me: Giving LLMs the Situational Awareness to Participate in a Meeting",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1377",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1377.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "会议委托中何时发言：显式状态终结沉默式缺席",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1377/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "c49cf5959a52214b7af46f1160a03680318d302aca0ab6cacd74589dd375a5c2"
+}

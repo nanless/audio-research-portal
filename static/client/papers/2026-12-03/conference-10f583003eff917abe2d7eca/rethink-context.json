@@ -1,0 +1,67 @@
+{
+  "abstract": "Large audio language models (LALMs) process both speech and environmental acoustic cues, yet struggle to retain non-speech information across multi-turn interactions. The performance gap between semantic (speech) and acoustic (non-speech) understanding remains poorly understood, and the underlying mechanisms of representation and retrieval are still unclear. This work introduces EnvMem, a controlled multi-turn benchmark designed to study this gap and identify the root causes of failures at the representation (i.e., latent embeddings) and retrieval levels (i.e., attention allocation). We further conduct post-hoc interventions to probe representational structure and attention dynamics. Our results reveal representational trajectory drift as the key failure mode, while showing that attention allocation tested here does not consistently explain the degradation. Overall, we provide a systematic framework for analyzing and improving non-linguistic memory in long-context LALMs, shedding light on future data and training design for robust acoustic memory modeling.",
+  "abstractSha256": "159f3981ba57c040b547c9126df320ccaed09341554a4e45fb637978c4f6f88f",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The University of Melbourne"
+      ],
+      "name": "Yang Xiao"
+    },
+    {
+      "affiliations": [
+        "The University of Melbourne"
+      ],
+      "name": "Siyi Wang"
+    },
+    {
+      "affiliations": [
+        "KAIST"
+      ],
+      "name": "Han Yin"
+    },
+    {
+      "affiliations": [
+        "The University of Auckland"
+      ],
+      "name": "Hong Jia"
+    },
+    {
+      "affiliations": [
+        "UNSW Sydney"
+      ],
+      "name": "Vidhyasaharan Sethu"
+    },
+    {
+      "affiliations": [
+        "The University of Melbourne"
+      ],
+      "name": "Eun-Jung Holden"
+    },
+    {
+      "affiliations": [
+        "The University of Melbourne"
+      ],
+      "name": "Ting Dang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多轮对话中环境声比语义更快被遗忘的问题，EnvMem 以固定声学锚点与配对探针量化出三款模型在 16 轮时相对衰减达 +8% 至 +12%，并以深层仍可解码与干净供体替换挽回至 0.75 的证据指向表征轨迹漂移而非注意力缺失，代价是单人合成单锚点的受控条件与事后干预不可直接部署。",
+  "originalTitle": "Why Can’t They Remember? Uncovering Representation and Retrieval Bottlenecks in Multi-Turn Acoustic Memory",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.847",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.847.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多轮对话中环境声为何记不住：受控基准与表征漂移诊断",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.847/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "412e2ddeff13787a5d2c3d7a96ac65b00fcc732aa3cfe87750d367af498292cb"
+}

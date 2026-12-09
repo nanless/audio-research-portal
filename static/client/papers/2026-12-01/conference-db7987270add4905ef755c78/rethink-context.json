@@ -1,0 +1,49 @@
+{
+  "abstract": "Speech translation models are increasingly capable of preserving speech-specific information (e.g., speaker gender, prosody, and emphasis), yet evaluation metrics remain blind to such phenomena. We meta-evaluate both text- and speech-based quality estimation metrics on two contrastive datasets targeting gender agreement and prosody, and find that both fall short, even when given direct access to the speech signal. We then train SpeechCOMET, a family of quality estimation models with speech encoders, and evaluate a state-of-the-art SpeechLLM as a judge. Both match or exceed text-based COMET on standard quality estimation, but neither consistently assesses speech-specific phenomena. We identify three causes: (1) speech-specific features are not reliably preserved in current encoders, (2) models tend to ignore the speech source signal, and (3) quality estimation training data contains too few relevant examples. We release all models and code, and argue that progress requires dedicated speech-specific training data and models that genuinely condition on speech.",
+  "abstractSha256": "71107c20ef4b39cdac48d0f58504a29ca8f47561deefb178da71185820566b1b",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音翻译",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Karlsruhe Institute of Technology"
+      ],
+      "name": "Maike Züfle"
+    },
+    {
+      "affiliations": [
+        "Karlsruhe Institute of Technology"
+      ],
+      "name": "Danni Liu"
+    },
+    {
+      "affiliations": [
+        "ETH Zurich"
+      ],
+      "name": "Vilém Zouhar"
+    },
+    {
+      "affiliations": [
+        "Karlsruhe Institute of Technology"
+      ],
+      "name": "Jan Niehues"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对语音翻译质量估计忽视说话人性别与韵律的问题，训练语音编码器回归模型并检验语音大模型裁判，发现通用相关性可追平或超越文字基线，但所有模型在性别与韵律对比集上均处机遇水平，原因是编码器丢失特征、模型忽视语音与训练信号稀缺，代价是高算力需求与领域依赖。",
+  "originalTitle": "Why We Need Speech to Evaluate Speech Translation",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.596",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.596.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "为何评估语音翻译必须真正听见语音",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.596/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6676943e8061c76a58c0f7412e0f19399cee6cee002de7c9d92ee77354e3f590"
+}

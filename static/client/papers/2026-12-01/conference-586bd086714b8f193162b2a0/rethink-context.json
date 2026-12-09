@@ -1,0 +1,43 @@
+{
+  "abstract": "Voice interfaces are increasingly moving away from transcription pipelines towards end-to-end systems that directly respond to audio inputs. This development in turn requires a shift in evaluation methodology away from transcription accuracy and towards more substantive markers such as response validity. We introduce EchoLens, a demographically stratified dataset of 20,008 recordings from 515 adult participants residing in the U.S., with self-reported demographic information across race, gender, age, accent and primary language, among others. Each participant speaks out loud and verbatim a randomized subset of 69 advice-seeking and estimation prompts spanning 11 domains grounded in the American Time Use Survey. Most prompts elicit quantitative responses from the model, allowing for direct analysis of output distributions across demographic subgroups without requiring reliance on LLM-as-a-judge. EchoLens also contains a documented audit protocol, which—in an illustrative application—we use to evaluate six current audio-language models. Under this assessment, we find that racial disparities are more frequent and larger in magnitude than gender disparities, with particular concentration in two models.",
+  "abstractSha256": "234072990d668bbcf714f103dc79630bf92ff4139e943ec87c6cc1b0c91a6e91",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Stanford University, Stanford, California, USA"
+      ],
+      "name": "Alejandro Salinas"
+    },
+    {
+      "affiliations": [
+        "Cornell Tech, New York, New York, USA"
+      ],
+      "name": "Allison Koenecke"
+    },
+    {
+      "affiliations": [
+        "Stanford University, Stanford, California, USA"
+      ],
+      "name": "Julian Nyarko"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "EchoLens 以 515 人 20,008 条真人朗读与定量提示词审计音频语言模型，发现种族差异比性别更频发且在 Gemini 政治与购物场景通过多重校正，代价是有效回答率悬殊与低覆盖场景检验力不足。",
+  "originalTitle": "EchoLens: A Human-Speech Dataset for Auditing Demographic Sensitivity in Audio-Language Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2027",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2027.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "可比请求是否得到可比回答：EchoLens 真人语音审计音频语言模型的人口统计敏感性",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2027/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d8eef76df1c80d7faace0009eaddf7f40b23a3d31bb7d5e5bbd09bd1d4b8f3e3"
+}

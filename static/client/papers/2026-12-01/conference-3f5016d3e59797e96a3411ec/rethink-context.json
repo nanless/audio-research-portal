@@ -1,0 +1,55 @@
+{
+  "abstract": "Audio-conditioned language models often underuse acoustic cues such as prosody, emotion, and non-speech sounds, raising the question of whether ASR-supervised frontends discard this information before it reaches the LM. We test whether the frontend is responsible by comparing Whisper-Tiny and Whisper-Small with EnCodec, DAC-VAE, and WavTokenizer in a shared Qwen3.5-4B audio-LM pipeline on ASR, emotion recognition, and sound captioning. Encoder replacement alone does not resolve this underuse: Whisper variants remain strongest overall, including on emotion and environmental sound captioning. To localize the failure, we trace task-relevant information through the encoder, projector, LM layers, and LM head. Linear probes and geometric analyses show that discriminative acoustic structure remains recoverable at the final LM layer, even when MCQA accuracy trails probe accuracy by up to 83 points. Because the answer format and decoding procedure are controlled, this task-dependent gap points to content-specific readout failure rather than generic format bias. LogitLens analyses and a targeted LM head intervention support the conclusion that acoustic underuse is not explained solely by encoder-side information loss and that readout alignment can be a dominant bottleneck.",
+  "abstractSha256": "4106c64cf9392ee7d263fc0a41788db25f212e65a06dc07c102b8465826d826b",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Seoul National University"
+      ],
+      "name": "Song-ha Jo"
+    },
+    {
+      "affiliations": [
+        "KAIST"
+      ],
+      "name": "Sehyun Lee"
+    },
+    {
+      "affiliations": [
+        "NAVER Cloud"
+      ],
+      "name": "Soyoon Kim"
+    },
+    {
+      "affiliations": [
+        "KAIST"
+      ],
+      "name": "Jaesik Choi"
+    },
+    {
+      "affiliations": [
+        "NAVER Cloud"
+      ],
+      "name": "Sanghyuk Choi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对音频语言模型只转写不细听的问题，在共享 Qwen3.5-4B 结构下对照五种编码器并逐阶段追踪可恢复性发现末层仍保留判别结构而多选题差距最高达 83 个百分点且仅微调输出投影字母行即可平均恢复 30 至 42 个百分点代价是结论限于小规模指令模型与多选题诊断且编码器座次非受控归因。",
+  "originalTitle": "Where Does the Sound Go? Tracing Acoustic Information Loss in Audio-Conditioned LLMs",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.183",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.183.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "声音去哪了：音频语言模型声学信息丢失的阶段定位",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.183/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "bc2dd503cd8eb05c8d184544c2803fa51c4400acc28a3037274eaa53846eb9aa"
+}

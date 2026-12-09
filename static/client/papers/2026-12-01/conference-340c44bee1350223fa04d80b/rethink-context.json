@@ -1,0 +1,55 @@
+{
+  "abstract": "Few-shot prompting provides an effective way to adapt auditory large language models to low-resource tasks such as children’s speech recognition. However, most auditory large language models are not explicitly trained to perform inference in this demonstration-conditioned format, limiting the extent to which they can benefit from In-Context Learning (ICL). To address this limitation, we introduce Few-Shot Aware GRPO (FSA-GRPO), an RL-based post-training recipe that uses a specially designed reward to encourage the model to leverage few-shot demonstrations, thereby strengthening its few-shot adaptation ability. Notably, training with only 2k high-resource adult ASR utterances improves the model’s general few-shot adaptation ability, yielding gains not only in children’s speech recognition (53.9% relative WER reduction without any in-domain training) but also in multilingual ASR (including low-resource languages), speech translation, and audio understanding. We further study data selection and the weight and similarity cutoffs of the auxiliary reward to identify an effective training recipe. Our experiments show that when in-domain data are unavailable or cannot be used for training, FSA-GRPO is more effective than direct tuning on related out-of-domain data.",
+  "abstractSha256": "9185f61f60481e5efc4063726af058f82846938214dd427fe4b54ead217119e2",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Illinois Urbana-Champaign, Urbana, IL, USA"
+      ],
+      "name": "Haolong Zheng"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China"
+      ],
+      "name": "Siyin Wang"
+    },
+    {
+      "affiliations": [
+        "University of Illinois Urbana-Champaign, Urbana, IL, USA"
+      ],
+      "name": "Xulin Fan"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China"
+      ],
+      "name": "Zengrui Jin"
+    },
+    {
+      "affiliations": [
+        "University of Illinois Urbana-Champaign, Urbana, IL, USA"
+      ],
+      "name": "Mark A. Hasegawa-Johnson"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对听觉大语言模型空有上下文示例却不会用的问题，FSA-GRPO 以 2,000 条英语成人语音的示教条件强化学习同时优化转录正确性与示例语义贴近，在儿童语音上实现 53.9% 相对词错率下降并泛化到多语种与翻译，代价是仅单次定点评测且奖励超参需居中谨慎设置。",
+  "originalTitle": "FSA-GRPO: Teaching Auditory LLMs to Use Few-Shot Demonstrations",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.388",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.388.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "只用英语成人数据教会听觉大模型用好少量示例",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.388/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "1228c33518aca0a9479f4e7e69d81fc10386cf9223019064979d66e04db5806e"
+}

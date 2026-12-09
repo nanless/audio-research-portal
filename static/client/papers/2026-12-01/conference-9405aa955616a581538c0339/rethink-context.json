@@ -1,0 +1,86 @@
+{
+  "abstract": "We introduce the Massive Video Embedding Benchmark (MVEB), a 23-task benchmark for video embeddings spanning classification, zero-shot classification, clustering, pair classification, retrieval, and video-centric question answering. We evaluate 33 models and find that no single model dominates: MLLM-based embeddings lead on classification, clustering, pair classification, and QA; multimodal binding leads on retrieval and zero-shot classification; generative MLLMs without contrastive adaptation collapse on cross-modal tasks. Paired video-only vs. audio+video evaluations show that audio’s contribution depends on dataset annotation provenance: audio helps when labels were produced from both modalities and hurts when they were produced from visuals alone, a six-point gap consistent across model families. MVEB is derived from MVEB+, a 184-task pool, and is designed to maintain task diversity while reducing evaluation cost. It integrates into the MTEB ecosystem for unified evaluation across text, image, audio, and video. We release MVEB and all 184 tasks along with code and a leaderboard at https://github.com/embeddings-benchmark/mteb.",
+  "abstractSha256": "b92bcbf7381dfe2eda2d47d91621b0746e762e13a79cf6c127a911dd37a19134",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前25%",
+    "score": 7.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Harvard University"
+      ],
+      "name": "Adnan El Assadi"
+    },
+    {
+      "affiliations": [
+        "DAIMLD",
+        "Applied AI Institute"
+      ],
+      "name": "Roman Solomatin"
+    },
+    {
+      "affiliations": [
+        "Zendesk"
+      ],
+      "name": "Isaac Chung"
+    },
+    {
+      "affiliations": [
+        "Shanghai University of Finance and Economics"
+      ],
+      "name": "Chenghao Xiao"
+    },
+    {
+      "affiliations": [
+        "Google LLC"
+      ],
+      "name": "Deep Shah"
+    },
+    {
+      "affiliations": [
+        "Cornell University"
+      ],
+      "name": "Shriya Sudhakar"
+    },
+    {
+      "affiliations": [
+        "Indian Institute of Technology, Kharagpur"
+      ],
+      "name": "Ayush Sunil Munot"
+    },
+    {
+      "affiliations": [
+        "Aarhus University"
+      ],
+      "name": "Márton Kardos"
+    },
+    {
+      "affiliations": [
+        "Stanford University"
+      ],
+      "name": "Niklas Muennighoff"
+    },
+    {
+      "affiliations": [
+        "Aarhus University"
+      ],
+      "name": "Kenneth Enevoldsen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对视频表征评测碎片化与单任务过拟合问题，MVEB 以 184 个任务池经相关性剪枝得到 23 个任务的统一基准并配对度量音频贡献，发现 LCO-Embedding-Omni-7B 以 57.6 居首而小体量 eBind 以 62.3 夺得检索最强，代价是精简仍需十余个 GPU 小时且音频在纯视觉标注上平均带来 -0.046 的惩罚。",
+  "originalTitle": "MVEB: Massive Video Embedding Benchmark",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2327",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2327.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "视频嵌入基准如何统一多任务评测并揭示音频与规模效应",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2327/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "397f7ad249606de0a6680c62a83a9a7e9a46105802a3c851703ba501ee302dbc"
+}

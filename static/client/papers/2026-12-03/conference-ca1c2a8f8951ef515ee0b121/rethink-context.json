@@ -1,0 +1,80 @@
+{
+  "abstract": "Omni-modal large language models are increasingly evaluated on clean text–vision–audio inputs, where every channel is present, synchronized, and readily interpretable. Such scores are often taken as evidence of robust cross-modal fusion, but clean evaluation cannot tell whether success depends on stable cross-modal structure or on cues sufficient only in intact inputs. To address this gap, we define a modality fault line: a boundary at which model behavior becomes unstable when a modality remains present and human-interpretable, but its internal evidence structure is perturbed. We introduce SCEval (Structure-Corruption Evaluation) a diagnostic evaluation protocol that keeps the question, answer space, and modality channels fixed while applying controlled structural corruptions to text, vision, and audio individually and jointly. Built from 273 human-verified tri-modal examples from Social-IQ, OmniBench, and VALOR, SCEval evaluates 15 proprietary and open-source omni-modal systems. The results show that structural corruption lowers clean accuracy, text–vision damage forms the most stable shared fault line, and multi-modal degradation is non-additive rather than a simple function of the number of corrupted modalities. Clean omni-modal accuracy therefore does not establish that a model will remain reliable when cross-modal evidence becomes structurally unreliable.",
+  "abstractSha256": "6924585b9a2feae99807bff295a28a58857cb999a36f189a19dae8c720311fd1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Hunyuan, Tencent",
+        "Peking University"
+      ],
+      "name": "Zhaolu Kang"
+    },
+    {
+      "affiliations": [
+        "Peking University"
+      ],
+      "name": "Meixin Wu"
+    },
+    {
+      "affiliations": [
+        "Peking University"
+      ],
+      "name": "Yu Xue"
+    },
+    {
+      "affiliations": [
+        "Peking University"
+      ],
+      "name": "Yingjie He"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Qiming Shi"
+    },
+    {
+      "affiliations": [
+        "Peking University"
+      ],
+      "name": "Lei Wei"
+    },
+    {
+      "affiliations": [
+        "Peking University"
+      ],
+      "name": "Yidi Wang"
+    },
+    {
+      "affiliations": [
+        "Hunyuan, Tencent"
+      ],
+      "name": "Richeng Xuan"
+    },
+    {
+      "affiliations": [
+        "Hunyuan, Tencent"
+      ],
+      "name": "Zhichao Hu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对干净三通道高分无法证明跨通道绑定的问题提出固定任务只损伤内部结构的 SCEVAL 诊断，在 273 个样本与 14 个系统上发现文本加视觉破坏最稳定且联合损伤呈次相加，而高剔除算子的保留偏差使部分表观增益只能读作保守下界。",
+  "originalTitle": "Modality Fault Lines: Structural Corruptions Reveal Fragile Omni-Modal Reasoning",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.791",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.791.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "结构破坏如何暴露全模态推理的断层线",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.791/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "072515902521f53430df8d86ed39fef31ac9ae226d40b890bb5831c0cac93403"
+}

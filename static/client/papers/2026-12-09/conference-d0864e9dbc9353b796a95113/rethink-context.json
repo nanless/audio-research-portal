@@ -1,0 +1,55 @@
+{
+  "abstract": "Diffusion and flow-matching models have revolutionized automatic text-to-audio generation, increasingly capable of generating high-quality audio outputs for speech and acoustic events. However, creative audio generation involving music and songs still has room for improvement. Recent open lyrics-to-song models like DiffRhythm, ACE-Step, and LeVo have set an acceptable standard for recreational use but lack the fine-grained word-level controllability desired by musicians. To our knowledge, our flow-matching-based JAM is the first to provide word-level timing and duration control in song generation, enabling fine-grained vocal control. To better align generated songs with human preferences, we implement aesthetic alignment through Direct Preference Optimization, iteratively refining the model using a synthetic dataset without manual annotations. Additionally, we aim to standardize evaluation of lyrics-to-song models through our public evaluation dataset JAME. We demonstrate that JAM outperforms open models on music-specific attributes.",
+  "abstractSha256": "ef6cd645d6a1043660555a5a9599eb0b52709c1fb6c0566eafe6fb2560e3ff87",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "歌唱生成",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Renhang Liu"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Chia-Yu Hung"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Navonil Majumder"
+    },
+    {
+      "affiliations": [
+        "Singapore University of Technology and Design"
+      ],
+      "name": "Dorien Herremans"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Soujanya Poria"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "JAM 针对歌词到歌曲缺少词级时间与时长控制的问题，用 530M 参数整流流模型统一词级音素对齐与双层时长约束，并以合成偏好迭代提升审美，在 JAME 上将词错误率降至 0.1507，代价是分布距离上升与依赖准确词级标注。",
+  "originalTitle": "JAM: A Tiny Flow-based Song Generator with Fine-grained Controllability and Aesthetic Alignment",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.48",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.48.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "JAM 以词级时间控制与合成偏好做小参数歌曲生成",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.48/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "76096e7f17cc11831d84b10e519da315e5e5195ac6027fbcabc7a877ef512e51"
+}

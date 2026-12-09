@@ -1,0 +1,43 @@
+{
+  "abstract": "German is a morphologically rich language whose syllable structure is exceptionally well-predicted by the Knuth-Liang hyphenation algorithm. We ask whether phonologically informed tokenization can serve as a competitive target for end-to-end speech recognition. We compare three tokenizer families on the Omnilingual ASR wav2vec 2.0 backbone fine-tuned with CTC: the pretrained multilingual character inventory, a data-driven Byte-Pair Encoding (BPE) over orthography, and phonologically informed units from Pyphen syllabification and grapheme-to-phoneme conversion. Across 40 fine-tunes, we evaluate on three German test sets spanning orthogonal shifts: in-domain read speech, dialectal spontaneous speech, and standard-German spontaneous speech. In-domain, all phonologically informed tokenizers match BPE and the multilingual character baseline on both WER and CER. Under domain shift the picture splits along vocabulary size rather than the linguistic axis of variation: at small vocabularies, syllable-aware tokenization improves on dialectal speech, where phonetic surface forms vary but syllable structure is preserved, and stays ahead on spontaneous speech, where new word-forms violate vocabulary closure. A phoneme-level confusion analysis further shows that all tokenizers commit the same canonical function-word errors, indicating that the acoustic encoder, not the tokenizer, dominates the error topology. Our findings suggest that tokenizer choice may depend on the vocabulary budget as much as on the distribution shift expected at deployment rather than reducing to a single universal optimum.",
+  "abstractSha256": "b63bd09ad433c51f24ad5f645520291abdd97c41333e6dd53bada24a100472bf",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "SFT",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg, Germany"
+      ],
+      "name": "Christopher Witzl"
+    },
+    {
+      "affiliations": [
+        "Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg, Germany"
+      ],
+      "name": "Tobias Bocklet"
+    },
+    {
+      "affiliations": [
+        "Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg, Germany"
+      ],
+      "name": "Korbinian Riedhammer"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文固定声学编码器与训练音频只更换输出分词器，以 40 组 CTC 微调比较字符、数据驱动 BPE 与音节音素先验三类单元，领域内三类打平，领域外小词表下音节感知单元领先而大词表下反转，误差拓扑则主要由编码器决定。",
+  "originalTitle": "Phonologically Informed Tokenization for German Speech Recognition: A Cross-Domain Study",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2033",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2033.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "音节先验能否成为德语语音识别的竞争性输出单元",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2033/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ec37a1a7fb2b29ebff03ea26b547acb3c179ef1b7486e82ef4a437c49fe37997"
+}

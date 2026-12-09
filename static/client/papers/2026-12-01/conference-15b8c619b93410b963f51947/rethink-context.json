@@ -1,0 +1,49 @@
+{
+  "abstract": "Large audio-language models (LALMs) excel at understanding and reasoning tasks over atomic sound events, yet their ability to infer higher-level human activities from such fine-grained events remains largely unexamined. Everyday human actions and activities, such as setting a table, cleaning the house, or preparing a breakfast emerge compositionally from temporally distributed sound events, requiring abstraction beyond the event-centric granularity that dominates current training and evaluation paradigms. Our benchmark evaluates a wide set of LALMs under a principled framework that tests how language-based reasoning, grounded in acoustic perception, structures sound abstractions into higher-level understanding. By systematically varying exemplar typicality and distractor similarity, our evaluation exposes that current models do not reliably perform compositional inference from atomic acoustic events to higher-level human activities solely from audio. All data, taxonomies, and evaluation scripts are publicly available on our companion website: https://alm-sounding-actions.onrender.com/",
+  "abstractSha256": "8390196724e9ffb2c4b36a7ad6b360f6a39383270503203ac10ae3def939e5f5",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音频推理",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "LTCI, Télécom Paris, Institut Polytechnique de Paris"
+      ],
+      "name": "Michel Olvera"
+    },
+    {
+      "affiliations": [
+        "LTCI, Télécom Paris, Institut Polytechnique de Paris"
+      ],
+      "name": "Paraskevas Stamatiadis"
+    },
+    {
+      "affiliations": [
+        "LTCI, Télécom Paris, Institut Polytechnique de Paris"
+      ],
+      "name": "Changhong Wang"
+    },
+    {
+      "affiliations": [
+        "LTCI, Télécom Paris, Institut Polytechnique de Paris"
+      ],
+      "name": "Gaël Richard"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对大型音频语言模型能否仅凭声音从原子声事件组合推理到高层人类活动，构建 99 节点分类体系与中心外围、远近干扰双因子四分支评测，最大规模对比显示人类多数投票在最难分支仍领先最佳模型 0.194，而事件支撑分解普遍带来回退，代价是结论依赖 CLAP 嵌入与单标签短片段设定。",
+  "originalTitle": "Probing Large Audio-Language Models for Compositional Understanding of Sounding Actions",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2460",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2460.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "探测大型音频语言模型的发声动作组合理解",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2460/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "85a4e6a8f308afd1649cf1ce3a1608e56b12dc3f33df2e3c0d4d83312333388a"
+}

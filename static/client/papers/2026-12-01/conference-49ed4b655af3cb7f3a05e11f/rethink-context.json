@@ -1,0 +1,68 @@
+{
+  "abstract": "Data-aware post-training quantization (PTQ) minimizes a per-token reconstruction loss on a small calibration corpus—an objective natural for average-token preservation, but one that implicitly weights positions by their empirical frequency. For Automatic Speech Recognition (ASR), this weighting is misaligned with tail-sensitive recognition risk: names, numerals, technical terms, and domain-specific words are practically important but receive proportionally little calibration mass.We propose Tail-Aware Reconstruction Quantization (TARQ), a label-free PTQ framework that shifts calibration toward the lexical tail. TARQ introduces rareBAL, a closed-form per-Linear-layer rule that equalizes the calibration mass contributed by common and tail positions, plus a metric-consistent residual correction that aligns the sequential PTQ sweep with the reweighted objective. TARQ requires no entity labels, no curated calibration set, no validation decoding, and no additional training.Across eight ASR backbones and eight datasets under 4-bit weight-only quantization, TARQ improves mean rare-WER, the Word Error Rate (WER) restricted to rare-word reference positions, while maintaining competitive aggregate WER. It achieves the lowest cross-corpus rare-WER swing, 0.63 percentage points (pp), among compared methods, and transfers without modification to entity-rich evaluation on ProfASR and ContextASR-Speech-En with no entity supervision.",
+  "abstractSha256": "b8eeb5f645b658c2f71a16015de1a2162678a219c1a71c753c7f6df0b6546fce",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型量化",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Boson AI",
+        "McGill University"
+      ],
+      "name": "Xinyu Wang"
+    },
+    {
+      "affiliations": [
+        "McGill University"
+      ],
+      "name": "Ziyu Zhao"
+    },
+    {
+      "affiliations": [
+        "Boson AI"
+      ],
+      "name": "Ke Bai"
+    },
+    {
+      "affiliations": [
+        "Boson AI"
+      ],
+      "name": "Silin Meng"
+    },
+    {
+      "affiliations": [
+        "Boson AI"
+      ],
+      "name": "Dongming Shen"
+    },
+    {
+      "affiliations": [
+        "McGill University"
+      ],
+      "name": "Xiao-Wen Chang"
+    },
+    {
+      "affiliations": [
+        "Arizona State University"
+      ],
+      "name": "Yixuan He"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对重构量化按词频加权导致稀有词退化更大的问题，TARQ 以每层闭式迹均衡加可选残差修正校准度量，在八个骨干上降低稀有词误差并保持普通误差稳定，代价是残差使离线转换耗时接近翻倍。",
+  "originalTitle": "TARQ: Tail-Aware Reconstruction Quantization for Rare-Word Robust Automatic Speech Recognition",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.664",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.664.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "尾部感知重构量化如何改善稀有词识别",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.664/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "22a48eed0ee07e9487617e37b3b8b4d0c2b94717c2b72a31f57ffeeeb29d750e"
+}

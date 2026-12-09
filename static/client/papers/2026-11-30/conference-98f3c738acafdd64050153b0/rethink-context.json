@@ -1,0 +1,79 @@
+{
+  "abstract": "Multimodal Reward Models are critical for aligning Multimodal Large Language Models with human preferences. However, existing reward models offer limited interpretability and struggle to deliver reliable preference judgments in audio-centric scenarios. To address this gap, we propose Audio-Reward-R1, a reasoning-based reward model that supports both audio understanding and audio generation preference tasks. Audio-Reward-R1 formulates reward modeling as a structured reasoning process, producing dimension-level analyses prior to the final preference judgment. To enable reliable reasoning supervision, we construct a high-quality reasoning-enhanced audio preference dataset with structured reasoning traces aligned with preference annotations. Audio-Reward-R1 is first trained via supervised fine-tuning as a cold-start on this reasoning-enhanced dataset, followed by reinforcement learning with verifiable rewards. Finally, we introduce Audio-Reward-Bench, a human-verified evaluation benchmark for evaluating audio reward models across both audio understanding and audio generation preference tasks. Extensive experimental results demonstrate the effectiveness and reliability of Audio-Reward-R1.",
+  "abstractSha256": "3e408bb8ed13c1a423577cf4e5e0e805f5bb715a212da8728699f5cbde589f44",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "音频理解",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tencent Inc."
+      ],
+      "name": "Hao Gu"
+    },
+    {
+      "affiliations": [
+        "Tencent Inc."
+      ],
+      "name": "Xiaocheng Yang"
+    },
+    {
+      "affiliations": [
+        "Department of Automation, Tsinghua University"
+      ],
+      "name": "Jinyang Wu"
+    },
+    {
+      "affiliations": [
+        "University of Chinese Academy of Sciences"
+      ],
+      "name": "Hongbo Zhao"
+    },
+    {
+      "affiliations": [
+        "Tencent Inc."
+      ],
+      "name": "Yunzhe Hao"
+    },
+    {
+      "affiliations": [
+        "Tencent Inc."
+      ],
+      "name": "Songcheng Xu"
+    },
+    {
+      "affiliations": [
+        "Tencent Inc."
+      ],
+      "name": "Ye Bai"
+    },
+    {
+      "affiliations": [
+        "Tencent Inc."
+      ],
+      "name": "Zhao You"
+    },
+    {
+      "affiliations": [
+        "Tencent Inc."
+      ],
+      "name": "Shidong Shang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音频理解与音频生成两类偏好判断缺乏可解释推理的问题，本文提出先做分维度分析再做二选一决断的 Audio-Reward-R1 ，经冷启动模仿与可验证奖励强化后在评测集上取得理解任务 87.90% 与生成任务 80.10% 的 F-score ，代价是依赖预设固定维度且暂无人工听测验证。",
+  "originalTitle": "Audio-Reward-R1: Reasoning Reward Model for Unified Audio Understanding and Generation",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.144",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.144.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "推理驱动的统一音频奖励模型",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.144/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "02c173b801310ddd63c3d7d48af90d05dfd45eee322ee46fb06828af3fd98a08"
+}

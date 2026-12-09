@@ -1,0 +1,67 @@
+{
+  "abstract": "Large Audio-Language Models have made significant advances in audio-text instruction following and multimodal interaction. However, due to their text-conditioned generation architecture, current LALMs tend to be overly influenced by input text prompts. When acoustic evidence conflicts with textual prompts, incorrect or irrelevant textual cues may steer model predictions away from the audio. In this work, we systematically analyze this challenge and show that representative LALMs exhibit a persistent audio-text imbalance during decoding, where attention to audio tokens is weakened across generation steps. To address the imbalance, we propose Modality-Specific Gating (MSG), an acoustic calibration mechanism that improves audio grounding with a small number of additional parameters. MSG introduces a token-wise, query-conditioned bias to the attention logits of audio tokens before softmax, while leaving the original attention computation unchanged. With parameter-efficient fine-tuning, MSG enhances acoustic evidence utilization, leading to consistently improved performance on vocal sound classification and speech emotion recognition, as well as strong robustness under adversarial or irrelevant text prompts.",
+  "abstractSha256": "1ba0482d6ec106f523b0b081d8ce19bb6df8cc641271ba1ed6bbae2c263e2460",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音频分类",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China"
+      ],
+      "name": "Zhenni Ren"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China"
+      ],
+      "name": "Juan Wang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China"
+      ],
+      "name": "Qiuchi Li"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China"
+      ],
+      "name": "Lei Li"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China"
+      ],
+      "name": "Chunxiao Gao"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China"
+      ],
+      "name": "Huaping Zhang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China"
+      ],
+      "name": "Baohua Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音频与文本冲突时模型偏听文本的问题，提出在解码器自注意力中对音频键加查询条件偏置的门控校准，在发声分类与情感识别上提升对抗与无关提示下的稳健性，同时在忠实提示下出现可度量的准确率回落。",
+  "originalTitle": "Modality-Specific Gating for Large Audio-Language Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1489",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1489.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "误导文本下音频大模型偏听文本与门控校准",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1489/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6dfa74cbdc1a9458423f5d78655bcf690b506f7ba56554aa75a779d457ac1f0c"
+}

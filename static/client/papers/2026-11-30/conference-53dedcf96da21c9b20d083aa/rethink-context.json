@@ -1,0 +1,61 @@
+{
+  "abstract": "Large audio-language models (LALMs) describe audio at the clip level but cannot assign timestamps to the events, speakers, or sounds they identify. Despite being essential for downstream tasks like speech recognition and dense audio captioning, timestamping remains a key limitation of most LALMs. We present TEMPO (Temporally-grounded Multi-task Post-training), the first unified model to handle audio, speech, and music timestamping tasks. Our core contribution is a supervised fine-tuning (SFT) stage built on three innovations: atomic timestamp tokens, a time-aware projector that injects sinusoidal wall-clock encodings into audio frame embeddings, and a distance-aware Gaussian loss. Our training is based on a synthetic-to-real curriculum. We further introduce, to our knowledge, the first application of reinforcement learning to unified audio timestamping, using GRPO with verifiable temporal rewards that directly optimize the evaluation objectives. Rather than serving as the primary source of performance gains, GRPO acts as a refinement stage on top of the SFT checkpoint, providing modest additional improvements. To support this work, we build a training dataset containing 119K samples and an evaluation benchmark containing 10K samples, drawn from established corpora across five tasks. On this benchmark, TEMPO outperforms Audio Flamingo Next and Qwen3-Omni, two state-of-the-art LALMs explicitly trained on timestamped data. Experiments confirm that SFT delivers most of these gains, with GRPO providing consistent but moderate refinements.",
+  "abstractSha256": "b4f17b05285935613dc617725d185f8966f3c957429b4595f7463cdd531803a3",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "SFT",
+    "primaryTask": "音频时间定位",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Maryland, College Park, USA"
+      ],
+      "name": "Apoorva Kulkarni"
+    },
+    {
+      "affiliations": [
+        "University of Maryland, College Park, USA"
+      ],
+      "name": "Kaousheik Jayakumar"
+    },
+    {
+      "affiliations": [
+        "University of Maryland, College Park, USA"
+      ],
+      "name": "Sreyan Ghosh"
+    },
+    {
+      "affiliations": [
+        "CNH Industrial India"
+      ],
+      "name": "Utathya Aich"
+    },
+    {
+      "affiliations": [
+        "University of Maryland, College Park, USA"
+      ],
+      "name": "Ramani Duraiswami"
+    },
+    {
+      "affiliations": [
+        "University of Maryland, College Park, USA"
+      ],
+      "name": "Dinesh Manocha"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对片段级大模型给不出何时发生的问题，TEMPO 以原子时间词元加时钟感知投影与高斯软标签做两阶段监督微调并用可验证奖励做多任务强化，在约 10,000 组评测上把多说话人识别词错率从 69.7% 降至 43.5% ，代价是定位仍有小幅落后且音乐强化略降。",
+  "originalTitle": "TEMPO: Temporally-grounded Multi-task Post-training for Large Audio-Language Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.694",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.694.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "TEMPO 以统一解码器学习语音与音乐的时间戳",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.694/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "5cf976c8b4aa722e9959d9c6b4eb94d964234a6ba64283f40be487ba18de08eb"
+}

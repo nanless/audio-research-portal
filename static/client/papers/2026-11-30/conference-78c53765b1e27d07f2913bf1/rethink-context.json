@@ -1,0 +1,49 @@
+{
+  "abstract": "Existing Visual Speech Recognition (VSR) systems commonly rely on left-to-right autoregressive decoding, which can force premature decisions on visually ambiguous tokens before sufficient context is available. We propose DLLM-VSR, to the best of our knowledge, the first Diffusion Large Language Model (DLLM)-based VSR framework, formulating transcription as iterative masked denoising with flexible-order decoding. With confidence-based unmasking, DLLM-VSR commits high-confidence positions early and uses the committed tokens as bidirectional context to refine ambiguous ones. To adapt DLLMs to VSR, we introduce a two-stage masked-denoising training strategy that separates visual-to-text content alignment from length modeling. We further observe a performance gap compared with an upper-bound setting where the ground-truth transcript length is provided at inference, allowing the model to focus on transcript content decoding. To reduce this gap, we develop length-guided candidate decoding, which uses video duration to construct plausible transcript-length hypotheses and reranks the decoded candidates using length plausibility and decoding confidence. The proposed method achieves a 19.4% word error rate on LRS3, establishing state-of-the-art performance among methods using only LRS3 as labeled training data.",
+  "abstractSha256": "851da8b3dab2fa5644cd9df5c3cca5ec8fe2c65a598e75fd089ce815cc1fc22b",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "掩码生成建模",
+    "primaryTask": "唇读",
+    "rankBucket": "前25%",
+    "score": 7.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Integrated Vision Language Lab, KAIST, South Korea"
+      ],
+      "name": "Jeong Hun Yeo"
+    },
+    {
+      "affiliations": [
+        "Integrated Vision Language Lab, KAIST, South Korea"
+      ],
+      "name": "Chae Won Kim"
+    },
+    {
+      "affiliations": [
+        "Integrated Vision Language Lab, KAIST, South Korea"
+      ],
+      "name": "Hyeongseop Rha"
+    },
+    {
+      "affiliations": [
+        "Integrated Vision Language Lab, KAIST, South Korea"
+      ],
+      "name": "Yong Man Ro"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对唇动视觉模糊下从左到右解码容易过早锁定错误的问题，DLLM-VSR 以置信度优先的掩码去噪、两阶段训练与长度引导候选重排实现灵活顺序解码，在仅用 433 小时 LRS3 标注时以 19.4% 的 WER（词错误率）达到同条件最优，代价是多候选并行使 RTF（实时率）升至 0.87 左右。",
+  "originalTitle": "Diffusion Large Language Models for Visual Speech Recognition",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1826",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1826.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "扩散大语言模型如何实现先易后难的唇读解码",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1826/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "7b8c5b0711f80d0c5e38a86debd112a257ef19941d0a5e39bc29fad1b029087e"
+}

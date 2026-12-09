@@ -1,0 +1,55 @@
+{
+  "abstract": "Bandwidth extension (BWE) is fundamentally localized: the most perceptual distortions are not average-case distortions, but rare high-frequency (HF) transients that standard, risk-neutral objectives tend to smooth away. To close this gap, we seek solutions in the risk-sensitive and uncertainty-aware decision science rules and present UDSS-BWE, which introduces five decision-science and uncertainty-aware dicriminators: CVaRD (does tail pooling to amplify HF artifacts), CCD (a primal-dual augmented Lagrangian to prevent HF overboost), MCUD (a learnable utility over spectral flatness/ centroid/ rolloff), EDD (captures epistemic uncertainty), and DROD (captures entropic KL-DRO aggregation). UDSS-BWE is also designed as a complex-valued adversarial BWE framework that uses Swin-based generators, a lightweight dual-stream shifted-window backbone, to capture local and long-range structure efficiently, while learnable lattice coupling provides controlled cross-stream exchange. UDSS-BWE is optimized extensively and achieves better performance across a total of 13 different evaluation metrics with 3.89x fewer parameters (72M vs. 18M) over two English and French datasets under clean and noisy conditions. To best of our knowledge, this work shows how multi disciplinary decision-science and uncertainty theories can be successfully used to design efficient discriminators for producing more nuanced audios, establishing a new baseline in the BWE task.",
+  "abstractSha256": "851288dc1034008291b9be67fb3f238d53bdcdf9e69e96abb56a8879853dff18",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "生成对抗网络",
+    "primaryTask": "带宽扩展",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Cyber Security Engineering, George Mason University, USA"
+      ],
+      "name": "Tarikul Islam Tamiti"
+    },
+    {
+      "affiliations": [
+        "Department of Cyber Security Engineering, George Mason University, USA"
+      ],
+      "name": "Sajid Fardin Dipto"
+    },
+    {
+      "affiliations": [
+        "Department of Cyber Security Engineering, George Mason University, USA"
+      ],
+      "name": "David Vergano"
+    },
+    {
+      "affiliations": [
+        "Department of Cyber Security Engineering, George Mason University, USA"
+      ],
+      "name": "Luke Baja-Ricketts"
+    },
+    {
+      "affiliations": [
+        "Department of Cyber Security Engineering, George Mason University, USA"
+      ],
+      "name": "Anomadarshi Barua"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对平均型监督抹平稀有高频瞬态的问题，UDSS-BWE 以双流 Swin 格点生成器加五个决策与不确定性评价器实现 18.5M 参数下感知质量提升，代价是训练侧特征计算增加与部分波形保真指标未占优。",
+  "originalTitle": "UDSS-BWE: Uncertainty- and Decision-Science Inspired Swin BandWidth Extension",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2429",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2429.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "面向稀有高频瞬态的决策科学与不确定性带宽扩展",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2429/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f1bed3b1c41f28550bd9a8e95e9b5a8e1b710958d7cbcb856a0744ddc985959e"
+}

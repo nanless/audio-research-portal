@@ -1,0 +1,135 @@
+{
+  "abstract": "More than a dozen spoken dialogue systems have recently claimed to be “full-duplex,” yet the term has been used to describe substantially different capabilities. Existing surveys collapse them onto a single axis (cascaded/end-to-end, or engineered/learned) and miss the distinctions that matter most for builders. We argue that much of this ambiguity is taxonomical: current terminology does not specify where duplex decisions are made, which interaction types are supported, or how a system behaves moment by moment. This paper introduces three complementary frameworks: (i) an L,0-L,3 Architectural Hierarchy that locates where duplex decisions are made; (ii) a T x Ix R Interaction Ontology that specifies the temporal relation, user intent, and required system response for each interaction; and (i) a Decision State Machine(LDLE/LISTEN/SPEAK/WAIT/DUAL) that describes how systems move between states.Across published systems and benchmarks, our audit reveals a realization gap: although many architectures can in principle operate in full-duplex states, their observed behavior remains constrained by the interaction patterns represented in training and evaluation.We identify the open-source-versus-industrial data gap, as well as the still-unrealized goal of L3 representation-level modeling, as key frontiers for future research on full-duplex dialogue. The related material is available at https://github.com/MM-Speech/DuplexSurvey.",
+  "abstractSha256": "f4e2667bbb2b185456f96888ae7bf0bc2ab208412e16e431cc586ff7e6162f5c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "综述",
+    "primaryMethod": "文献综述方法",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Zhejiang University",
+        "Qwen Business Unit, Alibaba"
+      ],
+      "name": "Jingyu Lu"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University",
+        "Qwen Business Unit, Alibaba"
+      ],
+      "name": "Yuhan Wang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Jianming Luo"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Yifu Chen"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Tianle Liang"
+    },
+    {
+      "affiliations": [
+        "HunYuan Team, Tencent"
+      ],
+      "name": "Shengpeng Ji"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Ziyue Jiang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Xiaoda Yang"
+    },
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Yu Zhang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Xize Cheng"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Chenyuhao Wen"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Changhao Pan"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Haoxiao Wang"
+    },
+    {
+      "affiliations": [
+        "Qwen Business Unit, Alibaba"
+      ],
+      "name": "Chen Ye"
+    },
+    {
+      "affiliations": [
+        "Qwen Business Unit, Alibaba"
+      ],
+      "name": "Jian Wu"
+    },
+    {
+      "affiliations": [
+        "Qwen Business Unit, Alibaba"
+      ],
+      "name": "Xiaoxi Jiang"
+    },
+    {
+      "affiliations": [
+        "Qwen Business Unit, Alibaba"
+      ],
+      "name": "Guanjun Jiang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Zhou Zhao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对十余个同名系统机制各异而无法比较的问题，本文以 L0 至 L3 分层、时间意图响应本体与五状态机统一审计架构、数据与评测，统一协议实测显示倾听反馈延续率相差约 24 倍且第三方语音同为短板，代价是行为上限主要受公开数据单元覆盖制约而 L3 仍未实现。",
+  "originalTitle": "Speaking While Listening: A Survey and Empirical Audit of Full-Duplex Spoken Dialogue Systems",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1126",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1126.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "边听边说：全双工口语对话的分层本体与实证审计",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1126/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "3a3f7f92897ff189cf967cb992ea396a23a10c9e6b3a1c03bbe2397d98660ea3"
+}

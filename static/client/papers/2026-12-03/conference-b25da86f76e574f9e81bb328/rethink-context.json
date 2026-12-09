@@ -1,0 +1,49 @@
+{
+  "abstract": "State-of-the-art GRPO-style methods for speech-aware large language model post-training suffer from coarse credit assignment, broadcasting the same terminal-reward advantage to every token in a response. This ignores useful structure within rollout batches, where speech-conditioned completions often share prefixes before diverging at important decisions. We propose Low-rank Exploration with Adaptive Forking (LEAF), a retrospective tree-based RL method that recovers this structure without online branching or additional decoding. LEAF samples complete responses, selects high-surprisal boundaries, groups responses by shared prefixes, and assigns span-level advantages using descendant rewards. We theoretically justify LEAF’s span-level credit assignment and boundary-selection design. Empirically, LEAF improves over GRPO across speech question answering and speech translation benchmarks under the same rollout and low-rank adaptation budget. Notably, smaller LEAF-trained models consistently outperform current state-of-art, full-parameter baselines.",
+  "abstractSha256": "7a0260d779de7d72c3c60674625581b43f7e2dc894a124534e2f79eab806bd65",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 7.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Argyrios Gerogiannis"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yekaterina Yegorova"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Mark A. Hasegawa-Johnson"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Venugopal Veeravalli"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对组相对方法把单一优势广播到整条回答的粗粒度问题，LEAF 复用同批 8 个采样按高惊异度边界建稀疏前缀树并分配区间优势，在语音问答与翻译上超越同预算对照并改善尾部，但依赖可分叉结构且仅验证英语与 BLEU 奖励。",
+  "originalTitle": "LEAF: Growing Trees Without Branching for Speech-Aware Large Language Model Post-Training",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1327",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1327.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "回溯前缀树如何实现语音大模型的细粒度信用分配",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1327/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b8d379b55f4336e7626c4f10bd84d0623a08cacad5946ae8ab3fc7e6c5cee2ff"
+}

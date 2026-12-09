@@ -1,0 +1,37 @@
+{
+  "abstract": "Contrastive decoding (CD) provides an effective inference-time strategy for audio-visual speech recognition (AVSR) by contrasting audio-visual and audio-only predictive distributions without retraining the underlying model. Existing approaches apply a fixed contrastive term at every decoding step, despite substantial variation in how informative the contrastive signal is across local decoding contexts. In AVSR, a fixed adjustment that benefits some decoding steps may provide little value or introduce instability in others, making uniform CD sensitive to the contrastive coefficient 𝛼 and limiting its reliability across varying acoustic conditions. We propose Gated CD (GCD), a training-free framework that adapts the contrastive term according to local candidate geometry at each decoding step. Since contrastive adjustment primarily affects ranking among nearby competing tokens, GCD estimates local reliability through two complementary quantities — a margin support term and a dispersion risk term — that together capture whether the contrastive signal is directionally consistent and locally stable. These are combined into a continuous gate that adaptively modulates the contrastive term during decoding. Experiments on LRS3 and LRS2 across multiple noise conditions and model scales demonstrate that GCD consistently improves over both standard AVSR decoding and uniform CD, while substantially reducing sensitivity to 𝛼, improving robustness across acoustic conditions.",
+  "abstractSha256": "7351ba76c8dece05c3873980bb13133dd195cad232276bf73a7c02d4a3bd4270",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "音视频语音识别",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Hanyang University, Seoul, Republic of Korea"
+      ],
+      "name": "Da-Hee Yang"
+    },
+    {
+      "affiliations": [
+        "Hanyang University, Seoul, Republic of Korea"
+      ],
+      "name": "Joon-Hyuk Chang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对均匀对比解码在每一步使用固定系数而扰动稳定排序并对系数高度敏感的问题，论文提出训练无关的门控对比解码，以边距支撑与离散风险合成逐步骤门控来调节对比强度，在 LRS3 与 LRS2 多噪声下持续优于常规视听解码与均匀对比并把系数极差压缩到 0.3 个百分点以内，代价是每步需双解码器前向使骨干计算约翻倍。",
+  "originalTitle": "Gated Contrastive Decoding via Local Candidate Geometry for Audio-Visual Speech Recognition",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1035",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1035.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "门控对比解码：利用局部候选几何实现稳健的视听语音识别",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1035/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "073e9442f9f2420f070c961bcdce3cc502edcab062ce7996c7b6250ab70440cb"
+}

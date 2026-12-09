@@ -1,0 +1,37 @@
+{
+  "abstract": "Turn-taking is a fundamental mechanism that governs when interlocutors speak and listen. Although Spoken Dialogue Systems (SDS) exploit a range of linguistic, acoustic, and non-verbal cues, they produce ill-timed responses in unscripted interaction. A central challenge is anticipating Transition Relevance Places (TRPs), or opportunities, not obligations, for a listener to take the floor. Human listeners do not wait for turn endings; as an utterance unfolds, they use expectations about its developing meaning to anticipate TRPs and decide whether to take the floor. We examine whether these evolving expectations can be modeled through semantic uncertainty—an LLM-derived measure of how strongly a turn so far constrains what may plausibly come next. To do so, we sample possible continuations of an ongoing turn and use changes in semantic dispersion to identify TRPs within turns. We evaluate this account on a dataset with TRP labels derived from real-time listener responses, rather than retrospective annotation. Our approach substantially outperforms prompt-based and fine-tuned text-only baselines, providing empirical support for the view that evolving semantic constraints inform perceived turn-taking opportunities in unscripted interaction.",
+  "abstractSha256": "4424af558a4f273e71032c8748e6cba4f3ec5b9eeb8b6adafd373036f3f319a3",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "不确定性估计与校准",
+    "primaryTask": "轮次切换",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science, Tufts University, Medford, Massachusetts, USA"
+      ],
+      "name": "Muhammad Umair"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, Tufts University, Medford, Massachusetts, USA"
+      ],
+      "name": "Jan P. de Ruiter"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对轮次内转换相关位置预测难靠说话人切换监督解决的问题，提出对每个前缀采样续写并以语义离散度变化做因果判决的方法，在 55 个刺激共 5,195 个位置上以平均 F0.5 为 0.545 的成绩明显超过直接提示与微调基线，代价是每前缀约 9.86 秒的采样开销与小规模英语文本验证边界。",
+  "originalTitle": "Using Semantic Uncertainty to Estimate Transition Relevance in Turn-Taking",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.441",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.441.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语义不确定性变化如何揭示对话轮次中的可回应位置",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.441/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "fefe517236cadad5364b223e96ae0352fd6223796d1e3bdf5ef82e6a466824e0"
+}

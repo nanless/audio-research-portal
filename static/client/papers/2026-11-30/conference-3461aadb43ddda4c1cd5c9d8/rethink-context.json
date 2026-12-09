@@ -1,0 +1,79 @@
+{
+  "abstract": "Unified speech foundation models require a holistic tokenization space that is both learnable by language models and decodable into high-quality waveforms. Existing speech tokenizers, however, often fail to satisfy these requirements simultaneously, leading to increased architectural complexity and more involved training designs. We propose HoliTok, a continuous Holistic speech Tokenization model designed for unified generation-understanding modeling. HoliTok encodes 48kHz speech into a compact 25Hz sequence of 128-dimensional latents. It is trained with a progressive strategy that jointly preserves signal-level fidelity, incorporates semantic information, and maintains strong latent learnability. Based on this tokenization, we build a unified AR+DiT model for speech synthesis and recognition, where the same latent sequence supports both generation-specific and unified generation-understanding tasks. Experiments show that HoliTok achieves competitive reconstruction fidelity, improves generative learnability for high-quality and controllable synthesis, and, among the evaluated representations, is the only one that operates robustly in our unified generation-understanding architecture without additional optimization tricks. These results suggest that HoliTok serves as an effective speech tokenizer and a foundational representation interface for unified spoken language modeling. The code is available at: https://anonymous.4open.science/r/HoliTok-2852.",
+  "abstractSha256": "787b44f574a0c9d938a5c0a78e9b82108e56e2328a529e3ed94203ada1831148",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "变分自编码器",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Bohan Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Lianshi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Hankun Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yiwei Guo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yu Xi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Zhihan Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Da Zheng"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Colin Zhang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Kai Yu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文解决单一连续表征同时支撑高保真解码、易学习生成与语义理解的问题，提出三阶段渐进训练的 48 kHz 到 25 Hz 整体分词器与共享自回归加扩散下游，在最紧凑码率下取得重建与可控合成优势并成为统一共训中唯一稳定运行的表征，代价是依赖大规模数据与语义编码器参数。",
+  "originalTitle": "HoliTok: A Continuous Holistic Tokenization with Robust Dual Capabilities of Speech Generation and Understanding",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1308",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1308.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "HoliTok 以渐进变分隐空间统一语音重建合成与识别",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1308/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "80486d9c6a3fb70fcea94e3f7418e773d18e7e412ba7c088cda946afda1e21aa"
+}

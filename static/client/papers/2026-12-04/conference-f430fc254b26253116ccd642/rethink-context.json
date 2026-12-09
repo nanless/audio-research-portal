@@ -1,0 +1,69 @@
+{
+  "abstract": "Long-form audio makes the Key-Value (KV) cache the dominant bottleneck in speech LLMs, yet existing KV compression methods commit to an irreversible retention set at prefill. However, we reveal a severe attention mismatch in this static paradigm particularly for long-form audio: prefill attention concentrates at the audio’s start, whereas decode-time attention distributes broadly. This weak overlap between their top-attended positions leads to performance degradation, with generation collapsing into repetition at extreme compression rates. To bridge this gap, we propose WnW (Waxing-and-Waning KV cache), which makes eviction reversible by partitioning KV-heads into three roles via offline calibration. Anchor heads keep all audio KV on GPU and provide a per-step signal of which audio region the current token needs; tidal heads, guided by that signal, recall evicted KV from CPU on demand; fixed heads discard theirs permanently. Evaluations on LibriSpeech-Long Benchmark across two 3B backbones (Voxtral-Mini and Qwen2.5-Omni) demonstrate that WnW preserves near-full-cache accuracy while maintaining only 20% of audio tokens on GPU—a regime where irreversible methods fail to terminate. WnW exhibits strong generalization across languages, tasks, and domains, with CPU-GPU chunk swapping introducing negligible decoding overhead. More broadly, WnW transforms KV compression into a reversible memory hierarchy in which a small set of calibrated observer heads governs the placement of the remaining cache.",
+  "abstractSha256": "6c6d2324d45308f20d7f10fd71b87fb0622d2a6755574f901879b221f471d400",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型压缩",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Informatics, Xiamen University"
+      ],
+      "name": "Yiming Yao"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group"
+      ],
+      "name": "Chenyang Lyu"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group"
+      ],
+      "name": "Xuanfan Ni"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group"
+      ],
+      "name": "Longyue Wang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group"
+      ],
+      "name": "Weihua Luo"
+    },
+    {
+      "affiliations": [
+        "School of Informatics, Xiamen University",
+        "Key Laboratory of Digital Protection and Intelligent Processing of Intangible Cultural Heritage"
+      ],
+      "name": "Yazheng Yang"
+    },
+    {
+      "affiliations": [
+        "School of Informatics, Xiamen University",
+        "Key Laboratory of Digital Protection and Intelligent Processing of Intangible Cultural Heritage"
+      ],
+      "name": "Jinsong Su"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "长音频预填充注意力集中于起始而解码注意力遍布全 clip 导致不可逆压缩崩溃为重复，WnW 以 5 个锚点头驱动潮汐头按块召回，在仅保留约 20% 音频词元时贴近完整缓存，代价是约 41% 合计存储与同步交换开销。",
+  "originalTitle": "WnW: Waxing-and-Waning KV Cache for Long-Form Speech LLMs",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1076",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1076.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "涨落缓存让长语音大模型在两成显存下保持可用转写",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1076/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "3af5fcf86c1ffcaab8ba58a69a8d995c1db6019270c075704466fb885ed118f5"
+}

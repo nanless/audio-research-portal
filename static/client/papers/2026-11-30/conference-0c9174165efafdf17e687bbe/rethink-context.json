@@ -1,0 +1,94 @@
+{
+  "abstract": "Incomplete-Modality Multimodal Sentiment Analysis extends multimodal sentiment analysis (MSA) to infer sentiment from language, audio, and visual streams when one or more modalities are incomplete at inference time. Existing methods improve incomplete-modality MSA through feature reconstruction, distillation, or fusion adjustment, but usually assign similar correction strength to all samples with incomplete inputs. This overlooks the uneven emotional impact of modality missingness: mild missingness often leaves sentiment recognizable, whereas severe missingness can distort the expressed emotion and therefore requires stronger correction. We propose HyDRA (Hyperbolic Damage-aware Recovery and Adaptation), a damage-aware and text-guided hyperbolic framework that aligns correction strength with missingness-induced sentiment damage. HyDRA first recovers lost emotional cues from available modalities, then places each sample in the Poincaré ball according to estimated damage severity, and finally applies damage-weighted hyperbolic correction toward a complete-modality teacher anchor. Since hyperbolic distances expand near the boundary, heavily incomplete samples receive stronger correction while lightly incomplete samples are gently adjusted. Experiments on MOSI, MOSEI, and SIMS show SOTA robustness across incomplete-modality conditions.",
+  "abstractSha256": "d5baec1689a6584db126a1da927907b02db783ab7a5c02735d41b6a54bf948be",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "多模态情感极性分析",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "College of Computer Science and Technology, National University of Defense Technology",
+        "National Key Laboratory of Parallel and Distributed Computing",
+        "College of Foreign Languages, National University of Defense Technology"
+      ],
+      "name": "Yun Luo"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science and Technology, National University of Defense Technology",
+        "National Key Laboratory of Parallel and Distributed Computing"
+      ],
+      "name": "Zejiang He"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science and Technology, National University of Defense Technology",
+        "National Key Laboratory of Parallel and Distributed Computing"
+      ],
+      "name": "Zhen Huang"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science and Technology, National University of Defense Technology",
+        "National Key Laboratory of Parallel and Distributed Computing"
+      ],
+      "name": "Zhiliang Tian"
+    },
+    {
+      "affiliations": [
+        "College of Foreign Languages, National University of Defense Technology"
+      ],
+      "name": "Yanzhou Ma"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science and Technology, National University of Defense Technology",
+        "National Key Laboratory of Parallel and Distributed Computing"
+      ],
+      "name": "Menglong Lu"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science and Technology, National University of Defense Technology",
+        "National Key Laboratory of Parallel and Distributed Computing"
+      ],
+      "name": "Jingyuan Huang"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science and Technology, National University of Defense Technology",
+        "National Key Laboratory of Parallel and Distributed Computing"
+      ],
+      "name": "Shanshan Liu"
+    },
+    {
+      "affiliations": [
+        "School of Information and Electronics, Beijing Institute of Technology"
+      ],
+      "name": "Faying Wu"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science and Technology, National University of Defense Technology",
+        "National Key Laboratory of Parallel and Distributed Computing"
+      ],
+      "name": "Dongsheng Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对缺失程度不同却共用同一校正力度的问题，HyDRA 以代理恢复、完整度半径定位与边界放大的教师蒸馏实现损伤自适应校正，在三数据集多数指标上领先，而代价是适度的训练与推理开销。",
+  "originalTitle": "HyDRA: Hyperbolic Damage-aware Recovery and Adaptation for Robust Multimodal Sentiment Analysis with Incomplete Data",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2492",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2492.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "损伤感知双曲校正如何让缺失模态情感分析更鲁棒",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2492/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "bd1763aac2d3b94ed198c1390bee074b7277c270694e1f763c919f7d59d07fd5"
+}

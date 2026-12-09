@@ -1,0 +1,43 @@
+{
+  "abstract": "Online misinformation increasingly appears in spoken formats such as news clips, podcasts, interviews, political speeches, and social media videos, creating a need for fact-checking systems that can verify claims directly from speech. We introduce VERISPEAK, a probe benchmark for studying speech-based fact verification in Large Audio Language Models (LALMs). VERISPEAK contains 3,879 spoken claims spanning temporal, geographical, and relational facts, with balanced true and false labels. The benchmark is designed to examine whether factual verification ability transfers from text to speech, and whether retrieval-augmented LALMs can use textual evidence to correctly support or refute spoken claims. Our experiments reveal a consistent text–speech modality gap: LALMs that verify written claims reliably often fail on the same claims when spoken. Moreover, retrieval alone provides limited gains because models frequently conflate retrieved evidence with the spoken claim. In contrast, retrieval combined with explicit reasoning improves claim–evidence comparison, with a thinking-tuned LALM reaching 86.1% accuracy. VERISPEAK highlights that effective speech misinformation detection requires not only speech understanding, but also grounded reasoning over retrieved evidence.",
+  "abstractSha256": "160c0ed4df1c02fb2dfa86dc2112a3d114ac5320d5b64c3e4d487b215775eb10",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "检索增强",
+    "primaryTask": "音频推理",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Debajyoti Mazumder"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Mamta Mamta"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Abhirama Subramanyam Penamakuri"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对语音主张事实核查中文本能力难迁移问题，构建 3,879 条受控基准并对比六种文本语音检索推理流程，发现单加检索仅小幅改善而检索加思维链使思维微调模型达 86.1% ，代价是依赖转录质量、实体识别与显式推理且仍低于纯文本检索上界。",
+  "originalTitle": "To Trust or Not to Trust: Retrieval-Augmented Fact Checking in Speech",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2534",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2534.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语音主张核查何时应信任检索证据",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2534/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4ede0f11b1cb01ad28de84433ced5edf81fa5fe0c5c7c0eb34ab244b45baa5ae"
+}

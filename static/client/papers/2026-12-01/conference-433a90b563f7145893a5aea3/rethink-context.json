@@ -1,0 +1,49 @@
+{
+  "abstract": "Few-shot parameter-efficient adaptation of pretrained Audio–Language Models (ALMs) often improves seen-class performance at the cost of unseen-class generalization, leading to the base-to-new trade-off. We study this failure through zero-shot drift in the text embedding space: few-shot tuning can distort inter-class structure and move adapted embeddings away from their pretrained anchors. We therefore propose Subspace Tuning (SubT), an embedding-space adaptation method that combines a geometry-aware shared transformation with anchoring to the zero-shot prototypes. The learned transformation is transferred to unseen classes, with subspace-aware gating to mitigate negative transfer. Across 11 audio benchmarks, SubT achieves strong few-shot generalization while operating directly on precomputed text embeddings without text-encoder backpropagation. Code is available at https://github.com/jhyukjang/SubT.",
+  "abstractSha256": "e2b4ae9c7bed30fa1a190bbda7591507e3c7db879cadd94ced59c5cf72de02a6",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "参数高效微调",
+    "primaryTask": "音频分类",
+    "rankBucket": "前25%",
+    "score": 7.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology, South Korea"
+      ],
+      "name": "Jaehyuk Jang"
+    },
+    {
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology, South Korea"
+      ],
+      "name": "Kangwook Ko"
+    },
+    {
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology, South Korea"
+      ],
+      "name": "Wonjun Lee"
+    },
+    {
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology, South Korea"
+      ],
+      "name": "Changick Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对少样本微调提升基类却损害新类的问题， SubT 以冻结坐标加可学习共享基与残差锚定做嵌入级适配并门控迁移到新类，在 11 集平均上取得 72.52 调和平均与 63.79 新类准确率，代价是参数随基类线性增长且跨域弱对齐时目标增益不稳定。",
+  "originalTitle": "SubT: Subspace Tuning for Few-shot Generalization of Audio-Language Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1675",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1675.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "子空间微调如何守住零样本参照以改善少样本泛化",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1675/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "067a42c932276b7285622a9afbdb3603945958b80d92a23b7dd1ef11f9a3ac2b"
+}

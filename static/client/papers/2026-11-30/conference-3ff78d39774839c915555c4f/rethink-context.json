@@ -1,0 +1,55 @@
+{
+  "abstract": "Long transcripts are costly inputs for downstream NLP systems and often contain irrelevant context. We study query-conditioned topic localization: predicting the sentence span in a transcript that best addresses a topic-title query. To improve span localization, we reuse ASR encoder states as sentence-level representations and fuse them with textual embeddings. This lets lightweight span locators exploit speech information without running a separate audio encoder. Experiments on two public datasets show consistent gains over text-only baselines, especially under strict boundary-matching criteria. Cross-dataset experiments further indicate that the benefits are strongest for structured or semi-structured speech, while gains on spontaneous speech are limited and mixed.",
+  "abstractSha256": "7efd8dc223a53ce56b09eb3f8a5a8049644efb8330c2e0af7252a008edd1c5dc",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音频时间定位",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Technische Hochschule Nürnberg Georg Simon Ohm"
+      ],
+      "name": "Steffen Freisinger"
+    },
+    {
+      "affiliations": [
+        "Technische Hochschule Nürnberg Georg Simon Ohm"
+      ],
+      "name": "Philipp Seeberger"
+    },
+    {
+      "affiliations": [
+        "Technische Hochschule Nürnberg Georg Simon Ohm"
+      ],
+      "name": "Thomas Ranzenberger"
+    },
+    {
+      "affiliations": [
+        "Technische Hochschule Nürnberg Georg Simon Ohm"
+      ],
+      "name": "Tobias Bocklet"
+    },
+    {
+      "affiliations": [
+        "Technische Hochschule Nürnberg Georg Simon Ohm"
+      ],
+      "name": "Korbinian Riedhammer"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长转写中按主题标题查询定位单连续句子区间的问题，方法复用冻结 ASR 编码器状态经池化与门控融合增强轻量定位器，在新闻与网络视频上严格边界指标一致提升，但对自发会议增益有限且离线索引开销增加。",
+  "originalTitle": "Reusing Latent Speech Representations for Query-Conditioned Topic Localization in Transcripts",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2701",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2701.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "复用识别编码器状态做查询条件主题定位",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2701/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "22474b770babe52514586dfd1372bfcda350d74cfc73268a61c50b7331bd21f4"
+}

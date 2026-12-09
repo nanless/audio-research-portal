@@ -1,0 +1,109 @@
+{
+  "abstract": "Zero-shot text-to-speech (TTS) aims to synthesize high-quality speech for unseen speakers using only a short reference utterance. Existing non-autoregressive TTS models typically convert text tokens into speech-length representations through filler-token padding, explicit duration prediction, or text upsampling. However, these approaches either introduce redundant computation or rely on explicit alignment assumptions. We propose M3-TTS, a native two-stream multi-modal diffusion Transformer that preserves the original lengths of text and speech representations and enables direct text–speech interaction through packed joint self-attention. M3-TTS employs a dual-stage architecture consisting of Joint-DiT layers for learning text–speech correspondence and audio-only DiT layers for acoustic refinement. Reference acoustic information is injected through AdaLN-style conditioning. Experiments on the Seed-TTS benchmark demonstrate strong intelligibility and competitive speaker similarity and perceptual quality. The Mel-VAE variant further improves inference efficiency while maintaining high synthesis quality. Code and demos will be available at https://github.com/WWWWxp/M3-TTS.",
+  "abstractSha256": "e0869a5e155ebe2919f62615ff1d11fbcf1aaf0a68a6de78179ff0c48ba0a793",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China"
+      ],
+      "name": "Xiaopeng Wang"
+    },
+    {
+      "affiliations": [
+        "Kling AI, Kuaishou Technology, Beijing, China"
+      ],
+      "name": "Chunyu Qiang"
+    },
+    {
+      "affiliations": [
+        "Institute of Automation, Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Ruibo Fu"
+    },
+    {
+      "affiliations": [
+        "Beijing National Research Center for Information Science and Technology"
+      ],
+      "name": "Zhengqi Wen"
+    },
+    {
+      "affiliations": [
+        "Institute of Automation, Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Yuxin Guo"
+    },
+    {
+      "affiliations": [
+        "Institute of Automation, Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Xuefei Liu"
+    },
+    {
+      "affiliations": [
+        "Institute of Automation, Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Yukun Liu"
+    },
+    {
+      "affiliations": [
+        "Kling AI, Kuaishou Technology, Beijing, China"
+      ],
+      "name": "Yuzhe Liang"
+    },
+    {
+      "affiliations": [
+        "Kling AI, Kuaishou Technology, Beijing, China"
+      ],
+      "name": "Kang Yin"
+    },
+    {
+      "affiliations": [
+        "Kling AI, Kuaishou Technology, Beijing, China"
+      ],
+      "name": "Teng Ma"
+    },
+    {
+      "affiliations": [
+        "Kling AI, Kuaishou Technology, Beijing, China"
+      ],
+      "name": "Yushen Chen"
+    },
+    {
+      "affiliations": [
+        "Department of EEE, The Hong Kong Polytechnic University, Hong Kong SAR, China"
+      ],
+      "name": "Yuankun Xie"
+    },
+    {
+      "affiliations": [
+        "Institute of Automation, Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Chenxing Li"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China"
+      ],
+      "name": "Changsheng Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对非自回归零样本合成中文本与语音时长错配及参考注入低效问题，M3-TTS 以原生双流联合注意力加调制式声学提示实现掩码声学建模，在 Seed-TTS 上以 1.52% 英文 WER 与 1.35% 中文 CER 达到可懂度最优，代价是 Mel-VAE 提速至 RTF 0.12 时说话人相似度回落。",
+  "originalTitle": "M3-TTS: Native Two-Stream Multi-Modal Diffusion Transformer for Zero-Shot Speech Synthesis",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.240",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.240.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "原生双流扩散做零样本语音合成：对应学习与声学细化的分工",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.240/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "1b81d76e6872421b56f52ec4650e2aa611c4fb0a0f5a3b4cfbd90ab556fb9c6a"
+}

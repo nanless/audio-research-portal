@@ -1,0 +1,85 @@
+{
+  "abstract": "In speech language modeling, two architectures dominate the frontier: the Transformer and the Conformer. However, it remains unknown whether their comparable performance stems from convergent processing strategies or distinct architectural inductive biases. We introduce Architectural Fingerprinting, a probing framework that isolates the effect of architecture on representation, and apply it to a controlled suite of 24 pre-trained encoders (39M–3.3B parameters). Our analysis reveals divergent hierarchies: Conformers implement a “Categorize Early” strategy, resolving phoneme categories 29% earlier in depth and speaker gender by 16% depth. In contrast, Transformers “Integrate Late,” deferring phoneme, accent, and duration encoding to deep layers (49-57%). These fingerprints suggest design heuristics: Conformers’ front-loaded categorization may benefit low-latency streaming, while Transformers’ deep integration may favor tasks requiring rich context and cross-utterance normalization.",
+  "abstractSha256": "7c70de9ab0f584b888cf3e544ba3071194562839446fd06467004967e6ab33e4",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Nathan Roll"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Pranav Bhalerao"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Martijn Bartelds"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Arjun Pawar"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yuka Tatsumi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Tolúlopé Ògúnrèmí"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Chen Shani"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Calbert Graham"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Meghan Sumner"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Dan Jurafsky"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用线性探测比较 24 个冻结编码器，发现 Conformer 音素约 0.21 早于 Transformer 约 0.49 且口音差异通过校正，但家族混淆使结论止于样本内关联且截断实验否定无训练早退优势。",
+  "originalTitle": "Categorize Early, Integrate Late: Divergent Processing Strategies in Automatic Speech Recognition",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2333",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2333.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "早分类与晚整合：语音编码器层级时间线的架构指纹比较",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2333/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8fd32bac806b824eeed7ba68fdd21c8a8e01bdffba7e5051e86b8ce37954b064"
+}

@@ -1,0 +1,43 @@
+{
+  "abstract": "Forced alignment evaluation typically requires manually annotated timestamps, limiting large-scale and multilingual analysis. We introduce two corpus-level metrics based on self-supervised (SSL) speech representations for reference-free forced alignment evaluation: Phoneme-Cluster Mutual Information (PCMI) and Word Acoustic Consistency Score (WACS). PCMI measures agreement between aligned phoneme labels and clusters induced from SSL-speech representations, while WACS measures consistency of repeated word realizations using dynamic time warping similarity between word representation sequences. Using both random and systematic perturbations, we show that PCMI and WACS degrade consistently under alignment perturbations. We further analyze the metrics across multiple alignment systems on 85 languages from FLEURS, validate them against manually annotated alignments from 45 languages in DoReCo, and evaluate them on two phonologically complex low-resource languages. The metrics effectively separate high- and low-quality alignments and correlate strongly with timestamp-based alignment quality measures. Our results demonstrate that SSL-speech representations enable scalable, reference-free forced alignment evaluation. The metrics are available as an open-source Python package at https://github.com/mahesh-ak/forced-aligner-metrics.",
+  "abstractSha256": "6a0845939882fa421da848bbcbc6f4d103695e20de55992adaec62d5e9f0de9f",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "强制对齐",
+    "rankBucket": "前25%",
+    "score": 7.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "V.S.D.S.Mahesh Akavarapu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Michael Daniel"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Gerhard Jäger"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多语言强制对齐缺乏人工时间戳而难以评测的问题，本文提出基于冻结自监督表示的音素聚类互信息与词声学一致分，在 85 种 FLEURS 语言与 45 种 DoReCo 语言上与人工平均累积偏移呈约 -0.78 至 -0.62 的强负相关，代价是对静音吸收与细粒度系统性合并的敏感度弱于时间戳量度且仅给出语料级分数。",
+  "originalTitle": "Phoneme- and Word-Level Metrics Using Self-Supervised Speech Representations for Forced Alignment Evaluation",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.279",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.279.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "无人工时间戳时如何用语音表示评价强制对齐",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.279/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "982092dedc635ac48eb403a8dc61090e0c9727430f4c83c2ec528cdb56dc8523"
+}

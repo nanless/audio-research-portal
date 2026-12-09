@@ -1,0 +1,61 @@
+{
+  "abstract": "Text-aligned speech tokenization methods have emerged to better align speech tokens with LLM token spaces, enabling more effective utilization of pretrained LLMs. However, they rely on offline automatic speech recognition (ASR), leading to two key limitations: (i) the need for complete utterances before tokenization, precluding real-time streaming, and (ii) vocabulary mismatch between ASR and LLMs, which reduces acoustic granularity from the subword to the word level. We introduce StreamAlign, a text-aligned speech tokenization framework that enables streaming tokenization for real-time speech–text joint modeling. StreamAlign performs online speech–text alignment by combining character-level RNN-Transducer alignment with word-level ASR guidance, mitigating ASR–LLM vocabulary mismatch while preserving recognition accuracy. A proactive word boundary classifier anticipates word completion at chunk boundaries, reducing tokenization latency from 560ms to 270 ms. On LibriSpeech, StreamAlign achieves the lowest WER and highest UTMOS among evaluated tokenizers. Furthermore, StreamAlign-SLM, a spoken language model trained on StreamAlign units, demonstrates the strongest overall performance in terms of both acoustic and semantic consistency on the SALMon and spoken StoryCloze benchmarks.",
+  "abstractSha256": "093220238317fdf8dd16d478e318b9588ecb00dbbffe7b43ed454fcab3b568af",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "神经编解码与离散单元",
+    "primaryTask": "语音离散词元化",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Kang-wook Kim"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jinyoung Park"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jinsoo Kim"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Sehun Lee"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Tony Woo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Gunhee Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对离线文本对齐切分的高延迟与词表失配问题，STREAMALIGN 以词级识别引导字符级循环变换器对齐并按语言模型子词汇聚，配合前瞻词边界分类器把切分延迟降至 270 ms，在 LibriSpeech 上取得最低单词错误率 4.41 与最高自然度 4.23 且口语模型平均准确率 70.6% 与人工评分 4.00 居首，代价是说话人相似度等相似性让步与对流式识别的依赖及仅验证英文朗读的边界。",
+  "originalTitle": "StreamAlign: Streaming Text-Aligned Speech Tokenization",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2270",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2270.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "流式文本对齐语音切分如何兼顾低延迟与子词级声学细节",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2270/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "932706fbb502277899668ba094c952aba6435967f8c831d1c92bc5d41adecbf1"
+}

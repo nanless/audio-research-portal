@@ -1,0 +1,43 @@
+{
+  "abstract": "India’s tribal (Janjatiya/Adivasi) languages remain absent from public ASR evaluation, despite their importance for oral history, ecological knowledge, and cultural continuity. We present AdiDhwani, a preservation-oriented ASR benchmark for Bhili (ISO 639-3: ‘bhb‘), India’s largest non-scheduled language, and Mundari (ISO 639-3: ‘unr‘), a Vulnerable North Munda language. The benchmark comprises 56.5 hours of community-validated Bhili speech and 11.7 hours of Mundari speech with fixed evaluation splits and reproducible baselines. We evaluate multilingual ASR under zero-shot transfer, target-language fine-tuning, donor-language initialization, synthetic supervision, and KenLM-assisted decoding. Target-language supervision substantially improves WER, yet lower edit distance does not always reflect better documentation fidelity: models replace attested Bhili forms with Hindi cognates or delete grammatically meaningful Mundari suffixes while still achieving competitive scores. We introduce Hindi-Normalization Bias (HNB) and its alignment-constrained variant (HNBA), Morphological Fragmentation Rate (MFR), and Suffix Deletion Rate (SDR) as preservation-oriented diagnostics beyond WER. Human transcriber baselines show that these gaps are not fixed limits. AdiDhwani provides the first controlled ASR evaluation framework for these two under-documented Indian languages and supports language-preserving speech recognition research in endangered-language settings.",
+  "abstractSha256": "05069428089aa97d3db77f18037568747241fe60086766ddf59505126cfa816e",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Indian Institute of Technology Delhi, New Delhi, India"
+      ],
+      "name": "Pooja Singh"
+    },
+    {
+      "affiliations": [
+        "University of Stuttgart, Stuttgart, Germany"
+      ],
+      "name": "M Kaab Bin Shahid"
+    },
+    {
+      "affiliations": [
+        "Indian Institute of Technology Delhi, New Delhi, India"
+      ],
+      "name": "Sandeep Kumar"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对部落语言缺席评测且词错误率掩盖文献损失的问题，AdiDhwani 以 56.5 小时博利语与 11.7 小时蒙达里语固定切分比较五种适配路径，最强系统经语言模型重排达 22.32% 与 37.52%，但仍保留显著印地语归一化与后缀删除，代价是合成与施助仅在特定资源条件下有效。",
+  "originalTitle": "AdiDhwani: Preservation-Oriented ASR for Endangered Bhili and Mundari Languages",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1707",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1707.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "博利语与蒙达里语保存导向语音识别基准与诊断",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1707/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "67fe42dd5b987e5897d28ff407a04169ccd681f6736890a4494b6dce077f879f"
+}

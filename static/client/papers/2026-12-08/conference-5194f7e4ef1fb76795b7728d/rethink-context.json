@@ -1,0 +1,86 @@
+{
+  "abstract": "Despite advancements in controllable text-to-music (TTM) generation, existing models struggle with cross-domain voice cloning for singing due to inadequate modeling of speech-derived vocal characteristics, inherently limiting precise timbre transfer. To achieve precise and controllable music generation conditioned on the timbre of reference speech, we propose S2M-Inject, a cross-domain framework driven by reference speech. Incorporating a fixed timbre embedding strategy, S2M-Inject injects speaker representations into an instruction-guided generation pipeline. This effectively preserves target vocal attributes while enabling comprehensive natural-language control over lyrics, genre, instrumentation, rhythm, melody, and mood. Extensive experiments demonstrate that the framework achieves effective cross-domain voice cloning, significantly enhancing vocal similarity while maintaining high-fidelity audio quality in both Chinese and English tasks. This work extends voice cloning into the musical domain, offering a rigorous paradigm for personalized music generation. Audio samples are available at https://anonymous.4open.science/w/S2M-Inject-975.",
+  "abstractSha256": "ace2248173ad6e857589a50ca744198c0fb50df95466b1db1bdcc05577ddebbe",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "语音克隆",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "National Center for Applied Mathematics in Chongqing, Chongqing Normal University",
+        "Kling AI"
+      ],
+      "name": "Teng Ma"
+    },
+    {
+      "affiliations": [
+        "Kling AI"
+      ],
+      "name": "Chunyu Qiang"
+    },
+    {
+      "affiliations": [
+        "Kling AI"
+      ],
+      "name": "Zhongliang Liu"
+    },
+    {
+      "affiliations": [
+        "Kling AI"
+      ],
+      "name": "Xiaopeng Wang"
+    },
+    {
+      "affiliations": [
+        "Kling AI"
+      ],
+      "name": "Kang Yin"
+    },
+    {
+      "affiliations": [
+        "Kling AI"
+      ],
+      "name": "Ziyu Zhang"
+    },
+    {
+      "affiliations": [
+        "Kling AI"
+      ],
+      "name": "Yuzhe Liang"
+    },
+    {
+      "affiliations": [
+        "Kling AI"
+      ],
+      "name": "Yushen Chen"
+    },
+    {
+      "affiliations": [
+        "Kling AI"
+      ],
+      "name": "Yuxin Guo"
+    },
+    {
+      "affiliations": [
+        "National Center for Applied Mathematics in Chongqing, Chongqing Normal University"
+      ],
+      "name": "Feiyu Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文解决用参考语音音色驱动短片段音乐生成的问题，提出固定音色注入加两阶段训练的方法，在 500 个样本的留出评测上把说话人相似度提升到 0.60 并保持可懂度与音乐质量，代价是仅验证 5 秒到 20 秒短片段且依赖合成语音桥接。",
+  "originalTitle": "S2M-Inject: Prompt-Guided Zero-Shot Voice Cloning for Music Generation",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.296",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.296.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "用一段参考语音克隆歌声：S2M-Inject 的跨域音乐生成",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.296/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e80ad073fc1ce179d26be90c985d42509c34fcc52c1c532c487fd21266a33cae"
+}

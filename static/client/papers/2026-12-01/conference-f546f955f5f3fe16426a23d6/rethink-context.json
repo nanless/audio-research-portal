@@ -1,0 +1,43 @@
+{
+  "abstract": "ASR-oriented audio-language models (ALMs) encode speech into long audio token sequences for LLM decoding, substantially increasing the inference cost of transcription. This motivates token compression methods that reduce audio token sequence length while preserving the acoustic evidence needed for transcription. However, existing compression methods often inherit vision-language criteria that are poorly matched to temporally ordered audio representations, or require attention-map access outside the standard FlashAttention path. Through a multi-axis geometric analysis, we show that ALM audio representations exhibit two distinct representation regimes: a locally redundant encoder regime and a dispersed post-projector regime. Motivated by this geometric shift, we propose RAMP (Regime-Aware Merge-Prune), a training-free method for FlashAttention-compatible audio token compression that applies bipartite L2 merging in the encoder and centroid-distance-guided pruning after the projector. Across seven ASR benchmarks and two primary ALMs, RAMP achieves the lowest average WER multiplier among the evaluated training-free compression baselines at every evaluated retention ratio. At the most aggressive setting (r=0.4) on Audio-Flamingo-3, RAMP attains a 2.36× average WER multiplier, compared with 4.26× for the best non-RAMP baseline, while reducing time-to-first-token (TTFT) by 24.8% over Vanilla.",
+  "abstractSha256": "fbc05032b3687be6520f3ffe416ae13a33ee6a6020675d47d09d64c5438747aa",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型剪枝",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Sogang University, South Korea"
+      ],
+      "name": "Jaehan Jung"
+    },
+    {
+      "affiliations": [
+        "Sogang University, South Korea"
+      ],
+      "name": "Taehan Lee"
+    },
+    {
+      "affiliations": [
+        "Sogang University, South Korea"
+      ],
+      "name": "Hyukjun Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音频大模型长词元拖慢转写推理且视觉判据与注意力依赖难以部署的问题，RAMP 以编码器 L2 合并衔接投影后形心距离剪枝的免训练分阶段压缩，在七个英语基准三档保留率下取得最低平均 WER 倍率，在 r = 0.4 时以 2.36× 对 4.26× 与 TTFT 加速 24.8% 实现更强权衡，但仍有两倍以上退化且依赖 Whisper 风格编码器与固定预算分配。",
+  "originalTitle": "RAMP: Regime-Aware Merge-Prune Token Compression for ASR-Oriented Audio-Language Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1609",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1609.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "分阶段压缩音频词元以兼顾转写精度与首词元延迟",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1609/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "69e865eaf1b00b746c641e6e1e74bcc9c54f5ab443a3b4f343fde01f4af9c686"
+}

@@ -1,0 +1,58 @@
+{
+  "abstract": "Streaming speech translation (StreamST) requires determining appropriate timing, known as policy, to generate translations while continuously receiving source speech inputs, balancing low latency with high translation quality. Existing StreamST methods typically operate on sentence-level speech segments, referred to as simultaneous speech translation (SimulST). In practice, they require collaboration with upstream segmentation models to accomplish StreamST, where the truncated speech segments constrain SimulST models to make policy decisions and generate translations based on pre-defined contextual information preset by the upstream models. Moreover, SimulST models struggle to learn effective policies due to the complexity of speech inputs and cross-lingual generation. To address these challenges, we propose StreamUni, which achieves StreamST through a unified Large Speech-Language Model (LSLM). Specifically, StreamUni incorporates speech Chain-of-Thought (CoT) in guiding the LSLM to generate multi-stage outputs. Leveraging these multi-stage outputs, StreamUni simultaneously accomplishes speech segmentation, policy decision, and translation generation. Additionally, we propose a streaming CoT training method that enhances low-latency policy decisions and generation capabilities using limited CoT data. Experiments demonstrate that our approach achieves state-of-the-art performance on both SimulST and StreamST tasks.",
+  "abstractSha256": "8d4a9542bbf2062c70f20f6799721a4caf71625ee0d987cc028e247783591c82",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "语音翻译",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Key Laboratory of Intelligent Information Processing, Institute of Computing Technology, Chinese Academy of Sciences (ICT/CAS)",
+        "University of Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Shoutao Guo"
+    },
+    {
+      "affiliations": [
+        "Li Auto"
+      ],
+      "name": "Xiang Li"
+    },
+    {
+      "affiliations": [
+        "Li Auto"
+      ],
+      "name": "Mengge Liu"
+    },
+    {
+      "affiliations": [
+        "Li Auto"
+      ],
+      "name": "Chen Wei"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Intelligent Information Processing, Institute of Computing Technology, Chinese Academy of Sciences (ICT/CAS)",
+        "Key Laboratory of AI Safety, Chinese Academy of Sciences",
+        "University of Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Yang Feng"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对流式语音翻译需同时决定生成时机与截断时机的难题，StreamUni 以同一语音思维链统一转写、策略与翻译，并以流式与非流式混合训练在句级与文档级评测中取得质量延迟优势，代价是约 400 小时数据依赖与转写质量及长窗口计算开销。",
+  "originalTitle": "StreamUni: Achieving Streaming Speech Translation with a Unified Large Speech-Language Model",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1859",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1859.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "统一大语音语言模型如何同时完成分段决策与翻译",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1859/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e664f374cda19403f66313928c2990a81ad10c56e5da4835490d52593f7e2a2e"
+}

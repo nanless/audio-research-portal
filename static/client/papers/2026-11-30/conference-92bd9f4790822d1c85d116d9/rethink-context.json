@@ -1,0 +1,63 @@
+{
+  "abstract": "Long-paragraph detailed audio captioning, which requires dense and transcript-faithful descriptions of fine-grained audio content, remains unsolved for current audio-visual multimodal language models. We attribute this failure to two structural problems. The first is data poverty, as no public corpus jointly provides long clips, paragraph captions, and verbatim-transcript fidelity. The second is generation-mode failure, evidenced by a 44.8 to 46.4 percentage-point gap between right-audio and shuffled-audio multiple-choice question (MCQ) accuracy. We address both within Self-Check Captioning (SCC), a unified framework that instantiates audio-grounded question answering as the verification primitive at every lifecycle stage. SCC yields three artifacts. Long-paragraph Audio Caption 50k (LACap-50k) is a 50,222-clip audio-visual corpus with 491.5-word captions and a post-hoc automatic speech recognition (ASR) audit. Layer-Curvature Supervised Fine-Tuning (LC-SFT) is the first on-policy supervised fine-tuning method to weight tokens by intermediate-layer evidence, motivated by our identification of Late-Layer Semantic-Entropy Collapse (SEC). SCC-Verifier arbitrates among caption rollouts via audio-grounded self-answering at inference. Across multiple benchmarks, our system attains state-of-the-art among open-source captioners and is competitive with proprietary baselines. We release LACap-50k to fill the resource gap for long-paragraph detailed audio captioning research.",
+  "abstractSha256": "3e6028966ae5cd1282ce1d437045ecf8506a3089844420dd702d4e552c590f13",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "SFT",
+    "primaryTask": "音频字幕生成",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)",
+        "Kling Team, Kuaishou Technology"
+      ],
+      "name": "Fengji Ma"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)",
+        "Kling Team, Kuaishou Technology"
+      ],
+      "name": "Yan Rong"
+    },
+    {
+      "affiliations": [
+        "Kling Team, Kuaishou Technology"
+      ],
+      "name": "Xu Li"
+    },
+    {
+      "affiliations": [
+        "Kling Team, Kuaishou Technology"
+      ],
+      "name": "Chen Zhang"
+    },
+    {
+      "affiliations": [
+        "Kling Team, Kuaishou Technology"
+      ],
+      "name": "Pengfei Wan"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "name": "Li Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长段落详尽音频描述中数据贫困与生成模式失效两类结构问题，论文提出自检描述统一框架并产出 LACap-50k 语料、层曲率监督微调与推理期裁决器，在 MMAU 达 68.3% 与 Omni-Cloze 音视频输入达 58.9% 的开源最优及 Gemini3.1-Pro 加自检提升 8.6 个百分点的证据下，代价是错误率从 2.99% 升至 4.66%、缺乏人工听测与预训练规模验证。",
+  "originalTitle": "Closing the Verification Loop: Self-Check Captioning for Long-Paragraph Detailed Audio Captioning",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2683",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2683.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "自检问答贯穿数据训练与推理的长段落音频描述",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2683/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "3491e2de7e2ef55e6464e95eafda393edf5aae0aaa90fc8ca7fba3dce342186d"
+}

@@ -1,0 +1,74 @@
+{
+  "abstract": "Multimodal Large Language Models (MLLMs) have made rapid progress toward unified Omni models that integrate language, vision, and audio. However, existing environments largely focus on 2D or 3D visual context and vision-language tasks, offering limited support for temporally dependent auditory signals and selective cross-modal integration, where different modalities may provide complementary or interfering information, which are essential capabilities for realistic multimodal reasoning. As a result, whether models can actively coordinate modalities and reason under time-varying, irreversible conditions remains underexplored. To this end, we introduce EscapeCraft-4D, a customizable 4D environment for assessing selective cross-modal perception and time awareness in Omni models. It incorporates trigger-based auditory sources, temporally transient evidence, and location-dependent cues, requiring agents to perform spatio-temporal reasoning and proactive multimodal integration under time constraints. Building on this environment, we curate a benchmark to evaluate corresponding abilities across powerful models. Evaluation results suggest that models struggle with modality bias, and reveal significant gaps in current model’s ability to integrate multiple modalities under time constraints. Further in-depth analysis uncovers how multiple modalities interact and jointly influence model decisions in complex multimodal reasoning environments.",
+  "abstractSha256": "831b112ad1d1f9ce70347e0fba1f8e4170222a532c70d3b5885ff8339f4afd8d",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "视听导航",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Fudan University, Shanghai, China"
+      ],
+      "name": "Yurui Dong"
+    },
+    {
+      "affiliations": [
+        "Dept. of Comp. Sci. & Tech., Institute for AI, Tsinghua University, Beijing, China"
+      ],
+      "name": "Ziyue Wang"
+    },
+    {
+      "affiliations": [
+        "College of Software, Nankai University, Tianjin, China"
+      ],
+      "name": "Dairu Liu"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology Beijing, Beijing, China"
+      ],
+      "name": "Shuyun Lu"
+    },
+    {
+      "affiliations": [
+        "Xi’an Jiaotong-Liverpool University, Suzhou, China"
+      ],
+      "name": "Xuechen Liu"
+    },
+    {
+      "affiliations": [
+        "Dept. of Comp. Sci. & Tech., Institute for AI, Tsinghua University, Beijing, China"
+      ],
+      "name": "Fuwen Luo"
+    },
+    {
+      "affiliations": [
+        "Institute for AI Industry Research (AIR), Tsinghua University, Beijing, China"
+      ],
+      "name": "Peng Li"
+    },
+    {
+      "affiliations": [
+        "Dept. of Comp. Sci. & Tech., Institute for AI, Tsinghua University, Beijing, China",
+        "Institute for AI Industry Research (AIR), Tsinghua University, Beijing, China"
+      ],
+      "name": "Yang Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对全模态模型在时变不可逆条件下难以主动协调听觉与视觉的问题，本文构建可配置的 EscapeCraft-4D 四维密室环境并以 66 个场景评测 5 个系统，发现智能体流程平均逃脱率最高但对误导语音完全易感，而原生全模态模型触发更可靠却难以将听到的线索转化为行动，代价是开源模型在三跳难度逃脱率为零且结论限于单一时间窗的仿真条件。",
+  "originalTitle": "Evaluating Time Awareness and Cross-modal Active Perception of Large Models via 4D Escape Room Task",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2232",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2232.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "四维密室逃脱如何检验大模型的时间意识与跨模态主动感知",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2232/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "cf66467b816e4a28f7fde55e16e46009dacf9fa04124839fe2ecb2f7c3200644"
+}

@@ -1,0 +1,55 @@
+{
+  "abstract": "Interview assessment requires per-criterion judgments grounded in behavioral evidence, yet surging applicant volumes have made human-only evaluation costly and inconsistent, while existing AI approaches yield opaque scores without traceable rationale. We introduce PhoenixNest-Video, an evidence-grounded multimodal agent framework for automated video interview assessment. It builds a semantic video graph as structured working memory, performs rubric-conditioned retrieval with cross-modal verification across visual, audio, and textual streams, and produces per-criterion scores anchored to the candidate’s materials. A Scorer trained via Rubrics-based Reinforcement Learning with dual rewards for rubric alignment and score-level differentiation internalizes the discriminative structure of multi-level rubrics.PhoenixNest-Video attains 91.50% grade-level accuracy on VInterview-2025, outperforming substantially larger proprietary models. These results demonstrate that PhoenixNest-Video delivers stable, expert-aligned scoring across candidates, providing a reliable framework for transparent and auditable interview assessment.",
+  "abstractSha256": "f0361c2a28a7fc59e1a2f57562aa3ebab062c1cba17c11fa6e7c17449f42bcbb",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "强化学习",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "name": "Yuxuan Fan"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "name": "Miaojun Huang"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "name": "Haimei Zhang"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "name": "Jingshen Wu"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "name": "Hao Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对面试评分需要逐条举证而人工难扩展、直接提示大模型偏差大且不可审计的问题，PhoenixNest-Video 以语义视频图谱加按条目检索核验与双奖励强化学习，在 VInterview-2025 上以 8B 参数量取得 91.50% 档位准确率并在 RecruitView 上泛化最佳，代价是依赖转写质量、均值聚合真值与闭源数据的有限审计范围。",
+  "originalTitle": "PhoenixNest-Video: Evidence-Grounded Multimodal Agent Framework for Automated Video Interview Assessment",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.697",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.697.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "证据锚定的视频面试智能体如何实现可复核的按条目评分",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.697/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a6bbc4282e6cb510e4677cfebe35aee7066b855c7b1a2709c11adc6e6cdab052"
+}

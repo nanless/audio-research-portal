@@ -1,0 +1,61 @@
+{
+  "abstract": "Clinical voice agents are now deployed in routine care, where real patients do not wait their turn: they interrupt. These systems typically use a cascaded architecture (speech-to-text → LLM → text-to-speech), so when a patient cuts the agent off mid utterance, clinically required content can be lost even when the model handles cooperative transcripts well. Yet clinical conversational-AI benchmarks almost universally assume patients wait for the agent to finish, missing interruption-induced loss of required content. We present a transcript-based evaluation of interruption recovery, adapting conversation-analytic overlap categories into three operational types (recognitional, competitive, transitional sub-unit) and testing four deployment-oriented, non-reasoning LLM configurations across four cells spanning history-taking (information gathering) and FAQ (information provision), scored on whether the agent preserves the clinically required content. In the gathering cells, target-question failure varied across models; in the provision cells, where arms are directly comparable, failure rose for every model. Rankings differ across cells, and competitive FAQ interruption produced 30/30 provision-coverage failures for all four models (Wilson 95% CI: 88.6–100.0%; baseline 0/30 for three, 4/30 for Llama). A brief apology marker (“sorry to interrupt”) shifts recovery by tens of percentage points, inconsistently across models, and for one it reduces recovery. Interruption robustness therefore cannot be a single score: evaluation must be content-grounded, reported per cell, and matched to the deployment’s interruption profile.",
+  "abstractSha256": "73ec523dd92e6169fb16106db5f4d89a75208d4be02ea5246d4ce9194afe2bc0",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Ufonia Limited"
+      ],
+      "name": "Zachary Ellis"
+    },
+    {
+      "affiliations": [
+        "Newcastle University"
+      ],
+      "name": "Spencer Hazel"
+    },
+    {
+      "affiliations": [
+        "Newcastle University"
+      ],
+      "name": "Adam Brandt"
+    },
+    {
+      "affiliations": [
+        "Ufonia Limited"
+      ],
+      "name": "Ernest Lim"
+    },
+    {
+      "affiliations": [
+        "Ufonia Limited"
+      ],
+      "name": "Yajie Vera He"
+    },
+    {
+      "affiliations": [
+        "Ufonia Limited"
+      ],
+      "name": "Jared Joselowitz"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对患者打断导致临床必需内容丢失的问题，构建文本截断的四单元评测，发现供给竞争打断使四模型覆盖失败率达 100%，而一句道歉前缀可带来高达 67 个百分点的波动，表明单一分数不可靠且提示词难以兜底。",
+  "originalTitle": "When Patients Cut In: Extending Clinical Conversational AI Safety to Interruptions",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2456",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2456.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "患者打断下临床对话安全的文本评测：四单元揭示必需内容丢失",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2456/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2bc65a327878f9c83f75cc7d5ccc2233696b89f70afbd7f000c0abdb95b2dbfb"
+}

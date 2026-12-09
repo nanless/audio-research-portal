@@ -1,0 +1,75 @@
+{
+  "abstract": "Despite the growing success of Large Speech Language Models (LSLMs) in processing short-term acoustic signals, their extension to long-form audio understanding is severely bottlenecked. This limitation stems from the limited context length and the exorbitant memory footprints required for long-form inference. In this work, we propose Speech-XL, a new model that capitalizes on the intrinsic key-value (KV) sparsification capacity of Large Language Models (LLMs) to achieve high-ratio speech input compression. Specifically, we introduce a novel special token, the Speech Summarization Token (SST), for each speech interval to encapsulate the intra-interval speech information into its associated KV pairs. The SST module is trained via instruction fine-tuning, employing a curriculum learning strategy where the SST learns to compress information in a progressive manner—advancing from low-ratio (simple) to high-ratio (challenging) compression. Despite using substantially less training data than large-scale audio foundation models, Speech-XL achieves competitive compression quality under the same backbone, maintaining a small gap to its uncompressed counterpart while substantially reducing long-form inference cost. By addressing the long-standing bottlenecks in long-form audio modeling, our approach offers a novel perspective on the condensation of extensive acoustic sequences.",
+  "abstractSha256": "bd1ae846f2a6f354f10d01c71ccb212a36bcf8e7bdf60eddb7fda73a772c5b30",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "课程学习",
+    "primaryTask": "口语理解",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "TMCC, College of Computer Science, Nankai University",
+        "Alibaba Group"
+      ],
+      "name": "Haoqin Sun"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group"
+      ],
+      "name": "Chenyang Lyu"
+    },
+    {
+      "affiliations": [
+        "TMCC, College of Computer Science, Nankai University"
+      ],
+      "name": "Shiwan Zhao"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group"
+      ],
+      "name": "Xuanfan Ni"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group",
+        "University of Exeter"
+      ],
+      "name": "Xiangyu Kong"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group"
+      ],
+      "name": "Longyue Wang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group"
+      ],
+      "name": "Weihua Luo"
+    },
+    {
+      "affiliations": [
+        "TMCC, College of Computer Science, Nankai University"
+      ],
+      "name": "Yong Qin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长语音序列过长导致自注意力二次开销与键值缓存膨胀的问题， Speech-XL 用区间交错的语音摘要标记把原声学键值替换为紧凑代理并以课程学习从 2× 渐进到 8× ，在 AudioMarathon 上以 48.9 分接近无压缩上界 51.6 分且在 10 分钟推理时计算量降至对照约 60% ，代价是预训练仅 10,000 小时致总分仍远低于 70.5 分且极高压缩损伤逐词转写。",
+  "originalTitle": "Speech-XL: Towards Long-Form Speech Understanding in Large Speech Language Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.250",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.250.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语音摘要标记如何让大语音语言模型听懂十分钟长音频",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.250/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4000f115a38d959fe28b9e02889bba4d7c50c78da74f70824fbab960f11fd449"
+}

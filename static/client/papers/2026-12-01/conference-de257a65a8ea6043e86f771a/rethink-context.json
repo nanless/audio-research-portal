@@ -1,0 +1,81 @@
+{
+  "abstract": "Speech Language Models (SLMs) are increasingly deployed in multi-speaker environments, yet their ability to attribute speech to the correct speaker and reason over speaker identities remains unclear. Hence, we introduce HEAR, a conceptually hierarchical benchmark diagnosing the foundational capabilities of speaker-attributed reasoning, comprising 2.4K human-verified samples from 887 diverse multi-party audio clips. Evaluating 20 leading SLMs on HEAR reveals they struggle with these foundational tasks, often relying on semantic priors rather than actual vocal cues. To address this, we present A2R, a 30B model optimized on Counterfactual Audio with Speaker-level Hard negatives (CASH), a dataset designed to guide the model to prioritize acoustic vocal cues over linguistic signals. A2R achieves strong performance on HEAR and exhibits zero-shot generalization to diverse multi-speaker downstream tasks, demonstrating that learned speaker attribution unlocks the model’s latent capacity for speaker-aware reasoning. All resources are available on our https://attributetoreason.github.io/AttributeToReason/",
+  "abstractSha256": "d5ab1c9b1970e24b5acc5f6e039a903c8b6406f90e7ccd8bfb4458ea46a5feb5",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "音频推理",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "IPAI, Seoul National University (SNU)"
+      ],
+      "name": "Dongwook Lee"
+    },
+    {
+      "affiliations": [
+        "Department of ECE, SNU"
+      ],
+      "name": "Sangkwon Park"
+    },
+    {
+      "affiliations": [
+        "Department of EE, Yonsei University"
+      ],
+      "name": "Eunwoo Song"
+    },
+    {
+      "affiliations": [
+        "Department of ECE, SNU"
+      ],
+      "name": "Che Hyun Lee"
+    },
+    {
+      "affiliations": [
+        "IPAI, Seoul National University (SNU)"
+      ],
+      "name": "Youngho Cho"
+    },
+    {
+      "affiliations": [
+        "IPAI, Seoul National University (SNU)"
+      ],
+      "name": "Junho Kim"
+    },
+    {
+      "affiliations": [
+        "Department of CSE, SNU"
+      ],
+      "name": "June Young Yi"
+    },
+    {
+      "affiliations": [
+        "Department of AI, University of Seoul"
+      ],
+      "name": "Heeseung Kim"
+    },
+    {
+      "affiliations": [
+        "IPAI, Seoul National University (SNU)",
+        "Department of ECE, SNU",
+        "AIIS, ASRI, INMC, and ISRC, SNU"
+      ],
+      "name": "Sungroh Yoon"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对语音语言模型依赖语义先验猜测谁说了什么而忽略音色的问题，本文以 HEAR 分层基准诊断辨别、归属与推理能力并以 CASH 反事实难负例训练出先转录后推理的 A2R 模型，在零样本迁移上相对基座提升十余至三十余个百分点，代价是外显转录带来延迟且仍未追平闭源最优。",
+  "originalTitle": "HEAR Who Said What: Unlocking Speaker-Attributed Reasoning via Counterfactual Voice Grounding",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2503",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2503.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "听声辨人：多人对话中说话人归属推理的分层诊断与反事实训练",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2503/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "780201c32ac32643c4dd48545518ed6148e652b6fa1f7a25a803482ed8db1ee1"
+}

@@ -1,0 +1,43 @@
+{
+  "abstract": "As large neural models have become better at language tasks, researchers are increasingly building multi- and omnimodal models that handle more than one modality of data. One example is the expansion of speech recognition models to audio-visual data, the goal being noise mitigation and multimodal subtitling. While performance and bias have been studied extensively in the single-modality regime, it is unknown how new modalities affect this, even though they produce biases in humans. We therefore propose the first bias evaluation of multimodal speech recognition, where we create videos pairing different faces with the same audio using lip-sync, and measure changes in speech transcription accuracy. We find large quality-of-service differences across mWhisper-Flamingo and Gemini models, with drops of up to 4.05 word error rate points, across self-declared gender, ethnicity, and their intersection. Our findings point to a priority for developers to evaluate, fix, and communicate such limitations, as providing more signals through additional modalities is not necessarily better, and may even lead to biased outcomes.",
+  "abstractSha256": "2832d7c477257d6d78c20db2275bb09260921b7b3c77d0178af6d4aefe2ac077",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音视频语音识别",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Maya K. Nachesa"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Vlad Niculae"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Vagrant Gautam"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文用 75, 000 条唇形同步控制视频检验音视频语音识别在转写同一音频时是否因人脸种族与性别出现 WER 差异，发现最大极差达 4.05 个点且静态脸对照仍显著，代价是合成近似与仅英语有限覆盖",
+  "originalTitle": "You Have a Face for Radio: Bias in Multimodal Speech Recognition Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2681",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2681.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "同一段音频换上不同人脸后转写准确率为何变化",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2681/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "122bd434b7af3a22b4a2ce9f7caef9ef33e940301157b02796f22761a8cb7df0"
+}

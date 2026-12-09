@@ -1,0 +1,43 @@
+{
+  "abstract": "Pretrained automatic speech recognition (ASR) models such as Whisper perform well but still need domain adaptation to handle unseen parlance. In many real-world settings, collecting speech data is impractical, necessitating text-only adaptation. We propose WhisTLE, a deeply supervised, text-only adaptation method for pretrained encoder–decoder ASR models. WhisTLE trains a variational autoencoder (VAE) to model encoder outputs from text and fine-tunes the decoder using the learned text-to-latent encoder, optionally combined with text-to-speech (TTS) adaptation. At inference, the original encoder is restored, incurring no extra runtime cost. Across four datasets and four ASR models, WhisTLE alone helps in 28 of 32 (88%) cases, with an average relative WER drop of 22%. Using WhisTLE alone or in combination with other adaptation approaches helps in 116 of 144 (81%) cases, with an average additional WER drop of 15%. Given all treatments that improve on baseline scores, WhisTLE helps in 45 of 55 (82%) cases, with an average additional relative WER drop of 16%. WhisTLE with TTS reduces word error rate (WER) by a relative 49% and outperforms all non-WhisTLE baselines in 100 of 112 scenarios. We also find that WhisTLE additively complements any combination of other domain adaptation approaches; we thus recommend the inclusion of WhisTLE during standard processes for adapting encoder–decoder ASR models.",
+  "abstractSha256": "46e77fd23ec8987d85510d315d9a67aa04490d01e782bcb48f2aa04046904d1e",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "变分自编码器",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Comcast, Speech AI, Washington, D.C., USA"
+      ],
+      "name": "Akshat Pandey"
+    },
+    {
+      "affiliations": [
+        "Comcast, Speech AI, Washington, D.C., USA"
+      ],
+      "name": "Karun Kumar"
+    },
+    {
+      "affiliations": [
+        "University College London, Department of Computer Science, London, UK"
+      ],
+      "name": "Raphael Tang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对预训练编码器解码器语音识别在无目标语音时难学新措辞的问题，WhisTLE 用冻结文本到潜变量编码器深层监督解码器并与语音合成互补，在多模型多域上实现平均约 49.0% 的相对词错率下降，代价是需为特定模型训练专用适配器并依赖源域音频文本与目标文本联合训练。",
+  "originalTitle": "WhisTLE: Deeply Supervised, Text-Only Domain Adaptation for Small Pretrained Speech Recognition Transformers",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2516",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2516.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "仅用文本适配预训练语音识别：WhisTLE 的深层潜状态监督",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2516/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "66ea4d969021f084006d950c28e840b9aed8a56a8e0c519842dec2d15e7d2d35"
+}

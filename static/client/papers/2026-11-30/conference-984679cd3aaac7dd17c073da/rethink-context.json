@@ -1,0 +1,37 @@
+{
+  "abstract": "Conversational emotion recognition suffers from two compounding limitations: models trained on imbalanced data report near-zero F1 on minority emotions, and evaluation has been almost exclusively English, leaving it unknown whether current methods generalize across languages. We propose UniMER, a parameter-efficient framework built on the insight that natural language is the universal interface: visual, acoustic, and facial cues are converted into text by a multimodal LLM, enabling a single LoRA-adapted backbone to process all modalities and languages through one shared representation. To prevent minority-class collapse under extreme imbalance, we introduce class-prototype attention pooling, which anchors each attention head to a learnable class prototype so every emotion retains dedicated representational capacity. With only 2.4% trainable parameters, UniMER achieves state-of-the-art results on three benchmarks across three language families: MELD (English, +14.0pp macro F1), M3ED (Chinese, +3.2pp wF1, text-only), and AkaCE (Akan, +11.5pp macro F1), lifting AkaCE Fear and Disgust F1 from near-zero (<0.1%) to 58% and 40%. All three benchmarks share the 7-class Ekman taxonomy, enabling direct cross-dataset transfer evaluation. Cross-lingual analysis reveals universal arousal-based confusions alongside culturally specific patterns: heightened neutral absorption in Chinese and prosodic confusion in Akan absent in English.",
+  "abstractSha256": "3d62cbbf631cf89ee5d84ba2cb071b9ca5d0eef34b06b35c5e060d371cd054ef",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "文本会话情绪识别",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yinghua Qin"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "David C. Anastasiu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对对话情感识别中稀有类近零 F1 与单语评测盲区，UniMER 以冻结大模型加适配器与文本化多模态描述加原型池化，在三语基准上将稀有类从近零提升至可用水平，代价是离线描述依赖与小样本方差及中文纯文本限制。",
+  "originalTitle": "UniMER: Multilingual Multimodal Emotion Recognition with Prototype-Guided Attention Pooling",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1611",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1611.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "自然语言作接口与原型池化缓解多语对话情感识别的稀有类崩塌",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1611/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f9813963039acb5c9227c5be43d04a49a39bb2d378327a509b74c87ec68f8a74"
+}

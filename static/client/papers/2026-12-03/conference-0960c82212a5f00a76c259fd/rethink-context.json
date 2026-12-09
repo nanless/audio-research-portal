@@ -1,0 +1,94 @@
+{
+  "abstract": "Audio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral assessments, and language proficiency tests. Prior work in natural language processing has primarily focused on how LMs respond to socially-driven textual variation. With the growing use of LMs that natively process audio, similar robustness and fairness issues arise for speech variation. In our work, we examine how accent variation in English inputs affects audio LMs’ assessments of speakers. We evaluate six audio LMs on speech across five accent groups: American, British, Chinese, Indian, and Nigerian English. We find that several LMs assign lower speech delivery scores to Chinese- and Nigerian-accented speakers, regardless of content quality. At the individual level, delivery scores correlate negatively with acoustic distance from American English across three widely-used models (Spearman ρ = −0.35 to −0.66, all p < .05), suggesting that English speech is scored against an implicit American acoustic norm. Even though models are able to transcribe the speech in our studies, their assessment and perceptions of speakers may result in allocational harm. We release our framework and corpus to support future analyses of bias in audio LMs.",
+  "abstractSha256": "e4bc7ecf913a0b55ec85e85bddd4cffd4a3e89d2443460cf207d4796ecb61d09",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音质量评估",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Washington"
+      ],
+      "name": "Aruna Srivastava"
+    },
+    {
+      "affiliations": [
+        "University of Washington"
+      ],
+      "name": "Orevaoghene Ahia"
+    },
+    {
+      "affiliations": [
+        "University of Washington",
+        "UW-Madison"
+      ],
+      "name": "Li Lucy"
+    },
+    {
+      "affiliations": [
+        "University of Toronto"
+      ],
+      "name": "Ashley Christendat"
+    },
+    {
+      "affiliations": [
+        "University of Washington"
+      ],
+      "name": "Sameep Chattopadhyay"
+    },
+    {
+      "affiliations": [
+        "University of Toronto"
+      ],
+      "name": "Farhan Samir"
+    },
+    {
+      "affiliations": [
+        "CISPA Helmholtz Center"
+      ],
+      "name": "Tejumade Afonja"
+    },
+    {
+      "affiliations": [
+        "LMU Munich",
+        "Munich Center for Machine Learning"
+      ],
+      "name": "Valentin Hofmann"
+    },
+    {
+      "affiliations": [
+        "The Ohio State University"
+      ],
+      "name": "Sachin Kumar"
+    },
+    {
+      "affiliations": [
+        "University of Washington",
+        "Allen Institute for AI"
+      ],
+      "name": "Noah A. Smith"
+    },
+    {
+      "affiliations": [
+        "University of Washington"
+      ],
+      "name": "Yulia Tsvetkov"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文评估 6 个音频语言模型在招聘、展示与考试中对 5 类口音的表达与内容评分，发现中尼口音系统性更低且与距美式英语声学距离负相关，而转录词错误率低于 4% 无法解释，提示高风险部署存在分配伤害风险。",
+  "originalTitle": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1612",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1612.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "口音距美式英语越远音频语言模型表达分越低",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1612/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e6b60414b3b20ee020750c67d33a6f5e11c138d75c5764ad3e27474a3be0fb18"
+}

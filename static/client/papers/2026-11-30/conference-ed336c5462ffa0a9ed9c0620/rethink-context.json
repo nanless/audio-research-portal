@@ -1,0 +1,135 @@
+{
+  "abstract": "Test-Time Scaling has shown notable efficacy in addressing complex problems through scaling inference compute. However, within Large Audio-Language Models (LALMs), an unintuitive phenomenon exists: post-training models for structured reasoning trajectories results in marginal or even negative gains compared to training for direct answering. To investigate it, we introduce CAFE, an evaluation framework designed to quantify audio reasoning errors. Evaluation results reveal that LALMs encounter a critical bottleneck: Audio Perception Decay, which compromises reasoning performance. To address it, we propose MPAR2, a strategy that encourages a step-by-step reasoning process with rich perceptual awareness. With reinforcement learning, MPAR2 improves performance on CAFE from 31.74% to 63.51% and effectively mitigates audio perception decay, concurrently enhancing reasoning ability to achieve a strong 74.59% accuracy on the MMAU benchmark. Further analysis shows that MPAR2 optimizes audio attention and enhances reasoning token budget efficiency.",
+  "abstractSha256": "d0e948cd20d9676c14f6b0bd743b79bbdefcf30511532b4ddf1ab13dd7886377",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "强化学习",
+    "primaryTask": "音频推理",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Northeastern University, Shenyang, China"
+      ],
+      "name": "Ruixiang Mao"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Northeastern University, Shenyang, China"
+      ],
+      "name": "Xiangnan Ma"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Northeastern University, Shenyang, China"
+      ],
+      "name": "Dan Chen"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Northeastern University, Shenyang, China"
+      ],
+      "name": "Ziming Zhu"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Northeastern University, Shenyang, China"
+      ],
+      "name": "Yuan Ge"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Northeastern University, Shenyang, China"
+      ],
+      "name": "Haishu Zhao"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Northeastern University, Shenyang, China"
+      ],
+      "name": "AoKai Hao"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Northeastern University, Shenyang, China"
+      ],
+      "name": "Yifu Huo"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Northeastern University, Shenyang, China"
+      ],
+      "name": "Qing Yang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Northeastern University, Shenyang, China"
+      ],
+      "name": "Kaiyan Chang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Northeastern University, Shenyang, China"
+      ],
+      "name": "Xiaoqian Liu"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Northeastern University, Shenyang, China"
+      ],
+      "name": "Chenglong Wang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Northeastern University, Shenyang, China"
+      ],
+      "name": "Weiqiao Shan"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Northeastern University, Shenyang, China"
+      ],
+      "name": "Qiaozhi He"
+    },
+    {
+      "affiliations": [
+        "China Unicom Cloud-Link, Beijing, China"
+      ],
+      "name": "Changliang Li"
+    },
+    {
+      "affiliations": [
+        "Kunming University of Science and Technology, China"
+      ],
+      "name": "Zhengtao Yu"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Northeastern University, Shenyang, China",
+        "NiuTrans Research, Shenyang, China"
+      ],
+      "name": "Tong Xiao"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Northeastern University, Shenyang, China",
+        "NiuTrans Research, Shenyang, China"
+      ],
+      "name": "JingBo Zhu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文发现延长推理会引发音频感知衰减并提出 CAFE 量化框架，进而用 MPAR2 三段推理与四项奖励将感知准确率从 31.74% 提升至 63.51%，在原始 MMAU 上达到 74.59%，代价是平均约 497 个词元且未在全部基准实现领先。",
+  "originalTitle": "When Scaling Fails: Mitigating Audio Perception Decay of LALMs via Multi-Step Perception-Aware Reasoning",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.495",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.495.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "推理越长听得越差：音频感知衰减的度量与多步感知复核",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.495/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0f17657056f1f5c0c06cdb7ee3f4c58eae158289cbadbdeb4e47b4d979332d02"
+}

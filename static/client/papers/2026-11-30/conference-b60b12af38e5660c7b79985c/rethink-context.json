@@ -1,0 +1,67 @@
+{
+  "abstract": "Recent advances in large audio language models (LALMs) have enabled multilingual speech understanding. However, benchmarks for evaluating LALMs remain scarce for non-English languages, with Korean being one such underexplored case. In this paper, we introduce KoALa-Bench, a comprehensive benchmark for evaluating Korean speech understanding and speech faithfulness of LALMs. In particular, KoALa-Bench comprises six tasks. Four tasks evaluate fundamental speech understanding capabilities, including automatic speech recognition, speech translation, speech question answering, and speech instruction following, while the remaining two tasks evaluate speech faithfulness, motivated by our observation that several LALMs often fail to fully leverage the speech modality. Furthermore, to reflect Korea-specific knowledge, our benchmark incorporates listening questions from the Korean college scholastic ability test as well as content covering Korean cultural domains. We conduct extensive experiments across six models, including both white-box and black-box ones. Our benchmark, evaluation code, and leaderboard are publicly available at https://ksbench.github.io/Koala-Bench/.",
+  "abstractSha256": "57b976606a96789eeae68c72d21837c2729da1791c3a9d95175531c1d9aaca30",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音频理解",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jinyoung Kim"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Hyeongsoo Lim"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Eun Seo Seo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Min Ho Jang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Keunwoo Choi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Seungyoun Shin"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Ji Won Yoon"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对韩语大音频语言模型缺少忠实度评测的问题,KoALa-Bench 以 6 个任务与反事实改写及位置标注设计测得 Qwen3-Omni 在翻译与语音忠实度上整体领先,而合成语音为主与自动评判及缺方差限制了结论的外推。",
+  "originalTitle": "KoALa-Bench: Evaluating Large Audio Language Models on Korean Speech Understanding and Faithfulness",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.296",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.296.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "KoALa-Bench 如何评测韩语语音理解与语音忠实度",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.296/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "281f56c6619dcd329282a2be6a99abf653d177750a10d261971b4a2f102284ca"
+}

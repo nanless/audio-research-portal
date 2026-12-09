@@ -1,0 +1,57 @@
+{
+  "abstract": "Speech language models (SpeechLMs) have achieved substantial progress by extending large language models (LLMs) to the speech modality. However, SpeechLM evaluation remains heavily centered on English, limiting reliable assessment of multilingual speech capabilities. Straightforward benchmark transfer through ASR, translation, normalization, and TTS can corrupt language-specific instructions, answer constraints, and spoken forms; for audio understanding, transferring source-language audio also fails to preserve target-language speaker attributes, accents, and paralinguistic properties. To address these limitations, we propose two human-agent benchmark-construction frameworks: one transfers source-language SpokenQA benchmarks into target-language SpokenQA benchmarks, and the other converts target-language ASR corpora into audio understanding benchmarks using transcriptions and speaker metadata. Using these frameworks, we construct and publicly release three Korean speech benchmarks: KVoiceBench and KOpenAudioBench for Korean SpokenQA, and KMMAU for Korean audio understanding, comprising 12,345 samples in total. We evaluate eight recent SpeechLMs and find that English–Korean performance gaps vary substantially across models and task families, and that SpokenQA and audio understanding rankings diverge, revealing complementary weaknesses invisible to English-only evaluation.",
+  "abstractSha256": "8140b54c20de301b69eabedbfd5705cbe3ef92f48085479431f9f26762c915a3",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "KRAFTON",
+        "Kim Jaechul Graduate School of AI, KAIST"
+      ],
+      "name": "Haechan Kim"
+    },
+    {
+      "affiliations": [
+        "KRAFTON"
+      ],
+      "name": "Seungjun Chung"
+    },
+    {
+      "affiliations": [
+        "KRAFTON"
+      ],
+      "name": "Inkyu Park"
+    },
+    {
+      "affiliations": [
+        "KRAFTON",
+        "Department of Mathematical Sciences, Seoul National University"
+      ],
+      "name": "Jihoo Lee"
+    },
+    {
+      "affiliations": [
+        "KRAFTON"
+      ],
+      "name": "Jonghyun Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "英语口语问答直译与合成会破坏语言特有约束，原文以人类与智能体共建规则手册完成纠错与超翻译归一化合成及原生语料四路构建，发布 12,345 个样本的韩语套件并以 8 个模型实测显示韩语问答大幅下滑且问答与理解排序分化，代价是合成语音局限与非配对参照解释边界。",
+  "originalTitle": "KVoiceBench, KOpenAudioBench, and KMMAU: Agent-Driven Korean Speech Benchmarks for Evaluating SpeechLMs",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1878",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1878.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "韩语语音基准的超翻译构建与英韩能力差距实测",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1878/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "07bcc4008f6e8d154f54f1ab873675f56418e59d8214bbf7358bc5f3f038ff58"
+}

@@ -1,0 +1,103 @@
+{
+  "abstract": "Voice agents are increasingly deployed across enterprise applications. However, no existing benchmark jointly addresses realistic conversation simulation and comprehensive voice-specific evaluation. We present EVA-Bench, an end-to-end evaluation framework that addresses both. On the simulation side, EVA-Bench orchestrates dynamic bot-to-bot audio conversations with automatic simulation validation that detects user simulator error and appropriately regenerates conversations before scoring. On the measurement side, EVA-Bench introduces two composite metrics: EVA-A (Accuracy) and EVA-X (Experience). EVA-Bench includes 213 scenarios across three enterprise domains, a controlled perturbation suite for accent and noise robustness, and multi-trial measurements that distinguish peak from reliable capability. Across 12 systems spanning three architectures, we find: (1) no system simultaneously exceeds 0.5 on both EVA-A pass@1 and EVA-X pass@1; (2) peak and reliable performance diverge substantially (median pass@k - pass^k gap of 0.44 on EVA-A; and (3) accent and noise perturbations expose substantial robustness gaps, with effects varying across architectures, systems, and metrics (mean Δ up to 0.314). We release EVA-Bench under an open-source license.",
+  "abstractSha256": "1abfc7bdde3b34debb1bdb61cfed89b8ed18ad71f9d19b5f9ca7b8383d476490",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音代理规划与工具使用",
+    "rankBucket": "前50%",
+    "score": 7.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "ServiceNow AI Research"
+      ],
+      "name": "Tara Bogavelli"
+    },
+    {
+      "affiliations": [
+        "ServiceNow AI Research"
+      ],
+      "name": "Gabrielle Gauthier Melancon"
+    },
+    {
+      "affiliations": [
+        "ServiceNow AI Research"
+      ],
+      "name": "Katrina Stankiewicz"
+    },
+    {
+      "affiliations": [
+        "ServiceNow AI Research"
+      ],
+      "name": "Oluwanifemi Bamgbose"
+    },
+    {
+      "affiliations": [
+        "ServiceNow AI Research"
+      ],
+      "name": "Fanny Riols"
+    },
+    {
+      "affiliations": [
+        "ServiceNow AI Research"
+      ],
+      "name": "Hoang H Nguyen"
+    },
+    {
+      "affiliations": [
+        "ServiceNow AI Research"
+      ],
+      "name": "Raghav Mehndiratta"
+    },
+    {
+      "affiliations": [
+        "ServiceNow AI Research"
+      ],
+      "name": "Lindsay Devon Brin"
+    },
+    {
+      "affiliations": [
+        "ServiceNow AI Research"
+      ],
+      "name": "Hari Subramani"
+    },
+    {
+      "affiliations": [
+        "ServiceNow AI Research"
+      ],
+      "name": "Joseph Marinier"
+    },
+    {
+      "affiliations": [
+        "ServiceNow AI Research"
+      ],
+      "name": "Sridhar Krishna Nemala"
+    },
+    {
+      "affiliations": [
+        "ServiceNow AI Research"
+      ],
+      "name": "Anil Madamala"
+    },
+    {
+      "affiliations": [
+        "ServiceNow AI Research"
+      ],
+      "name": "Srinivas Sunkara"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文提出 EVA-Bench，以验证门控的机器人对机器人音频仿真与准确率体验双复合指标，在 213 个企业场景与 12 个系统上揭示无系统双维同时超过 0.5 且峰值可靠差距中位达 0.44 ，代价是多试次商用接口成本与英语单口音单噪声的有限覆盖。",
+  "originalTitle": "EVA-Bench: A New End-to-end Framework for Evaluating Voice Agents",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2182",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2182.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语音助手端到端评测如何兼顾仿真保真与准确体验",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2182/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b243344222b08f2c941f54076afa6d9a407d7f47d27ceb0e63078f381125ed9b"
+}

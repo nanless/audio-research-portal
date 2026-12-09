@@ -1,0 +1,49 @@
+{
+  "abstract": "Robust voice agents require exposure to the full diversity of how people interact through speech. However, obtaining enough spoken interactions is prohibitively expensive. Building spoken user simulators that address this requires large-scale spoken task-oriented dialogue (TOD) data encompassing spoken user behaviors, yet existing datasets are limited in scale and domain coverage, with no systematic pipeline for augmenting them. To address this, we introduce SpokenTOD, a spoken TOD dataset of 52,390 dialogues and 1,034 hours of speech augmented with four spoken user behaviors—cross-turn slots, barge-in, disfluency, and emotional prosody—across diverse speakers and domains. Building on SpokenTOD, we present SpokenUS, a spoken user simulator grounded in TOD that decides when to speak through a dedicated turn-taking head. SpokenUS achieves comparable goal coverage to much larger models while substantially outperforming all baselines in human MOS, disclosing slot values gradually across the dialogue as humans do rather than front-loading them. Further analysis confirms that SpokenUS’s spoken behaviors pose meaningful challenges to voice agents, making it a practical tool for evaluating more robust spoken dialogue systems. Our code is available at https://github.com/holi-lab/SpokenUS.",
+  "abstractSha256": "4d6aae3502268a6ed732bf0d1bd3a7b7e851105c9018e80575a6c185b900eb00",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jonggeun Lee"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Junseong Pyo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jeongmin Park"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yohan Jo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以 52,390 个对话与 1,034 小时语音的 SpokenTOD 为基础，训练带说话时机判断的三模式 SpokenUS，在目标传达与人工听感上接近或超过更大通用语音模型，并证实跨轮、不流畅与插话会显著增加助手状态追踪难度，但结论限于英语与干净合成语音条件。",
+  "originalTitle": "SpokenUS: A Spoken User Simulator for Task-Oriented Dialogue",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.87",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.87.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "口语求助行为如何被系统化增强与模拟",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.87/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4d1382119d67ba6a45edece31b4fae9f55b77447f86c4d5602181fe31ed4964a"
+}

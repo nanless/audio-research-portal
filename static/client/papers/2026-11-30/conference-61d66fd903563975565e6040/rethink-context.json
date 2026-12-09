@@ -1,0 +1,49 @@
+{
+  "abstract": "Speech relation extraction (SpeechRE) aims to extract structured relational triples directly from speech. However, existing studies still face three major challenges: the lack of Chinese SpeechRE benchmarks, insufficient modeling of speech-specific cues, and evaluation bias introduced by character-level exact matching in Chinese scenarios. To address these challenges, we first construct CSRTE, a real-world Chinese SpeechRE benchmark built from human speech, providing unified data and evaluation settings. We then propose ACRE, a reasoning enhancement framework for SpeechRE, which integrates acoustic-cue and contextual-knowledge into a structured acoustic-semantic reasoning chain, enabling the model to go beyond literal semantic content (what-to-say) and capture speech-specific features (how-to-say) for relation reasoning. We further combine supervised fine-tuning with reinforcement learning and design composite rewards to improve the quality of the model’s reasoning process. In addition, we propose pronunciation-aware evaluation (PAE), which considers pronunciation and tone consistency during entity matching to reduce the evaluation bias. Experiments on both Chinese and English SpeechRE benchmarks demonstrate the effectiveness of ACRE and the usefulness of PAE. Our source code and datasets are available at https://github.com/MWXGOD/CSRTE.",
+  "abstractSha256": "5998f6aa14c08a77c2ba4fb77c0511f76fb97e525f7c442deaa8f17f405fc620",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "口语理解",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Information Science and Technology, Dalian Maritime University, China"
+      ],
+      "name": "Wenxuan Mu"
+    },
+    {
+      "affiliations": [
+        "School of Information Science and Technology, Dalian Maritime University, China"
+      ],
+      "name": "Jinzhong Ning"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Dalian Minzu University, China"
+      ],
+      "name": "Di Zhao"
+    },
+    {
+      "affiliations": [
+        "School of Information Science and Technology, Dalian Maritime University, China"
+      ],
+      "name": "Yijia Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对中文语音关系抽取缺基准、缺声学线索与字形评测偏差的问题， ACRE 用语音链与语义链组织显式推理并以复合奖励优化，在中英文基准上提升三元组完整度，代价是两阶段训练开销与实体抽取仍低于文本输入上限。",
+  "originalTitle": "ACRE: An Acoustic-Cue and Contextual-Knowledge Reasoning Enhancement Framework for Speech Relation Extraction",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1244",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1244.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "用发音与背景知识增强语音关系抽取的推理框架",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1244/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "62122e8c9c8e5dfd1c09144e50cd71757ae56ff5cee00f130dc0a166b5021672"
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "Resolving egocentric spatial expressions in conversational navigation requires mapping speaker-centric references to allocentric orientations. In practice, this process is often mediated by automatic speech recognition (ASR), where transcription errors, linguistic variation, and referential ambiguity obscure spatial relations. Despite progress in navigation and multimodal reasoning, egocentric spatial reference resolution under ASR-transcribed, non-English conversational input remains underexplored. We introduce Conversational Orientation Reasoning (COR), a diagnostic benchmark for egocentric spatial reference resolution in Traditional Chinese conversational navigation. COR consists of 10,000 instances pairing ASR-transcribed utterances with structured landmark coordinates derived from real-world environments projected onto a 50 x 50 grid. COR isolates the effects of spoken language noise from geometric computation, enabling evaluation of transcription errors, linguistic variation, and referential ambiguity beyond end-to-end navigation success. Using COR, we study an interpretable decomposition of orientation inference into three steps: extracting spatial relations, mapping landmark coordinates to absolute directions, and inferring the speaker’s orientation. Models following this decomposition achieve 99.6% accuracy on clean text and retain 95.7% accuracy under ASR-transcribed input. COR supports analysis of failure modes in spoken spatial reference resolution, providing insights into how language grounding degrades under noisy conversational input. The code and dataset are publicly available under the MIT license.",
+  "abstractSha256": "81be5fb8a33d76f92b1a6647cc635bec9f3f4d6acd3f92c00e9573362403233d",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "课程学习",
+    "primaryTask": "口语理解",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yu-Ti Huang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对繁体中文导航对话中自我中心表述经语音转写后难以对应绝对方向的问题，论文构建 10,000 例 COR 诊断基准并用分阶段训练的结构化三步推理实现干净文本 99.6% 与转写输入 95.7% 的准确率，代价是依赖离散曼哈顿网格与合成语音噪声而未覆盖真实自发语音与连续几何。",
+  "originalTitle": "Egocentric Spatial Reference Resolution under ASR Noise in Traditional Chinese Conversational Navigation",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.30",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.30.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语音转写噪声下自我中心空间指代的朝向解析",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.30/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ae012b190fa3c58c421736bcdeb202a4b179b70136f8208eab35521970b06f0b"
+}

@@ -1,0 +1,43 @@
+{
+  "abstract": "Full-duplex spoken dialogue systems enable simultaneous listening and speaking, but their audio-only perception often fails under background noise and overlapping speech, leading to incoherent responses. Recent audio-visual dialogue approaches show that incorporating visual cues such as lip movements improve robustness under audio corruption. However, existing approaches often adapt the large speech dialogue model itself to process visual input, requiring costly multimodal training. We propose AV-STE, a modular streaming audio-visual front-end that restores corrupted semantic speech tokens from noisy audio and lip video before they reach the speech LLM. The downstream dialogue model remains entirely frozen, preserving its pretrained conversational capabilities. When integrated with frozen Moshi, AV-STE improves average GPT-4o-judged response coherence from 1.42 to 1.91 under same-dataset speaker interference while largely preserving turn-taking behavior. Gains also transfer to out-of-domain Seamless Interaction. Code and models are available: https://github.com/bellagodiva/av-ste.git",
+  "abstractSha256": "fa6b357c9e227409cd70de5e61993322be96f1327828c3b78235042536e1d9cd",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "全双工语音交互",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Integrated Vision and Language Lab, KAIST, South Korea"
+      ],
+      "name": "Bella Godiva"
+    },
+    {
+      "affiliations": [
+        "Integrated Vision and Language Lab, KAIST, South Korea"
+      ],
+      "name": "Yeonju Kim"
+    },
+    {
+      "affiliations": [
+        "Integrated Vision and Language Lab, KAIST, South Korea"
+      ],
+      "name": "Yong Man Ro"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对全双工对话只靠音频在噪声与混叠下容易答非所问的问题，AV-STE 以流式音视前端修复 Mimi 语义令牌而不改动冻结的 Moshi，在同数据集多人干扰下平均连贯分从 1.42 升至 1.91，代价是干净准确率下降与对可靠视觉及域偏移的敏感。",
+  "originalTitle": "Noise Adaptive Streaming Audio-Visual Speech Token Enhancement for Robust Full-Duplex Spoken Dialogue Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1486",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1486.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "视觉嘴唇线索如何修复噪声下语义令牌以稳住冻结对话模型",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1486/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "54f2a8693db44cb63679064727c14e8fd5aeb4553dc294d177dc1e0354c773aa"
+}

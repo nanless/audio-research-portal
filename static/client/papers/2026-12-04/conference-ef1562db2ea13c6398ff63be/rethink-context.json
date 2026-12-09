@@ -1,0 +1,99 @@
+{
+  "abstract": "Multimodal Emotion Recognition (MER) systems often suffer from missing modalities in real-world scenarios. Existing methods usually generate, align, or distill missing modalities as a whole, overlooking the heterogeneous nature of the information carried by each modality. Such holistic treatment mixes inferable shared semantics with uncertain modality-specific details, yielding unstable representations and degrading robustness. To address this issue, we propose the Primitive Memory Distillation (PriMD) framework. Unlike existing methods, PriMD takes an intra-modal perspective and focuses on how different types of information within a modality differ in recoverability within each modality. PriMD first disentangles cross-modal shared semantics from modality-specific representations, and then discretizes the latter into learnable semantic primitives to construct modality-specific memory banks. When modalities are missing, PriMD is a teacher–student framework that the student model uses the shared semantics of available modalities as queries to dynamically retrieve primitives. It compensates for missing modality-specific information within a constrained memory space and aligns with the teacher model. Extensive experiments on IEMOCAP, CMU-MOSI, and CMU-MOSEI demonstrate that PriMD achieves state-of-the-art performance and consistently stronger robustness across a wide range of missing-modality settings, while mitigating the instability caused by holistic feature inference. Our code and project website are available at https://github.com/JiaqiZhang-Sengoku/PriMD and https://jiaqizhang-sengoku.github.io/PriMD/, respectively.",
+  "abstractSha256": "a724722949b21b027c3be20a88a5a822f7408b33212cbea7e2874b0a70478d63",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "多模态情感极性分析",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Jiangsu University"
+      ],
+      "name": "Jiaqi Zhang"
+    },
+    {
+      "affiliations": [
+        "Jiangsu University"
+      ],
+      "name": "Zheng Pang"
+    },
+    {
+      "affiliations": [
+        "Jiangsu University"
+      ],
+      "name": "Mengting Li"
+    },
+    {
+      "affiliations": [
+        "Griffith University"
+      ],
+      "name": "Yiqi Wang"
+    },
+    {
+      "affiliations": [
+        "National University of Singapore"
+      ],
+      "name": "Guangyuan Dong"
+    },
+    {
+      "affiliations": [
+        "University of New South Wales"
+      ],
+      "name": "Chao Xue"
+    },
+    {
+      "affiliations": [
+        "Fujian University of Technology"
+      ],
+      "name": "Yusen Wu"
+    },
+    {
+      "affiliations": [
+        "Xi’an Jiaotong-Liverpool University"
+      ],
+      "name": "Zihao Li"
+    },
+    {
+      "affiliations": [
+        "German Research Center for Artificial Intelligence"
+      ],
+      "name": "Huy Phan"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Sicheng Zhao"
+    },
+    {
+      "affiliations": [
+        "Technical University of Munich",
+        "Imperial College London"
+      ],
+      "name": "Björn Schuller"
+    },
+    {
+      "affiliations": [
+        "Technical University of Munich",
+        "Queen Mary University of London"
+      ],
+      "name": "Jiachen Luo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对缺失模态下共享语义可推断而特有细节难恢复的混杂问题，PriMD 以解耦、离散原语记忆与动态检索蒸馏实现约束补偿，在四分类 IEMOCAP 平均 77.43% 加权准确率上超出 HARDY-MER 1.87 个百分点，代价是推理延迟增加 8.1% 且依赖全模态教师。",
+  "originalTitle": "Modality Disentangled Learning for Incomplete Multimodal Emotion Recognition: A Primitive Memory Distillation Perspective",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2220",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2220.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "原语记忆如何约束补偿缺失模态的特有信息",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2220/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8fea1da27e8cce74ab9cc4440c3aaac100d50385ac0d5eee033373947e848959"
+}

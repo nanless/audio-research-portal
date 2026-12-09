@@ -1,0 +1,79 @@
+{
+  "abstract": "Recent speech language models rely on encoders that are optimized separately from autoregressive models. Since these encoders are unaware of the downstream objectives, the extracted representations may not be optimal for downstream tasks. To address this limitation, we introduce a discrete latent variable model on mel spectrograms that jointly optimizes the encoder and the speech language model. Joint optimization not only brings improvements over codec-based and other mel-spectrogram-based baselines on zero-shot Text-to-Speech (TTS) and Speech-to-Text (STT) tasks, but also effectively alleviates common issues in autoregressive mel spectrogram modeling, such as prolonged silence generation and word omissions. Samples are available at the demo page.",
+  "abstractSha256": "bac2ae567a96b955ecd1619fa4f64e4c3599066e6221ce96aa0041c5e3609c6a",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "变分自编码器",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Edinburgh"
+      ],
+      "name": "Sung-Lin Yeh"
+    },
+    {
+      "affiliations": [
+        "Google DeepMind"
+      ],
+      "name": "Wei Zhou"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs"
+      ],
+      "name": "Gil Keren"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs"
+      ],
+      "name": "Duc Le"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs"
+      ],
+      "name": "Zhong Meng"
+    },
+    {
+      "affiliations": [
+        "University of Edinburgh"
+      ],
+      "name": "Hao Tang"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs"
+      ],
+      "name": "Jay Mahadeokar"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs"
+      ],
+      "name": "Ozlem Kalinli"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs"
+      ],
+      "name": "Alexandre Mourachko"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "MELD 针对两阶段语音模型中编码器与自回归目标脱节的问题，在梅尔谱上引入离散潜变量并联合优化，在 LibriSpeech 960 小时训练下改善零样本语音合成的内容保真与静音抑制，并在语音识别上优于编解码与离散化梅尔谱路线，代价是声码器差异带来的公平性限制与联合双任务的轻微回退。",
+  "originalTitle": "MELD: Mel-Spectrogram-Based Speech Language Modeling with Discrete Latent Variables",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1584",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1584.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "MELD：用离散潜变量联合优化梅尔谱编码器与自回归语音模型",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1584/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "67844577667e22c16bb3a05b55aa2a2369d8ab37a09e333cb263f14d3456127e"
+}

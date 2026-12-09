@@ -1,0 +1,37 @@
+{
+  "abstract": "Simultaneous speech-to-text translation (SimulST) generates translations while speech is still unfolding, requiring a streaming policy that decides when to read and when to write. State-of-the-art approaches rely on attention-based encoder-decoder models where cross-attention provides explicit alignment signals. In contrast, Speech Large Language Models (SpeechLLMs) are decoder-only architectures relying solely on self-attention. This raises a central question: whether decoder self-attention contains sufficiently stable alignment signals to guide the streaming policy. Moreover, existing approaches typically rely on training-based adaptations or heuristic wait-k policies and have not been validated in long-form settings. To fill these gaps, we propose Decoder-Only Attention (DOA), a training-free policy that enables long-form simultaneous translation with off-the-shelf SpeechLLMs by deriving a proxy alignment from self-attention. Experiments on Phi4-Multimodal and Qwen3-Omni show that DOA provides an effective alignment signal for supporting streaming decisions, enabling low-latency long-form SimulST with quality close to offline decoding without retraining.",
+  "abstractSha256": "f28e67874ffbc4286160c6e213dd152997096f2e0a8f5093335ecf19c3d66d91",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "语音翻译",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Sara Papi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Luisa Bentivogli"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对解码器语音大模型缺少显式跨注意力而难以做长时流式读写决策的问题，DOA 以免训练方式从自注意力切出代理对齐并配合标点历史与音频剪枝，在 MCIF 上以接近离线的 COMET 实现低延迟流式翻译，代价是仅验证英语源与德语意大利语且仅报告理想延迟。",
+  "originalTitle": "DOA: Training-Free Decoder-Only Attention Policy for Long-Form Simultaneous Translation with SpeechLLMs",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.323",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.323.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "解码器自注意力如何支撑长语音流式翻译的读写决策",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.323/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ebac8483ab9534e1d07d5c84597923732834b1b1cc4d518947f06752b31759cb"
+}

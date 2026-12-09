@@ -1,0 +1,43 @@
+{
+  "abstract": "While automatic speech recognition (ASR) models have achieved remarkable improvements in recent years, performance disparities persist across different speaker populations. One such disparity is for speakers whose first languages (L1) are from families distant from English. This paper investigates the relationship between first language background and English ASR performance. Through empirical analysis, we observe that the correlation between speakers’ L1 distance and ASR error rates yields a systematic effect on English Speech, with its strength varying across datasets and models. This association is statistically significant in a follow-up analysis accounting for dataset-level variation in Tweedie mixed-effects models (p<0.001 across evaluated models). In addition, analysis of the latent space reveals a L1-based spatial segregation across deeper acoustic layers in the majority of evaluated architectures.",
+  "abstractSha256": "4e2b5cb7288360e6bf7a5646ce596662d2ff8cf67556026f3b866233dfa63530",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Applied Mathematics and Computer Science, Technical University of Denmark"
+      ],
+      "name": "Ting-Hui Cheng"
+    },
+    {
+      "affiliations": [
+        "Department of Applied Mathematics and Computer Science, Technical University of Denmark"
+      ],
+      "name": "Line H Clemmensen"
+    },
+    {
+      "affiliations": [
+        "Department of Applied Mathematics and Computer Science, Technical University of Denmark"
+      ],
+      "name": "Sneha Das"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以 6 个英语口音数据集与 4 种架构不同的识别模型为证据检验说话人母语与英语之间的结构语言距离 LD 是否系统预测识别误差并在深层声学表征中形成按母语分隔的聚类，关键证据是跨数据集 Tweedie 混合效应中 LD 系数在 4 个模型上显著为正而深层嵌入偏离与 LD 的排序相关随深度增强，代价是 LD 解释力仅为小到中等且存在 Fair-Speech 反例与人群和领域覆盖不足的限制。",
+  "originalTitle": "Linguistic Distance Segregates Latent Representations in Automatic Speech Recognition Systems",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2366",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2366.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "母语距离如何分隔英语语音识别的误差与隐表示",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2366/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6958ae92db0ff54690865c981984d25d946057177e95390c50f00c1e742cf45c"
+}

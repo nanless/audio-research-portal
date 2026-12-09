@@ -1,0 +1,81 @@
+{
+  "abstract": "Controllable text-to-speech (TTS) aims to generate speech from text with precise control over prosodic and speaker-related attributes such as pitch, age, and accent. Existing methods mainly rely on natural language prompts or reference audio cloning. However, prompt-based approaches often suffer from the cross-modal semantic gap between textual descriptions and target speech attributes, resulting in imprecise and coarse-grained control, while cloning-based methods are constrained by reference audio and offer limited flexibility. To address these limitations, we propose TTS-Hub, a controllable TTS framework that leverages modular Low-Rank Adaptation (LoRA) components and their arithmetic composition for fine-grained and flexible speech control. Specifically, we first build a comprehensive Data Hub covering 6 high-level categories and 32 fine-grained speech attributes, and use it to construct a LoRA Hub in which each LoRA is specialized for a specific attribute. During inference, TTS-Hub selects and composes the required LoRA modules through simple arithmetic operations, enabling flexible and extensible attribute control without retraining the backbone model. Experiments on two mainstream TTS frameworks demonstrate that TTS-Hub consistently outperforms strong baselines and enables precise and flexible control.",
+  "abstractSha256": "22cc50fd4fcef1221d68fbd9360b2c1f34a2106ed557d77dba8043ddffe913f0",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "LoRA",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shenzhen Research Institute of Big Data"
+      ],
+      "name": "Xiang Li"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen",
+        "Shenzhen Loop Area Institute"
+      ],
+      "name": "Shiqi Zhang"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Zichen Xu"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications"
+      ],
+      "name": "Wenyuan Gu"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Hongru Xiao"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications"
+      ],
+      "name": "Bo Cheng"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Li Zhou"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Loop Area Institute"
+      ],
+      "name": "Jiale Han"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen",
+        "Shenzhen Loop Area Institute"
+      ],
+      "name": "Benyou Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对提示词粗糙与参考音频僵化的问题，TTS-Hub 以 32 种属性专用低秩适配器的加权相加、相减与系数缩放实现免重训组合，单属性与双属性三属性显著优于提示词基线，但四属性堆叠与减法操作带来质量下降与特征纠缠代价。",
+  "originalTitle": "TTS-Hub: Leveraging Modular LoRAs and Arithmetic Composition for Controllable Text-to-Speech",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.202",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.202.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "模块化低秩适配器如何实现可控语音的属性算术组合",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.202/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b03a81f8ed6c7285ad2bb010db10e2c4dded1f03141d5718ee3b76684b7881b4"
+}

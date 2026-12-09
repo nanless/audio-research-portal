@@ -1,0 +1,61 @@
+{
+  "abstract": "Training speech recognizers with unpaired speech and text – known as unsupervised speech recognition (UASR) – is a crucial step toward extending ASR to low-resource languages in the long-tail distribution and enabling multimodal learning from non-parallel data. However, existing approaches based on phones often rely on costly resources such as grapheme-to-phoneme converters (G2Ps) and struggle to generalize to languages with ambiguous phoneme boundaries due to training instability. In this paper, we address both challenges by introducing a syllable-level UASR framework based on masked language modeling, which avoids the need for G2P and the instability of GAN-based methods. Our approach achieves up to a 40% relative reduction in character error rate (CER) on LibriSpeech and generalizes effectively to low-resource languages that have remained particularly difficult for prior methods. Code will be released upon acceptance.",
+  "abstractSha256": "7a78d7616884820dcfa6254b24c33277fe182471867f46ac5da5c1fc53c315bd",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "语音识别",
+    "rankBucket": "前25%",
+    "score": 7.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Massachusetts Institute of Technology"
+      ],
+      "name": "Liming Wang"
+    },
+    {
+      "affiliations": [
+        "Massachusetts Institute of Technology"
+      ],
+      "name": "Kai-Wei Chang"
+    },
+    {
+      "affiliations": [
+        "NTT, Inc."
+      ],
+      "name": "Kunio Kashino"
+    },
+    {
+      "affiliations": [
+        "University of Texas at Austin"
+      ],
+      "name": "David Harwath"
+    },
+    {
+      "affiliations": [
+        "University of Illinois Urbana-Champaign"
+      ],
+      "name": "Mark A. Hasegawa-Johnson"
+    },
+    {
+      "affiliations": [
+        "Massachusetts Institute of Technology"
+      ],
+      "name": "James R. Glass"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对无配对语音与文本的识别难题，SylCipher 以音节为建模单元并用三阶段共享编码器学习跨模态映射，在 LibriSpeech 与普通话等多语数据上大幅降低错误率，但其效果依赖文本领域匹配与音节切分质量。",
+  "originalTitle": "Unsupervised Speech Recognition at the Syllable Level",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.90",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.90.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "音节级无监督语音识别：SylCipher 如何在无发音词典下破解密文",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.90/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0075ae72f560d6613df51fa1aec7aea0d3a0c2fe1cf1b71720ad6dbe4fb49c55"
+}

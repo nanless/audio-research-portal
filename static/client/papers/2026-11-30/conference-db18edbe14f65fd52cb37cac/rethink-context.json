@@ -1,0 +1,61 @@
+{
+  "abstract": "Large audio-language models (LALMs) show strong zero-shot performance on tasks such as audio question answering, but still lag behind specialized systems on discriminative tasks such as audio classification. Recent work shows that sparse subsets of attention heads can serve as discriminative feature extractors for few-shot classification, but existing methods weight all selected heads equally. We propose Class-Conditional Sparse Attention Vectors for Large Audio-Language Models, a few-shot classifier that learns class-conditional importance weights over attention heads. By treating heads as class-specific experts and aggregating them with reliability-weighted soft voting, CALM allows different classes to rely on different subsets of heads. Across diverse few-shot audio, audiovisual, visual, and spoofing benchmarks, CALM consistently outperforms state-of-the-art uniform-voting baselines, with gains of up to 14.52, 1.53, and 8.35 absolute points on audio, audiovisual, and spoofing tasks, respectively.",
+  "abstractSha256": "a54385e4375a662f5b684667a71be9832537578f9057a77c698d51f45a8df1de",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型集成",
+    "primaryTask": "音频分类",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "MIT CSAIL"
+      ],
+      "name": "Videet Mehta"
+    },
+    {
+      "affiliations": [
+        "MIT CSAIL"
+      ],
+      "name": "Liming Wang"
+    },
+    {
+      "affiliations": [
+        "Tuebingen AI Center, MIT-IBM Watson AI Lab"
+      ],
+      "name": "Hilde Kuehne"
+    },
+    {
+      "affiliations": [
+        "MIT-IBM Watson AI Lab"
+      ],
+      "name": "Rogerio Feris"
+    },
+    {
+      "affiliations": [
+        "MIT CSAIL"
+      ],
+      "name": "James R. Glass"
+    },
+    {
+      "affiliations": [
+        "MIT CSAIL"
+      ],
+      "name": "Muhammad Jehanzeb Mirza"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对冻结大音频语言模型用均匀投票复用注意力头做少样本分类在异质标签下易受弱头干扰的问题，CALM 为每个头与类别估计边距可靠性并做稀疏加权投票，在 Qwen2-Audio 的 AudioSet 上较均匀投票提升 14.52 个百分点并在完整标签与跨架构上保持领先，代价是在二分类少样本与伪标签先验差时易过拟合或传播误差。",
+  "originalTitle": "CALM: Class-Conditional Sparse Attention Vectors for Large Audio-Language Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.10",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.10.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "冻结大音频语言模型中按类别加权的稀疏注意力分类器",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.10/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f96a623822c118f78974230835ba4077631a1c9692f614b303e27d8a485c9cc8"
+}

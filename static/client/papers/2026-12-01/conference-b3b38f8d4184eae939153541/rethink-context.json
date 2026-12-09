@@ -1,0 +1,43 @@
+{
+  "abstract": "Multimodal intent recognition predicts a speaker’s intent from text, audio, and video, enabling conversational AI and human–computer interaction. However, existing methods share two limitations: (I) the three modalities are assigned equivalent roles even though text alone carries most of the predictive signal; (II) nonverbal cues that complement text are mixed with cues that merely repeat it. We propose Asymmetric Multimodal Learning with Residual Decomposition (AML), in which text produces the primary prediction and nonverbal signals enter only as a correction. The correction splits into Hierarchical Modality Calibration (HMC), which removes cues already present in text, and Asymmetric Multimodal Disentanglement (AMD), which carries cues that add new information. Extensive experiments on MIntRec2.0 and IEMOCAP-DA show that AML consistently surpasses prior state-of-the-art methods across all reported metrics, and additional analyses confirm the structural advantages of the asymmetric design.",
+  "abstractSha256": "f59c847166d08dd01240e0a37ae6ce91d4023104d38dabd81d0d5c6c9b73e118",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "口语意图与槽位识别",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shanghai Institute of Technology"
+      ],
+      "name": "Yuxuan Zhai"
+    },
+    {
+      "affiliations": [
+        "Shanghai Institute of Technology"
+      ],
+      "name": "Zongwei Li"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory for Novel Software Technology, Nanjing University"
+      ],
+      "name": "Longfei Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对文本占优下对称融合易引入干扰且重复与互补线索纠缠的问题，非对称学习以冻结文本为主预测并以正交残差吸收非言语互补证据，在 MIntRec2.0 上 ACC 为 62.74% 并在低置信样本上增益近 10 个百分点，代价是仅适用于文本主导基准且关键权重与部署开销未披露。",
+  "originalTitle": "Asymmetric Multimodal Learning with Residual Decomposition for Multimodal Intent Recognition",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2095",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2095.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "文本为锚的非对称多模态意图识别",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2095/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e4363c1ffce114043117c0a8e27d06776767a3a6c193f0789be94a1e42660c61"
+}

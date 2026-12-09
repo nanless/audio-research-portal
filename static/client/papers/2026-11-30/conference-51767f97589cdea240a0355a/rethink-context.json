@@ -1,0 +1,55 @@
+{
+  "abstract": "Audio large language models (LLMs) have advanced rapidly in general audio understanding, yet consistently underperform on tasks requiring fine-grained acoustic discrimination. We investigate this gap through a systematic probing study, uncovering a phenomenon we term representation reorganization: the LLM’s middle layers construct semantic discriminability at the cost of selectively compressing fine-grained acoustic features such as speaker identity and pitch. Informed by this diagnosis, we propose Overtone, a delayed acoustic fusion architecture that bypasses the identified compression zone. Overtone processes identified audio segments through dual tracks—a semantic track from the LLM’s audio encoder and an acoustic track from a frozen self-supervised speech model—and injects acoustic features via gated cross-attention at post-compression layers. The model learns to autonomously decide when and where re-listening is needed during inference. On MMAU and MMAR, Overtone achieves state-of-the-art results among open-source models at comparable scale, with gains concentrated in speech and music—the domains most reliant on fine-grained acoustic features. Post-training probing confirms recovery of acoustic structure in the reorganized layers.",
+  "abstractSha256": "428b3b4c10d468e722d63bf75bc62aaa929577fd8883508f5e609be631974dcc",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音频推理",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Zhuoyan Mi"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Kangle Sun"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Yikai Yang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Yujie Fu"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Yuehai Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音频大模型中间层语义上升而说话人与音高可辨别性下降的表征重组，Overtone 用冻结 WavLM 旁路在第 12、16、20、24 层延迟注入声学证据，在 MMAU 上达到同级开源最优并以平均增加 0.36 秒为代价换来语音与音乐的大幅提升。",
+  "originalTitle": "Overtone: Fine-Grained Audio Reasoning via Diagnostic-Driven Delayed Acoustic Fusion",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.573",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.573.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "压缩区之后再听：Overtone 如何恢复细粒度声学推理",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.573/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "3fb328040ef27cf1417f0e84be183964c130207d0c28a3fa5d794cb9c350af4e"
+}

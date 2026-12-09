@@ -1,0 +1,68 @@
+{
+  "abstract": "Video-to-audio (V2A) generation aims to produce a single soundtrack that is simultaneously semantically faithful, temporally synchronized, aesthetically natural, and—for stereo output—spatially accurate. These perceptual axes are judged on the same waveform yet often pull generation in locally conflicting directions, while the dominant post-training recipe—reinforcement learning (RL) from an aggregated scalar reward—supervises them only at the final waveform with one entangled signal that gives little indication of which axis failed or where, so competing axes interfere through a single advantage value. We present MosaicAudio, a V2A framework that replaces terminal scalar rewards with dense, per-axis supervision distilled on-policy. MosaicAudio first trains four specialist flow-matching teachers, one per perceptual axis, then consolidates them into a single student: the student samples its own denoising trajectories and, at each visited state, receives a full teacher velocity field routed to one axis at a time, so that incompatible corrections are not averaged together. A perceptual manifold anchor keeps the student on a high-fidelity audio prior and curbs reward hacking during alignment. On the in-domain VGGSound test set and the out-of-domain AudioCanvas benchmark, MosaicAudio achieves state-of-the-art performance among compared V2A systems across objective metrics and human ratings, with especially consistent gains in complex multi-event scenes.",
+  "abstractSha256": "bf4d79766e52babfc5c2a5fd47c4b9cc06a1fe1241d68f7eed42058c10bca962",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "视频到声音生成",
+    "rankBucket": "前25%",
+    "score": 7.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Hong Kong University of Science and Technology (HKUST)",
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Huadai Liu"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong (CUHK)"
+      ],
+      "name": "Peiwen Sun"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Qian Chen"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Wen Wang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Bin Ma"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Xiangang Li"
+    },
+    {
+      "affiliations": [
+        "Hong Kong University of Science and Technology (HKUST)"
+      ],
+      "name": "Wei Xue"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对同一波形上语义时间审美空间四轴冲突与终端标量奖励过粗的问题，MosaicAudio 以四位单轴流匹配教师加循环路由在轨蒸馏与冻结感知锚点整合学生，在 VGGSound 测试集与 AudioCanvas 基准上全面超越强基线，而代价是约 960 个 A800 小时的教师与整合训练及对教师代理质量的依赖。",
+  "originalTitle": "MosaicAudio: Multi-Teacher On-Policy Distillation for Controllable Video-to-Audio Generation",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1013",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1013.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "马赛克音频：多教师在轨蒸馏实现可控视频配音",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1013/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "55ae08c599dafaaab4edf6a4d2832313edd91fd989fdbeafcc59660d1f46c7b2"
+}

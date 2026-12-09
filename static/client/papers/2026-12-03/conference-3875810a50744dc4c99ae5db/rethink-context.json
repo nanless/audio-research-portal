@@ -1,0 +1,97 @@
+{
+  "abstract": "We present UNISON, a latent flow-matching framework that unifies speech generation, sound generation, and audio editing within a single model. A single model handles text-to-audio, text-to-speech, zero-shot speaker cloning, mixed speech-and-sound generation, scene-level audio editing, speech-in-scene editing, and timed audio composition, all of which share a single set of weights. Our architecture features two core designs: (1) Layer-wise deep LLM fusion, which injects hidden states from uniformly sampled layers of a frozen MLLM into corresponding MM-DiT blocks via learned projections, providing depth-varying semantic conditioning. This configuration achieves better T2A FD and CLAP than a persistent penultimate-layer conditioning baseline; and (2) a unified multi-task architecture where task identity is encoded solely by a channel-wise mask and source audio is provided through VAE-encoded channel concatenation. Training is stabilized by an online GPU-side multi-task data synthesis pipeline with task-homogeneous batching and a two-stage curriculum. With 621M–732M trainable generative parameters, UNISON achieves competitive results across the evaluated domains. Its trainable generative backbone uses 1.8–4.9x fewer parameters than the closest unified systems considered, while deployment additionally requires a frozen 7B text encoder. Audio samples and source code are publicly available.",
+  "abstractSha256": "dbe8da3582b83a8fed0d45aeb1473f4de4dd82f2b884f26bfdc487c490f84a81",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "音频生成",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Zhaoqing Li"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Haoning Xu"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong Polytechnic University"
+      ],
+      "name": "Jingran Su"
+    },
+    {
+      "affiliations": [
+        "City University of Hong Kong"
+      ],
+      "name": "Yaofang Liu"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology"
+      ],
+      "name": "Zhefan Rao"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Huimeng Wang"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Jiajun Deng"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Tianzi Wang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Zengrui Jin"
+    },
+    {
+      "affiliations": [
+        "Huawei Research Hong Kong"
+      ],
+      "name": "Rui Liu"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology"
+      ],
+      "name": "Haoxuan Che"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Xunying Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对专用模型割裂与单层文本条件瓶颈，UNISON 以同一变分自编码器加通道拼接掩码与逐层大模型融合实现单权重多任务生成与编辑在 AudioCaps 与 Seed-TTS 等受控评测上取得可比最优的分布与可懂度指标，代价是依赖冻结 7B 编码器与合成构造数据且过渡平滑与野外泛化未经验证。",
+  "originalTitle": "UNISON: A Unified Sound Generation and Editing Framework via Deep LLM Fusion",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2015",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2015.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "单权重统一声音生成与编辑深层语义融合如何支撑多任务合成",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2015/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "9caf7663af882f39addd0502b0a6d78a94d50ac9c56abc590f431be4a1e6f204"
+}

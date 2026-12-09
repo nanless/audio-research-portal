@@ -1,0 +1,49 @@
+{
+  "abstract": "Expanding the vocabulary of conditional text-to-speech (TTS) models typically requires extensive fine-tuning with paired audio, creating a major bottleneck for low-resource and cross-lingual adaptation. To address this, we introduce SEAM, a zero-audio initialization method that constructs embeddings for unseen tokens from known subtokens. Unlike standard pooling strategies that ignore sequential structure, SEAM applies a spectral filter to preserve temporal phonetic order and uses closed-form ridge regression to align the new embeddings with the pretrained conditioning manifold. Across three languages and two TTS architectures, SEAM matches baseline performance using up to four times less training data, reducing sample complexity by 75% compared to random initialization and mean pooling. Our approach provides a lightweight, reproducible, and theoretically grounded solution for vocabulary expansion in low-resource speech synthesis.",
+  "abstractSha256": "9873315a6b85661dcb992f6ca97e1cf1b8df0e5d310445ecbc6be489943deaef",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "ITMO University, SPC RAS"
+      ],
+      "name": "Walaa Othman"
+    },
+    {
+      "affiliations": [
+        "ITMO University, MWS AI"
+      ],
+      "name": "Baher Mohammad"
+    },
+    {
+      "affiliations": [
+        "ITMO University, MWS AI"
+      ],
+      "name": "Stamatios Lefkimmiatis"
+    },
+    {
+      "affiliations": [
+        "ITMO University, MWS AI"
+      ],
+      "name": "Ammar Ali"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对条件式语音合成词表扩张依赖大量配对音频的问题，SEAM 以频谱低通合并保留时序并用岭回归闭式解对齐预训练流形，在三门语言上以 25 h 达到基线 100 h 的可懂度与偏好，代价是仍需下游微调并依赖可靠子词分解与音译。",
+  "originalTitle": "SEAM: Spectral Embedding Alignment and Merging for Low-Resource TTS",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.254",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.254.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "零音频频谱对齐如何降低低资源语音合成的词表扩张成本",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.254/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d7b8e024a1d760cc48eeb1e2e4231d9fecf25e200b45a4138fb9ac076ba0831c"
+}

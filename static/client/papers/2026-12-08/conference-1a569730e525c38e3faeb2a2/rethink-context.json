@@ -1,0 +1,49 @@
+{
+  "abstract": "We introduce BuzzASR, a collection of language-specialized fine-tuned Whisper models adapted for automatic speech recognition (ASR) in 102 languages. Large end-to-end Transformer-based ASR models such as Whisper have revolutionized ASR, but most prominent models are highly multilingual. As a result, these models often perform poorly on languages less well-represented in their training set. While it has long been known that effective language adaptation can be achieved through simple fine-tuning on monolingual data, this strategy has only been applied to a small number of languages. We massively scale up this simple approach to 102 languages covered in the FLEURS dataset, while also implementing a more complex language adaptation strategy that integrates monolingual tokenizer replacement and data augmentation using text-only fine-tuning. BuzzASR models outperform Whisper on 77 out of 102 languages, reducing character error rates (CER) by a factor of over 2.8 on average. Our models achieve state-of-the-art CER among open-source systems on 27 of 102 languages on the combined FLEURS and Common Voice test set. Our tokenizer replacement strategy yields an average 3.4x improvement in compression rate (characters per token) over Whisper’s multilingual BPE, with gains of up to 21.7x.",
+  "abstractSha256": "900376bb12f09810f432a04d5408a478770379a9e9fda46702b951d059382fff",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "SFT",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "UC San Diego"
+      ],
+      "name": "Shivam Singh"
+    },
+    {
+      "affiliations": [
+        "UC San Diego"
+      ],
+      "name": "Aditya Yadavalli"
+    },
+    {
+      "affiliations": [
+        "EleutherAI"
+      ],
+      "name": "Catherine Arnett"
+    },
+    {
+      "affiliations": [
+        "UC San Diego"
+      ],
+      "name": "Alex Warstadt"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多语模型在多数语言上识别不准的问题，作者为 102 种语言各训专用微调模型并对比简单与完整两条路线，最强证据是最优专用模型在 77 种语言上超越原模型且平均字符错误率降至约三分之一，代价是逐语言建模的部署开销与域外泛化仍待验证。",
+  "originalTitle": "BuzzASR: A Swarm of 100+ Monolingual Speech Recognition Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2335",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2335.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "单语专用模型群能否超越多语大模型",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2335/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8ef71789ce8791a9ef376e92661c18f1e3cd3e35997e44495c72829844d638c7"
+}

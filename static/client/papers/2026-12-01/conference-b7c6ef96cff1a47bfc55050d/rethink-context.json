@@ -1,0 +1,49 @@
+{
+  "abstract": "Text only partially determines prosodic realization, leaving residual variation that may align with speaker-level metadata such as regional accent or first-language (L1) background. However, because these labels are assigned to speakers, their predictive gains may overlap with broader speaker-associated structure rather than uniquely reflect category-level prosodic effects. We frame this as an attribution problem and propose a speaker-controlled audit using matched text-residual prosody predictors that differ only in access to metadata labels and speaker identity. The audit measures label utility beyond text, speaker utility beyond text, and the additional empirical utility of the label when speaker conditioning is already available. Across VCTK regional-accent labels and L2-ARCTIC L1 labels, metadata yields modest gains over text, while speaker conditioning yields larger gains and leaves little additional label utility under speaker control. Random speaker-group and label-perturbation controls further characterize the specificity and use of the supplied metadata. Importantly, speaker-held-out evaluation shows that metadata transfer to unseen speakers is limited and target-dependent, indicating that observed-speaker metadata gains do not by themselves establish speaker-independent category-level effects. These results position speaker-controlled auditing as a prerequisite attribution check before assigning category-level interpretations to metadata-conditioned predictive gains.",
+  "abstractSha256": "657542653699624406091b110d6e64df1db0df506468e4d16d0ff1c8afd4cf45",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Hanyang University, Seoul, Republic of Korea"
+      ],
+      "name": "Gaeun Kim"
+    },
+    {
+      "affiliations": [
+        "Hanyang University, Seoul, Republic of Korea"
+      ],
+      "name": "Jihyun Park"
+    },
+    {
+      "affiliations": [
+        "Hanyang University, Seoul, Republic of Korea"
+      ],
+      "name": "Sohee Jang"
+    },
+    {
+      "affiliations": [
+        "Hanyang University, Seoul, Republic of Korea"
+      ],
+      "name": "Joon-Hyuk Chang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把区域口音与母语标签对韵律预测的增益拆成超过文本、超过说话人与说话人控制后剩余三部分，发现标签小幅有效而说话人更大且剩余很少，未见说话人迁移稳定成立，代价是结论只限已见说话人与四类声学目标。",
+  "originalTitle": "Auditing Speaker-Level Metadata Utility in Text-Residual Prosody Prediction",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2212",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2212.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "说话人标签在文本残差韵律预测中的归因审计",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2212/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "202e166d98162205f6ba0f2d178157758e9f9e2f2f40787357abad44f0e1ced0"
+}

@@ -1,0 +1,53 @@
+{
+  "abstract": "Lip-to-speech (LTS) synthesis aims to generate intelligible speech from silent lip movements, but the ambiguous visual-to-phoneme mapping makes content-accurate synthesis challenging. Existing methods mainly follow two routes: (1) direct synthesis from lip movements and (2) synthesis dependent on an external lip-reading model. The former often suffers from content errors, while the latter improves content accuracy at the cost of computational overhead and error propagation. To address these limitations, we introduce FlexLTS, a unified paradigm for content-accurate LTS with optional lip reading. It generates accurate speech without requiring lip reading, while still benefiting from lip-reading text when available. FlexLTS learns phonetic prior embeddings from training transcripts and employs a visual-centric prior fusion mechanism to selectively incorporate relevant phonetic priors into the visual stream, yielding content-enriched semantic representations. Moreover, our proposed Progressive Textual Dropout strategy further promotes prior internalization by reducing reliance on explicit text during training. Experiments show that FlexLTS achieves state-of-the-art content accuracy and speech quality on the popular LRS2-BBC and LRS3-TED benchmarks and also performs well in cross-dataset zero-shot evaluation. Notably, without using any lip-reading model, FlexLTS surpasses existing lip-reading-aided methods in content accuracy.",
+  "abstractSha256": "0d77d564f6587131361b0f385612c696b78782dbf11a2af5842892c19a585c41",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "语音合成",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "State Key Laboratory of AI Safety, Institute of Computing Technology",
+        "University of Chinese Academy of Sciences, Beijing 100190, China"
+      ],
+      "name": "Zhechen Liu"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory of AI Safety, Institute of Computing Technology",
+        "University of Chinese Academy of Sciences, Beijing 100190, China"
+      ],
+      "name": "Shuang Yang"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory of AI Safety, Institute of Computing Technology",
+        "University of Chinese Academy of Sciences, Beijing 100190, China"
+      ],
+      "name": "Shiguang Shan"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory of AI Safety, Institute of Computing Technology",
+        "University of Chinese Academy of Sciences, Beijing 100190, China"
+      ],
+      "name": "Xilin Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对无声唇动到音素一对多映射导致的内容错误，FlexLTS 以 128 个可学习音素先验嵌入与视觉中心门控融合及渐进式文本丢弃实现同一模型免唇读与借助唇读两种推理，在 LRS2-BBC 与 LRS3-TED 上内容正确率与语音质量达到现有最优，但结论限于英语野外数据且极模糊唇形仍可能误生成。",
+  "originalTitle": "FlexLTS: A Unified Paradigm for Content-Accurate Lip-to-Speech Synthesis with Optional Lip Reading",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.737",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.737.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "FlexLTS：以可学习音素先验实现可选唇读的唇到语音合成",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.737/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "fe1a2134ba179d29d1d8d735e63ed0bcc2722084feb36920d30fad7336345075"
+}

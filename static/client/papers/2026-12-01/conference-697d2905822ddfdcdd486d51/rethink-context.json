@@ -1,0 +1,55 @@
+{
+  "abstract": "Extending a text embedding model to new modalities typically degrades text retrieval quality, and existing omni-modal embedders compensate with multi-billion parameters. We present Omni-Embed-Mini, a 0.9B-parameter model that maps text, speech, audio, images, video, and visually-rich documents into a single shared cosine space without updating any text-side parameter. Our key insight is that the teacher signal requires no separate model: each media sample is paired with a dense cascaded caption, and the teacher target is simply the frozen backbone’s own embedding of that caption. Because teacher and student share the same backbone weights, they inhabit byte-identical geometry, and lightweight projectors plus phased LoRA adapters on the modality encoders suffice for alignment. Training combines a Matryoshka SigLIP contrastive loss with an online hybrid hard-negative miner whose negatives sharpen as the encoder improves. The recipe scales unchanged to a 2.3B variant by swapping in a native vision-language backbone. Omni-Embed-Mini-0.9B keeps its text weights bit-identical to the backbone, so training cannot regress text retrieval (49.57 nDCG@10 on MTEB-v2 BEIR-8), while extending it to five additional modalities, and is ~2.7× to 9.5× smaller than every open omni embedder we compare against. The 2.3B variant is competitive with closed API embedders, edging ahead of gemini-embedding-2 on the overall-modality average. Models, code, dataset, and evaluation harness are available on our project page: https://omniembed.cvmbzuai.com",
+  "abstractSha256": "3fc2fb9d6397df95cc39b4ebb6f04f981bc53d88180ed6cc3889281da5e6fd91",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "统一多模态检索",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Mohammed Irfan Kurpath"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jaseel Muhammad Kaithakkodan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Sahal Shaji Mullappilly"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Ivan Laptev"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Hisham Cholakkal"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对把文本嵌入扩展到多模态时出现的文本遗忘与参数膨胀两难，Omni-Embed-Mini 以冻结主干为不动锚并以其自身对稠密级联描述的嵌入为教师目标，仅训练投影器与媒体编码器低秩适配器在保持文本 49.57 分零回归的同时以约 2.7 倍到 9.5 倍更小的体量实现可比的多模态检索代价是 0.9B 版本在语音与音频及小视觉编码器上明显落后且依赖机器生成的描述质量",
+  "originalTitle": "Omni-Embed-Mini: Binding Modalities Without Forgetting via Dense Distillation",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2470",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2470.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "冻结文本锚点：以稠密描述蒸馏实现六模态统一检索",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2470/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ceaf29dabcb38c77132ad77a4258aba9a4515df56fe58ee1d0da58396b53f175"
+}

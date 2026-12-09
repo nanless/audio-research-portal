@@ -1,0 +1,68 @@
+{
+  "abstract": "Cross-Video Reasoning (CVR) has emerged as a critical frontier in multimodal intelligence, requiring models to retrieve, align, and aggregate evidence distributed across multiple videos. Current Multimodal Large Language Models (MLLMs) often struggle with CVR, as simple single-pass strategies encode multiple videos into a shared compressed context, potentially obscuring rare but critical evidence. In this paper, we propose AgentCVR, a multi-agent framework that treats CVR as an active evidence-acquisition task. AgentCVR employs a Master Agent to iteratively coordinate specialized Visual and Audio Agents for targeted evidence extraction. To ensure efficient training, we introduce Script-Simulated RL, which optimizes the agent’s policy with LLM-generated semantic scripts and a lightweight text-based simulator, bypassing costly multimodal inference during online exploration. Experimental results on a comprehensive CVR benchmark show that AgentCVR outperforms single-pass baselines and achieves comparable performance to state-of-the-art closed-source systems, particularly in complex cross-video alignment and localization. To ensure reproducibility, our code is available https://github.com/wang-jh24/AgentCVR.",
+  "abstractSha256": "f9ccb733ac4642d1405717a599cec9f23d4c8dc3526560597452fff25aa1a341",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Xiaohongshu Inc."
+      ],
+      "name": "Yilun Qiu"
+    },
+    {
+      "affiliations": [
+        "Xiaohongshu Inc.",
+        "Tsinghua Shenzhen International Graduate School, Tsinghua University"
+      ],
+      "name": "Jiahe Wang"
+    },
+    {
+      "affiliations": [
+        "Xiaohongshu Inc."
+      ],
+      "name": "Cilin Yan"
+    },
+    {
+      "affiliations": [
+        "Xiaohongshu Inc."
+      ],
+      "name": "Jiayin Cai"
+    },
+    {
+      "affiliations": [
+        "Xiaohongshu Inc."
+      ],
+      "name": "Xiaolong Jiang"
+    },
+    {
+      "affiliations": [
+        "Xiaohongshu Inc."
+      ],
+      "name": "Yao Hu"
+    },
+    {
+      "affiliations": [
+        "Tsinghua Shenzhen International Graduate School, Tsinghua University"
+      ],
+      "name": "Chun Yuan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多视频证据稀疏错位导致单次压缩丢失关键线索的问题，AgentCVR 以轻量主控调度视觉与音频智能体进行多轮取证，并以脚本模拟强化学习低成本优化策略，在 CrossVid 上达到 42.03% 总体精度并接近闭源系统，代价是更高的交互轮次与帧处理量。",
+  "originalTitle": "AgentCVR: Active Multi-Agent Cross-Video Reasoning via Script-Simulated Reinforcement Learning",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2294",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2294.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "主动取证的多智能体跨视频推理与脚本模拟强化学习",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2294/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "aafba1007dac0ac269995b480331fc3d33b30044856229487e2db21c115d038a"
+}

@@ -1,0 +1,43 @@
+{
+  "abstract": "Self-supervised speech models are known to encode phonological information, yet it remains underexplored whether they capture phonological properties characteristic of Japanese, such as mora and pitch accent. This paper introduces JPhonABX, a Japanese phonological discrimination dataset targeting moraic and accentual contrasts. It consists of 192,000 moraic and 98,000 accentual ABX test items, covering various types of contrasts such as those involving moraic nasal, geminate consonant, vowel length, and pitch accent. Our human evaluation by native Japanese speakers shows high discrimination accuracy and inter-rater agreement, validating the quality of the dataset. We further evaluate several self-supervised speech models and find that while almost all of them show no significant difference from humans in mora discrimination, they perform significantly worse in accent discrimination, and even models trained on Japanese fail to reach human-level performance.",
+  "abstractSha256": "d9cba9b5024ef7cf6da1c1fa8c4eadb2602b4e52bae2ff08536d4b6cd25b39fa",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Graduate School of Information Science and Technology, The University of Tokyo, Japan"
+      ],
+      "name": "Yurie Koga"
+    },
+    {
+      "affiliations": [
+        "Graduate School of Information Science and Technology, The University of Tokyo, Japan"
+      ],
+      "name": "Shunsuke Kando"
+    },
+    {
+      "affiliations": [
+        "Graduate School of Information Science and Technology, The University of Tokyo, Japan"
+      ],
+      "name": "Yusuke Miyao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文构建包含 192,000 个拍三元组与 98,000 个声调三元组的 JPhonABX 数据集，以人类听测验证质量，并证明自监督模型在拍辨别上与人类相当而在声调辨别上显著落后且依赖日语训练。",
+  "originalTitle": "JPhonABX: Japanese Phonological Discrimination Dataset for Moraic and Accentual Minimal Pairs",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1072",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1072.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "日语拍与声调辨别：大规模 ABX 数据集如何揭示自监督模型的非对称能力",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1072/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2fbe522e0ac463d6bba82f8b53cc61547940e0d99fe69e82ceac6c8cbe4ec0ef"
+}

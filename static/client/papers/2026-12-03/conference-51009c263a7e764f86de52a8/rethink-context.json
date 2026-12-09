@@ -1,0 +1,62 @@
+{
+  "abstract": "Low-resource ASR remains difficult because scarce transcripts provide limited supervised evidence for target-side generation. To address this gap, we propose SAMA-ASR, a lightweight adapter mechanism that augments the decoder with semantic anchors from auxiliary translations and an acoustic anchor from speech; in principle, the mechanism can be applied to similar encoder–decoder multitask speech models. Through cross-modal adaptation, SAMA-ASR conditions decoder states on translation-derived semantic embeddings and a speech embedding, combining utterance-level meaning with speech-grounded evidence before token prediction. At evaluation time, these semantic anchors can be generated automatically by an upstream speech-to-text translator rather than supplied as oracle translations. Experiments on two 30-hour datasets covering the low-resource Sinitic varieties Taiwanese Hokkien and Hakka show that SAMA-ASR improves over acoustic, prior prompt-based, and semantic-only translation-guided baselines and remains effective in practical automatic semantic-anchor settings; translator-capacity analyses show that useful semantic anchors can be produced by a compact ST model.",
+  "abstractSha256": "89781e7b38bc017971ac85e76ab5cf4e6cf8723c473b004989cfa26e6dd7e551",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Adapter",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "National Taiwan Normal University, Taiwan",
+        "EZAI, Taiwan"
+      ],
+      "name": "Kuan-Tang Huang"
+    },
+    {
+      "affiliations": [
+        "National Taiwan Normal University, Taiwan"
+      ],
+      "name": "Cheng-Yeh Yang"
+    },
+    {
+      "affiliations": [
+        "National Taiwan Normal University, Taiwan"
+      ],
+      "name": "Chien-Chun Wang"
+    },
+    {
+      "affiliations": [
+        "National Taiwan Normal University, Taiwan"
+      ],
+      "name": "Hung-Shin Lee"
+    },
+    {
+      "affiliations": [
+        "Academia Sinica, Taiwan"
+      ],
+      "name": "Hsin-Min Wang"
+    },
+    {
+      "affiliations": [
+        "National Taiwan Normal University, Taiwan"
+      ],
+      "name": "Berlin Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对目标转写稀缺导致解码器目标侧证据不足，SAMA-ASR 以冻结主干加语义与语音双锚门控适配注入翻译意义并保留语音依据，在两种 30 小时汉语变体上实用字错率降至 23.48% 与 22.48% 且可与 LoRA 叠加，代价是需上游翻译的三段推理与对锚质量的依赖。",
+  "originalTitle": "Anchoring Speech with Semantics: A Multimodal Adapter Mechanism for Automatic Speech Recognition in Low-Resource Languages",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1380",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1380.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语义锚与语音锚如何共同支撑低资源语音识别",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1380/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "3b025766ac62f32b0cc8f561aaa0dde31da132cb2c62a6faf8a27b566e921676"
+}

@@ -1,0 +1,61 @@
+{
+  "abstract": "Audio tokenizers are fundamental to unifying audio understanding and generation. Understanding requires high-level semantics, while generation demands semantic and acoustic details. Existing unified tokenizers jointly encode both in high-dimensional continuous latents, which increases the modeling burden of Diffusion Transformers (DiTs) for generation. We propose LoSATok, a low-dimensional audio tokenizer for cross-domain audio understanding and generation. Motivated by the observation that 1280-dimensional semantic encoder features are compressible, we introduce a Semantic Bottleneck that compresses them into 128 dimensions, regularized by the proposed time-relation loss for temporal feature consistency. We further design a dual-level semantic supervision method that leverages both high- and low-dimensional semantic signals, enabling the tokenizer to jointly capture semantics and acoustic details within a compact latent space. Experiments on speech, music, and general audio show that SemBo preserves strong low-dimensional semantic capacity and LoSATok retains competitive understanding performance compared with several semantic representations, while consistently improving DiT modeling performance on speech, music, and audio generation. These results demonstrate that LoSATok’s low-dimensional representations can effectively support audio understanding and generation. Our code is provided at https://github.com/wxzyd123/LoSATok.",
+  "abstractSha256": "7674be27d6dfd83fca66a0534844da85328b9d3fd80a9a74f876a94755a23952",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "变分自编码器",
+    "primaryTask": "音频生成",
+    "rankBucket": "前25%",
+    "score": 7.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Zhisheng Zhang"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Xiang Li"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Yixuan Zhou"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Jing Peng"
+    },
+    {
+      "affiliations": [
+        "ModelBest Inc., China"
+      ],
+      "name": "Guoyang Zeng"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Zhiyong Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对高维统一表征加重扩散生成负担的问题，论文提出 128 维语义瓶颈与双层监督的 LoSATok，在保留约九成理解能力的同时提升三域生成质量并将推理开销由 1,926 降至 944 GFLOPs，代价是部分重建保真度下降。",
+  "originalTitle": "LoSATok: Low-Dimensional Semantic-Acoustic Tokenizer for Cross-Domain Audio Understanding and Generation",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.997",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.997.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "低维语义声学编码器如何兼顾理解与生成",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.997/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8e899728c51b1008ddddccef0c10560569a0dcf3dacc9bcb290814b03195c71b"
+}

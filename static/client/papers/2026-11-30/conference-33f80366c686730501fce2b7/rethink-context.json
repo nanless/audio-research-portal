@@ -1,0 +1,86 @@
+{
+  "abstract": "Speech-to-speech translation (S2ST) in time-sensitive applications such as video dubbing requires not only semantic fidelity and speaker preservation, but also strict duration consistency to avoid audio-visual misalignment. However, existing S2ST systems largely generate target speech without explicit temporal planning, making duration control an unresolved challenge. We introduce DuraS2ST, a duration-aligned reasoning framework that enables a single speech language model to first generate an explicit chain-of-thought (CoT) for planning target wording and phonetic length, and then synthesize the corresponding speech tokens. To support this paradigm, we construct DuraSet-440K, a high-quality duration-aligned CoT corpus for supervised initialization. We further optimize the model with multi-modal multi-dimensional reinforcement learning, using a Duration Margin Reward to balance translation quality and duration consistency, and Modality-Aware Reward Attribution to assign rewards to appropriate token spans. Experiments on CVSS-T show that DuraS2ST achieves a strong balance between translation quality and duration consistency, outperforming competitive open-source and commercial baselines. Project page: https://github.com/Mia11939/DuraS2ST.",
+  "abstractSha256": "e8a63fdce5aae6d0f53f0d2cab9877e912a6db4db8967a79fb10e2ac8cc629db",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "语音到语音翻译",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, China",
+        "Microsoft Corporation"
+      ],
+      "name": "Yayue Deng"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, China"
+      ],
+      "name": "Dingdong Wang"
+    },
+    {
+      "affiliations": [
+        "Microsoft Corporation"
+      ],
+      "name": "Yuxuan Hu"
+    },
+    {
+      "affiliations": [
+        "Microsoft Corporation"
+      ],
+      "name": "Jinyu Li"
+    },
+    {
+      "affiliations": [
+        "Microsoft Corporation"
+      ],
+      "name": "Yanqing Liu"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, China"
+      ],
+      "name": "Yuanyuan Wang"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, China"
+      ],
+      "name": "Weidong Chen"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, China"
+      ],
+      "name": "Helen M. Meng"
+    },
+    {
+      "affiliations": [
+        "Microsoft Corporation"
+      ],
+      "name": "Shujie Liu"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, China"
+      ],
+      "name": "Xixin Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对视频配音中翻译语义与目标时长难以兼顾的问题，DuraS2ST 用先显式规划措辞与音素长度再合成语音的两阶段框架，在 CVSS-T 双向评测上把时长符合率推到 0.997 与 0.934 并保持翻译竞争力，代价是思考链使推理实时因子从 0.50 升至 2.99 。",
+  "originalTitle": "DuraS2ST: Chain-of-Thought and Reinforcement Learning for Duration-Aligned Speech-to-Speech Translation",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1525",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1525.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "先想后说：用显式推理兼顾翻译时长与语义",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1525/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "79900060b2b4e2f240985a16517a50b3a56a0fc87adee0c6ec2be9cbef1a6bf2"
+}

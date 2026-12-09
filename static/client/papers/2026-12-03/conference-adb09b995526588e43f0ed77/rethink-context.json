@@ -1,0 +1,49 @@
+{
+  "abstract": "The goal of this work is to enhance balanced multimodal understanding in audio-visual large language models (AV-LLMs) by addressing modality bias without additional training. In current AV-LLMs, audio and video features are typically processed jointly in the decoder. While this strategy facilitates unified multimodal understanding, it may introduce modality bias, where the model disproportionately relies on a single dominant modality. In this work, we provide an in-depth analysis of this phenomenon and propose Fork-Merge Decoding (FMD) as a targeted solution. FMD is a simple, training-free inference strategy that rectifies this imbalance without architectural modifications. Specifically, FMD isolates audio and visual inputs in the early decoding layers (fork) to enforce modality-specific reasoning, before integrating them for joint interpretation (merge). This two-stage mechanism effectively mitigates the dominance by ensuring balanced contributions from both modalities. Experiments on VideoLLaMA2, video-SALMONN, and Qwen2.5-Omni demonstrate that FMD consistently enhances multimodal understanding across diverse benchmarks.",
+  "abstractSha256": "7bdf78664f8d7b00ec3ed536634a4bc151f95973d3f4c1ec6dfeeecb2604498e",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology, South Korea"
+      ],
+      "name": "Chaeyoung Jung"
+    },
+    {
+      "affiliations": [
+        "University of Oxford, United Kingdom"
+      ],
+      "name": "Youngjoon Jang"
+    },
+    {
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology, South Korea"
+      ],
+      "name": "Jongmin Choi"
+    },
+    {
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology, South Korea"
+      ],
+      "name": "Joon Son Chung"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音频视觉大模型过度依赖视频的模态偏置，本文提出免训练的分叉合并解码，在三个基座与五套基准上一致提升并以约 1.26 倍延迟实现注意力均衡，但固定全局权重无法适应问题相关的模态重要性变化。",
+  "originalTitle": "Fork-Merge Decoding: Enhancing Multimodal Understanding in Audio-Visual Large Language Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1392",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1392.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "分叉合并解码缓解音频视觉大模型的视频偏置",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1392/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "82d7812552fcc79e6f81ab9b702870cab67ebdad05807d97b1b20cb46f176f56"
+}

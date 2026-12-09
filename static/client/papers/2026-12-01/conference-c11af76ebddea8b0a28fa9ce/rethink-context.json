@@ -1,0 +1,55 @@
+{
+  "abstract": "Conversational AI is moving beyond isolated text prompts toward sustained, multimodal interaction. In real conversations, users clarify goals, revise requests, interrupt responses, switch topics, and introduce new evidence while expecting systems to preserve context across turns. This makes multi-turn dialogue a distinct challenge requiring systems to maintain and update memory, ground responses across modalities, tools, and external knowledge, and adapt across languages and cultures. This study reviews multi-turn conversational AI across text-only dialogue, AudioLLMs and speech-native systems, multimodal and omni-modal systems, and tool-augmented agents. We organize the literature around datasets and benchmarks, modeling paradigms, training strategies, evaluation setups, and cross-cutting challenges. Our analysis shows that support for multiple modalities has advanced faster than the ability to sustain coherent interaction across a session. Despite stronger capabilities to perceive, speak, and act across modalities, current systems still struggle with persistent memory, cross-turn grounding, full-duplex interaction, robust evaluation, and cultural alignment. We conclude with a research agenda for systems that can remember, revise, ground, speak, listen, act, and adapt across turns, modalities, and cultures. (https://github.com/faiza-sfa/multiturn-conversational-ai-survey)",
+  "abstractSha256": "19f7438290130c8a9e894d58418121822746a6991fe50fcad86fc6a1c9014328",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "综述",
+    "primaryMethod": "系统综述",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Qatar Computing Research Institute, Qatar"
+      ],
+      "name": "Syeda Faiza Ahmed Sara"
+    },
+    {
+      "affiliations": [
+        "Qatar Computing Research Institute, Qatar"
+      ],
+      "name": "Zien Sheikh Ali"
+    },
+    {
+      "affiliations": [
+        "Qatar Computing Research Institute, Qatar"
+      ],
+      "name": "Hunzalah Hassan Bhatti"
+    },
+    {
+      "affiliations": [
+        "Qatar Computing Research Institute, Qatar"
+      ],
+      "name": "Firoj Alam"
+    },
+    {
+      "affiliations": [
+        "Qatar Computing Research Institute, Qatar"
+      ],
+      "name": "Shammur Absar Chowdhury"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文综述从文本到语音视觉全模态的多轮会话，提出模态支持进步快于会话层能力的判断，依据是英语文本短会话主导与会话层评测不足，而代价是记忆接地实时交互与文化适应仍未解决。",
+  "originalTitle": "Multi-turn Conversational AI from Text to Multimodal Interaction: Data, Models, Evaluation, and Open Challenges",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2467",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2467.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多轮持续交互为何比扩展模态更难",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2467/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "9e57fd9552f05844c354de3de31f0a148e818c4ca9c851fc71b6737cf52c515a"
+}

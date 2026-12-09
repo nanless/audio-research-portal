@@ -1,0 +1,39 @@
+{
+  "abstract": "Current evaluation metrics for automated audio captioning (AAC) rely on reference-based comparison, implicitly assuming that a limited reference set adequately represents valid descriptions. However, the inherent cross-modal gap between audio and language gives rise to a many-to-many correspondence: a single audio event can be accurately described by numerous semantically equivalent yet lexically diverse captions. We first demonstrate the resulting instability through ground-truth intra-evaluation on Clotho and AudioCaps, evaluating each human caption against the remaining four references using a leave-one-out protocol. To provide a controlled demonstration, we use a CVAE-based AAC model that generates diverse candidates replicating the ground-truth captions, showing that n-gram metrics reward surface-level replication. We then conduct non-word replacement, synonym replacement, and adjacent-token swapping experiments on both datasets. Overlap metrics penalize synonym replacements almost as strongly as non-word corruption, whereas embedding and CLAP-based metrics respond weakly to local word-order changes. Additional evaluation of CAF-Score and FLEUR (AF3) shows partial progress, but neither configuration clearly separates synonym replacement from adjacent swapping. No evaluated metric jointly provides acoustic grounding, tolerance to valid lexical variation, and local word-order sensitivity. We therefore contribute a reusable AAC metric diagnostic protocol for exposing these trade-offs and guiding future metric development.",
+  "abstractSha256": "da5bbf025b9e679e8c680272b94071a0ff2ff5725bbfc0f082176574742cc7ba",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音频字幕生成",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Interdisciplinary Program in Artificial Intelligence, Seoul National University"
+      ],
+      "name": "Jaeheon Sim"
+    },
+    {
+      "affiliations": [
+        "Interdisciplinary Program in Artificial Intelligence, Seoul National University",
+        "Department of Intelligence and Information, Seoul National University",
+        "Artificial Intelligence Institute, Seoul National University"
+      ],
+      "name": "Kyogu Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以留一法人描述自评与三类单词扰动证明参考比较分数把有效措辞差异误判为质量下降，嵌入与音频接地分数虽容忍同义但缺词序敏感，尚无指标同时满足三项要求。",
+  "originalTitle": "Evaluating the Evaluators: A Systematic Analysis of Reference Bias in Audio Captioning Metrics",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1942",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1942.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "参考偏差下的音频描述评测诊断",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1942/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "c9c0281df47df31fb1aeb752278380a0bfdb1b8c7df72e27b0c685450f6382f1"
+}

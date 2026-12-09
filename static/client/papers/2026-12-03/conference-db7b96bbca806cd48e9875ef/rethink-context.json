@@ -1,0 +1,84 @@
+{
+  "abstract": "Spoken dialogue models currently lack the ability for fine-grained speech style control, a critical capability for human-like interaction that is often overlooked in favor of purely functional capabilities like reasoning and question answering. To address this limitation, we introduce UltraVoice, the first large-scale spoken dialogue dataset engineered for multiple fine-grained speech style control. Encompassing over 830 hours of spoken dialogues, UltraVoice provides instructions across six key speech stylistic dimensions: emotion, speed, volume, accent, language, and composite styles. Fine-tuning leading models such as SLAM-Omni and VocalNet on UltraVoice significantly enhances their fine-grained speech stylistic controllability without degrading core conversational abilities. Specifically, our fine-tuned models achieve improvements of 29.12-42.33% in Mean Opinion Score (MOS) and 14.61-40.09 percentage points in Instruction Following Rate (IFR) on multi-dimensional control tasks designed in the UltraVoice. Moreover, on the URO-Bench benchmark, our fine-tuned models demonstrate substantial gains in core understanding, reasoning, and conversational abilities, with average improvements of +10.84% on the Basic setting and +7.87% on the Pro setting. Furthermore, the dataset’s utility extends to training controllable Text-to-Speech (TTS) models, underscoring its high quality and broad applicability for expressive speech synthesis. The complete dataset and model checkpoints are available at: https://github.com/bigai-nlco/UltraVoice.",
+  "abstractSha256": "84a6edc0d4b0bb24039419ed8951967e9c3dffeffba0dcf2cceeb431d36c0852",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "X-LANCE Lab, Department of Computer Science and Engineering",
+        "State Key Laboratory of General Artificial Intelligence, BIGAI, Beijing, China"
+      ],
+      "name": "Wenming Tu"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, Department of Computer Science and Engineering",
+        "Shanghai Innovation Institute, Shanghai, China"
+      ],
+      "name": "Guanrou Yang"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, Department of Computer Science and Engineering"
+      ],
+      "name": "Ruiqi Yan"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, Department of Computer Science and Engineering",
+        "Shanghai Innovation Institute, Shanghai, China"
+      ],
+      "name": "Wenxi Chen"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, Department of Computer Science and Engineering",
+        "Shanghai Innovation Institute, Shanghai, China"
+      ],
+      "name": "Ziyang Ma"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory of General Artificial Intelligence, BIGAI, Beijing, China"
+      ],
+      "name": "Yipeng Kang"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, Department of Computer Science and Engineering"
+      ],
+      "name": "Kai Yu"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, Department of Computer Science and Engineering",
+        "Shanghai Innovation Institute, Shanghai, China"
+      ],
+      "name": "Xie Chen"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory of General Artificial Intelligence, BIGAI, Beijing, China"
+      ],
+      "name": "Zilong Zheng"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对口语对话重内容轻表达的问题，UltraVoice 以四步合成构造 100,770 组六维风格对话数据，使微调后模型的指令遵循率与平均意见分显著提升且通用对话能力未受损，但语种与多轮推理仍存边界。",
+  "originalTitle": "UltraVoice: Scaling Fine-Grained Style-Controlled Speech Conversations for Spoken Dialogue Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1771",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1771.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "UltraVoice 如何让对话模型按指令控制语气语速与口音",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1771/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d666ec2992140619318130f0fafba03a8e94d19970482c7849c17cc1f1b4b71c"
+}

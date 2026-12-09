@@ -1,0 +1,44 @@
+{
+  "abstract": "Open-source text-only translation LLMs have rapidly improved multilingual coverage and translation quality, but their unimodal design limits their use in multimodal translation. In speech translation, they are commonly used in cascaded ASR–MT pipelines, which introduce additional latency and prevent the translation model from directly using visual context. Conversely, pretrained multimodal foundation models provide strong audio-visual perception but generally lag behind specialized translation LLMs in multilingual generation quality. We introduce OmniFusion, a modular architecture that connects a frozen multimodal foundation model to a translation-specialized LLM through a lightweight gated fusion module. OmniFusion supports speech-to-text, speech-and-image-to-text, and text-and-image-to-text translation within a single framework. Experiments with Qwen2.5-Omni-7B and Seed-X-PPO-7B show that selected early and middle MMFM layers provide more transferable representations than late layers. On MCIF, OmniFusion improves the latency–quality trade-off over a matched cascaded SimulST pipeline when evaluated with Local Agreement decoding, while remaining competitive in offline ST and reducing severe XCOMET-XL errors. On CoMMuTE, it achieves competitive visually grounded caption translation performance.",
+  "abstractSha256": "25930c6d83c1df5638fef71d59b9133d5aab5db06ddf17aaa28b9a8288f0499e",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型融合",
+    "primaryTask": "语音翻译",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Karlsruhe Institute of Technology",
+        "AppTek, Aachen, Germany"
+      ],
+      "name": "Sai Koneru"
+    },
+    {
+      "affiliations": [
+        "SAP SE, Dietmar-Hopp-Allee 16, 69190 Walldorf, Germany"
+      ],
+      "name": "Matthias Huck"
+    },
+    {
+      "affiliations": [
+        "Karlsruhe Institute of Technology"
+      ],
+      "name": "Jan Niehues"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "OmniFusion 通过冻结 Qwen2.5-Omni-7B 并以轻量门控融合接入 Seed-X-PPO-7B，在 MCIF 同声任务中以更低延迟接近级联质量并减少严重误差，代价是离线最高分仍略低于级联且结论主要限于英语源训练。",
+  "originalTitle": "OmniFusion: Simultaneous Multilingual and Multimodal Translations via Modular Fusion",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.320",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.320.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "冻结感知模型与翻译专用模型的门控融合如何支持多模态多语言翻译",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.320/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "59d53970c3f9e6a3b30ed5a04bc30a6abe49e7e18cb1c3313a08b5aa3c328548"
+}

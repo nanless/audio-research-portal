@@ -1,0 +1,50 @@
+{
+  "abstract": "Video understanding is rapidly evolving toward omni-modal fusion, yet Multimodal Large Language Models (MLLMs) still struggle with complex audio-visual reasoning and semantic alignment. Current paradigms often rely on independent modal projectors to map features into the LLM space, an architecture that frequently overlooks intrinsic modal heterogeneity and inadvertently reinforces vision-centric bias by avoiding early, direct semantic interaction between native cross-modal representations. To address these challenges, we propose SynAV, a novel MLLM architecture designed for language-grounded multimodal reasoning. Our framework introduces a two-stage hierarchical cross-modal semantic interaction mechanism: it first performs alignment within the textual semantic space, and subsequently executes a visual-to-audio refinement that bridges semantic gaps and captures temporal dynamics. Furthermore, we employ a frame-by-frame interleaved audio-visual token arrangement enriched with explicit textual timestamps. This strategy acts as a temporal-semantic anchoring mechanism, allowing the LLM to better perceive the synchrony between modalities and seamlessly conduct long-sequence logical reasoning. Our model jointly optimizes temporal grounding and dense captioning tasks in an autoregressive manner. Extensive experiments across 11 benchmarks demonstrate that SynAV significantly outperforms state-of-the-art methods, achieving a superior performance in complex audio-visual language reasoning.",
+  "abstractSha256": "deb315b37e03a50299cc015e7ab1be23396ba932c805f8da6dcd52c651697557",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "文本查询视频时段检索",
+    "rankBucket": "前50%",
+    "score": 7.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Zhejiang University",
+        "Ant Group"
+      ],
+      "name": "Bolun Zhang"
+    },
+    {
+      "affiliations": [
+        "Ant Group"
+      ],
+      "name": "Guangming Yao"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Canjun Yang"
+    },
+    {
+      "affiliations": [
+        "Ant Group"
+      ],
+      "name": "Yi Yuan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对视觉中心偏置与模态异质性导致的定位模糊与描述幻觉，SynAV 以两阶段文本引导融合加逐帧交错时间戳实现均衡协同，在定位与音乐问答上大幅领先而效率更优，代价是对音频质量与长上下文仍敏感且纯描述未全面占优。",
+  "originalTitle": "SynAV: Integrated Grounding and Captioning for Fine-grained Omni Video Understanding via Balanced Audio-Visual Synergy",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.581",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.581.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "均衡音视频协同实现精细定位与描述的 SynAV 解读",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.581/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "279dc3d4b476bc8ebe233cf1bb2f54768a8c56abdafc5d205cfcbf49c52ea56d"
+}

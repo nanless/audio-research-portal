@@ -1,0 +1,49 @@
+{
+  "abstract": "Full-duplex voice agents can now listen and speak at the same time, yet no benchmark asks whether they can further exploit this capability—proactively interrupting a user mid-utterance to correct a content error. We introduce the Model Interruption Bench (MIB), the first benchmark for real-time, content-aware error correction in voice agents. MIB frames the task as proactive correction of spoken chain-of-thought math: ~600 step-annotated solutions derived from GSM8K, played to the model under a streaming protocol that scores whether it interrupts in the right window with the right correction. To localize failure, we pair the full-duplex streaming evaluation with turn-based ablations that isolate error detection, and provide an automated LLM-judge pipeline with backchannel filtering and a fine-grained FP/FN sub-type taxonomy to analyze failure cases. Evaluating six voice agents, Freeze-Omni, Gemini 2.5/3.1 Flash Live, GPT-4o Realtime, Moshi, and PersonaPlex, we uncover a striking detection–interruption gap: the three most detection-capable models recognize 59–67% of errors in the turn-based condition but reach below 10% mid-speech TP% when forced to interrupt in real time. The bottleneck is not understanding errors but acting on them in time. Three behavioral archetypes emerge from the sub-type breakdown—passive, post-hoc responder, and aggressive—exposing real-time error interruption as a concrete open challenge for full-duplex voice agents.",
+  "abstractSha256": "107658f616d736334fcc4412bd28f18b08e907114f02716eb211e613fa905e27",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "全双工语音交互",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "National Taiwan University"
+      ],
+      "name": "Shih-Yun Shan Kuan"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University"
+      ],
+      "name": "Cheng-Han Chiang"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University"
+      ],
+      "name": "Guan-Ting Lin"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University AI-CoRE"
+      ],
+      "name": "Hung-yi Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文提出模型打断测试，以口播数学推导的可验证错误步骤为打断时机真值，测得三款检测能力达 59% 至 67% 的模型在实时打断中仅 8.3% 以下成功，瓶颈在于及时行动而非理解错误，代价是高延迟与两极化误报。",
+  "originalTitle": "Model Interruption Bench: Evaluating Real-Time Error Correction in Full-Duplex Voice Agents",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2349",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2349.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "全双工语音智能体能否在用户说话中途纠错",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2349/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "9f0013db76a75aed3a9b902c110a975cbbb5dce0c4b56dff595a74137b112f26"
+}

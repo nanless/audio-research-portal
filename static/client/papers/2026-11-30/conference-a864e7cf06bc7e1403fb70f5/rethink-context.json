@@ -1,0 +1,31 @@
+{
+  "abstract": "Wearable augmented reality (AR) assistants are moving toward continuous real-world interaction, where they perceive the user’s activity through first-person video and audio and provide timely spoken guidance without being explicitly asked. While proactive video assistants, spoken dialog systems, and egocentric task understanding have each advanced rapidly, existing systems do not address the joint problem of deciding when to speak and what to say from continuous first-person streams. We introduce EgoVoice, a framework for training and evaluating proactive egocentric spoken assistants. From HoloAssist video recordings of real human instructors, we construct clean audio streams through source separation and speech resynthesis, and convert each video session into a format where the model must decide at each moment whether to remain silent or provide spoken guidance. We fine-tune an omni-modal LLM with our data, and further improve its proactive intervention behavior with direct preference optimization. Experiments across closed and open-source models show that existing systems rarely produce well-timed, meaningful proactive interventions, while EgoVoice yields clear improvements in intervention timing, content relevance, and human preference over the zero-shot backbone. We will release the dataset, code, and model checkpoints.",
+  "abstractSha256": "55526525686aa1ccd6c703d5535696a6d9a980badba96842cc4d7d2c572a1376",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "SFT",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of AI, University of Seoul"
+      ],
+      "name": "Heeseung Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对连续第一视角流中何时开口与说什么的联合问题，EgoVoice 用分离重合成构建时间对齐监督并经两阶段微调，在 170 个会话上改善时机与内容相关性，代价是内容小幅回落与离线评测边界。",
+  "originalTitle": "EgoVoice: Proactive Spoken Assistance from Egocentric Multimodal Streams",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1277",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1277.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "第一视角主动语音协助何时说与说什么",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1277/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b44c54e2a645b57aa2606a2b1669cac9b54f478f265a5b48e12ff52354d8e987"
+}

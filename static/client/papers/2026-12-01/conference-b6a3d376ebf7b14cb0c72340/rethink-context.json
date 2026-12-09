@@ -1,0 +1,103 @@
+{
+  "abstract": "We present ChildVox, a novel benchmark for characterizing the diverse acoustic signals through which children communicate. Specifically, ChildVox follows the full developmental trajectory from birth through school age, covering physiological sounds, non-linguistic vocalizations, canonical syllables, and spoken language. ChildVox integrates more than 20 sub-tasks across 17 child-centered audio and speech datasets, enabling systematic cross-corpus and cross-domain comparison. We evaluate a representative range of audio and speech foundation models, including self-supervised, ASR-oriented, and large audio-language models, on tasks including physiological sound classification, vocalization and canonical syllables modeling, and speech quality assessment and recognition. Benchmark results show that ChildVox provides a suite of high-performance models in recognizing a wide range of acoustic signals from children, supporting downstream applications such as characterizing children’s language levels and tracking speech production with age. Our benchmark models on public datasets are released at: https://github.com/tiantiaf0627/childvox-release.",
+  "abstractSha256": "bbc246a02f79a7c75a8d4928d5a7ad6c515d497de08783ebeda9b29d85f22595",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音频理解",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Southern California"
+      ],
+      "name": "Tiantian Feng"
+    },
+    {
+      "affiliations": [
+        "University of Southern California"
+      ],
+      "name": "Anfeng Xu"
+    },
+    {
+      "affiliations": [
+        "University of Southern California"
+      ],
+      "name": "Xuan Shi"
+    },
+    {
+      "affiliations": [
+        "University of Southern California"
+      ],
+      "name": "Aditya Kommineni"
+    },
+    {
+      "affiliations": [
+        "The Ohio State University"
+      ],
+      "name": "Shakhrul Iman Siam"
+    },
+    {
+      "affiliations": [
+        "University of California, Los Angeles"
+      ],
+      "name": "Megan Micheletti"
+    },
+    {
+      "affiliations": [
+        "Harvard University"
+      ],
+      "name": "Zhonghao Shi"
+    },
+    {
+      "affiliations": [
+        "Boston University"
+      ],
+      "name": "Helen Tager-Flusberg"
+    },
+    {
+      "affiliations": [
+        "The Ohio State University"
+      ],
+      "name": "Mi Zhang"
+    },
+    {
+      "affiliations": [
+        "University of Miami"
+      ],
+      "name": "Lynn K Perry"
+    },
+    {
+      "affiliations": [
+        "University of California, Los Angeles"
+      ],
+      "name": "Catherine Lord"
+    },
+    {
+      "affiliations": [
+        "University of Miami"
+      ],
+      "name": "Daniel Messinger"
+    },
+    {
+      "affiliations": [
+        "University of Southern California"
+      ],
+      "name": "Shrikanth Narayanan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对儿童语音评测长期只看识别文字而忽视生理音与早期发声的问题，ChildVox 以 17 个数据集与 20 余个子任务统一评测自监督与识别导向编码器及大音频语言模型，最强证据是微调后专用模型在五组公开集上超越零样本专有模型且日志与转写由大识别模型领先代价是英语主导标注主观与未验证听感一致性。",
+  "originalTitle": "ChildVox: A Speech, Audio, and Large Audio-Language Model Benchmark in Understanding and Characterizing Sound across Childhood",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1756",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1756.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "ChildVox 从心肺音到学龄对话的儿童声音统一基准",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1756/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a70ff4af1fd0ad7f348fee869c7db8e61aad4aa5bcf4db55c38c4263d231e01e"
+}

@@ -1,0 +1,37 @@
+{
+  "abstract": "The Neural Finite State Machine (NFSM) framework offers a pragmatic path to full-duplex dialogue by serializing turn-taking control and response generation onto a single causal tape under the standard next-token prediction objective, thereby preserving semantic prowess at a low fine-tuning cost. However, its reliance on synthetic text data fundamentally limits turn-taking naturalness, as Large Language Models (LLMs) cannot faithfully simulate the fine-grained acoustic temporal dynamics of real human dialogues. In this work, we propose a decoupled data approach that learns turn-taking from real Human-Human (HH) spoken dialogues while shaping semantic behavior through configurable Human-Agent (HA) text dialogues. To operationalize this approach, we introduce a rule-based event-guided data transformation method that serializes HH spoken dialogues into FSM tapes by classifying turn-taking events and applying deterministic mapping rules, enabling scalable supervision without LLM-generated annotations. We further propose a Source-Aware Calibrated (SAC) Loss that jointly calibrates the long-tailed distribution of state transition tokens and channels each data source toward the capability it best supervises. Experiments show that our approach substantially improves turn-taking proficiency while recovering the foundation LLM’s semantic capability. Our code and model will be publicly available.",
+  "abstractSha256": "b8d3329c7da59fb417273411bb84555a81477f98aa68d247ca4d9cf137916a12",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "全双工语音交互",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Kyoto University"
+      ],
+      "name": "Yihang Li"
+    },
+    {
+      "affiliations": [
+        "Kyoto University"
+      ],
+      "name": "Chenhui Chu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对合成文本难以同时教授自然轮次与可靠语义的问题，本文以真实人人对话学轮次、可配置人机文本保语义并引入来源感知校准损失，在等词元量下将轮次 F1 从 0.3436 提升至 0.6498 并在放量后恢复语义至 64.84 分，代价是词级感知碎片化与更激进的抢话策略。",
+  "originalTitle": "Decoupling Turn-Taking from Semantics: A Decoupled Data Approach for Finite-State-Machine-Based Full-Duplex Dialogue",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.995",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.995.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "解耦轮次与语义的全双工对话磁带学习",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.995/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6d140c88db8a38d7baa6e45c36cce66e65a5edf1cc2877e15003ca6680a79aa8"
+}

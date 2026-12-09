@@ -1,0 +1,55 @@
+{
+  "abstract": "Large multimodal models follow instructions about what to generate, but not necessarily about what evidence to rely on. Hence, models may continue to depend on shortcut-associated cues even when instructions suggest otherwise. We introduce GUIDE, a framework for controlling internal evidence usage through language instructions. GUIDE combines grouped parameter-efficient adaptation with instruction-conditioned gating to modulate multimodal evidence pathways during reasoning and generation. We further introduce a pathway-level evaluation framework that characterizes instruction-conditioned evidence modulation through reliance sensitivity, controlled perturbation analysis, pathway modulation, and autoregressive decoding dynamics. Across multimodal reasoning, classification, and generation, GUIDE induces structured and instruction-aligned redistribution of evidence reliance while largely preserving task behavior. Experiments on GQA, TextVQA, MM-IMDb, CREMA-D, RAVDESS, and Flickr30K show that GUIDE improves robustness under targeted evidence perturbations and enables controllable modulation across diverse multimodal settings. This suggests that multimodal instruction following can extend beyond output control toward regulating how different evidence sources contribute to model predictions.",
+  "abstractSha256": "3c981f68075bd00c18fe61151449abb9e3ee8e17697271fa16afc675d2d02ab9",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "LoRA",
+    "primaryTask": "通用多模态问答",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Caren Han"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Hyunsuk Chung"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jinwoo Kim"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Seungyeon Ji"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Kyungreem Han"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多模态模型只控输出不管证据依赖的问题 GUIDE 以分组低秩适配与指令门控实现证据级可控路由在 6 个数据集上保持 91.1% 至 93.8% 的同答案率与 0.84 的字幕相似度并将门控响应推至 0.63 代价是证据划分仍为操作性近似且缺乏大规模开放部署验证。",
+  "originalTitle": "GUIDE: Guiding Internal Evidence with Language Instructions",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2440",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2440.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语言指令如何调控多模态证据依赖",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2440/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "687a9a511eebe3cfdb9368deb786756f3338f075fb6dcd59c352dc57b5e0beb2"
+}

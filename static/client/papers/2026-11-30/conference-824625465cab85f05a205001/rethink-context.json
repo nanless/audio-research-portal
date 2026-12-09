@@ -1,0 +1,37 @@
+{
+  "abstract": "Real-time spoken dialogue systems face a fundamental tension between latency and response quality. End-to-end speech-to-speech (S2S) models respond immediately and naturally handle turn-taking, backchanneling, and interruption, but produce semantically weaker outputs. Cascaded pipelines (ASR ➔ LLM) deliver stronger responses at the cost of latency that grows with model size. We present RelayS2S, a hybrid architecture that runs two paths in parallel upon turn detection. The fast path—a duplex S2S model—speculatively drafts a short response prefix that is streamed immediately to TTS for low-latency response onset, while continuing to monitor live audio events. The slow path—a cascaded ASR ➔ LLM pipeline—generates a higher-quality continuation conditioned on the committed prefix, producing an uninterrupted utterance. A lightweight learned verifier gates the handoff, committing the prefix when appropriate or falling back gracefully to the cascaded pipeline. With GPT-4.1 as the back-end, RelayS2S substantially reduces response latency while preserving nearly all of the cascaded pipeline’s textual quality. On synthetic voice dialogues, it achieves a P90 first-chunk latency of 81 ms, excluding TTS and network latency, compared with 1,006 ms for the cascaded baseline. On real voice dialogues, RelayS2S reduces average first-chunk latency by 479 ms while retaining 99% of the cascaded pipeline’s textual quality. These benefits become larger as the slow-path model scales. Because the prefix handoff requires no architectural modification to either component, RelayS2S serves as a lightweight, drop-in addition to existing cascaded pipelines. Our code is publicly available at https://github.com/mailong25/relays2s.",
+  "abstractSha256": "d067fdf13b70b47df4913cd9765c9ccca918791c9141864b10e93dfddb56efb8",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型融合",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 7.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Trinity College Dublin, Ireland"
+      ],
+      "name": "Long Mai"
+    },
+    {
+      "affiliations": [
+        "University College Dublin, Ireland"
+      ],
+      "name": "Junli Liang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对实时语音对话中首字延迟随模型增大而恶化与端到端模型语义偏弱的矛盾，RelayS2S 以双工语音到文本模型分叉起草 5 个词前缀并经轻量验证器选择性提交、由级联识别加语言模型续写，在合成对话将 GPT-4.1 后端 P90 首块延迟从 1,006 ms 降至 81 ms 且保持约 99% 文本质量，代价是真实语音 29.3% 回退导致尾部仍高且短前缀易引发中继停顿。",
+  "originalTitle": "RelayS2S: Dual-Path Speculative Generation for Real-Time Dialogue",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1201",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1201.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "接力式双路径推测生成实现低延迟高质量实时对话",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1201/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "791613cf1ae5c5ccb14a12b793a1645bd997d25610b768d7ee71095397aa82e4"
+}

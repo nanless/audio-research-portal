@@ -1,0 +1,56 @@
+{
+  "abstract": "Spoken Language Models (SLMs) generate textual responses directly from speech, offering an alternative to cascaded systems. Despite recent advances, existing SLMs still exhibit weaker instruction-following behavior and limited generalization across diverse tasks compared to text-based language models. Our analysis shows that speech and text representations in current SLMs remain weakly aligned despite strong downstream performance, indicating that structural differences between continuous, temporally varying speech and discrete text remain insufficiently addressed. To address this, we propose a simple framework that decouples length mismatch from semantic alignment and encourages closer correspondence between speech and text representations. Experiments across multiple benchmarks demonstrate competitive performance against strong baselines, underscoring the importance of explicitly addressing structural differences between speech and text in SLM training. Our code is publicly available at https://github.com/jaykim9870/Do_SLMs_Hear_Speech_as_They_Read_Text.",
+  "abstractSha256": "89bb5b03494c83cbe88902f09accbcce5b37cbf601bdebb589dec008bd54954f",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Maum AI Inc."
+      ],
+      "name": "Hyeonyu Kim"
+    },
+    {
+      "affiliations": [
+        "Maum AI Inc."
+      ],
+      "name": "Hwayeon Kim"
+    },
+    {
+      "affiliations": [
+        "Maum AI Inc."
+      ],
+      "name": "Youngwon Choi"
+    },
+    {
+      "affiliations": [
+        "Maum AI Inc.",
+        "KAIST"
+      ],
+      "name": "Myeongkyun Cho"
+    },
+    {
+      "affiliations": [
+        "Atmanity Inc."
+      ],
+      "name": "Huu-Kim Nguyen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对语音连续长序列与文本离散短序列的结构差异，提出训练时按目标文本长度动态分配查询以解耦长度与语义，并叠加多层逐词余弦内部对齐，在多基准上验证适度对齐带来增益而过强对齐反而损伤语音特有信息。",
+  "originalTitle": "Do Spoken Language Models Hear Speech as They Read Text? Bridging Structural Gaps Between Speech and Text",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2215",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2215.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语音与文本结构失配时如何实现适度对齐",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2215/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "866522077da202deb11b8df50fa7d4ccf6c4f76fac647548e167b15ad968a301"
+}

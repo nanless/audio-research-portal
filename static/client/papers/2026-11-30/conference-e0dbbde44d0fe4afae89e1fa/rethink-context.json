@@ -1,0 +1,37 @@
+{
+  "abstract": "Spoken dialogue state tracking recovers slot-value pairs from speech, where ASR errors concentrate in entity values and persist across turns, making it both a generation and an editing problem. A strong per-turn text editor corrects much of this but, operating on the transcript alone, leaves three recoverable errors: a value predicted inconsistently across turns, an omitted slot, and a value the audio does not support. We present AVERT, which scores each candidate value by combining cross-turn agreement with a trained audio-conditioned verifier and resolves the three error types with three operators, vote, add, and swap, each restricted to the slots where its error is common. On SpokenWOZ, a base speech-LLM reaches 33.04 JGA, a text editor 38.34, and AVERT 40.13, without retraining either. This is in the range of a 1B end-to-end system that consumes the full spoken history (39.32), though AVERT uses two 1B decoders rather than one. The audio verifier contributes a statistically significant gain, and restricting each operator to a selected slot subset matters: removing it lets unrestricted voting overwrite correct categorical values and fall below the editor.",
+  "abstractSha256": "35d1d0a5daaa30a94d6fff3fe2c80ce244ffafb42ad9a7ca1edabcabb29ac1a4",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型集成",
+    "primaryTask": "口语理解",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Harvard University, Cambridge, Massachusetts, USA"
+      ],
+      "name": "Chunggi Lee"
+    },
+    {
+      "affiliations": [
+        "Harvard University, Cambridge, Massachusetts, USA"
+      ],
+      "name": "Hanspeter Pfister"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "口语对话状态追踪中识别误差集中于实体取值并跨轮累积 ，AVERT 在不重新训练基座与编辑器的前提下用跨轮一致性加音频验证器与词汇佐证做取值级裁决 ，在 SpokenWOZ 上从 38.34% 提升至 40.13% ，代价是约两倍解码器参数与每轮数秒串行耗时以及幻觉类错误的增加 。",
+  "originalTitle": "AVERT: Audio-Verified Adjudication for Spoken Dialogue State Tracking",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1759",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1759.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "口语对话状态追踪的音频核验裁决解读",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1759/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "65e57454c944ca593fb72d705513acce517285c2db1fb78b6ec074448543536c"
+}

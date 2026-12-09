@@ -1,0 +1,55 @@
+{
+  "abstract": "Probing is widely used to study which features can be decoded from language model representations. However, the common decoding probe approach has two limitations that we aim to solve with our new encoding probe approach: contributions of different features to model representations cannot be directly compared, and feature correlations can affect probing results. We present an Encoding Probe that reverses this direction and reconstructs internal representations of models using interpretable features. We evaluate this method on text and speech transformer models, using feature sets spanning acoustics, phonetics, syntax, lexicon, and speaker identity. Our results suggest that speaker-related effects vary strongly across different training objectives and datasets, while syntactic and lexical features contribute independently to reconstruction. These results show that the Encoding Probe provides a complementary perspective on interpreting model representations beyond decodability.",
+  "abstractSha256": "2c9ff680af5d4d1dbad4d3e6911a9e064c543434561b923a40c887485dea4c08",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tilburg University"
+      ],
+      "name": "Gaofei Shen"
+    },
+    {
+      "affiliations": [
+        "Radboud University"
+      ],
+      "name": "Martijn Bentum"
+    },
+    {
+      "affiliations": [
+        "Tilburg University"
+      ],
+      "name": "Tomas Ostar Lentz"
+    },
+    {
+      "affiliations": [
+        "Tilburg University"
+      ],
+      "name": "Afra Alishahi"
+    },
+    {
+      "affiliations": [
+        "Tilburg University"
+      ],
+      "name": "Grzegorz Chrupała"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文提出从可解释特征重构模型表示的编码探针，用同一未解释方差尺度与消融间隙比较说话人，声学，音素，句法与词库的相对贡献，最强证据是说话人识别微调使顶层几乎只保留说话人信息，而词库与句法在语音与文本模型中均有独立贡献，代价是线性观察性分析受特征维度与数据集范围限制。",
+  "originalTitle": "Beyond Decodability: Reconstructing Language Model Representations with an Encoding Probe",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.654",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.654.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "编码探针如何重构语言模型表示并比较特征贡献",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.654/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "76ee64b393932cfe721180be185b1f63b19588ab13780bea4e8dfc6a125b9a18"
+}

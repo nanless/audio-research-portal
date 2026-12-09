@@ -1,0 +1,37 @@
+{
+  "abstract": "Multiple-choice music benchmarks can reward two different behaviors: listening to the audio and exploiting cues in the question/options. We introduce ListenOnly-Music, a 947-item perception-required slice of MuChoMusic and MMAU-Pro, by filtering out items that two strong text-only reasoners can solve from the question and answer options alone. We audit five public audio-LLMs, from early music-specialist systems to recent 7B-8B chat models, under audio, text-only, noise, and mismatched-audio conditions. On ListenOnly-Music, earlier 2023 systems are statistically equivalent to no listening under a pre-specified TOST margin, whereas newer models show positive audio contribution. We then evaluate two inference-time interventions. Audio-contrastive decoding improves perception-required accuracy but reduces accuracy on text-solvable items, making it a diagnostic probe rather than a blanket decoding policy. Audio-first chain-of-thought helps caption-style models but hurts MCQ-tuned models. Overall, music-MCQ accuracy should be reported separately for text-solvable and perception-required items: recent audio-LLMs do listen more than earlier systems, but benchmark shortcuts still obscure how much progress is genuinely audio-grounded.",
+  "abstractSha256": "6d0f11531fc6f00ecdfaf207fa8550f0850b6dc697efaf0e5e2d7adb55ffe734",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology"
+      ],
+      "name": "Xinyang Wu"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology"
+      ],
+      "name": "Andrew Horner"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音乐选择题高分可能来自题面线索而非听觉的问题，论文以双文本推理者过滤构建 947 项感知需求切片并做四条件审计，发现 2023 年系统等价于未听而新一代系统呈现可测音频增益，但对比解码与思维链干预均伴随文本可解切片上的代价。",
+  "originalTitle": "Heard or Read? Separating Text Shortcuts from Audio Perception in Music Multiple Choice",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.950",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.950.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "听见还是读出 音乐选择题中文本捷径与音频感知的分离",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.950/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b3e2388f87e649d767bbece9319422eff3b9a09c163359bf5b0119d38c8eae21"
+}

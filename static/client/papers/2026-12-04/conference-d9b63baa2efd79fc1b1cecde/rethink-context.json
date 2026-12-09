@@ -1,0 +1,79 @@
+{
+  "abstract": "Automated Text-to-Speech (TTS) evaluation methods (Mean Opinion Score (MOS) predictors and Audio-LLM Judges) are expected to reflect human perception, yet it is unclear how well they capture the distinct aspects of speech that listeners actually perceive. We deconstruct the under-specified “naturalness” into a linguistically grounded annotation schema spanning 10 distinct perceptual dimensions, and use it to construct the first dimension-level meta-evaluation benchmark for TTS, comprising 860 utterances annotated by trained linguist raters (Krippendorff’s up to 0.821). Results from benchmarking four MOS predictors and four Audio-LLM Judges reveals that MOS predictors collapse onto acoustic signal quality, while Audio-LLM Judges show selective, prompt-dependent detection that doesnt generalise across the dimension set. Neither class reliably captures linguistically structured speech errors. Our dataset, annotation schema, and evaluation code are publicly released to support more targeted and interpretable TTS evaluation.",
+  "abstractSha256": "011ff6b97244b8a1a38226cb21b81e39a3d1054da16ac0dc659a636fc06593c1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音质量评估",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "ServiceNow"
+      ],
+      "name": "Oluwanifemi Bamgbose"
+    },
+    {
+      "affiliations": [
+        "ServiceNow"
+      ],
+      "name": "Jash Shah"
+    },
+    {
+      "affiliations": [
+        "ServiceNow"
+      ],
+      "name": "Simon Rosen"
+    },
+    {
+      "affiliations": [
+        "ServiceNow"
+      ],
+      "name": "Lindsay Devon Brin"
+    },
+    {
+      "affiliations": [
+        "ServiceNow"
+      ],
+      "name": "Hoang H Nguyen"
+    },
+    {
+      "affiliations": [
+        "ServiceNow"
+      ],
+      "name": "Anke Koelzer"
+    },
+    {
+      "affiliations": [
+        "ServiceNow"
+      ],
+      "name": "Rachel Hansen"
+    },
+    {
+      "affiliations": [
+        "ServiceNow"
+      ],
+      "name": "Tara Bogavelli"
+    },
+    {
+      "affiliations": [
+        "ServiceNow"
+      ],
+      "name": "Fanny Riols"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对自然度总分掩盖词级与韵律失效的问题，本文构建 860 条十维语言学家标注的受控合成基准，证实平均意见分预测器仅对声学失真敏感而漏检词级错误，音频大语言模型判分需框架引导才显现词级敏感却伴随输出塌缩，结论以上界估计为前提且高层维度一致性偏低。",
+  "originalTitle": "Beyond Naturalness: Probing Automated TTS Evaluators on Linguistically Grounded Dimensions",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1857",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1857.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "超越自然度总分：面向十个语言学维度的合成语音自动评测审计",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1857/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a00d582edc2d93c52dea908443988279a314ad8f81c32e2dfc4e0720dc474462"
+}

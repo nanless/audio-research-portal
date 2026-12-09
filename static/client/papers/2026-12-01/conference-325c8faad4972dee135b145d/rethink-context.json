@@ -1,0 +1,43 @@
+{
+  "abstract": "Speech language models (SLMs) increasingly combine speech and text, often by interleaving their tokens within a single sequence. Yet how these two modalities interact in the model’s latent space remains unclear. In this work, we analyze interleaved speech–text LMs from different model families and training configurations using three complementary methods. We reveal that these models pass through an implicit latent transcription phase in which the text token matching the spoken word becomes decodable in intermediate layers, despite not being trained for speech recognition. This phenomenon occurs in diverse, natural speech, and intermediate representations also encode likely text continuations. We further show that implicit transcription emerges most when combining text-LM pretraining and speech–text interleaving, and that its prevalence is positively associated with spoken factual-knowledge retrieval. Our analysis sheds light on the internal interaction between speech and text modalities in interleaved SLMs.",
+  "abstractSha256": "1a1955e32490f5cb7ccb8ccc036dec2d25a06bffc7638a1717f703bc9f8959e0",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "中间层词表透镜",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Hebrew University of Jerusalem"
+      ],
+      "name": "Talia Sternberg"
+    },
+    {
+      "affiliations": [
+        "The Hebrew University of Jerusalem"
+      ],
+      "name": "Gallil Maimon"
+    },
+    {
+      "affiliations": [
+        "The Hebrew University of Jerusalem"
+      ],
+      "name": "Yossi Adi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本研究追问交错语音文本模型是否在无转写监督下于中间层形成可解码的文本假设，采用对数几率透镜、潜空间检索与线性探针三路互证，在受控与自然语音上观察到当前词累计 Recall@10 达 61.88% 而下一词仅 23.91% 的分化，并发现该信号与事实知识检索呈 0.70 等级相关但尚不足以证明因果且可能挤占声学容量。",
+  "originalTitle": "Interleaved Speech Language Models Latently Work In Text",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2398",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2398.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "交错语音模型在潜空间中隐式转写文本",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2398/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "5bcadd433ca85da21a4e202e456cd7cf5c1c25d13e4a640a07317c465f546717"
+}

@@ -1,0 +1,62 @@
+{
+  "abstract": "Cascaded Automatic Speech Recognition — Large Language Model (ASR-LLM) pipelines remain popular for industrial Spoken Dialogue Systems (SDS), primarily because their decoupled design ensures perceptual verifiability. However, cascaded systems suffer from error propagation, as transcription failures inevitably cascade to subsequent components, thereby degrading the final interaction quality. Although ASR confidence scores offer a simple filter for unreliable inputs, this approach is fundamentally limited because it typically fails to detect deletion errors or to distinguish between acoustic (inability to hear clearly) and linguistic (inability to understand) mismatches, both of which require targeted recovery strategies. In this paper, we propose a cause-aware error recovery paradigm that fundamentally rethinks robustness in SDS. Unlike traditional confidence filtering, we introduce a suite of small precision-focused detectors that exploit deep ASR latent representations to disentangle token-level errors into perception, comprehension, and deletion failures. This fine-grained diagnostic intelligence empowers the LLM to orchestrate targeted, multi-turn clarification strategies, effectively transforming ambiguous signals into seamless user interactions. Experimental results validate the precision of our approach, which more than doubles the recall on domain-shift errors (57.96% vs. 23.66%) compared to baselines. Crucially, this diagnostic precision yields up to a 31% reduction in WER and a 19% improvement on the downstream task across diverse accents, distortions, and domains.",
+  "abstractSha256": "d58e05286b43ba409e7839565e0c0c73cc672b4a3f31c1e2bac83338aa7e7c55",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "CNN",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Yizhou Peng"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore",
+        "Shanghai Jiao Tong University, China"
+      ],
+      "name": "Ziyang Ma"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Changsong Liu"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Yi-Wen Chao"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University, China"
+      ],
+      "name": "Xie Chen"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Eng Siong Chng"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对级联语音对话中置信度无法区分感知与理解失败并漏检删除的问题 该文冻结识别主干并训练四路因果检测器驱动大语言模型做最多 3 轮针对性追问 在噪声与口音集上实现最高 31.0% 的字错误率相对下降与约八成失真对话质量恢复 代价是多轮交互延迟与对干净朗读任务增益有限且缺乏人工听测验证",
+  "originalTitle": "Proactive for Uncertainty: Cause-Aware Error Diagnosis and Interactive Clarification for Spoken Dialogue Systems",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2332",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2332.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "感知不清与理解不明 原因感知的语音错误诊断与交互澄清",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2332/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "1f045a8c40f216075cd992955678dd6155f05b5c204e6c25a50abf273feb7f0b"
+}

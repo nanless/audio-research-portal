@@ -1,0 +1,69 @@
+{
+  "abstract": "Current speech synthesis struggles with code-switching, which mixes a foreign language phrase into a primary language utterance, causing the phrase to be spoken with the primary language’s accent rather than its native one. We propose Phrase-Localized Language-Contrastive Guidance (LCG), a training-free inference framework that restores a native accent to code-switched phrases in cross-lingual text-to-speech. LCG replaces the single language guidance applied across the whole utterance with a separate guidance for each region, so each part is guided by its own language. To choose where to apply this localized guidance, we propose a self-attention probing technique that finds the phrase boundaries without external alignments. Together, these components generate speech in which each region carries the accent of its own language, requiring no fine-tuning or auxiliary models. Across diverse language pairs, LCG robustly increases the nativeness of the code-switched phrase while suppressing accent leakage, and preserving overall speaker identity and naturalness.",
+  "abstractSha256": "2468bc75882738278c94eacd3fa7757f4b3821670a18195058c1ad63d2f465c1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, Seoul National University"
+      ],
+      "name": "Che Hyun Lee"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, Seoul National University"
+      ],
+      "name": "Sangkwon Park"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, Seoul National University"
+      ],
+      "name": "Donghun Kang"
+    },
+    {
+      "affiliations": [
+        "Interdisciplinary Program in Artificial Intelligence, Seoul National University"
+      ],
+      "name": "Dongwook Lee"
+    },
+    {
+      "affiliations": [
+        "Interdisciplinary Program in Artificial Intelligence, Seoul National University"
+      ],
+      "name": "Youngho Cho"
+    },
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, University of Seoul"
+      ],
+      "name": "Heeseung Kim"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, Seoul National University",
+        "Interdisciplinary Program in Artificial Intelligence, Seoul National University",
+        "AIIS, ASRI, INMC, and ISRC, Seoul National University"
+      ],
+      "name": "Sungroh Yoon"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对句内语码切换中嵌入短语被矩阵口音同化的问题，本文提出免训练的短语级语言对比引导，以自注意力探测加膨胀掩码实现按帧分区引导，在 1,200 条 12 方向评测上将嵌入段语言准确率由 0.233 提升至 0.518 并获 75.5% 人工偏好，代价是自然度代理小幅下降与约 2.26 倍合成开销。",
+  "originalTitle": "Phrase-Localized Language-Contrastive Guidance: Training-Free Localized Accent Control for Code-Switching Text-to-Speech",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1325",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1325.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "短语级对比引导如何恢复语码切换中的本族口音",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1325/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "05253745bb7d37c0e29ba61c83745e4ce0804e6079bf5cded24ee2f1b91b722b"
+}

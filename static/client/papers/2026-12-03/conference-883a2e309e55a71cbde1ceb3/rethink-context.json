@@ -1,0 +1,49 @@
+{
+  "abstract": "Recent work on ASR for endangered languages has focused on fine-tuning a pretrained multilingual model to a small amount of data in the target language, but even with large and diverse pretrained models, error rates can be stubbornly high. Including additional data from the target language can yield improvements, but acquiring this kind of data for endangered languages is challenging. One commonly proposed alternative is to leverage data in a more highly resourced language from the same language family, but there has been remarkably little work evaluating the real-world utility of this practice. In this short paper, we explore the relevance of phylogenetic relatedness of transfer data for improving ASR for endangered languages with minimal training resources. We find, unexpectedly, that augmenting with unrelated donor language data improves word error rate (WER) more than related language data. In addition, the performance improvement observed via transfer of unrelated data is larger than that observed when nearly doubling the quantity of in-language training data. These surprising results hold even when controlling for factors such as acoustic similarity, audio quality, and subword overlap. Our findings point the way to practical new approaches for improving ASR for endangered languages.",
+  "abstractSha256": "311c064bcbcaab1f9225bc5eacf529c55fafcec47c6916357e0a9a5d5f4df49f",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Boston College"
+      ],
+      "name": "Emily Prud’hommeaux"
+    },
+    {
+      "affiliations": [
+        "Boston College"
+      ],
+      "name": "Hunter Scheppat"
+    },
+    {
+      "affiliations": [
+        "Boston College"
+      ],
+      "name": "Nicholas Hernandez"
+    },
+    {
+      "affiliations": [
+        "University at Buffalo"
+      ],
+      "name": "Eric Le Ferrand"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对仅有约 5 小时数据的 7 种福尔摩沙濒危语言，论文用发音单元对齐规模的两阶段微调对比发现最优无关供体比最优近亲与翻倍自身数据降词错误率更多，而代价是数十个全量微调模型的计算开销与单一架构离线评测的有限外推性。",
+  "originalTitle": "A Family Affair: Counterintuitive transfer effects in ASR for endangered languages",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1246",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1246.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "无关供体为何更能帮助濒危语言语音识别",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1246/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "93beac5d3b1c9170ff0d7d47941464693b01e0ed55a521e0dc6ad126c64e443a"
+}

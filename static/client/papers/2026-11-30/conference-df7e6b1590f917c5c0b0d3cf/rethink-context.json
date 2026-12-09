@@ -1,0 +1,73 @@
+{
+  "abstract": "Text-to-spatial audio generation, such as text-to-First-Order Ambisonics (FOA), provides a convenient way to create spatial audio for billion-dollar gaming and film industries. However, existing text-to-FOA methods are largely data-driven and may produce audio that violates acoustic relations between source direction and distance. They also separate descriptive and parametric control, forcing users to trade usability for precision. In this paper, we present PhysWave, a physics-guided latent diffusion model for controllable text-to-FOA generation. PhysWave unifies natural-language and trajectory control through a shared waypoint-caption representation, and augments diffusion training with two differentiable acoustic priors: spherical-harmonic direction consistency and inverse-square distance consistency. To support dynamic spatial generation, we further construct a 300K-clip FOA dataset with diverse sound categories and source trajectories. Extensive results show that the proposed priors help PhysWave generate spatially consistent FOA audio while maintaining competitive audio quality. Further analyses show that these physics priors improve spatial consistency during training and can also be used as inference-time guidance for training-free spatial refinement.",
+  "abstractSha256": "899803557a793de59aa545101887a98ab2502c2eb974f4f103afc9489dfb74e4",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "空间音频生成",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Houston"
+      ],
+      "name": "Lingfeng Yao"
+    },
+    {
+      "affiliations": [
+        "University of Houston"
+      ],
+      "name": "Chenpei Huang"
+    },
+    {
+      "affiliations": [
+        "University of Houston"
+      ],
+      "name": "Xingke Yang"
+    },
+    {
+      "affiliations": [
+        "University of Houston"
+      ],
+      "name": "Ziye Geng"
+    },
+    {
+      "affiliations": [
+        "University of Houston"
+      ],
+      "name": "Changqing Luo"
+    },
+    {
+      "affiliations": [
+        "Stevens Institute of Technology"
+      ],
+      "name": "Hao Wang"
+    },
+    {
+      "affiliations": [
+        "Waseda University"
+      ],
+      "name": "Jiang Liu"
+    },
+    {
+      "affiliations": [
+        "University of Houston"
+      ],
+      "name": "Miao Pan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对文本生成一阶 Ambisonics 方向距离失真与交互分离问题，PhysWave 以统一航点标题与方向距离可微约束实现可控生成，在静态 1.73° 与圆周 5.78° 取得最低误差并保持 KL 为 1.66 的语义质量，代价是自由场单声源假设与推理引导带来的音质权衡。",
+  "originalTitle": "PhysWave: Physics-Guided Latent Diffusion Models for Controllable Spatial Audio Generation",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.784",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.784.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "物理约束与航点标题如何实现可控空间音频生成",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.784/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "985b4975545bd879efdea190582682bff13a038a62f3a92ce30fe3471c87f116"
+}

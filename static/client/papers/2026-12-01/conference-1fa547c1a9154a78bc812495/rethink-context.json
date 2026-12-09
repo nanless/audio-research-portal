@@ -1,0 +1,97 @@
+{
+  "abstract": "Spatial audio editing modifies an existing soundfield according to a user’s instruction while preserving the rest of the scene. Unlike conventional audio editing, it must reason jointly about audio events, spatial information, dynamic changes, and environmental information in first-order Ambisonic (FOA) waveforms. Existing language-guided editors mainly target conventional audio or rely on sequential operations, and therefore do not directly support one-stage editing for complex 3D spatial instructions. We present SwanWeave, the first one-stage multi-task framework for instruction-guided 3D FOA spatial audio editing. We build paired FOA supervision from open-source speech and sound-effect corpora using controllable room simulation, covering more than ten single-operation and compound tasks across the four editing axes. To handle this heterogeneous edit space, SwanWeave uses Spatial Edit Mixture-of-Experts (SE-MoE) with dual-level routing, selecting task-aware expert combinations for compound instructions and frame-level routed/null experts for local edit decisions. We further introduce Spatial Preference Optimization (SPO), a Direct Preference Optimization (DPO)-based alignment objective with edit-specific negative targets, and adopt staged training to improve natural-language grounding. Experiments show that SwanWeave achieves better editing quality than existing general audio editors and spatial audio baselines across all tasks. Spatial audio editing demos can be found at https://swanaigc.github.io/#swanweave, code can be found at: https://github.com/MM-Speech/SwanWeave.",
+  "abstractSha256": "5ca22311b5630874114a0a5d5d1d592ae45d0012d436e99402bbd253939ac6db",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "混合专家模型",
+    "primaryTask": "音频编辑",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Ke Lei"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Chenyuhao Wen"
+    },
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Yu Zhang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Wenxiang Guo"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Changhao Pan"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Sashuai Zhou"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Yongshi Li"
+    },
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Ruiqi Li"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Ruofan Hu"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Haorui Xu"
+    },
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Xiang Yin"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Zhou Zhao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对自然语言指令编辑已有 FOA 场景时事件空间动态环境耦合且多阶段易累积误差的问题，SWANWEAVE 以冻结 VAE 隐空间中的扩散 Transformer 一次生成结合双层路由混合专家与空间偏好优化实现多任务编辑，在平均指标上以 1.17 s 取得 FD 5.47 与 GCC 12.39 等最优并获人工偏好 61.56% 至 82.12% ，代价是依赖仿真合成的短场景监督且真实录音与长复杂场景未经验证。",
+  "originalTitle": "One-Stage Multi-Task Instruction-Guided 3D Spatial Audio Editing",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.962",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.962.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "自然语言指令引导的三维空间音频一次编辑",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.962/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "73ac8208076080eeb3b937e97f9c85de8b424dd488a0550b21450a54fa295c8b"
+}

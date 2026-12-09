@@ -1,0 +1,44 @@
+{
+  "abstract": "Persian remains substantially underrepresented in open speech-text resources, limiting progress in multi-speaker text-to-speech (TTS), speech-language modelling, and low-resource speech processing. We introduce ParsVoice, the largest publicly available Persian speech-text corpus tailored for training multi-speaker TTS systems, along with a scalable pipeline to construct high-quality speech-text data from long-form audiobook recordings. The pipeline combines a fine-tuned ParsBERT sentence-completion classifier, ASR-based boundary optimization, punctuation restoration, speaker identification, and a multi-dimensional quality assessment that covers both audio and Persian-specific text properties. The resulting release contains a 2,200-hour TTS-ready subset with 1.36 million aligned segments from 1,815 automatically inferred speaker IDs, making it more than 25 times larger than the largest previously available open Persian TTS dataset. To validate the corpus, we fine-tune XTTSv2, a zero-shot multilingual TTS model that operates directly on raw Persian text without phoneme representations. The resulting model achieves a naturalness MOS of 3.6/5 and a speaker-similarity MOS of 4.0/5. ParsVoice, its metadata, and the corpus-construction pipeline are publicly available on Hugging Face and GitHub, supporting reproducible research on Persian speech synthesis and low-resource speech-language technologies.",
+  "abstractSha256": "6a64809137c010dac532076f563cbf669a1d113db51af3a154520c306a319be2",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Electrical and Computer Engineering, University of Tehran, Iran"
+      ],
+      "name": "Mohammad Javad Ranjbar Kalahroodi"
+    },
+    {
+      "affiliations": [
+        "School of Electrical and Computer Engineering, University of Tehran, Iran",
+        "Institute for Research in Fundamental Sciences (IPM), Tehran, Iran"
+      ],
+      "name": "Azadeh Shakery"
+    },
+    {
+      "affiliations": [
+        "School of Electrical and Computer Engineering, University of Tehran, Iran"
+      ],
+      "name": "Heshaam Faili"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对波斯语多说话人合成数据稀缺，作者从有声书自动构建 2,200 小时语料并微调零样本模型取得自然度 3.60 与相似度 4.03 ，代价是朗读风格单一与转写残留误差及单架构验证局限。",
+  "originalTitle": "ParsVoice: A Large-Scale Multi-Speaker Persian Speech Corpus for Text-to-Speech Synthesis",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2458",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2458.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "ParsVoice 大规模多说话人波斯语合成语料与自动构建流程",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2458/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2f97acb663703a26c3c39c2c88e6789a75b3a8f5c7d59fb2b2965e23d7c035f1"
+}

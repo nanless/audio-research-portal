@@ -1,0 +1,85 @@
+{
+  "abstract": "We study timestamped speaker-attributed automatic speech recognition (SA-ASR) for long-form, multi-party speech with overlap. In this setting, chunk-wise inference must preserve meeting-level speaker identity consistency while producing time-stamped, speaker-labeled transcripts. Prior Speech-LLM systems tend to prioritize either local diarization or global labeling, lacking the ability to jointly model fine-grained temporal boundaries and robust cross-chunk identity linking. We propose G-STAR, an end-to-end framework that couples a cache-conditioned speaker-tracking module with a Speech-LLM transcription backbone. The tracker provides structured speaker cues with temporal grounding, and the LLM generates attributed text conditioned on these cues. G-STAR supports component-wise optimization and joint end-to-end training, enabling flexible learning under heterogeneous supervision and domain shift. Under chunk-wise decoding protocols, experiments on both oracle-segmented local evaluation and full-meeting global evaluation show strong speaker-attributed transcription performance.",
+  "abstractSha256": "afb236a9874d9a65dd81a5d7f539cea4cf3a1d3446e1cb0f8aa62e0c10f1f42c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "端到端学习",
+    "primaryTask": "多说话人语音识别",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jing Peng"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Ziyi Chen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Haoyu Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yucheng Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Mengtian Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Duo MA"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yu Xi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yunfan Du"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Kai Yu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Shuai Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "G-STAR 针对长会议重叠语音中跨分块说话人编号漂移与细粒度时间戳缺失问题，以到达顺序缓存跟踪提供的时间敏感线索经交错融合条件化语音大语言模型按全局 SOT 格式生成归因转写，在局部 Fisher 上取得 10.29% 的 cpWER 与 8.18% 的 DER 均为同表最低，代价是 AMI 上 cpWER 为 24.86% 略高于 Parakeet 的 24.62% 且全局区分纯度仍让位于专用区分系统。",
+  "originalTitle": "G-STAR: End-to-End Global Speaker-Tracking Attributed Recognition",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1697",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1697.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "缓存跟踪如何让大语言模型在长会议中写对谁在何时说了什么",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1697/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "84d6e2bfc80a9bc225c91f98881c3a36967bdb5217c4f5591dbdb31ad39429a7"
+}

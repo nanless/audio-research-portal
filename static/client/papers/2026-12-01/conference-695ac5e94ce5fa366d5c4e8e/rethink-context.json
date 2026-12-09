@@ -1,0 +1,31 @@
+{
+  "abstract": "We introduce a new inference test for audio LLMs, where the correct response crucially depends on the location of a focal accent. The proposed task shows for the first time how to test the ability of LLMs to incorporate audio information in truth-conditional semantic interpretation, relying on the theory of alternative semantics. Several native audio models are tested, with performance ranging from random guessing to around 90% accuracy. The task is challenging for all the models tested. A detailed error analysis reveals specific areas of difficulty. The theory of alternative semantics provides a basis for a wide range of systematic tests of audio models.",
+  "abstractSha256": "4096b051039bab69b208cb770deee5ce3df279d1763eb492341d28435a8337e9",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "口语理解",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Copenhagen Business School"
+      ],
+      "name": "Daniel Hardt"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以 only 焦点重音决定蕴涵标签的 128 条合成录音检验原生音频模型，发现 gemini-3.1-pro-preview 以 87.5% 显著高于 50% 纯文本上限而 GPT 系未超基线，代价是结论仅在受控合成英语与单一主说话人上成立且对说话人与思考预算敏感。",
+  "originalTitle": "Can Audio LLMs Understand Prosodic Focus? An Alternative-Semantics Inference Test with \"Only\"",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1884",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1884.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "重音落点如何翻转 only 的真值与音频大模型能否听懂",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1884/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "19ca58e338f8a9849b67f7f98eeb9228b4dc3b288ac02fd5ff0094babf378ad1"
+}

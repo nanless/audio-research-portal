@@ -1,0 +1,55 @@
+{
+  "abstract": "While Audio Large Language Models (Audio LLMs) excel at multimodal understanding, they suffer from text dominance, a bias where models favor text over acoustic evidence, potentially leading to hallucinated responses. However, the internal mechanisms underlying how these models behave when audio and textual inputs contradict each other remain unexplored. In this work, we present the first mechanistic analysis of this phenomenon by tracing the propagation of internal representations across layers. Our investigation reveals three key findings: (i) text dominance is consistently observed across models; (ii) while text and audio rely on functionally distinct pathways, they ultimately converge into a shared semantic space in late layers; and (iii) the text pathway does not erase audio information, but rather actively suppresses intact audio representations. Building on these insights, we leverage back-patching, a training-free intervention that routes late-layer audio activations back into earlier layers. This amplifies the audio representations, enabling them to overcome textual suppression. Our evaluation shows that back-patching consistently reduces text dominance, demonstrating a mechanistic route to mitigating text dominance under conflict.",
+  "abstractSha256": "b80bc9d8e5cf113db8bbf94688fd2c997930f895d1c7f7a26260d10751199b5c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "激活因果干预",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 7.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology, South Korea"
+      ],
+      "name": "Hyebin Cho"
+    },
+    {
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology, South Korea"
+      ],
+      "name": "Suho Yoo"
+    },
+    {
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology, South Korea"
+      ],
+      "name": "Jaehyuk Jang"
+    },
+    {
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology, South Korea"
+      ],
+      "name": "Changick Kim"
+    },
+    {
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology, South Korea"
+      ],
+      "name": "Joon Son Chung"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音频与文字矛盾时模型偏向文字的问题，论文通过定位文本与音频回路并证明前者压制后者，提出把深层音频表征送回浅层的免训练回贴干预，使平均音频准确率从 0.35 提升到 0.46 并接近 0.50 均衡点，代价是最佳层位随语言与任务变化且需两次前向传播。",
+  "originalTitle": "Who Wins the Conflict? Mechanistic Interpretability of Text Bias in Audio LLMs",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2099",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2099.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "谁在冲突中获胜：音频大模型文本偏置的机理剖析与回贴缓解",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2099/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e15abf5f8ad141289182ce03eb7c1fa9bc16d348094a6e6ec94212bcb8eab59b"
+}

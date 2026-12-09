@@ -1,0 +1,62 @@
+{
+  "abstract": "Text-to-speech systems increasingly process user-generated text (UGT) such as ppl and imo, whose pronunciation must be inferred from the canonical rather than surface form. We introduce UGTPHON, the first grapheme-to-phoneme (G2P) benchmark for UGT in English, Vietnamese, and Korean, with an inference-grounded taxonomy. Existing G2P models and frontier LLMs share a systematic failure pattern, with the canonical-to-non-canonical gap reaching up to 66.8 PER points. We propose a retrieval-augmented G2P approach that explicitly models canonical-form inference through retrieval and staged decoding. Under 0.5B parameters, our approach shrinks this gap by up to 83% while outperforming most frontier LLMs that are orders of magnitude larger, demonstrating that explicit compositional structure can substitute for scale.",
+  "abstractSha256": "7437eace41725bb0bc89d16621d3950f77e5c118be7262ec69fe90b3785234bc",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "检索增强",
+    "primaryTask": "字素到音素转换",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "NAVER Cloud",
+        "Hanyang University"
+      ],
+      "name": "MinJu Jeon"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University"
+      ],
+      "name": "Younghan Park"
+    },
+    {
+      "affiliations": [
+        "Georgia Institute of Technology"
+      ],
+      "name": "Han Sung Park"
+    },
+    {
+      "affiliations": [
+        "NAVER Cloud"
+      ],
+      "name": "Jong-Hwan Kim"
+    },
+    {
+      "affiliations": [
+        "Hanyang University"
+      ],
+      "name": "Dong-Jin Kim"
+    },
+    {
+      "affiliations": [
+        "NAVER Cloud"
+      ],
+      "name": "Hoyeon Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对用户生成文本中缩写与变体须先恢复规范形才能正确转写音素的问题，本文构建三语基准与按推理需求划分的分类并提出检索增强分阶段解码基线，在显式建模规范形证据后显著降低非规范词音素错误率，但增益集中于重构类且依赖训练存储覆盖与特定评测口径。",
+  "originalTitle": "Phonemizing User-Generated Text: A Benchmark, Taxonomy, and Compositional Approach",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1020",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1020.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "用户生成文本的音素转换：基准、分类与组合式建模",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1020/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "bff1ffcd816fa88398932c45db6917f93b36bb884d706023d4eee1c9261dd909"
+}

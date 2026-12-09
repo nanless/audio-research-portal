@@ -1,0 +1,43 @@
+{
+  "abstract": "This paper presents a simple method that allows to easily enhance textual pre-trained large language models with speech information, when fine-tuned for a specific classification task. A classical issue with the fusion of many embeddings from audio with text is the large length of the audio sequence compared to the text one. Our method benefits from an existing speech tokenizer trained for Audio Speech Recognition that output long sequences of tokens from a large vocabulary, making it difficult to integrate it at low cost in a large language model. By applying a simple lasso-based feature selection on multimodal Bag-of-Words representation, we retain only the most important audio tokens for the task, and adapt the language model to them with a self-supervised language modeling objective, before fine-tuning it on the downstream task. We show this method improves the performances compared to an unimodal model, larger SpeechLMs, and audio integration via learned representations. We demonstrate its effectiveness on Argumentative Fallacy Detection and Classification tasks where audio was previously believed counterproductive, and affective computing tasks on a widely-used dataset. We also provide an in-depth analysis of the method, showing that even a random audio token selection helps enhancing the unimodal model. Our code is available online.",
+  "abstractSha256": "5fbd89818fa7c5cf821a69e39affe6c1ef3f99ca09671005d1d7f699e87f36be",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "参数高效微调",
+    "primaryTask": "音频分类",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Universidad de Chile, DCC, Santiago, Chile"
+      ],
+      "name": "Nicolás Calbucura"
+    },
+    {
+      "affiliations": [
+        "UTFSM, Valparaiso, Chile"
+      ],
+      "name": "José Guillen"
+    },
+    {
+      "affiliations": [
+        "Universidad de Chile, DCC, CENIA, Santiago, Chile"
+      ],
+      "name": "Valentin Barriere"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音频序列远长于文本而导致注意力稀疏与训练开销的问题，该工作以基于最小绝对收缩的词袋特征选择将语音词表压缩至不足百分之一后再做音频嵌入预训练与分类微调，在论证谬误与情感任务上超越约 2.5 倍规模的多模态模型，代价是仅验证单一主干与分类任务且依赖任务标签筛选。",
+  "originalTitle": "A Simple Method to Enhance Pre-trained Language Models with Speech Tokens for Classification",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.21",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.21.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "任务相关音频词元筛选增强文本大模型的轻量多模态分类方法",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.21/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "3ed9850c71bcc4284d75648f6bc658645e0fe63b7580bd467168a239e40e3354"
+}

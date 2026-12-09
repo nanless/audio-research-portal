@@ -1,0 +1,67 @@
+{
+  "abstract": "Spatial audio vocoders are able to convertmel-spectrograms produced by generative mod-els into spatial audio waveforms. Most neural vocoders are designed for monaural audio, and direct extensions to spatial audio can de-grade spatial quality by ignoring inter-channelcues. We present CSAVocoder, a causal GAN-based spatial audio vocoder that jointly optimizes waveform fidelity and spatial rendering. Our framework introduces a Spatial Adaptor that fuses multi-channel mel-spectrograms with dynamic source-listener pose information, together with a spatial consistency discriminator that supervises inter-channel cues.To meet real-time requirements, we design a strictly causal, stateful generator that supports efficient streaming inference with constant memory overhead. Experiments on largescale spatial audio datasets show that CSAVocoder improves spatial fidelity at competitive audio quality and real-time performance.Our project page is at: https://github.com/MM-Speech/CSAVocoder.",
+  "abstractSha256": "c4d572988ffc0f32d827cedd44340ba2600deb1ce43f86d0c3edd2d4e48b7dd9",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "神经声码器",
+    "primaryTask": "空间音频生成",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Zhiyuan Zhu"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Han Wang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Wenxiang Guo"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Yu Zhang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Changhao Pan"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Rui Yang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Zhou Zhao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对逐通道声码器丢失通道间线索且非因果结构难以低延迟运行的问题，CSAVocoder 以注意力梅尔适配器加位姿调制与空间一致性判别器实现严格因果流式合成，在双耳角度一致性 62.11 与距离一致性 77.05 及全景声联合指标上领先，但 PESQ 等单通道保真不及非因果模型且实时性依赖分块选择。",
+  "originalTitle": "CSAVocoder: A Causal Spatial Audio Vocoder Towards Real-Time Spatial Audio Generation",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.496",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.496.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "因果流式建模如何同时保障空间音频的保真与实时",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.496/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ad8c1fecdad5eb2f02668044d73190e844fa6517f3053a4f2a3f18f51f11a0cc"
+}

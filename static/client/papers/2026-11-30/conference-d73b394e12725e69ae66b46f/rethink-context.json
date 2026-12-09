@@ -1,0 +1,91 @@
+{
+  "abstract": "Inspired by Large Language Models (LLMs), codec-based TTS systems have achieved remarkable success in high-fidelity speech generation by directly adopting the standard Cross-Entropy (CE) objective to predict sequences of discrete speech tokens from neural audio codecs. However, this practice overlooks the geometric structure of codec token spaces: tokens that are close in the codec codebook embedding space often correspond to acoustically similar speech realizations and can serve as perceptually plausible alternatives. We term this observation the Neighboring Token Phenomenon. The one-hot CE objective is agnostic to such structure, as it penalizes all non-target tokens equally, including these close neighbors, creating a mismatch between the structured codec latent space and the learning objective. In this paper, we quantitatively analyze the neighboring token phenomenon in both reconstruction and generation settings. To address the mismatch, we propose Multi-Neighbor Cross-Entropy (MNCE) loss function, which generalizes the one-hot target of CE loss into a positive set containing the ground-truth token and its nearest neighbors, encouraging the model to treat neighbor predictions as partially correct. As a result, even when the model misses the exact target token, it is more likely to predict a close neighbor rather than an unrelated token, reducing perceptually harmful errors in synthesized speech. Experiments demonstrate that MNCE is effective and generalizable across diverse codec-based TTS systems, improving quality and robustness. Moreover, scaling training to 20,000 hours further validates the scalability of our approach.",
+  "abstractSha256": "ef209df9b44e99a03ba747efed24c31e8e90175278a9de076f8ef27d9bd452d2",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "正则化",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Wenrui Liu"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Qian Chen"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Wen Wang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Yuxuan Wang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Haoxiang Wu"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Guanrou Yang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Rui-Chen Zheng"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Weiqin Li"
+    },
+    {
+      "affiliations": [
+        "Inspur Data Technology"
+      ],
+      "name": "Guo Tao"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Xiangang Li"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Zemin Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对独热交叉熵对编解码码本中声学相近邻居与无关标识同等惩罚的失配，本文提出把真值与近邻同视为正集的多邻交叉熵损失，在 S3 标识器上把 LibriSpeech-PC 测试集 WER 从 3.85 降至 2.49 并在 20,000 小时规模保持增益，代价是引入近邻数、权重与起始位置等需调超参与离线近邻计算。",
+  "originalTitle": "Improving Speech Generation via Multi-Neighbor Token Prediction for Neural Codec Language Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1120",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1120.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "邻近标识可听相似性与多邻交叉熵对语音合成的改进",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1120/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "259e5047db36125e3841674ccf0cf7e88d3008df01c40ba821d8fe0adc608761"
+}

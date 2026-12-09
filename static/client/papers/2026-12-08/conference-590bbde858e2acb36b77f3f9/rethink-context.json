@@ -1,0 +1,67 @@
+{
+  "abstract": "Audio tokenizers serve as the discrete interface between continuous audio and Audio Language Models (ALMs), but existing tokenizers often struggle to support both understanding and generation. Reconstruction-oriented codecs preserve acoustic fidelity but lack rich semantics, while semantic-aware tokenizers typically rely on separate semantic and acoustic streams, introducing redundancy or misalignment.We propose EntangleCodec, a unified discrete audio tokenizer that learns caption-aligned semantic-acoustic representations before quantization. By aligning audio with rich captions rather than ASR transcripts, EntangleCodec captures linguistic content, speaker identity, emotion, prosody, and acoustic scenes within a compact token stream. A flow-matching diffusion decoder further enables high-quality reconstruction across speech, music, and general audio.EntangleCodec achieves reconstruction quality competitive with specialized codecs, outperforms all codec-based baselines on audio understanding by up to +7.4% on MMAR, and supports both TTS and TTA generation in a unified framework. Furthermore, EntangleCodec-based audio language models demonstrate strong scaling behavior: even at 0.6B parameters, the model surpasses specialized continuous-representation LLMs with over 13B parameters across three benchmarks using 22x fewer parameters; scaling to 8B further establishes new state-of-the-art results on MMAR, highlighting that representation quality is as critical as model scale in audio language modeling. Code and model weights are available at https://anonymous.4open.science/r/EntangleCodec-BA01.",
+  "abstractSha256": "7649c3c3b9390fb4a0a15fece6ec16a1fee6be0238e77f5ec13349a4bad06afe",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "神经编解码与离散单元",
+    "primaryTask": "语音离散词元化",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Hui Li"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Yangfan Gao"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Junlin Shang"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Changhao Jiang"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Tao Gui"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Qi Zhang"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Xuanjing Huang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对双流分离与转写监督窄化导致的冗余错位问题，EntangleCodec 以单路统一编码器在量化前融合语义与声学并用丰富题注做对比学习加流匹配解码器实现统一口令化，在相同 Qwen3-0.6B 受控对比中以 34.3% 在 MMAR 上领先次优基线 7.4 个百分点并以 3.96 的 UTMOS 接近专用编码器最优的 4.02，而代价是第二阶段精修依赖与细粒度语义受题注质量限制与扩展仅验证至 8B 且论文给出的代码与权重共用地址本次核验不可访问未确认可直接复现。",
+  "originalTitle": "EntangleCodec: A Unified Discrete Audio Tokenizer via Semantic-Acoustic Entanglement",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.851",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.851.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语义与声学纠缠的统一音频口令化",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.851/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0220903589ead64c13226227377815a2b06d1fdd4a6eb34dbc085d7717a703a1"
+}

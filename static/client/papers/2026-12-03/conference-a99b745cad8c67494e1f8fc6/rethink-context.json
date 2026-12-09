@@ -1,0 +1,91 @@
+{
+  "abstract": "Meeting notetakers are increasingly deployed in settings where longitudinal context is available including calendar metadata, prior meetings, emails, slides, and speaker enrollments; however, meeting corpora remain limited in terms of size, domain coverage, and available context. We present OSynth, a large-scale synthetic dataset of simulated organizations comprising 570 hours of meeting audio together with associated artifacts and a latent ground-truth state. In a pairwise comparison, human raters distinguish OSynth meetings from real meeting transcripts with only 56% accuracy based on excerpts of 150–300 words. Across state-of-the-art LLMs, additional context yields significant gains on several entity-sensitive dimensions, demonstrating limitations of contemporary approaches and the potential usefulness of OSynth in developing better-contextualized meeting-understanding systems.",
+  "abstractSha256": "0e287d182484e9fa70acbc7d126c8b8e5f2d14be77e27ed7db315e4c358e6ceb",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音摘要",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Ian Porada"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Suraj Tripathi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Chaitanya Animesh"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Leda Sari"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Chaitanya Narisetty"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Austin R Matthews"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Bohan Yu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Ramesh L Thulasiram"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Gregory Sell"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "KK Chin"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Dmitriy Genzel"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对孤立会议评测无法衡量纵向上下文增益的问题， OSYNTH 以共享潜在状态生成 160 个工作区共 570 小时合成会议与配套产物并用三级上下文对照评测，显示工作区上下文在数字召回等实体敏感维度带来约 0.20 的绝对提升而整体词错误率仅小幅下降，代价是合成音频仍带朗读感且结论依赖合成分布。",
+  "originalTitle": "OSynth: A Longitudinal, Context-Sensitive Evaluation of Meeting Understanding",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2277",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2277.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "纵向上下文如何改善会议理解：合成工作区 OSYNTH 的构建与评测",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2277/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "3805c4bb67ab8c431357abf8f98da5547a195299a16b69f1d6b9f3ca67d84a4b"
+}

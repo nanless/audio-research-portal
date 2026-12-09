@@ -1,0 +1,56 @@
+{
+  "abstract": "Speech codecs serve as bridges between continuous speech signals and large language models, yet face an inherent conflict between acoustic fidelity and semantic preservation. To mitigate this conflict, recent works increasingly adopt dual-tower architectures to decouple semantic and acoustic modeling with separate encoders. However, these dual-tower designs incur substantial architectural overhead. To avoid such complexity, we revisit the single-tower paradigm and propose BiMTokenizer, a low-bitrate speech codec (around 1.1 kbps) combining a bidirectional state-space backbone with Residual Spherical Leech Quantization (RSLQ). The bidirectional backbone strengthens temporal modeling, while RSLQ offers a fixed, well-separated lattice bottleneck for robust semantic and acoustic tokenization without learned-codebook collapse. Experiments show that BiMTokenizer achieves superior acoustic reconstruction and the lowest WER among low-bitrate codec baselines across both clean and noisy environments, while using less than half the parameters of recent dual-tower baselines. Furthermore, its robust semantic representations yield strong performance on downstream speech understanding tasks, confirming that a well-designed single-tower codec can preserve the semantic–acoustic balance at low bitrates. The code and model weights are available at https://github.com/ZhangXinWhut/BiMTokenizer.",
+  "abstractSha256": "20411b137d31f13e41652fad9e1bf68af0bd829505e8bcf076f6e48a1a387108",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "状态空间模型",
+    "primaryTask": "语音离散词元化",
+    "rankBucket": "前50%",
+    "score": 7.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Wuhan University of Technology, Wuhan, China"
+      ],
+      "name": "Xin Zhang"
+    },
+    {
+      "affiliations": [
+        "Wuhan University of Technology, Wuhan, China"
+      ],
+      "name": "Lin Li"
+    },
+    {
+      "affiliations": [
+        "Wuhan University of Technology, Wuhan, China"
+      ],
+      "name": "Chuanbo Liu"
+    },
+    {
+      "affiliations": [
+        "NEC Laboratories Asia Pacific, Singapore",
+        "NEC Corporation, Japan"
+      ],
+      "name": "Jianquan Liu"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong Polytechnic University, Hong Kong"
+      ],
+      "name": "Kong Aik Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对低码率下语义保留与声学重建相互挤压的问题，BiMTokenizer 以双向状态空间骨干加残差球面利奇量化的单塔结构在约 1.1 kbps 实现重建质量与可懂度领先并在理解任务保持竞争力，代价是离线依赖未来帧与大词表带来的预测负担。",
+  "originalTitle": "BiMTokenizer: Preserving Semantic-Acoustic Balance in Low-Bitrate Speech Tokenization via Bidirectional State-Space Modeling",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.406",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.406.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "双向状态空间与固定晶格如何守住低码率语义声学平衡",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.406/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8822f9c68216faa27ffd9ea551d793d492049c9bc2373b90b87868a9bdf60794"
+}

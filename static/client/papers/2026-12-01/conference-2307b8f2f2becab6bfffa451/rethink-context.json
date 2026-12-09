@@ -1,0 +1,49 @@
+{
+  "abstract": "Conversational entrainment is well-studied in monolingual and written contexts, but remains underexplored in spoken code-switching (CSW). We present a cross-lingual analysis of entrainment in Mandarin-English, Hindi-English, and Spanish-English dialogue, replicating and extending an established Spanish-English framework (Bhattacharya et al., 2024) to two new language pairs, and show that, while lexical entrainment generalizes across language pairs, entrainment over acoustic-prosodic and CSW style aspects exhibits context-specific variation. We build on these findings by asking whether classification models capture these human behavioral patterns. Using feature importance and ablation analyses, we find that classical and Transformer-based classifiers detect entrainment reasonably well but consistently prioritize features other than those most salient to human entraining behavior. Our approach introduces a human-grounded framework for evaluating model decision-making in multilingual stylistic contexts, and suggests challenges for developing conversational agents capable of producing naturalistic code-switched speech.",
+  "abstractSha256": "192f1b911c7995a1cbd8c11f25fb3ebc56f9eafc2cc6cb48fab9bc83365f2825",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science, Columbia University"
+      ],
+      "name": "Debasmita Bhattacharya"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, Columbia University"
+      ],
+      "name": "Siying Ding"
+    },
+    {
+      "affiliations": [
+        "Instagram"
+      ],
+      "name": "Alayna Nguyen"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, Columbia University"
+      ],
+      "name": "Julia Hirschberg"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本篇以普通话英语与印地语英语对照西班牙语英语，用统一趋同度量发现词汇趋同跨语言稳定而声音与混语风格分化，并以重要性与消融显示分类器精度可达 0.99 与 0.77 却系统偏离人类显著特征，代价是结论限于含英语语料、剧本偏差与二分类简化。",
+  "originalTitle": "A Cross-lingual Comparison of Human and Classification Model Entrainment Behavior in Code-switched Speech Settings",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.798",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.798.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "混语趋同跨语言稳定性与分类器依据的人类参照检验",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.798/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e461aaba4369f44ddcddcb5561b53daea507e66ac82f21dfefcac14666c888fb"
+}

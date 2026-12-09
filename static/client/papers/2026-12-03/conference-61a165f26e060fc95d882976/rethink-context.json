@@ -1,0 +1,43 @@
+{
+  "abstract": "While Audio Language Models (ALMs) offer a promising shift towards explainable audio deepfake detection (ADD) via generated reasoning, whether these explanations reflect faithful perceptual grounding or fragile post-hoc rationalizations under adversarial attack remains under-explored. To address this gap, we introduce SARA (Shift Analysis of Reasoning in Audio), a diagnostic framework that evaluates the reasoning of five ALMs across three dimensions: acoustic perception, reasoning-verdict coherence and dissonance. Our experiments reveal three key findings. First, current ALMs exhibit weak acoustic perception (< 50% accuracy), and generating explicit rationales imposes an accuracy penalty (reducing real F1 score by up to 21%). Second, adversarial attacks show a modality asymmetry: acoustic attacks severely degrade reasoning-verdict coherence (average drop of 14.20%), whereas linguistic attacks achieve higher attack success (61.73%) while preserving fluent coherence (a drop of only 3.91%). Third, we demonstrate that decomposing reasoning shifts into prediction confidence and reasoning-verdict coherence enables a secondary defense layer that can detect adversarially perturbed audio with a 74.41% F1 score even with unseen attack strategies and speaker profiles. These findings suggest that reasoning traces also provide diagnostic utility that persists even when final classification outputs are compromised. Our code is available at https://github.com/nqbinh17/sara_reasoning_shifts.",
+  "abstractSha256": "f085b9d11f4d7b4fa236a89077ab2288d91ac9fd5872fe0d9a6dabea0f6084eb",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音频深度伪造检测",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Indiana University"
+      ],
+      "name": "Binh Nguyen"
+    },
+    {
+      "affiliations": [
+        "Cisco Research"
+      ],
+      "name": "Charles Fleming"
+    },
+    {
+      "affiliations": [
+        "Indiana University"
+      ],
+      "name": "Thai Le"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "SARA 通过声学感知、推理一致性与背离度三维诊断揭示音频语言模型在声学攻击下一致性平均下降 14.20% 而语言攻击以 61.73% 成功率静默得手，但结合置信度与一致性可在零样本下以 74.41% 的 F1 检出扰动，代价是显式推理导致真实语音 F1 最多下降 21.0 个百分点且结论仅限英语中型模型。",
+  "originalTitle": "Analyzing Reasoning Shifts in Audio Deepfake Detection Under Adversarial Attacks",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.739",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.739.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "对抗攻击下音频伪造检测推理偏移的诊断与利用",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.739/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6d439e6e088e9ca9f2dfa4648af06473864c164305d3e3ce9ebe490b4aea8dc1"
+}

@@ -1,0 +1,37 @@
+{
+  "abstract": "Multilingual translation suffers from computational redundancy, especially when translating into multiple languages simultaneously. In addition, translation quality can suffer for low-resource languages. To address this, we introduce Transformer Encoder Tree (TET), a hierarchical, non-autoregressive encoder-only architecture trained with Connectionist Temporal Classification (CTC) for multilingual translation. TET shares intermediate representations among linguistically similar target languages, improving accuracy on low-resource languages while reducing computational redundancy and enabling the generation of all target languages in a single forward pass. TET eliminates the sequential bottleneck of autoregressive models and supports fully parallel decoding of all tokens across all target languages. Compared to a naive one-to-many multilingual design, TET reduces the total parameter count by 66% and lowers inference computation by 60%. In speech translation, combining TET with a non-autoregressive speech recognition backbone (Wav2Vec2) shows competitive translation quality compared to autoregressive systems while speeding up inference by approximately 7-14 ×.",
+  "abstractSha256": "f8125c08db19a1a787076f3921130a522c28bd8ad9228ed2ee7a1ea124bc89de",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Transformer",
+    "primaryTask": "语音翻译",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Worcester Polytechnic Institute"
+      ],
+      "name": "Yiwen Guan"
+    },
+    {
+      "affiliations": [
+        "Worcester Polytechnic Institute"
+      ],
+      "name": "Jacob Whitehill"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对把同一句英语一次译成多语时的计算冗余与低资源质量难题，论文提出按语系共享中间表示的非自回归编码器树并用联结时序分类并行解码，在 Multi30K 与 Tatoeba 上以约 3% 相对损失换取 66% 参数与 60% 计算的节省以及 7 倍至 14 倍语音吞吐提升，代价是最高分仍属独立建模且语音验证基于合成数据。",
+  "originalTitle": "Transformer-Encoder Trees for Efficient Multilingual Machine Translation and Speech Translation",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.434",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.434.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "编码器树如何一次译出多语：共享表示与并行解码的得失",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.434/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a0a33561c513637360e3347021bf67537476e43c226a91226fdacf0d4ba18b4f"
+}

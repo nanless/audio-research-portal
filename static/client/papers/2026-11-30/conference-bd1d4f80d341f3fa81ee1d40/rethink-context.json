@@ -1,0 +1,61 @@
+{
+  "abstract": "Psychological research on emotion dynamics has established that human affect is a continuous, evolving process: emotions rise, decay, and transition within seconds. Current emotional text-to-speech (TTS) systems, however, condition on a single discrete label or static embedding per utterance, fundamentally misaligning with the temporal nature of affect. While recent LLM-based TTS systems may implicitly vary prosody through text understanding, such variation is neither explicitly controllable nor precise enough for targeted intra-utterance transitions. We address three challenges: (1) a multi-pass flow blending pipeline synthesizes frame-aligned transition audio, circumventing the scarcity of natural intra-utterance transitions; (2) dual-stage Valence–Arousal–Dominance (VAD) conditioning guides prosodic planning in the LLM and acoustic realization in the flow decoder via frame-level VAD embeddings; (3) direction–magnitude decoupled injection structurally separates emotion direction from injection magnitude, preventing content degradation. EmoTra-TTS adds only +0.43% parameters with no latency overhead, achieves 30%–87% relative improvement on emotion transition quality, corroborated by 67.5%–79.5% overall win rates in a pairwise preference test against four SOTA baselines. The complete code, including data synthesis and training pipelines, will be released after the review process.",
+  "abstractSha256": "7eaf677768bf5052264dedcfea18bbfe62964852af1a0ec14ab10bfa41fc9145",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Adapter",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Tianchi Liu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Zeyang Song"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Tianrui Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Zhipeng Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Chenglin Xu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Steven Y. Guo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对单标签合成无法表达句内情感渐变的问题论文以多遍流混合合成帧对齐过渡数据结合双阶段连续 VAD 调节与方向幅度解耦注入在过渡平滑度上取得 30% 至 87% 相对提升与 64.4% 至 79.5% 偏好胜率代价是每种音色单独训练且参数增加 0.43% 。",
+  "originalTitle": "EmoTra-TTS: Smooth Intra-Utterance Emotion Transitions for Speech Synthesis",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.736",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.736.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "句内平滑情感过渡语音合成的双阶段连续控制",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.736/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "9a8e1deacd648f6a3e7a313b90cb82b9d9e117687a9de14167714b93c7ce4d69"
+}

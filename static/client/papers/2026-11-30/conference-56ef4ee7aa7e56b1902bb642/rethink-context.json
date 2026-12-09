@@ -1,0 +1,37 @@
+{
+  "abstract": "Eastern Min Chinese (Fuzhou dialect, ISO 639-3 ‘cdo‘) has roughly ten million speakers yet no dedicated paper at any major NLP venue. Four properties make Fuzhou structurally distinct from Mandarin and challenging for current NLP: (1) a tone-sandhi system conditioned on the following syllable’s citation tone, (2) initial-consonant assimilation in non-final positions, (3) systematic literary-colloquial diglossia (45% of frequent characters carry ≥ 2 distinct segmental readings), and (4) substantial lexical divergence (everyday concepts use entirely different morphemes from Mandarin). We release FuzhouBench, the first public NLP benchmark for Eastern Min, built on a community-maintained open dictionary: 22,890 word entries with 51,505 standardized Yngping romanizations, 11,276 explicit tone-sandhi annotations, 5,160 explanations, and 3.06 hours of paired dictionary-style audio from two native speakers. We define three tasks (grapheme-to-phoneme, sandhi prediction, definition retrieval) with full baselines. Frontier LLMs score under 3% word-exact on few-shot Yngping G2P, while a LoRA fine-tune on the released pairs reaches 17.2%: learnable, but far from saturated. A symbolic sandhi rule learned from the training pool beats every LLM by up to 18 points; and BM25 collapses from MRR 0.799 to 0.372 when queries shift from dictionary-extracted to colloquial Mandarin, partially recoverable via a two-stage hybrid + cross-encoder pipeline (MRR 0.716). Data, evaluation splits, and code are available at https://github.com/Nang-muoi-sing/FuzhouBench.",
+  "abstractSha256": "fc99076fb30a6dc5aa6c28c46972fc12f242c57d344bc6e40dded6f9982b48dc",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "字素到音素转换",
+    "rankBucket": "前50%",
+    "score": 7.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "SeeDict Team"
+      ],
+      "name": "Xiaocan Li"
+    },
+    {
+      "affiliations": [
+        "SeeDict Team, Tsinghua Fuzhou School"
+      ],
+      "name": "Haoyu Lin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对闽东方言缺乏公开评测的问题，论文发布首个含变调标注与配套音频的福州话基准并定义注音、变调与检索三任务，显示大模型零样本注音低于 3% 而符号规则与两阶段重排可部分恢复，代价是长词、口语分布与说话人覆盖仍受限。",
+  "originalTitle": "FuzhouBench: A Benchmark for Eastern Min Chinese with Tone Sandhi Annotations",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.618",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.618.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "福州话首个公开基准：注音、变调与释义检索",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.618/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a1c7ace5dfa6ed314b0f831530ce47b9b305a83ec10d19109de7fd8adf553f3a"
+}

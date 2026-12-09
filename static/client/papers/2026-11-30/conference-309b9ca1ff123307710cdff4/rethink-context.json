@@ -1,0 +1,73 @@
+{
+  "abstract": "Multimodal models often align language, vision, and audio in a single final-layer latent space, implicitly assuming that task-relevant evidence emerges at the same semantic depth across modalities. Using layer-wise CKA analysis, we observe that this assumption leads to semantic granularity mismatch: textual cues usually require deeper contextual abstraction, whereas visual and acoustic cues often provide discriminative perceptual evidence in shallow or middle layers. This mismatch can flatten fine-grained modality-private cues and reduce reliability under noisy, imbalanced, or missing inputs. To address this, we proposed Adaptive Hierarchical Representation Alliance (AHRA), a hierarchical shared–private expert framework. AHRA factorizes each modality into shared and private streams across semantic levels, regularizes them with shared alignment and private decorrelation, routes shared information through a cross-modal expert, and enhances task-relevant private tokens with modality-specific experts guided by a sparsity-controlled soft-gating mechanism (foreground exam). A hierarchical co-fusion module then performs intra-level expert coordination and inter-level semantic selection. Experiments on six benchmarks across image-text classification, multimodal intent recognition, and trimodal sentiment analysis show that AHRA consistently improves over strong baselines and remains robust under noisy and missing-modality settings.",
+  "abstractSha256": "1f39e336f8e82f32e46f1d94de935ff4d6c2a8f76c8a6dfeb10d7f9c20ae571d",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "混合专家模型",
+    "primaryTask": "多模态情感极性分析",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "College of Intelligent Robotics and Advanced Manufacturing, Fudan University"
+      ],
+      "name": "Chunlei Meng"
+    },
+    {
+      "affiliations": [
+        "University of Southern California"
+      ],
+      "name": "Pengbin Feng"
+    },
+    {
+      "affiliations": [
+        "Cornell University"
+      ],
+      "name": "Jacqueline J. Pang"
+    },
+    {
+      "affiliations": [
+        "University of New South Wales"
+      ],
+      "name": "Chih-Ting Liao"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Rong Fu"
+    },
+    {
+      "affiliations": [
+        "Peking University"
+      ],
+      "name": "Zhaolu Kang"
+    },
+    {
+      "affiliations": [
+        "College of Intelligent Robotics and Advanced Manufacturing, Fudan University"
+      ],
+      "name": "Zhongxue Gan"
+    },
+    {
+      "affiliations": [
+        "College of Intelligent Robotics and Advanced Manufacturing, Fudan University"
+      ],
+      "name": "Chun Ouyang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对单空间融合压制私有线索的语义粒度失配问题提出按层拆分共享与私有流并经前景审查与层级共融筛选的 AHRA ，在六个基准上取得领先并在噪声缺失下保持稳定，代价是多专家多层级带来的计算开销与有限模态验证。",
+  "originalTitle": "Adaptive Hierarchical Representation Alliance for Multimodal Learning",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1014",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1014.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "层级共享私有专家联盟缓解多模态语义粒度失配",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1014/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e3e2622fc010a3972fe6cf21bcf0d9862ffd74249cc38fa7087450a0ebe51b4b"
+}

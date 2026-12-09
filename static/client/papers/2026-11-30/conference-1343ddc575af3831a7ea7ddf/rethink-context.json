@@ -1,0 +1,43 @@
+{
+  "abstract": "Spatial audio understanding aims to enable machines to interpret complex auditory scenes, particularly when sound sources move over time. In this work, we study Spatial Audio Question Answering (SAQA) with a focus on movement reasoning, where a model must infer object motion, position and directional changes directly from stereo audio. First, we introduce a movement-centric spatial audio augmentation framework that synthesizes diverse motion patterns from isolated mono audio events, enabling controlled and scalable training data generation. Second, we propose an end-to-end multimodal finetuning approach with a thinking mode, which allows audio-language models to produce explicit intermediate reasoning steps before predicting an answer. Third, we investigate the impact of query-conditioned source separation as a preprocessing stage and compare three inference regimes: no masking, an audio grounding model (AGM), and ground-truth masks. Our results show that the benefits of thinking mode are most pronounced when paired with high-quality source separation rather than in isolation, with an improvement of +5.1% when a single event is present in the question. These findings highlight the relationship between movement modeling, reasoning, and separation quality, offering new insights for advancing spatial audio understanding.",
+  "abstractSha256": "df696be972b18bba08f9378cf174ee4c1d0132faf45a73f4afc2e2f2a1f5eea8",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Qualcomm Technologies Inc., San Diego, CA"
+      ],
+      "name": "Arvind Krishna Sridhar"
+    },
+    {
+      "affiliations": [
+        "Qualcomm Technologies Inc., San Diego, CA"
+      ],
+      "name": "Yinyi Guo"
+    },
+    {
+      "affiliations": [
+        "Qualcomm Technologies Inc., San Diego, CA"
+      ],
+      "name": "Erik Visser"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对立体声动态声源运动问答，论文用可控运动合成数据训练端到端思考型模型，并证明思考收益依赖高质量时间分离，单事件真实掩蔽思考达 68.7% 而无掩蔽思考总体仅提升 0.2 个百分点，代价是约 2.6 倍推理延迟与 10 秒时长上限。",
+  "originalTitle": "Spatial Audio Question Answering and Reasoning on Dynamic Source Movements",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.132",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.132.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "动态声源运动推理：思考模式与查询条件分离如何协同提升空间音频问答",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.132/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "41163fb5f3783f318ec23e2fbb3b1fe7952c24b3c5891d92dcf8db4a68ce4ffd"
+}

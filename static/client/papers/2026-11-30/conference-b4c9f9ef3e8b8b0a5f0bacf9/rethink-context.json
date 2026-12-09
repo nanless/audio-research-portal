@@ -1,0 +1,31 @@
+{
+  "abstract": "Speech-based applications pass spoken queries through automatic speech recognition (ASR) before any retrieval module, so ASR errors enter the pipeline as a fixed upstream constraint. We empirically test whether two extensions to standard retrieval-augmented generation (RAG), entity-graph linking and iterative reformulation, absorb or amplify these errors. Using four English accents synthesized through neural TTS, we evaluate four RAG configurations on three multi-hop QA benchmarks (HotpotQA, 2WikiMultiHopQA and MuSiQue) against a clean-text oracle. Although the structurally richer configurations generally retain higher absolute F1 under ASR input, both extensions amplify the error: the F1 gap from clean text to the highest-WER accent is 36-67% larger under their combination than under naive dense retrieval, on all three benchmarks. The dominant failure mode is corruption of one or more query entities, accounting for 87-96% of degradation cases on 2WikiMultiHopQA across all four methods. Two lightweight surface-form mitigations leave most of the gap intact, indicating that downstream retrieval structure amplifies remaining entity errors. We release code and data at https://github.com/Continuum-AI-Corp/spoken-multihop-rag.",
+  "abstractSha256": "7b3bdb77feb8f149935c7206937b19e107c9e40a1f279416f2b4f24d46eb3def",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "检索增强",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 6.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Zhenghua Bao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文用四种口音合成语音检验四种多跳检索配置，发现实体图链接与迭代改写虽提升纯文本 F1 却使纯文本到高误差口音差距扩大 36.5% 至 67.4% ，主因是查询实体损坏且轻量表层修正最多弥合 11.1% 。",
+  "originalTitle": "Better Retrieval, Worse Robustness: How Multi-hop RAG Amplifies Upstream ASR Errors",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.425",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.425.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "检索越强鲁棒性越弱：多跳检索如何放大上游语音识别误差",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.425/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "660ecb02b6d4e482feacc10842d88e5589b1efa9d228b518022449d6ea0e631d"
+}

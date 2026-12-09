@@ -1,0 +1,105 @@
+{
+  "abstract": "Despite the success of large language models (LLMs), their potential in Traditional Chinese Medicine (TCM) remains underexplored due to scarce high-quality data and the multimodal nature of TCM diagnostics, which involve looking, listening, smelling, and pulse-taking. These modalities challenge conventional LLMs. To address these challenges, we present ShizhenGPT, the first multimodal LLM tailored for TCM. To overcome data scarcity, we curate the largest TCM dataset to date, comprising 100GB+ of text and 200GB+ of multimodal data, including 1.2M images, 200 hours of audio, and physiological signals. ShizhenGPT is pretrained and instruction-tuned to achieve deep TCM knowledge and multimodal reasoning. For evaluation, we collect recent national TCM qualification exams and build a visual benchmark for Medicinal Recognition and Visual Diagnosis. Experiments demonstrate that ShizhenGPT outperforms comparable-scale LLMs and competes with larger proprietary models. Moreover, it leads in TCM visual understanding among existing multimodal LLMs and shows promising results across modalities such as sound, pulse, electronic-nose signals, and vision, paving the way toward more holistic multimodal perception in TCM. We hope that the datasets, models, and methods of this work will inspire further exploration in this field. Code, models, and released data are available at https://github.com/FreedomIntelligence/ShizhenGPT.",
+  "abstractSha256": "7666e3a6bb41db29a199507b4b8424197009cc7f2d3ca9c95b1d95382b617445",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "通用多模态问答",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Junying Chen"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Zhenyang Cai"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Zhiheng Liu"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Yunjin Yang"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Rongsheng Wang"
+    },
+    {
+      "affiliations": [
+        "National Health Data Institute, Shenzhen"
+      ],
+      "name": "Qingying Xiao"
+    },
+    {
+      "affiliations": [
+        "Freedom AI"
+      ],
+      "name": "Xiangyi Feng"
+    },
+    {
+      "affiliations": [
+        "Halmstad University, Sweden"
+      ],
+      "name": "Zhan Su"
+    },
+    {
+      "affiliations": [
+        "Guangdong University of Technology"
+      ],
+      "name": "Jing Guo"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Research Institute of Big Data"
+      ],
+      "name": "Xiang Wan"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen",
+        "National Health Data Institute, Shenzhen"
+      ],
+      "name": "Guangjun Yu"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Haizhou Li"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen",
+        "Shenzhen Research Institute of Big Data"
+      ],
+      "name": "Benyou Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对中医四诊超出纯文本模型且专用数据不足的问题，时珍模型以两阶段预训练加统一信号接口学习百 GB 文本与百万级图像，在近年考试与视觉基准上领先同级并在信号任务上高于随机基线，但仍落后超大专有模型且信号稀缺无临床验证。",
+  "originalTitle": "ShizhenGPT: Towards Multimodal LLMs for Traditional Chinese Medicine",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2037",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2037.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "时珍模型如何用大规模中医数据统一视觉声音脉搏与气味感知",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2037/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8f78c62dec55be5d59f4e4a0ff39060fa3d5ac657bf64c66b4b65113e9f8b0db"
+}

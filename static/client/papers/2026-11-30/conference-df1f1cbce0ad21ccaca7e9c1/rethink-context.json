@@ -1,0 +1,49 @@
+{
+  "abstract": "LLM-based text-to-speech (TTS) models can generate emotionally expressive speech, but how reference emotion is routed through the model and realized in decoded speech remains unclear. We introduce two emotion-sensitive metrics for matched neutral and emotional syntheses—a codec trajectory score and a late residual direction score—and use them to score activation-patching interventions. Under controlled matched-reference conditions, this analysis identifies a sparse source-to-readout component-level circuit: 23–27 attention heads and MLPs per emotion, roughly 5% of the components considered, recover or suppress 74–88% of the late emotion-readout shift on held-out cases. The circuit combines a shared component backbone with emotion-specific components; cross-emotion activation swaps reduce the target readout in 47 of 48 cases. In decoded speech, the same intervention produces consistent changes in pitch, energy, and spectral brightness over 24 matched pairs per emotion. A readout-matched residual-direction baseline produces only 17–27% of the intervention’s pitch effect, showing that internal readout movement alone does not explain the decoded acoustic changes. These results trace a compact causal route from reference-derived prefix information to emotion-relevant properties of generated speech.",
+  "abstractSha256": "1021d93093347d52d1f723bcbf62a8b99144a378e1d494efdf0bdc9467e951bc",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "激活因果干预",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Hongfei Du"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jiacheng Shi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yanfu Zhang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Ashley Gao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文解决参考情绪如何经条件前缀与稀疏注意力头和多层感知器影响语音合成的问题，以配对修补与双读数定位出每种情绪 23 至 27 个部件并在验证集恢复 74 % 至 88 % 读数偏移与一致声学变化，代价是结论仅在单说话人、英文、三种情绪与固定参考的配对条件下成立且全局残差方向只能传递 17 % 至 27 % 音高效应。",
+  "originalTitle": "Tracing a Sparse Emotion-Control Circuit in LLM-Based Text-to-Speech",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.378",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.378.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "稀疏情绪控制环路：从条件前缀到解码语音的因果追踪",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.378/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d81b359219bd6bb6b5bcda44ca7258d5769ab8cb0c30e26e37b8a7f81854e770"
+}

@@ -1,0 +1,85 @@
+{
+  "abstract": "Long-video Omni assistants often fail not by inventing content, but by misbinding real evidence: they hear the right utterance and see the right event, yet attach it to the wrong speaker, moment, or modality. These almost-true errors evade standard video QA because local evidence remains valid, so item-level scoring can reward both a supported claim and its near-counterfactual. We introduce a counterfactual event-binding protocol that constructs paired supported/counterfactual claims from the same audio-visual event evidence and evaluates them by strict-pair accuracy. We instantiate it as OmniHalluc-L, to our knowledge the first benchmark for long-video Omni hallucination, with 3600 single-claim QA items from 638 long-form videos averaging 24.16 minutes and covering 256.87 hours. Under this protocol, open-weight Omni models remain weak at pair-level binding: Qwen2.5-Omni-7B reaches 32.06% and Qwen3-Omni-Instruct reaches 41.55%, versus 76.54% for a closed-source reference. To narrow this gap, we propose MPRC (Modality-Perturbation Reliability Calibration), a frozen-backbone calibrator that combines native confidence with response shifts from selected audio-negative probes. MPRC raises these two models to 36.22% and 51.09%, respectively, and improves target-adapted MCQ accuracy on OmniVideoBench and WorldSense. The code is available at https://github.com/ZexDong/omnihallucL-mprc.",
+  "abstractSha256": "db99c12fb7f3c8e912f32df72da1274c3437ef0cb1ec3a25130a8ffbf836bfa4",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "不确定性估计与校准",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前25%",
+    "score": 7.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "National University of Defense Technology, Changsha, China"
+      ],
+      "name": "Zixuan Dong"
+    },
+    {
+      "affiliations": [
+        "Nanjing University, Nanjing, China"
+      ],
+      "name": "Jiafu Tang"
+    },
+    {
+      "affiliations": [
+        "Nanjing University, Nanjing, China"
+      ],
+      "name": "Zhide Lei"
+    },
+    {
+      "affiliations": [
+        "Nanjing University, Nanjing, China"
+      ],
+      "name": "Zhe Cao"
+    },
+    {
+      "affiliations": [
+        "Nanjing University, Nanjing, China"
+      ],
+      "name": "Zijie Zhang"
+    },
+    {
+      "affiliations": [
+        "Nanjing University, Nanjing, China"
+      ],
+      "name": "Yanghai Wang"
+    },
+    {
+      "affiliations": [
+        "Nanjing University, Nanjing, China"
+      ],
+      "name": "Shihao Li"
+    },
+    {
+      "affiliations": [
+        "National University of Defense Technology, Changsha, China"
+      ],
+      "name": "Xiaodong Wang"
+    },
+    {
+      "affiliations": [
+        "Academy of Military Sciences, Beijing, China"
+      ],
+      "name": "Baoyun Peng"
+    },
+    {
+      "affiliations": [
+        "Nanjing University, Nanjing, China"
+      ],
+      "name": "Jiaheng Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长视频中真实音视频证据被归于错误说话人、时刻与场景的绑定幻觉，本文构建 3,600 条严格成对评测 OmniHalluc-L 并提出冻结骨干的音频扰动校准 MPRC，将 Qwen3-Omni-Instruct 的严格对准确率由 41.55% 提升至 51.09%，代价是需在标注视频折内学习分支与增加分支推理开销且仍远低于闭源参考。",
+  "originalTitle": "OmniHalluc-L: Counterfactual Benchmarking and Modality-Perturbation Calibration for Long-Form Omni Hallucination",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.882",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.882.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "长视频真实证据错误绑定的严格成对评测与音频扰动校准",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.882/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "cd04815ad9c2e4ea6887cff6d5e7c4ff4624f88288584537fc02bc8912c60619"
+}

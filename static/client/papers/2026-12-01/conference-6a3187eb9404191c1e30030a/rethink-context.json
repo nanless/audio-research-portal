@@ -1,0 +1,91 @@
+{
+  "abstract": "Reasoning is now central to modern foundation models, but remains underdeveloped in the audio modality. Unlike text transcripts, audio contains not only words but also vocal cues, background events, and temporal patterns, all of which can be necessary for reliable inference. This survey presents the first dedicated synthesis of audio reasoning in multimodal foundation models. We formulate audio reasoning as reasoning-augmented generation grounded in acoustic evidence, distinguishing it from conventional audio understanding. We then organize existing work around two core settings: Audio-to-Text reasoning, where models infer textual answers from acoustic input, and Audio-to-Speech reasoning, where models reason before or during speech generation under latency constraints. Finally, we summarize evaluation practices and challenges in acoustic grounding, shortcut learning, modality hallucination, and latency-constrained interaction.",
+  "abstractSha256": "b07fc13689ac98524f0e78c9239c4ae0958a943167cbaf12ae17162416ac188c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "综述",
+    "primaryMethod": "文献综述方法",
+    "primaryTask": "音频推理",
+    "rankBucket": "前50%",
+    "score": 6.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Zhihan Guo"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Wenqian Cui"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University"
+      ],
+      "name": "Guan-Ting Lin"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Daxin Tan"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Jingyao Li"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Qiyong Zheng"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Dingdong Wang"
+    },
+    {
+      "affiliations": [
+        "University of Hong Kong"
+      ],
+      "name": "Jing Xiong"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology"
+      ],
+      "name": "Han Shi"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology"
+      ],
+      "name": "Jiaya Jia"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Irwin King"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该文针对转写丢失副语言与环境线索且级联链路延迟大的问题，以推理增强生成为统一形式化组织音频到文本与音频到语音两类工作，并以思维链并非普遍有效且部分基准可被文本捷径解出为关键提醒，指出准确率与延迟权衡及合成数据弱关联是主要代价。",
+  "originalTitle": "A Survey of Audio Reasoning in Audio Foundation Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.349",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.349.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "以声学证据为依据的音频推理综述：从文本作答到实时语音交互",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.349/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a1bf199acf356e7fd573d37a3d0d80eedd74513e7648bf0959a97c06eaa0b4ac"
+}

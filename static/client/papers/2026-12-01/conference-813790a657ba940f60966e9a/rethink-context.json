@@ -1,0 +1,92 @@
+{
+  "abstract": "We introduce OmniInteract, a streaming benchmark for real-time omnimodal large language models evaluated through native online inference over audio-visual streams. Unlike offline video understanding or text-prompted streaming QA, OmniInteract preserves the original audio-visual stream and requires models to process it online, without access to future content. User queries and ambient sounds are embedded in the audio track, requiring models to detect multimodal triggers, decide when to respond, and answer while the stream unfolds. OmniInteract contains 250 videos with 1,430 temporally grounded response slots: 1,062 1Q1A slots across real-time, proactive, and nested scenarios, and 368 1QnA slots for continuous task monitoring and step guidance. Each slot includes a trigger, response window, and target answer. We evaluate response correctness, timing, invalid outputs, interruption handling, and context continuity using Interaction-Aware Quality-Timeliness F1, Interruption Diagnostic Suite, and Nested Chain Completion Score. Experiments show that current models remain weak in streaming interaction, with the best overall IA-QTF1 reaching only 0.368 and the best 1QnA IA-QTF1 only 0.052. Further study on mathematical reasoning in full-duplex settings shows that offline capability does not necessarily transfer to online interaction. Code and datasets will be made publicly accessible at https://github.com/Lucky-Lance/OmniInteract.",
+  "abstractSha256": "3fda0dd9e5f5a9e84edc17c562da31e6bdefc21a6600f97cbb4cc81fa04f5712",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "全双工语音交互",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "CUHK MMLab"
+      ],
+      "name": "Xudong Lu"
+    },
+    {
+      "affiliations": [
+        "SJTU"
+      ],
+      "name": "Xueying Li"
+    },
+    {
+      "affiliations": [
+        "NTU"
+      ],
+      "name": "Annan Wang"
+    },
+    {
+      "affiliations": [
+        "McMaster"
+      ],
+      "name": "Yang Bo"
+    },
+    {
+      "affiliations": [
+        "CityUHK"
+      ],
+      "name": "Jinpeng Chen"
+    },
+    {
+      "affiliations": [
+        "JUFE"
+      ],
+      "name": "Zengliang Li"
+    },
+    {
+      "affiliations": [
+        "SJTU"
+      ],
+      "name": "Nianzu Yang"
+    },
+    {
+      "affiliations": [
+        "CUHK MMLab"
+      ],
+      "name": "Rui Liu"
+    },
+    {
+      "affiliations": [
+        "SJTU"
+      ],
+      "name": "Xue Yang"
+    },
+    {
+      "affiliations": [
+        "JUFE",
+        "JXAIQTC"
+      ],
+      "name": "Jingwen Hou"
+    },
+    {
+      "affiliations": [
+        "CUHK MMLab"
+      ],
+      "name": "Hongsheng Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对离线问答与文本提示流式评测无法检验模型何时开口与如何处理打断嵌套的问题，OmniInteract 以 250 个视频与 1,430 个时间接地槽位及质量及时性联合指标在原生在线重放下评测四款实时模型，发现全部全局最高仅 0.368 且长程监测最高仅 0.052，代价是长程跟踪、嵌套恢复与打断停止控制仍普遍失效",
+  "originalTitle": "OmniInteract: Benchmarking Real-World Streaming Interaction for Real-Time Omnimodal Assistants",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.490",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.490.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "实时全模态助手在连续音视频流中的交互评测",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.490/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "5378d608e94f528f453b848128e1aa70c97216156d16b3618b8f8270646b319d"
+}

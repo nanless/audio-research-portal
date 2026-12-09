@@ -1,0 +1,61 @@
+{
+  "abstract": "Recent automatic speech recognition (ASR) systems increasingly integrate large language models (LLMs) to leverage their semantic knowledge, either externally through logit fusion or internally through warm initialization. However, how to effectively combine these two strategies remains underexplored. In this work, we refine warm-initialized LLM-based ASR models by leveraging their own pre-adaptation base LLMs, focusing on LoRA-adapted settings where the base LLM is preserved. To achieve this, we propose Hybrid Search, a targeted correction strategy motivated by two observations. First, interaction features that characterize the relationship between LLM-based ASR hidden states and base-LLM hidden states provide informative signals about a token’s degree of semantic dependence. Second, selectively refining targeted tokens with high semantic dependence improves ASR performance far beyond naive global LLM-correction methods including rescoring and late fusion. Our analysis suggests that, even after semantic knowledge transfer through warm initialization, LLM-based ASR models can still leverage their base LLM to further improve inference-time performance. Demo: https://huggingface.co/spaces/Splend1dchan/Listen-To-The-Latent",
+  "abstractSha256": "9fe9ca2543c2b05168f6c55934e94404a7dfe49cc5a56dcc170d685543a3e6b2",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "测试时计算扩展",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Carnegie Mellon University"
+      ],
+      "name": "Chan-Jan Hsu"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University"
+      ],
+      "name": "Jaeyeon Kim"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Chao-Han Huck Yang"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University"
+      ],
+      "name": "Shinji Watanabe"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University"
+      ],
+      "name": "Hung-yi Lee"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University"
+      ],
+      "name": "Carlos Busso"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对热启动语音大模型在命名实体等语义依赖词元上识别不足的问题，论文用语音分支与基座分支隐状态间的角度与幅度交互特征选出目标词并仅在目标词上融合基座模型对数概率，在开放榜单上把平均命名实体错误率从 18.29% 降至 17.69% 且词错误率与束搜索相当，代价是约 1.4 倍贪心解码或额外第二遍精修开销。",
+  "originalTitle": "Listen to the Latents: Self-Correcting Speech Recognition in Large Audio Language Models Through Hidden-State Interactions",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1400",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1400.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "监听隐状态实现语音大模型的自校正混合搜索",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1400/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b1fe5249ae848051367dc0f5d105d11c9285b3e7383c6a3de26eb17935e5e647"
+}

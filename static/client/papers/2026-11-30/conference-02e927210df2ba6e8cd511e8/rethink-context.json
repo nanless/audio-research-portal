@@ -1,0 +1,43 @@
+{
+  "abstract": "Current Large Language Models (LLMs) are primarily optimized for written text, often producing outputs that are grammatically correct and helpful yet poorly suited for spoken delivery via Text-to-Speech (TTS). In this work, we study how to make LLMs natively generate TTS-friendly text, which we frame as a preference alignment problem: instead of relying on downstream rewriting modules, we directly align LLMs to generate text optimized for spoken delivery. We introduce two preference datasets spanning different target domains, CORA and Recipe, which contain paired TTS-friendly and TTS-unfriendly responses. We further propose an evaluation suite combining a pattern-based heuristic metric, a TTS→ASR evaluation pipeline, and a MUSHRA listening study with human judges. Our experiments compare the recently proposed Feature-aware Sampling and Tuning (FaST) framework – leveraging interpretable features instead of a black-box reward model – against an array of alignment baselines on the TTS-friendly generation task. Notably, we found that FaST achieves the best overall tradeoff between TTS-friendliness and helpfulness across various settings. We also identified a strong correlation between our different metrics, highlighting the ability to reliably assess TTS-friendliness via an efficient heuristic.",
+  "abstractSha256": "7b249b9ecd19c1d521f14770bd2b3eaae3419b9330994558dbe8f3b46de20253",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "偏好优化",
+    "primaryTask": "朗读友好文本生成",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "NAVER LABS Europe"
+      ],
+      "name": "Thibaut Thonet"
+    },
+    {
+      "affiliations": [
+        "NAVER LABS Europe"
+      ],
+      "name": "Jos Rozen"
+    },
+    {
+      "affiliations": [
+        "NAVER LABS Europe"
+      ],
+      "name": "Laurent Besacier"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对大语言模型书面体输出不适合语音合成朗读的问题，本文构建 CORA 与 Recipe 两套偏好数据并以 40 维可解释特征奖励 FaST 直接对齐生成，在 10 个与 100 个样本下取得朗读友好与有用性的较均衡权衡，代价是回复系统性偏长且验证仅限英语双领域与单款合成器。",
+  "originalTitle": "Ready to Speak: Aligning LLMs for TTS-Friendly Text Generation",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.248",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.248.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "让大模型直接说人话：面向语音合成的友好文本偏好对齐",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.248/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "1a0fff131cea0acfad46f42878fb14b6cb9d3b2afd19687b85155b4c416af8af"
+}

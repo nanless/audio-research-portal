@@ -1,0 +1,43 @@
+{
+  "abstract": "Cantonese lyric writing requires close alignment between lexical tones and melodic pitch. Existing melody-guided lyric generation methods typically rely on symbolic melody to generate lyrics. However, in real songwriting scenarios, melodies are often expressed as raw singing audio or hummed recordings, where pitch is implicit, noisy, and unstructured, making these methods difficult to apply directly. To address this limitation, we propose ARIA, a two-stage audio-driven melody–tone relation modeling framework for Cantonese lyric authoring that generates Cantonese lyrics from singing recordings with provided character-level timestamps. Specifically, we first design a Tri-Stream Relation-Aware Tone Estimator (TRATE) to predict 0243 sequences from timestamped singing audio by modeling multi-stream acoustic cues and relational tonal structure. We then propose a Decoupled Retrieval-Augmented Tone-Conditioned Lyric Generator (DRA-TCLG) to generate fluent lyrics conditioned on predicted tonal plans with retrieval-enhanced lexical guidance. Moreover, we construct a large-scale aligned audio–Jyutping–0243 dataset from real Cantonese singing recordings to support this new task. Experimental results demonstrate that ARIA achieves strong performance in both 0243 prediction and tone-consistent lyric generation, validating the effectiveness of the proposed framework.",
+  "abstractSha256": "65bfbd2dc5d0947da1d083f9fd8ff86b2422a1316f63e0b817e931dfb425345e",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "检索增强",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "name": "Shengyu Li"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "name": "Jinting Wang"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "name": "Li Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对真实创作常从演唱录音而非符号谱开始的粤语填词问题，ARIA 以可编辑 0243 为接口解耦 TRATE 音频到计划估计与 DRA-TCLG 计划到歌词生成，在音频侧以 2.37M 参数取得 0.644 精确匹配率与 0.347 编辑距离，在歌词侧提升声调兼容，但依赖已知字符时槽且第二阶段只实现而不修复错误计划。",
+  "originalTitle": "ARIA: Audio-Driven Melody–Tone Relation Modeling for Cantonese Lyric Authoring",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.695",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.695.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "演唱音频如何经由 0243 中间序列生成粤语歌词",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.695/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6a513f910315224b96a93229924a54bcd5ae889400ce62dc9d87ef71f3cceb10"
+}

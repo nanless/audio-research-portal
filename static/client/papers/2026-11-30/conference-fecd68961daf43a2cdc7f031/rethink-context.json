@@ -1,0 +1,61 @@
+{
+  "abstract": "Cultural understanding in video means more than recognizing what is visible; it requires grasping the symbolic and temporal significance of cultural concepts. We decompose this into three abilities: naming what a concept symbolizes, visually recognizing it on video, and locating its sub-events in time. Existing video-cultural benchmarks tend to test what is seen, collapsing these three abilities into a single score that hides the bottleneck. We introduce the Cultural Moment Benchmark (CMB): 306 expert-curated concepts from seven countries in Southeast Asia across five categories. We evaluate each concept through three stages, one per ability. Given a description, Stage 1 (S1) selects from four candidate concept names, Stage 2 (S2) selects from four candidate video moments, and Stage 3 (S3) predicts the start and end times of the moment in a video. To keep each stage focused on a distinct ability, we use three design choices: semantic-similarity distractors (S1, S2), unlabeled video moments (S2), and free-form localization on a different example video (S3). Across six vision-language models, failure modes vary by ability and modality. i) Even the strongest closed-source models score below 30% when all three stages must be correct; ii) The three abilities do not fully cascade: naming a concept correctly helps half the models recognize it on video, but recognizing it has little effect on locating the sub-event in time; iii) Audio is complementary, redundant, or distracting depending on the concept, more often distracting in non-Latin-script countries; removing both audio and subtitles hurts Games and Music the most. Our 14-rater human study shows that even Expert raters score below chance on concepts from a neighboring country, indicating that CMB requires country-specific cultural knowledge. CMB acts as a diagnostic harness, attributing failures to a specific ability or modality.",
+  "abstractSha256": "f84f6d88b5eb948bd4776f99aa6629aa20dad8c5ab0e11b6ceea6f36779fc1ea",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Singapore Management University"
+      ],
+      "name": "Burak Satar"
+    },
+    {
+      "affiliations": [
+        "Singapore Management University"
+      ],
+      "name": "Zhixin Ma"
+    },
+    {
+      "affiliations": [
+        "Singapore Management University"
+      ],
+      "name": "Cheng Yu-Tong"
+    },
+    {
+      "affiliations": [
+        "UIT, VNU-HCM"
+      ],
+      "name": "Huy Hoang Tran"
+    },
+    {
+      "affiliations": [
+        "Singapore Management University"
+      ],
+      "name": "Phuong Anh Nguyen"
+    },
+    {
+      "affiliations": [
+        "Singapore Management University"
+      ],
+      "name": "Chong-Wah Ngo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对东南亚文化视频理解中命名、识别与定位被单分数掩盖的问题，论文构建 306 个概念的三阶段乘三模式诊断框架，证明最强闭源模型端到端联合得分仍不足 30% 而开源模型仅个位数，且音频在非拉丁文字国家更常起干扰作用，代价是长尾分布与有限消融范围限制了细粒度比较。",
+  "originalTitle": "Cultural Moment Benchmark: Evaluating Video Cultural Reasoning and Grounding in Southeast Asia",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1913",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1913.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "东南亚文化瞬间：命名、识别与定位的三阶段诊断",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1913/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "5a4b5ed1be95b20cb3de4ab4ee5617e7d75ce1a0e201947f2be6bc2c91ad6e72"
+}

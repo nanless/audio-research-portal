@@ -1,0 +1,61 @@
+{
+  "abstract": "While Multimodal Large Language Models (MLLMs) have achieved remarkable progress across diverse tasks, they suffer from hallucinations where generated outputs contradict or misrepresent input semantics. Existing research typically addresses hallucination detection within a single modality or task type, limiting generalizability. We introduce OmniHallu, a unified hallucination detection framework spanning both comprehension and generation tasks across image, video, and audio modalities. We contribute OmniHallu-Bench, a 10,000-sample benchmark with claim-level human annotations covering six cross-modal tasks: image-to-text (I2T), video-to-text (V2T), audio-to-text (A2T), text-to-image (T2I), text-to-video (T2V), and text-to-audio (T2A). Our multi-agent architecture decomposes model outputs into atomic claims, verifies them through modality-specific experts, and aggregates evidence via structured reasoning. We further propose a preference-optimized trainable verifier that approximates the multi-agent decision boundary, reducing expert calls by 66% with minimal performance loss. Extensive experiments reveal a consistent modality-dependent performance gradient and provide fine-grained insights into cross-modal hallucination patterns.",
+  "abstractSha256": "1e270be0eebb204ff05947619d81ea13ca5b004c5637bad98a34187d65f2f414",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "音频字幕生成",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The University of Manchester"
+      ],
+      "name": "Jianjiang Yang"
+    },
+    {
+      "affiliations": [
+        "The University of Hong Kong"
+      ],
+      "name": "LI Peihang"
+    },
+    {
+      "affiliations": [
+        "Huazhong University of Science and Technology"
+      ],
+      "name": "Shanqing Xu"
+    },
+    {
+      "affiliations": [
+        "Huazhong University of Science and Technology"
+      ],
+      "name": "Mengchen Qian"
+    },
+    {
+      "affiliations": [
+        "Shanghai Academy of Educational Sciences"
+      ],
+      "name": "Lu Zhang"
+    },
+    {
+      "affiliations": [
+        "National University of Singapore"
+      ],
+      "name": "Meng Luo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以 10,000 个样本的声明级基准对比六个跨模态任务，提出分解验证聚合的多专家框架与偏好优化的轻量验证器，实验证实图像易视频中音频难的梯度与分解的关键作用，但结论依赖强推理模型与专家生态并带来调用成本。",
+  "originalTitle": "OmniHallu: Unified Hallucination Detection for Cross-Modal Comprehension and Generation in Multimodal Large Language Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.644",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.644.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "统一检测跨模态理解与生成的声明级幻觉",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.644/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "81492c89ca8e4ee64b9eb3e78563ef7ad52ac082271db28e159daba2f2236376"
+}

@@ -1,0 +1,49 @@
+{
+  "abstract": "Automated pronunciation assessment predicts pronunciation quality at the phone, word, and utterance levels. Recent joint models use both canonical and realized phone representations, but their mismatch is often encoded implicitly rather than preserved as a separate scoring path. This makes it difficult to trace how local phone errors affect word- and utterance-level scores. We propose HiGraph, which explicitly computes canonical-realized mismatch and propagates it through a hierarchical phone-to-word-to-utterance graph. This creates a structured discrepancy path from phone-level mismatch evidence to higher-level score representations. Under the same pipeline as our reproduced HMamba baseline, HiGraph improves word stress and utterance completeness on SpeechOcean762 (SO762). The learned word-level trace score also aligns with mispronunciation detection and diagnosis (MDD) ground truth. When words are ranked by this trace score, the top-ranked word contains a true mispronunciation in 81.5% of test utterances, and at least one of the top two words does so in 93.8% of test utterances. These results show that explicit discrepancy propagation can improve selected assessment dimensions while supporting feedback localization grounded in annotated mispronunciations.",
+  "abstractSha256": "60918b9a94541c44bfb1ba73d5f21bbfa4b1ed4bc593985c75d1cf918e928ee9",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "图神经网络",
+    "primaryTask": "发音评估",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, Korea University, Republic of Korea"
+      ],
+      "name": "Hyunku Kang"
+    },
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, Korea University, Republic of Korea"
+      ],
+      "name": "Eunseo Choi"
+    },
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, Korea University, Republic of Korea"
+      ],
+      "name": "Ireh Kim"
+    },
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, Korea University, Republic of Korea"
+      ],
+      "name": "Chanwoo Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "HiGraph 通过显式计算典型与实现差异并经音素到单词再到话语图传播，在相同流程下将复现 HMamba 的单词重读从 0.327 提升至 0.371、话语完整度从 0.248 提升至 0.339，并以前两名 93.8% 的定位命中率支持反馈定位，代价是参数量增至 5.26M 与推理延迟增至 7.84 ms 且增益集中在特定维度。",
+  "originalTitle": "HiGraph: Explicit Discrepancy Reasoning with Hierarchical Graph Propagation for Joint Pronunciation Assessment",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1060",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1060.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "显式差异推理如何让发音评分可追溯",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1060/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "fad93d1e741b6817738279b30790d47d79d0d103eafed03dc5089d4740a5691c"
+}

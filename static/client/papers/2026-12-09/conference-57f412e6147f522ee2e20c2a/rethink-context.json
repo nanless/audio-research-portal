@@ -1,0 +1,85 @@
+{
+  "abstract": "Speech translation for low-resource languages is constrained by the scarcity of high-quality parallel speech data, which is particularly pronounced in African linguistic contexts. To address this, we introduce , a parallel speech translation dataset covering Igbo, Hausa, , and Nigerian Pidgin paired with English. The dataset contains more than 40 hours of speech per language and includes several speaker and accent variations to reflect realistic settings. Using NaijaS2ST, we benchmark cascaded, end-to-end (E2E), and AudioLLM-based approaches across bidirectional translation directions (XX↔English). Our results show that few-shot audio LLMs are more effective than cascaded and E2E methods finetuned for speech-to-text translation. For speech-to-speech translation, however, cascaded and audio LLM paradigms perform comparatively, highlighting the need for stronger task-specific models. offers a strong foundation towards advancing research on low-resource multilingual speech translation. We open source the dataset here: NaijaS2ST Huggingface Dataset; and the code here: NaijaS2ST Code.",
+  "abstractSha256": "a56a6baedfed7ba9b4d46400c4bd1b17c5b571275560ecc13e7e79d60fbdf84e",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音到语音翻译",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Marie Maltais"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yejin Jeon"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Min Ma"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Shamsuddeen Hassan Muhammad"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Idris Abdulmumin"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Maryam Ibrahim Mukhtar"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Daud Abolade"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Okepefi Joel Monday"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Johnson Sewedo Okepefi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "David Ifeoluwa Adelani"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "NaijaS2ST 以约 6,000 句 284 人约 269 小时多口音平行语音对比级联端到端与音频大模型，少样本 Gemini 3.1 在双向语音到文本与语音到语音均最强但依赖离线大模型推理与多指标人工并用，冗长释义与内容词漂移构成主要代价。",
+  "originalTitle": "NaijaS2ST: A Multi-Accent Benchmark for Speech-to-Speech Translation in Low-Resource Nigerian Languages",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.665",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.665.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多口音低资源语音翻译基准如何比较三类系统",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.665/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8c9a77ab23ff74e3bebfbf86c3622a26eb02ca2713d521702c9a51dc8c247a88"
+}

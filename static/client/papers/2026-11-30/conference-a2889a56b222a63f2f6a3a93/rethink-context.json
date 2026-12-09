@@ -1,0 +1,50 @@
+{
+  "abstract": "Full-duplex spoken dialogue models can listen and speak simultaneously, making them a promising architecture for natural conversation. However, current models are trained solely with supervised learning through token-level likelihood maximization, which does not directly optimize interaction-level behaviors, causing interactivity issues such as excessive silence and ill-timed turn-taking. Recent work has applied reinforcement learning (RL) to improve interactivity, but existing methods address only a limited set of interactive behaviors in their rewards. In this work, we propose a post-training alignment method that comprehensively improves the interactivity of full-duplex spoken dialogue models through RL. We address the four canonical axes of interactivity: pause handling, turn-taking, backchanneling, and user interruption. For each axis, we extract short audio segments from human conversation corpora and optimize the model with axis-specific reward functions. An extra LLM-based reward for response quality prevents semantic degradation. We apply our method to two open-source models, Moshi and PersonaPlex, demonstrating consistent improvements in interactivity on both offline evaluation with pre-recorded audio and real-time multi-turn dialogue evaluation.",
+  "abstractSha256": "6e77cdbcfb8fe56f5b5fdaa917b20c42535ca5eccd30045c0ebc60f512303dc9",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "全双工语音交互",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Kyutai, Paris, France"
+      ],
+      "name": "Atsumoto Ohashi"
+    },
+    {
+      "affiliations": [
+        "Gradium, Paris, France"
+      ],
+      "name": "Neil Zeghidour"
+    },
+    {
+      "affiliations": [
+        "Kyutai, Paris, France",
+        "Gradium, Paris, France"
+      ],
+      "name": "Alexandre Défossez"
+    },
+    {
+      "affiliations": [
+        "Gradium, Paris, France"
+      ],
+      "name": "Eugene Kharitonov"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对全双工模型停顿误抢与接话迟延难以兼顾的问题，本文从人类对话切出四类短片段并用轴专用规则奖励加语义奖励做分组优化，在 Moshi 与 PersonaPlex 上实现静态四轴与动态多轮同时改善且人工总体偏好达 67% ，代价是规则阈值需人工设计且闲聊语料可能弱化安全拒绝。",
+  "originalTitle": "Multi-Faceted Interactivity Alignment in Full-Duplex Speech Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2331",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2331.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多轴奖励强化学习同时改善全双工语音对话的停顿接话与附和打断",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2331/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "74a4171779c7fc3db87e98bb08c0186b411a333901c3534a89ac8cc8b03b4200"
+}

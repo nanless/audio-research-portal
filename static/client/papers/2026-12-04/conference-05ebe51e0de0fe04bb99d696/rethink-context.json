@@ -1,0 +1,49 @@
+{
+  "abstract": "Speech is a primary communication interface for humans, and thus a crucial modality for large language models (LLMs). Despite this, the vast majority of open speech-capable LLMs are developed for and evaluated on a small set of <20 high-resource languages, adding to the already massive inequity of modern language technology. Massively multilingual speech understanding is primarily hindered by the limited amounts of speech training data for most languages and tasks. For the lion’s share of the world’s languages, speech datasets for tasks other than automatic speech recognition (ASR) simply do not exist. In this work, we bypass the sparsity of task-specific speech data by leveraging text – much more available for many languages – to enable an LLM to understand speech input. Our approach, dubbed Text4Speech, leverages state-of-the-art multilingual pre-aligned text and speech encoders: we first align the multilingual text encoder to an LLM using abundant text data and then further align the speech encoder to the LLM using a limited amount of speech. In both steps, we train the alignment parameters via self-distillation on the LLM. Our evaluation on three multilingual speech understanding benchmarks that encompass 90 languages renders Text4Speech highly effective, yielding average improvements of up to 6% on Fleurs-SIB over a very strong ASR-based cascade baseline. Crucially, we show that our text-based alignment unlocks a highly sample-efficient alignment of the speech encoder to the LLM.",
+  "abstractSha256": "2e30775a37f55ab3c248ac8db1d941e7b683b22ff8658289546a296b15b86ee1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "口语理解",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Cambridge"
+      ],
+      "name": "Hannah Sterz"
+    },
+    {
+      "affiliations": [
+        "University of Cambridge"
+      ],
+      "name": "Anna Korhonen"
+    },
+    {
+      "affiliations": [
+        "University of Cambridge"
+      ],
+      "name": "Ivan Vulić"
+    },
+    {
+      "affiliations": [
+        "University of Würzburg"
+      ],
+      "name": "Goran Glavaš"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多数语言缺少任务语音数据的困境，文本驱动两阶段对齐先用大规模多语文本把预对齐文本编码器接入大语言模型，再用仅 10 种语言的少量语音微调同一适配器，其中约 500 条时问答仍明显低于级联而约 1,000 条才与级联相当，约 1,000 条达到文本翻译上限而 2,000 到 10,000 条收益递减，在 90 种语言的分类与问答上超越同基座级联与同尺寸公开语音模型，而翻译与高资源问答仍受限于基座模型与转写质量。",
+  "originalTitle": "Text4Speech: Text-Driven Training for Massively Multilingual Speech Understanding",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2427",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2427.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "文本驱动的大规模多语语音理解：先用伪语音对齐再用极少语音弥合差异",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2427/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e004881fb910f5bbf9812072c21243eb9db89485d905db9cb82020148a941a50"
+}

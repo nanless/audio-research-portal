@@ -1,0 +1,61 @@
+{
+  "abstract": "Current TTS systems typically rely on open-loop, single-pass generation and can produce sporadic local prosodic defects, such as misplaced stress, unnatural pauses, or flattened intonation, that utterance-level metrics often fail to expose. We present LoopTTS, a judge-guided Filter-Judge-Refiner framework for recovering low-quality TTS outputs diagnosed by an AudioLLM. Given an initial utterance from a base TTS model, an AudioLLM Judge identifies salient prosodic issues and generates structured refine instructions; a Refiner, our fine-grained instruction-following TTS model, then performs guided expressive re-synthesis conditioned on the initial utterance, target text, and instruction. To train the Refiner, we construct Refiner-DB, a 42K-example AudioLLM-annotated dataset with word-level prosodic weak supervision. Human evaluation on diagnosed low-quality utterances shows that LoopTTS can detect perceptually salient errors and correct them with the Refiner, outperforming raw generated audio and practical open-loop re-generation baselines in recovery quality. The Refiner also demonstrates stronger instruction-following ability for stress and pause control in targeted prosody modification. LoopTTS is available at https://github.com/Pooookeman/LoopTTS.",
+  "abstractSha256": "84b4b44e0119ceeb56ad5d65efd6e9dce6984e97b70ec72fc802b0b6e121ffb4",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "指令微调",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Zeyang Song"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Tianchi Liu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Tianrui Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Chenglin Xu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Steven Y. Guo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Haizhou Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对单次开环合成偶发的词级重音与停顿缺陷， LOOPTTS 以过滤评价修正三阶段与位置感知修正器实现有界修复，在被标记子集人工听测与三千句客观规模上优于无目标重生成，代价是表现力提升伴随说话人相似度下降且结论限于离线英语子集。",
+  "originalTitle": "Diagnose, Then Refine: A Closed-Loop TTS System with AudioLLM-guided Correction",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1229",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1229.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "先诊断再修正的闭环语音合成如何修复局部韵律缺陷",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1229/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "1358fec7f7de4edb2a9a565cf47b3f27405ec2d3de759351329e50dc97bbecd3"
+}

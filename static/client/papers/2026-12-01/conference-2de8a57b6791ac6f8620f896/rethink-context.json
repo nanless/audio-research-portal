@@ -1,0 +1,43 @@
+{
+  "abstract": "Transformer-based speech models have recently been shown to perform well under impoverished and ambiguous supervision, a setting motivated by poverty-of-the-stimulus arguments, yet their learning dynamics remain unclear. In this work, we study this question with wav2vec2.0 on Mandarin tone classification, using 70 scale–noise configurations, capacity interventions, and perturbation probes to examine the dynamics of abstraction-consistent generalization and exception memorization, yielding representative regimes of Robust Generalization, Abrupt Transition, and High-noise Collapse. We find a consistent abstraction–exception trajectory: when phonological recovery is possible, the model first exhibits phonologically abstraction-consistent behavior and only later fits corrupted labels as empirical exceptions. Capacity analyses show that this trajectory is not merely a large-model artifact: it persists under truncated Transformer encoders, while acoustic rank compression modulates but does not selectively separate abstraction from exception memorization. Finally, acoustic perturbations show different local robustness: abstraction-consistent predictions remain stable under stronger waveform perturbations, whereas fitted exceptions behave as fragile local overrides on top of the broader abstraction-consistent behavior.",
+  "abstractSha256": "a84d04a78bdfc74613c34ded7a6eac8d641d0b032b8574c93ced8ab8a7f4495b",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Science and Technology of China"
+      ],
+      "name": "Yi Yang"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China"
+      ],
+      "name": "Yiming Wang"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China"
+      ],
+      "name": "Jiahong Yuan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以普通话声调分类模拟刺激贫乏条件，用 7 × 10 规模噪声网格、容量干预与声学扰动探针揭示先恢复抽象后记忆例外的时序，并在重噪声与压缩下付出泛化下降的代价。",
+  "originalTitle": "Phonological Abstraction and Exception Memorization in Noisy Tone Learning",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1693",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1693.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "噪声声调学习中抽象恢复与例外记忆的动态",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1693/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a9ddc4e335f46c4dce4c08b879f4906d2de55ea3f3c787a5e3b413ff712ec063"
+}

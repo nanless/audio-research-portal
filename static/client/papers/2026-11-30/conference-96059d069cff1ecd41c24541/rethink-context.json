@@ -1,0 +1,37 @@
+{
+  "abstract": "NE-MultiSpeech is a large-scale transcribed multilingual speech corpus covering eight indigenous and regional languages of Northeast India: Khasi, Garo, Mizo, Nagamese, Kokborok, Assamese, Wancho, and Chakma. The corpus combines 124 hours of newly collected, speaker-compensated proprietary recordings across five languages with curated subsets from the Vaani dataset (Pulikodan et al., 2026), totalling approximately 267 hours of transcribed speech across three language families. We fine-tune Whisper-medium on NE-MultiSpeech and establish a systematic automatic speech recognition (ASR) benchmark across all eight languages, achieving an overall word error rate (WER) of 35.53% over 8,099 test utterances jointly, outperforming both Whisper-large-v3 zero-shot (136–194% WER) and MMS-1B zero-shot (42–116% WER) by a large margin. We validate our proxy-language-token strategy for unsupported languages with per-language ablations on four Tibeto-Burman languages, confirming that family-matched proxies consistently outperform mismatched alternatives. We additionally introduce NE-SpeechEmbed, a dual-encoder speech-text retrieval model trained on 73,476 speech-text pairs via InfoNCE contrastive learning, evaluated on the full candidate pool (~1,000 per language) and outperforming CLAP zero-shot across all eight languages and all metrics. Probing the fine-tuned encoder with t-SNE reveals language-family-aligned clustering tendencies without explicit family supervision, supported by a quantitative silhouette score (0.44 language-level, 0.11 family-level). All models, data splits, and utterance IDs are released under CC-BY-4.0; proprietary audio is freely available via an automated access request, used only for usage tracking.",
+  "abstractSha256": "20f74e7de9540d9dec5ff2c74bf600e25703c531fa6e1558283e7c61a9b39101",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "SFT",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "MWire Labs, Meghalaya, India"
+      ],
+      "name": "Badal Nyalang"
+    },
+    {
+      "affiliations": [
+        "University of Michigan, Ann Arbor, USA"
+      ],
+      "name": "Angana Borah"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对印度东北部 8 种极低资源语言缺乏统一语料的问题，论文构建约 267 小时混合语料并联合微调 Whisper-medium，使总体 WER 从 162.69% 降至 35.53%，同时以冻结编码器加投影层的检索模型在全库规模超越 CLAP，但绝对召回仍很低且高 WER 语言依然困难。",
+  "originalTitle": "NE-MultiSpeech: A Multilingual Speech Corpus and ASR Benchmark for Northeast Indian Languages",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2471",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2471.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "印度东北部 8 种语言的语音语料与识别检索基线",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2471/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "67f85270559ae56c178b3469c13aa1d12e8c079810e3824adf1e4890c457d454"
+}

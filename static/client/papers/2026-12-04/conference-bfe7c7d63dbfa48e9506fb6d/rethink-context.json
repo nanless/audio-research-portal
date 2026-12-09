@@ -1,0 +1,43 @@
+{
+  "abstract": "Whisper exposes speech through a fixed 1500-token encoder interface, now a default representation for ASR decoders and Whisper-based speech language models (SpeechLMs), yet its redundancy remains largely unexamined. We propose stride-k subsampling, a deterministic indexing operation that retains every k-th token after the convolutional stem or encoder transformer. Across five Whisper scales, k=2 preserves baseline WER at both positions, with CKA attributing this stability to acoustic overlap at the stem and attention-induced redistribution at the encoder output. Applying stride-2 at both positions cuts audio tokens by 75% and total GFLOPs by 52–58%, with small WER costs on most ASR benchmarks and larger costs on harder ones. The same configuration extends to three Whisper-based SpeechLMs, yielding modest accuracy drops on stronger baselines and larger drops on weaker ones, while reducing end-to-end latency by 19.6–27.4%. Requiring no training or auxiliary computation, stride-k subsampling suggests that the standard Whisper audio-token interface is over-provisioned for many downstream uses.",
+  "abstractSha256": "e6d42df46d059bb18d4ee66aef3302b7ad52b2f056cc251d87ca75d2ddfc74f2",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, Chung-Ang University, Seoul, Republic of Korea"
+      ],
+      "name": "Chanhee Cho"
+    },
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, Chung-Ang University, Seoul, Republic of Korea"
+      ],
+      "name": "Junhyuk Choi"
+    },
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, Chung-Ang University, Seoul, Republic of Korea"
+      ],
+      "name": "Bugeun Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文提出步长 k 隔点采样，在卷积主干后与编码器后保留每第 k 个词元，复合步长 2 将音频词元减少 75% 并降低总计算量约五成，代价集中在困难声学条件与细粒度时间感知任务上。",
+  "originalTitle": "Stride-k Subsampling: Train-Free Audio Token Reduction for Whisper",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1608",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1608.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "隔一取一的无训练压缩：Whisper 音频词元缩减",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1608/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4b5d9f36771a0488ef4dce2151b55850c39f3cb676ca6fa0a956dbacc2d106bb"
+}

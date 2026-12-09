@@ -1,0 +1,55 @@
+{
+  "abstract": "While it is well-established that prosody carries crucial cues for syntactic structure, the degree and nature of correspondence between these two domains remains contested. We investigate the syntax-prosody interface through an information-theoretic lens, quantifying the interaction between prosodic features and syntactic representations as their mutual information. We provide a general-purpose framework for estimating this quantity over large speech-text corpora using multimodal language models. Our framework is structure-agnostic and modular, insofar as it can be used to measure the contributions of individual prosodic features or components of structure. We evaluate the syntax-prosody relationship for two features (word duration and inter-word pauses) across two domains–read audiobooks and spontaneous conversations–both in English. Our results demonstrate that prosody contains measurable syntactic information, with prosodic features reducing syntactic uncertainty in spontaneous conversations by up to 10.2%. Our findings offer new empirical support for several theoretical accounts of the syntax-prosody interface.",
+  "abstractSha256": "b213dabbddf37be0710dd7c5a12df70e9b90bb92a332cc8511fb24f86cd0f3ab",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "口语理解",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Georgetown University"
+      ],
+      "name": "Junghyun Min"
+    },
+    {
+      "affiliations": [
+        "UC San Diego"
+      ],
+      "name": "Alex Warstadt"
+    },
+    {
+      "affiliations": [
+        "MIT"
+      ],
+      "name": "Tamar I Regev"
+    },
+    {
+      "affiliations": [
+        "ETH Zürich"
+      ],
+      "name": "Tiago Pimentel"
+    },
+    {
+      "affiliations": [
+        "Georgetown University"
+      ],
+      "name": "Ethan Gotlieb Wilcox"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以互信息度量韵律降低句法不确定性的程度，用文本与韵律条件编码解码器估计熵，在朗读与自发英语语体中发现时长与停顿最高降低约 10.2% 不确定性且集中于边界，但控制词语后增量接近零，代价是估计有偏且仅覆盖两种特征与英语。",
+  "originalTitle": "Using Prosody to Predict Syntactic Structure",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1761",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1761.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "韵律如何预测句法结构：基于互信息的大规模实证",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1761/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "3ce631c81a51c39dbec4bdea50e4f43547d8a39dacbb1fffc66f352dee5a39c8"
+}

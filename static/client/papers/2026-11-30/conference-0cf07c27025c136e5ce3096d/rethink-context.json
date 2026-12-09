@@ -1,0 +1,133 @@
+{
+  "abstract": "Speech is essential for realistic role-playing, yet existing work on role-playing agents largely centers on text, leaving Speech Role-Playing Agents (SRPAs) underexplored and without systematic evaluation. We introduce SpeechRole, a unified framework for developing and assessing SRPAs. SpeechRole-Data contains 98 roles and 111k speech-to-speech conversations with rich timbre and prosodic variation, providing large-scale resources for training SRPAs. SpeechRole-Eval offers a multidimensional benchmark that directly evaluates generated speech, preserving paralinguistic cues and measuring interaction ability, speech expressiveness, and role-playing fidelity. Experiments show that end-to-end SRPAs such as GPT-4o Audio achieve strong fluency and naturalness, but remain limited in prosody consistency and emotion appropriateness. Current open-source end-to-end models exhibit clear performance gaps, particularly in interaction ability and role-playing fidelity, while several cascaded systems achieve relatively stable performance on these dimensions. Furthermore, role-specific training can further improve the role-playing capabilities of end-to-end SRPAs.",
+  "abstractSha256": "c55162fc428910ede7eaa9885a6eef0c704d19412042c2238a266772994adaba",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Changhao Jiang"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Jiajun Sun"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Yifei Cao"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Jiabao Zhuang"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Xinmeng Che"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Hui Li"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Xiaoran Fan"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Ming Zhang"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Junjie Ye"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Shihan Dou"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Zhiheng Xi"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Jingqi Tong"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Yilong Wu"
+    },
+    {
+      "affiliations": [
+        "IEIT Systems Co., Ltd."
+      ],
+      "name": "Baoyu Fan"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Tao Ji"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Tao Gui"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Qi Zhang"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Xuanjing Huang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对语音到语音角色扮演缺乏大规模数据与保留副语言信息的评测这一问题，构建 98 个角色约 111,000 段合成对话与三维八指标成对参照评测，证明近期端到端系统已接近级联系统但韵律与情感仍弱，而基于 Qwen2.5-Omni 的角色微调可提升已知与未知角色表现，结论仅在合成参照与受控对比条件下成立。",
+  "originalTitle": "SpeechRole: A Large-Scale Dataset and Benchmark for Evaluating Speech Role-Playing Agents",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2196",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2196.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语音角色扮演需要怎样的数据与评测",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2196/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "c93e35026ad42e7561786180ec3cbc353272a69a4a50e1bd45a85f6cc7243e44"
+}

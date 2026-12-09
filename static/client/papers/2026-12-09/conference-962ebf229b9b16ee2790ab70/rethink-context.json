@@ -1,0 +1,49 @@
+{
+  "abstract": "Unified multimodal embedding spaces have become the standard interface for cross-modal retrieval and multimodal RAG, and recent audio-video-text (AVT) encoders extend this setting to three modalities. Such encoders can produce a joint (T, V, A) embedding whenever all three modalities are available, but standard pairwise InfoNCE objectives leave this signal unused during training. We close this gap with fusion-as-teacher distillation, which treats a stop-gradient copy of the fused embedding as a teacher signal for the single-modal embedding, paired with a Tuple-InfoNCE term that supervises the fused embedding directly. We instantiate this objective as OmniRetriever-7B. Across six zero-shot retrieval benchmarks, OmniRetriever-7B reaches R@1 of 19.14 on Clotho text-to-audio and 47.60 on MSR-VTT text-to-video. To stress-test joint representations, we further release OmniRetriever-Bench, a 12-direction AVT retrieval benchmark totaling 3,782 triples; on it OmniRetriever-7B attains AVG-all 34.84, improving over the best prior open-source AVT method by +8.03. Model weights, datasets, and code are released.",
+  "abstractSha256": "d5086427d1f0f6f81ee9a4e9ab7f1762eef547a03d4a5123c5e24b196b18c206",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "统一多模态检索",
+    "rankBucket": "前50%",
+    "score": 7.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Memories.ai Research"
+      ],
+      "name": "Yunze Liu"
+    },
+    {
+      "affiliations": [
+        "Memories.ai Research"
+      ],
+      "name": "Chi-Hao Wu"
+    },
+    {
+      "affiliations": [
+        "Memories.ai Research"
+      ],
+      "name": "Enmin Zhou"
+    },
+    {
+      "affiliations": [
+        "Memories.ai Research"
+      ],
+      "name": "Junxiao Shen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对统一音频视频文本编码器只用成对对比而闲置联合前向的问题，论文以融合即教师蒸馏加元组对比补上联合监督，在 6 项标准零样本评测与 3,782 个三元组的 12 方向自建池上取得 34.84 的平均 R@1，代价是每步多做联合前向与增强视图编码并依赖短片段采样与后验压缩评估。",
+  "originalTitle": "OmniRetriever: Any-to-Any Audio-Video-Text Retrieval via Fusion-as-Teacher Distillation",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.541",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.541.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "把闲置的联合嵌入变成教师信号的任意方向音频视频文本检索",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.541/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d0f5564989e226075a94520fac72a37597bc6107863c69fd850e17794274784e"
+}

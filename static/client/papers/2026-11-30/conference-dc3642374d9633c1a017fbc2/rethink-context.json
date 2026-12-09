@@ -1,0 +1,109 @@
+{
+  "abstract": "Previous work links Major Depressive Disorder (MDD) to linguistic and paralinguistic speech patterns, highlighting speech analysis as a potential diagnostic tool for remote monitoring or clinical decision support (CDS) systems. Recent attempts to build MDD diagnostic models primarily rely on the English (E-)DAIC corpus. Despite promising results, these works rarely evaluate cross-corpus generalization and rely on self-reported questionnaires, limiting their clinical utility. We introduce a new, clinically validated German corpus, EmpkinS-EKSpression, of semi-structured diagnostic interviews to test the reliability of spoken language-based measures of MDD. Our model achieves an F1-score of 0.86 on the EmpkinS-EKSpression dataset and 0.74 on E-DAIC via zero-shot cross-corpus transfer, suggesting that MDD detection models can generalize across corpora and languages despite differences in interview format and ground truth definition, supporting further development of CDS systems.",
+  "abstractSha256": "3d6bcf9d2c3817067ac3ff44745885a1eaff80f208b4a1510ce736128e719442",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "会话抑郁风险筛查",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Munich Center for Machine Learning"
+      ],
+      "name": "Misha Sadeghi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Phuc Truong Loc Nguyen"
+    },
+    {
+      "affiliations": [
+        "Munich Center for Machine Learning",
+        "Chair of Health Informatics, Department of Clinical Medicine, TUM University Hospital"
+      ],
+      "name": "Andreas Triantafyllopoulos"
+    },
+    {
+      "affiliations": [
+        "Munich Center for Machine Learning"
+      ],
+      "name": "Mahdis Habibpour"
+    },
+    {
+      "affiliations": [
+        "Munich Center for Machine Learning"
+      ],
+      "name": "Robert Richer"
+    },
+    {
+      "affiliations": [
+        "Chair of Clinical Psychology and Psychotherapy, Friedrich-Alexander-Universität Erlangen-Nürnberg"
+      ],
+      "name": "Lydia Helene Rupp"
+    },
+    {
+      "affiliations": [
+        "Chair of Clinical Psychology and Psychotherapy, Friedrich-Alexander-Universität Erlangen-Nürnberg"
+      ],
+      "name": "Lena Schindler-Gmelch"
+    },
+    {
+      "affiliations": [
+        "Chair of Clinical Psychology and Psychotherapy, Friedrich-Alexander-Universität Erlangen-Nürnberg"
+      ],
+      "name": "Marie Keinert"
+    },
+    {
+      "affiliations": [
+        "Chair of Clinical Psychology and Psychotherapy, Friedrich-Alexander-Universität Erlangen-Nürnberg"
+      ],
+      "name": "Malin Hager"
+    },
+    {
+      "affiliations": [
+        "Munich Center for Machine Learning",
+        "Chair of Health Informatics, Department of Clinical Medicine, TUM University Hospital",
+        "Munich Data Science Institute",
+        "Group on Language, Audio, & Music, Imperial College London"
+      ],
+      "name": "Björn Schuller"
+    },
+    {
+      "affiliations": [
+        "Chair of Visual Computing, Friedrich-Alexander-Universität Erlangen-Nürnberg"
+      ],
+      "name": "Bernhard Egger"
+    },
+    {
+      "affiliations": [
+        "Chair of Clinical Psychology and Psychotherapy, Friedrich-Alexander-Universität Erlangen-Nürnberg"
+      ],
+      "name": "Matthias Berking"
+    },
+    {
+      "affiliations": [
+        "Munich Center for Machine Learning",
+        "Chair of AI-supported Therapy Decisions, Ludwig-Maximilian University",
+        "Translational Digital Health Group, Institute of AI for Health, Helmholtz Munich"
+      ],
+      "name": "Bjoern Eskofier"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对仅依赖英语 E-DAIC 与自评阈值的抑郁检测难以跨语料泛化的问题，本文构建以 SCID-5-CV 为金标准的德语 EKSpression 语料并提出 Llama 双流文本加 Wav2Vec 2.0 与 eGeMAPS 声学的早期融合流程，在 EKSpression 域内取得抑郁类 F1 为 0.86 并在 E-DAIC 零样本迁移中前向平均 F1 为 0.77 ，代价是声学几乎无增益且反向迁移仅 0.60 。",
+  "originalTitle": "Cross-Corpus Depression Detection in Semi-Structured Clinical Interviews",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2663",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2663.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "临床访谈语音与文本如何支撑抑郁的跨语料检测",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2663/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f230644bca0e6c0087cc4793cb4e08eb7332730c3205bde71fa8d4ead2e81780"
+}

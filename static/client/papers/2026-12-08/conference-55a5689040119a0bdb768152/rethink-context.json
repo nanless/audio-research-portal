@@ -1,0 +1,74 @@
+{
+  "abstract": "Recent progress in Omni-models has yielded strong performance on benchmarks focused on static observations. However, their ability to maintain spatiotemporal continuity when predicting coherent future states from previous context remains underexplored. We address this by formulating Next Scene Prediction (NSP) as a diagnostic task for assessing multimodal near-future state prediction, requiring models to anticipate the immediate future from a given context. We introduce OmniNSP, a benchmark evaluating causal and cross-modal coherence across physical, logical, and social dynamics. Unlike prior tasks that often rely on textual or discriminative proxies, OmniNSP asks models to express predicted future states through text-mediated visual and speech synthesis. Our analysis shows that current Omni-models can produce plausible textual forecasts while still failing to preserve future-state consistency in generated outputs. A frozen-generator control substantially narrows cross-model visual-consistency gaps, attributing much of the original system-level difference to model-specific realization stacks rather than textual foresight alone. A modality-input ablation further shows that audio provides complementary predictive cues beyond vision, with the largest gains for logical transitions and contexts with informative speech. These results position OmniNSP as a diagnostic of both near-future prediction and the preservation of predicted state through multimodal realization.",
+  "abstractSha256": "8ec0d5bb2a4743a4e6b52738fce5cce38e35096fd71e69431c43b80e17f8c3c8",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Seoul National University"
+      ],
+      "name": "Junyeob Kim"
+    },
+    {
+      "affiliations": [
+        "KAIST AI"
+      ],
+      "name": "Jihwan Kim"
+    },
+    {
+      "affiliations": [
+        "Seoul National University"
+      ],
+      "name": "Minha Jhang"
+    },
+    {
+      "affiliations": [
+        "NAVER Cloud"
+      ],
+      "name": "Sungwook Jeon"
+    },
+    {
+      "affiliations": [
+        "NAVER Cloud"
+      ],
+      "name": "Hwiyeol Jo"
+    },
+    {
+      "affiliations": [
+        "KAIST AI",
+        "NAVER Cloud"
+      ],
+      "name": "Jeonghoon Kim"
+    },
+    {
+      "affiliations": [
+        "Seoul National University"
+      ],
+      "name": "Sang-goo Lee"
+    },
+    {
+      "affiliations": [
+        "NAVER Cloud"
+      ],
+      "name": "Joosung Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对全能模型静态描述强但未来连贯弱的问题提出下一场景预测与 OmniNSP 基准，经文本先行再合成图像语音的两阶段评测与冻结生成器对照发现 Gemini-2.5-flash 整体领先且差距主要来自实现环节，代价是仅 300 个样本、紧邻未来帧与口语合成的受限诊断协议。",
+  "originalTitle": "Can Omni-models Imagine the Future? A Diagnostic Benchmark for Multimodal World Modeling",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2199",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2199.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "全能模型能想象下一刻吗：下一场景预测的诊断基准解读",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2199/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "c76ff074136e6494085a8832aab0cea7ae3f0dcc50fdaa902a96ae84a2f09d2a"
+}

@@ -1,0 +1,61 @@
+{
+  "abstract": "Speech-to-speech translation (S2ST) has advanced rapidly, but offline evaluation lacks a unified protocol: studies report non-overlapping metric subsets, preventing direct comparisons. While prior toolkits target subsets of metrics or simultaneous and text-only translation (e.g., stopes-eval, SimulEval, IWSLT), we introduce COMPASS, the first offline S2ST benchmarking framework to unify 46 metrics across eight dimensions with domain-aware validation, and deploy it on 1,248 model-language configurations from FLEURS and CVSS, spanning cascaded and end-to-end architectures over ten language pairs. Architectures exhibit complementary strengths: best-vs-worst gaps exceed 30% on naturalness and speaker preservation but remain within a few points on translation quality, so single-metric rankings systematically misrepresent system quality. Correlation filtering reduces 46 metrics to 10 per direction, with three axes requiring different metrics across X→EN and EN→X (e.g., TER/UTMOS vs. ChrF++/NISQA-MOS); these subsets preserve rankings (Spearman’s 𝜌>0.80) while cutting evaluation time by ≈ 2.5×. Human validation across dubbing, podcasts, and medical domains shows standalone MOS predictors fail to predict listener preference, while top domain-specific metrics correlate with human judgment (𝜌 ≥ 0.90). We release COMPASS as a foundation for domain-aware S2ST evaluation.",
+  "abstractSha256": "2ecac510d5b8af8966b7ddf32bd4f765eb30bfc41a11bb11c3233c4074b07a68",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音到语音翻译",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Sony Group Corporation, Japan"
+      ],
+      "name": "Alkis Koudounas"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation, Japan"
+      ],
+      "name": "Hayato Futami"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation, Japan"
+      ],
+      "name": "Quentin Jodelet"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation, Japan"
+      ],
+      "name": "Osamu Take"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University, USA"
+      ],
+      "name": "Shinji Watanabe"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation, Japan"
+      ],
+      "name": "Emiru Tsunoo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "离线语音到语音翻译缺少可比的统一协议，COMPASS 以 46 个指标统一 8 个维度并筛选出每方向 10 个代表，在 1,248 个配置上证实级联保说话人与时长而端到端赢自然度且单指标误导，人类听测显示翻译质量最能预测偏好而平均意见分失效，代价是朗读为主、噪声敏感且医疗信任仍无自动代理。",
+  "originalTitle": "Benchmarking Speech-to-Speech Translation Models",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2194",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2194.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语音到语音翻译的统一评测： COMPASS 如何用精简指标揭示架构权衡与领域依赖",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2194/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "c8bf4a3f36719af2ff1730940636dde9bdec32258be75bbb5c5b336fc5c91043"
+}

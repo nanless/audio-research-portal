@@ -1,0 +1,68 @@
+{
+  "abstract": "Omni-modal large language models (OLLMs) jointly process vision, audio, and text, yet their modality bias under cross-modal conflict remains underexplored. Existing benchmarks conflate two distinct forms of evidence within a single modality: perceptual signals (e.g., a photograph or recording of a dog) and propositional signals (e.g., the declarative claim “this is a dog”), such that any measured modality bias is inherently confounded with evidence-form bias, precluding clean attribution to either source. To address this, we introduce Tri-PvP, an 8,000-sample tri-modal conflict benchmark crossing vision, audio, and text, where vision and audio each take perceptual or propositional form. Evaluating five OLLMs, we find robust visual bias across most models and evidence-type conditions. Crucially, we reveal a systematic asymmetry in evidence-form bias: models exhibit a stronger bias toward perceptual signal in vision but propositional in audio. Further analyses via layer-wise linear probing and contrastive decoding reveal that modality bias is already linearly decodable from early representation layers and can only be partially mitigated, calling for mitigation strategies beyond surface-level interventions.",
+  "abstractSha256": "1806c2c6542c08942ee97cb200041f4ce71a2da5082734b2e770fccbfbaecce5",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "通用多模态问答",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "National Taiwan University, Taipei, Taiwan"
+      ],
+      "name": "Yen-Ting Piao"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University, Taipei, Taiwan"
+      ],
+      "name": "Shu-Yun Chen"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University, Taipei, Taiwan"
+      ],
+      "name": "Chin-Hui Chu"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University, Taipei, Taiwan"
+      ],
+      "name": "Chun-Wei Chen"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University, Taipei, Taiwan"
+      ],
+      "name": "Shih-Yun Shan Kuan"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University, Taipei, Taiwan",
+        "NTU Artificial Intelligence Center of Research Excellence (NTU AI-CoRE)"
+      ],
+      "name": "Hung-yi Lee"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University, Taipei, Taiwan"
+      ],
+      "name": "Yun-Nung Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文提出 8,000 样本三模态冲突基准 Tri-PvP，控制图像与音频的感知与陈述形式，发现五模型普遍图像偏向且视觉重感知音频重陈述，表征早期可解码而对比解码仅部分缓解并带来文本残留。",
+  "originalTitle": "Tri-PvP: Exposing Modality Bias in Omni-Modal Large Language Models through Perceptual-Propositional Evidence Conflicts",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.91",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.91.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "感知与陈述证据冲突如何暴露全模态大模型的模态偏向",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.91/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b10976b839b0bf1888f2e1b3f214611d7358a6bad4fe91933f06311a87422722"
+}

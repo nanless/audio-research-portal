@@ -1,0 +1,37 @@
+{
+  "abstract": "Scaling Multimodal Large Language Models (MLLMs) to long-form speech is bottlenecked by the explosive growth of input tokens. Existing speech-language models project high-frame-rate acoustic features directly into the LLM input space, making long-context processing computationally prohibitive. Unlike images or videos, speech lacks spatial redundancy, making extreme token compression particularly challenging. To address this limitation, we propose FastSLM, a token-efficient architecture featuring the Hierarchical Temporal Abstractor (HTA), which progressively distills acoustic features across multiple temporal scales. HTA achieves an extreme compression rate of 1.67 tokens per second (97% reduction) while preserving essential linguistic information for downstream speech-language understanding. Experimental results demonstrate that FastSLM achieves competitive performance across diverse speech-language tasks while requiring substantially fewer speech tokens and FLOPs than existing speech-language models. The source code and model checkpoints are available at https://github.com/Lee-junseok1025/FastSLM.",
+  "abstractSha256": "6d23407162075df7aa1b0d7574f3c3df0cf795606e6c2ec2406f727d3c7e1c56",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "OKESTRO Co., Ltd."
+      ],
+      "name": "Junseok Lee"
+    },
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence and Data Science, Sejong University"
+      ],
+      "name": "Chang-Jae Chun"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长语音输入导致大语言模型输入过长的问题，FastSLM 用三级分层时间抽象器将声学特征压缩至每秒约 1.67 个词元，以三阶段语音识别为基础的训练在多任务上保持可比精度，并以近线性显存扩展支持小时级音频，代价是韩语长任务依赖合成语音且超长分布外精度仍会下降。",
+  "originalTitle": "FastSLM: Hierarchical Temporal Abstraction for Efficient Long-Form Speech Adaptation",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.256",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.256.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "FastSLM 以分层时间抽象实现每秒 1.67 个语音词元的长语音建模",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.256/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "14ba9e469f29416244bdda8bbbb70ab3416f4526ec5559d0864b99bedadab7d9"
+}

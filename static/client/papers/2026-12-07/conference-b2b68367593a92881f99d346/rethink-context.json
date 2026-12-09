@@ -1,0 +1,73 @@
+{
+  "abstract": "Dental AI scribes convert chairside dental speech into structured electronic medical records (EMRs). Public data for this task is scarce because dental visits include private speech, regional language, and noisy operatory audio. We introduce DentalVoice, a Chinese dental dialogue and speech dataset for AI scribe research. It contains 13,861 multi-turn dialogues, 162,612 turns, and approximately 274 hours of generated speech. Each case is grounded in a real dental EMR, guided by a dental knowledge graph, conditioned on patient profiles, and augmented with chairside acoustic conditions. We validate the generated dialogues using LLM judges and clinical experts, finding that clinical knowledge retrieval improves safety and professionalism, while persona constraints enhance interaction realism. Next, we benchmark dental automatic speech recognition (ASR) and Subjective-Objective-Assessment-Plan (SOAP) note extraction. Results reveal persistent errors in dialectal ASR, dental terminology recognition, treatment normalization, and distinguishing planned from completed procedures.",
+  "abstractSha256": "4a2b9706e17ef6a4b39857e81b12d98bef2483d451dedd2ec886adfd0c23c718",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音摘要",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China"
+      ],
+      "name": "Zihan Wang"
+    },
+    {
+      "affiliations": [
+        "Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China"
+      ],
+      "name": "Yi Zhou"
+    },
+    {
+      "affiliations": [
+        "ISEE College, Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Xuliang Yu"
+    },
+    {
+      "affiliations": [
+        "Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China"
+      ],
+      "name": "Hao WU"
+    },
+    {
+      "affiliations": [
+        "Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China"
+      ],
+      "name": "Qianyi Cai"
+    },
+    {
+      "affiliations": [
+        "Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China"
+      ],
+      "name": "Yi Cui"
+    },
+    {
+      "affiliations": [
+        "Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China"
+      ],
+      "name": "Minghao Yang"
+    },
+    {
+      "affiliations": [
+        "Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China"
+      ],
+      "name": "Hui Xiong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对椅旁牙科语音缺少病历约束多轮对话与方言语音数据的问题，DentalVoice 以病历到对话再到语音流程合成 13,861 段对话与约 274 小时语音，Qwen3-1.7B 在合成集上达到 3.01% 的 CER 并以混合微调改善真实录音，但陕西方言与治疗归一化仍是主要代价。",
+  "originalTitle": "DentalVoice: EMR Grounded Synthetic Dental Speech Dialogues for AI Scribes",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2248",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2248.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "病历约束合成如何支撑牙科语音书记员",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2248/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "747fb20f4faa6f71cb49ffc3e54ca0836d6a6495d8e34c219824a33184215407"
+}

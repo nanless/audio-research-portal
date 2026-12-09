@@ -1,0 +1,43 @@
+{
+  "abstract": "Deploying speech command recognition on multilingual edge devices demands models that are both energy-efficient and capable of cross-lingual transfer without per-language retraining—two goals rarely addressed jointly. Spiking Neural Networks (SNNs) offer substantial energy savings via sparse binary communication, yet their cross-lingual generalization remains unstudied. We present SpikeXL, a framework that investigates whether SNN spike sparsity provides an inductive bias toward language-agnostic representations. Our experiments suggest that the Vth firing threshold of Leaky Integrate-and-Fire (LIF) neurons suppresses language-specific surface phonetics while preserving command-level acoustic structure, yielding embeddings that transfer across languages more readily than dense ANN activations. Building on this finding, we introduce Spike-space Contrastive Alignment (SCA), a contrastive objective adapted for spike-rate embeddings that aligns semantically equivalent commands across languages without requiring bilingual lexicons or parallel speech data. On Speech-MASSIVE across 12 typologically diverse languages, SpikeXL achieves a Cross-Lingual Semantic Similarity (CLSS) of 0.912—outperforming a parameter-matched Transformer with the same SCA objective (0.763) and SNN without SCA (0.721)—indicating that spike sparsity itself contributes an inductive bias beyond what contrastive training alone provides. Few-shot k-NN classification on target languages (115 support samples, frozen encoder) reaches 80.8 macro-average accuracy, corroborating alignment quality with a metric fully independent of the SCA objective. On English GSC-v2, SpikeXL reaches 92.76 accuracy with 2.5M parameters and 45M synaptic operations per inference.",
+  "abstractSha256": "fcdbef8419bdd55741731b0d06b98fe5126c89d148394794e62e3ec860d704f4",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "脉冲神经网络",
+    "primaryTask": "关键词检测",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Vu Son Tung"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Minh-Thuan Bui"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Duc-Tho Mai"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多语言边缘命令识别需同时降低能耗与实现跨语言迁移的问题，SpikeXL 以脉冲变换器加发放率对比对齐在 12 种语言上以冻结编码器实现 78.5% 少样本准确率并较同容量稠密对照高 9.0 个百分点，但能效仅为事件驱动硬件上的投影且在显卡实测慢 4 至 5 倍。",
+  "originalTitle": "SpikeXL: Language-Agnostic Spike Representations for Few-Shot Cross-Lingual Speech Command Recognition",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1760",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1760.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "脉冲稀疏性能否带来跨语言命令识别迁移增益",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1760/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a4e4bbd66d6da936030bacce22fe47392a7b17a859abbc3a82bed34cd44b444c"
+}

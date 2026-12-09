@@ -1,0 +1,49 @@
+{
+  "abstract": "While LLM-based Automatic Speech Recognition (ASR) achieves high accuracy, its speed is limited by sequential autoregressive decoding. Diffusion Language Models (DLMs) offer a parallel alternative, yet their decoding strategies remain under-explored in ASR contexts. This paper analyzes three decoding schemes for DLM-based ASR: fixed-number, static confidence threshold, and dynamic confidence threshold. We introduce a round-wise analysis of decoding progress using Negative Log-Likelihood-based uncertainty as a proxy for prediction reliability. Our results show that both threshold-based strategies provide a better accuracy–speed trade-off than fixed-number schemes. This behavior is associated with the more concentrated confidence distribution observed in the evaluated ASR settings: many tokens reach high confidence early, enabling multiple tokens to be committed in early decoding rounds while lower-confidence tokens are deferred to later rounds. The static-threshold strategy achieves accuracy close to autoregressive decoding at lower decoding cost.",
+  "abstractSha256": "257fe1bb69854ac4c48fb66406c26eb496a52098bdd4e09281d2ad1db082ae63",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "KAIST, Daejeon, Republic of Korea"
+      ],
+      "name": "Jeong Hun Yeo"
+    },
+    {
+      "affiliations": [
+        "Google DeepMind, Tokyo, Japan"
+      ],
+      "name": "Minsu Kim"
+    },
+    {
+      "affiliations": [
+        "KAIST, Daejeon, Republic of Korea"
+      ],
+      "name": "Hyeongseop Rha"
+    },
+    {
+      "affiliations": [
+        "KAIST, Daejeon, Republic of Korea"
+      ],
+      "name": "Yong Man Ro"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文在同一扩散语音识别基线上系统比较固定数量、静态阈值与动态阈值三种提交策略，发现阈值策略凭借早期大量提交实现更优的词错率与实时率权衡，其中静态阈值在相近准确率下实时率最低，但结论仅限英语朗读训练与有限主干，跨域与极端阈值下优势减弱。",
+  "originalTitle": "Decoding Strategies for Diffusion-Based ASR: A Systematic Evaluation of Confidence-Based Thresholding",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1829",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1829.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "置信阈值如何加速扩散语音识别的并行解码",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1829/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d8cad25a539f823bf0228f0fac4c4dd256d960f8e37dfa6e2cbc048507730857"
+}

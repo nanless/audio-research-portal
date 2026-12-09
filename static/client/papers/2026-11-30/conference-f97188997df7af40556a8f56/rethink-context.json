@@ -1,0 +1,49 @@
+{
+  "abstract": "Replay-free continual automatic speech recognition (ASR) requires adapting to new speech domains while maintaining a single persistent model without old data, task identifiers, or inference-time routing. We identify commit-stage update admission as a distinct post-training problem for continual low-rank adaptation (LoRA): after a task-wise LoRA update has been trained, the system must decide which part of that update should become persistent in the deployed model. This decision is especially important in ASR, where domains share phonetic and transcription structure but still differ in speakers, channels, noise, speaking style, and lexical coverage. We propose HarmoLoRA, a rank-constrained commit operator that decomposes the trained current-task update with respect to previously committed directions, constructs a rank-closed residual commit path, and uses a lexicographic constrained rule to choose the smallest residual admission coefficient among near-best realized candidates. The selected update is committed to one merged ASR checkpoint, requiring no replay, task identifiers, routing, gating, or multi-branch selection at inference. Across the reported ASR orders, HarmoLoRA improves recognition performance and reduces forgetting relative to reproduced replay-free and LoRA-based continual adaptation baselines.",
+  "abstractSha256": "cfe53b2e35965605500b9fb325011e7a1a40d0725b440e0c4ab553244dd0e18c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "LoRA",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Hanyang University, Seoul, Republic of Korea"
+      ],
+      "name": "Ye-Eun Ko"
+    },
+    {
+      "affiliations": [
+        "Hanyang University, Seoul, Republic of Korea"
+      ],
+      "name": "Ji-Eun Choi"
+    },
+    {
+      "affiliations": [
+        "Hanyang University, Seoul, Republic of Korea"
+      ],
+      "name": "Dong-Hyun Kim"
+    },
+    {
+      "affiliations": [
+        "Hanyang University, Seoul, Republic of Korea"
+      ],
+      "name": "Joon-Hyuk Chang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把持续语音识别的难题界定为训练后提交阶段应接纳多少新残差，提出 HarmoLoRA 以历史张成投影加秩闭合残差路径和字典序近优规则在单一合并模型上实现接纳，并在多组语音领域顺序上取得更低词错误率与更少遗忘，代价是仅用当前任务合并验证做守卫而不保证旧任务单调不退化。",
+  "originalTitle": "HarmoLoRA: Commit-Stage Update Admission in Low-Rank Adaptation for Continual Speech Recognition",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.2631",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2631.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "提交阶段接纳系数：面向持续语音识别的低秩更新持久化抉择",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.2631/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "eb080b0e16b595ca1bdc14e6393e3cb959bc56233f4659714ab40f8ba3f94676"
+}

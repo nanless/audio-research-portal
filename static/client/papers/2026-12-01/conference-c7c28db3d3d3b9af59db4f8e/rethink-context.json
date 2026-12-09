@@ -1,0 +1,85 @@
+{
+  "abstract": "Conversational voice agents have advanced significantly, offering increasingly natural human-machine interactions through both cascaded and end-to-end architectures. However, while recent benchmarks extensively evaluate dyadic interactions and passive audio comprehension, they largely overlook a prevalent real-world scenario: multi-party conversations. Evaluating agents in these settings is fundamentally more challenging than in dyadic interactions due to the exponentially greater conversational complexity. For voice agents to integrate seamlessly into human group dynamics, they must not only generate contextually appropriate responses but also demonstrate a nuanced understanding of open turn-taking. To address this gap, we introduce Multiparty Bench (MP-Bench), the first benchmark specifically designed to objectively evaluate conversational speech systems as active participants within multi-party contexts. MP-Bench assesses agent behavior along two primary dimensions: turn-taking awareness and response appropriateness. Additionally, we incorporate comprehension-based question-answering tasks as a complementary evaluation. By benchmarking 12 voice agents, we find that real-time voice agents stay at or below 22% on multiparty comprehension and remain near chance on multiparty turn-taking, exposing an open challenge for real-time voice agents under multiparty scenario.",
+  "abstractSha256": "89d9132e28d4021959f28fdde28406bba9ec5bace61214f5223a0a1d22c9760d",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The University of Texas at Austin"
+      ],
+      "name": "Yi-Jen Shih"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University"
+      ],
+      "name": "Shih-Yun Shan Kuan"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University"
+      ],
+      "name": "Guan-Ting Lin"
+    },
+    {
+      "affiliations": [
+        "Massachusetts Institute of Technology"
+      ],
+      "name": "Kai-Wei Chang"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University"
+      ],
+      "name": "Siddhant Arora"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University"
+      ],
+      "name": "Shu-wen Yang"
+    },
+    {
+      "affiliations": [
+        "Meta AI"
+      ],
+      "name": "Abdelrahman Mohamed"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University"
+      ],
+      "name": "Shinji Watanabe"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University"
+      ],
+      "name": "Hung-yi Lee"
+    },
+    {
+      "affiliations": [
+        "The University of Texas at Austin"
+      ],
+      "name": "David Harwath"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文解读 MP-Bench 如何用 927 个受控多方语音任务评测智能体的理解与轮流行为，并证明实时系统在隐式轮流上徘徊于随机水平且提示干预无法修复。",
+  "originalTitle": "MP-Bench: Evaluating Voice Agents as a Multiparty Conversation Participant",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.1437",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1437.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多人对话中语音智能体何时该开口说什么",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.1437/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "46253c39ae78e03e22e167af1fc32637d149633952d1ad7085d68bdef961435a"
+}

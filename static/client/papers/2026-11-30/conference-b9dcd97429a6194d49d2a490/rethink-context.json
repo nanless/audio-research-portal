@@ -1,0 +1,43 @@
+{
+  "abstract": "Modern voice-agent systems rely on streaming speech recognition models that operate under stringent latency constraints. This study shows that, due to the limited memory constraints of real-time processing, these systems are adversely impacted by conversational phenomena such as long silences and backchannels. While many agentic pipelines mitigate this by resetting state at each turn, this approach discards vital context and impairs performance at turn onsets. We propose two state-management strategies that preserve cross-utterance context to reduce onset errors. In experiments with two state-of-the-art streaming models on two spoken dialogue benchmarks, our best method yields an average of 15-21% relative WER reduction at utterance onsets.",
+  "abstractSha256": "30f8c57fb82cd7ba9d37e42794a430bb6a79be9c43cf17f172fbffd17572c9c7",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "测试时自适应",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Washington"
+      ],
+      "name": "Sameep Chattopadhyay"
+    },
+    {
+      "affiliations": [
+        "SRI International"
+      ],
+      "name": "Alexander Erdmann"
+    },
+    {
+      "affiliations": [
+        "University of Washington"
+      ],
+      "name": "Mari Ostendorf"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对流式识别在长静音与短应答后于轮次起点易错的问题，本文提出推理时跨轮保留上下文的状态接力与遇短轮回退的状态回退，在两款模型与两套对话数据上将轮次起点词错率相对降低约 15% 至 21% ，代价是需按验证集优选回退阈值并多存一份数 MB 的实质状态。",
+  "originalTitle": "Beyond Fresh Starts: Stateful Inference for Streaming ASR in Conversational Voice Agents",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.emnlp-main.1703",
+  "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1703.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "跨轮保留上下文如何降低流式语音识别在轮次起点的错误",
+  "recordUrl": "https://aclanthology.org/2026.emnlp-main.1703/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "bc6e7dd710bd86912e416d355236369931d01b84b76e45c05a4941b1299c49d4"
+}

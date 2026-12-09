@@ -1,0 +1,37 @@
+{
+  "abstract": "Building speech emotion recognition (SER) models that generalize across languages remains challenging due to limited annotations, linguistic diversity and heterogeneous label spaces. Current multilingual SER approaches either rely on fully shared models or restrict training to a small set of overlapping emotions that restrict diversity in expressiveness. We propose EMBRACE, a multilingual speech representation for language-agnostic SER. Drawing inspiration from partial-label learning paradigms in computer vision, EMBRACE adapts a unified superset emotion modeling strategy. The approach enables training on mixtures of datasets with non-overlapping emotion categories by selectively masking absent categories during optimization. To balance this complex multi-domain training, the model leverages a knowledge distillation based progressive training procedure that stabilizes multilingual optimization and mitigates catastrophic forgetting. Experiments across seven languages show that EMBRACE improves cross-corpus performance by 31.8% and in-corpus by 15.2% over strong emotional speech representations, confirming its ability to learn discriminative and transferable affective representations.",
+  "abstractSha256": "d6febbf2d289907ab5a27191deb7f77c8c9c37665b7e64b7da39ba930d724ba1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "持续学习",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Language Technologies Institute, Carnegie Mellon University, Pittsburgh, The University of Texas at Dallas, USA"
+      ],
+      "name": "Pravin Mote"
+    },
+    {
+      "affiliations": [
+        "Language Technologies Institute, Carnegie Mellon University, Pittsburgh, USA"
+      ],
+      "name": "Carlos Busso"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多语言语音情感识别中标签空间异构与跨语料泛化困难的问题，EMBRACE 以共享编码器加语言适配器与 11 类并集屏蔽监督配合渐进巩固训练，在 7 种语言上实现跨语料平均 31.8% 与语料内 15.2% 的相对提升，代价是依赖英语微调上游特征且推理开销随语言数线性增长。",
+  "originalTitle": "EMBRACE: Emotion-Based Representation Across Cultures & Expressions",
+  "paperId": "conference:emnlp:2026:conference-paper-id:2026.findings-emnlp.2174",
+  "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2174.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "跨越异构标签的多语言语音情感表示解读",
+  "recordUrl": "https://aclanthology.org/2026.findings-emnlp.2174/",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2acbce92b629f7ef4905102bc8005161ad76f4a7a04b80adc78b854d2df1b8e6"
+}
