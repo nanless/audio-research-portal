@@ -1,0 +1,122 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10424v1",
+  "abstract": "Long-form video understanding requires localizing and integrating sparse evidence within a constrained context budget, where passive perception offers limited flexibility for acquiring query-relevant observations. Although video agents inspired by \"thinking with images\" introduce interactive visual tools, many still rely on coarse initial frame scans to localize candidate regions, which has challenged the resolution of the fundamental trade-off between temporal coverage and sampling density. To this end, we introduce ParaOmniAgent, a native omnimodal agent that synergizes active media exploration with parallel sub-agent delegation. ParaOmniAgent actively interrogates audio-visual streams, dynamically modulating sampling density and spatial resolution according to reasoning demands while retaining directly acquired raw media for cross-round reasoning. To alleviate the context memory bottleneck, we design a SubAgent tool that executes delegated subtasks in parallel within isolated contexts, guided by task-specific prompts from the main agent, and returns concise textual findings. To operationalize this framework, we couple mixed agentic supervised fine-tuning with Joint Main--Sub Group Sequence Policy Optimization (JMS-GSPO). By propagating trajectory-level advantages from the main agent, JMS-GSPO jointly optimizes main agent orchestration and sub-agent perception without requiring auxiliary subtask rewards. Extensive experiments demonstrate that ParaOmniAgent achieves state-of-the-art performance, consistently outperforming the agentic and static models. Compared with the end-to-end baseline, ParaOmniAgent delivers average absolute gains of 8.3, 16.2, 5.8, and 12.4 percentage points on the VQA, TG, AVQA, and L-AVQA tasks, respectively, while using fewer total tokens.",
+  "abstractSha256": "9a2278c17342be83e597c4218208a2a891ff880f989ee4f410635a8918430adf",
+  "arxivId": "2612.10424",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10424v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前25%",
+    "score": 7.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "task",
+          "id": "task.video-moment-retrieval",
+          "label": "文本查询视频时段检索"
+        },
+        {
+          "facet": "method",
+          "id": "method.tool-augmentation",
+          "label": "工具增强与约束解码"
+        },
+        {
+          "facet": "method",
+          "id": "method.verifiable-reward-rl",
+          "label": "可验证奖励强化学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "工具增强与约束解码",
+      "primaryMethodId": "method.tool-augmentation",
+      "primaryTask": "音视频问答",
+      "primaryTaskId": "task.av-question-answering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Keda Tao"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Yuxuan Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Zhenghao Xing"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Minghao Han"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Wenjie Du"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Qize Yang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Yunfei Chu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Yangze Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Pheng-Ann Heng"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Jin Xu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Huan Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长视频稀疏证据在受限上下文下难以兼顾时间覆盖与采样密度的问题，ParaOmniAgent 以思考行动观察循环结合直接感知保留与隔离子智能体并行委派及代价感知取数，并经混合监督微调与联合主从组序列策略优化，在多类长视频基准上超越端到端基线并以更少总词元与帧数完成推理，但推理延迟仍达百秒级且依赖可验证奖励与受限工具集。",
+  "originalTitle": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10424v1.pdf",
+  "readerTitle": "主动取证与并行分工如何破解长视频上下文瓶颈",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10604v1",
+  "abstract": "Large Language Models (LLMs) have recently revolutionized text-to-speech (TTS), enabling natural, high-fidelity synthesis. Yet systems like CosyVoice2 and Spark-TTS need over 100,000 hours of training data, limiting low-resource languages. We argue that for TTS to \"speak better,\" the solution is not just adding data but training with its \"listening\" counterpart-automatic speech recognition (ASR). Prior work on the Machine Speech Chain (MSC) shows joint TTS-ASR training improves low-resource performance but relies on two separate models and complex pipelines. To address this, we propose a Unified Speech Chain (USC), a decoder-only LLM that processes text and speech as token sequences within a single architecture. We further introduce a Multi-Stage Chain Loop (MSCL) that leverages unpaired and unlabeled text and speech for self-improvement. Extensive experiments in low-resource settings show USC significantly improves TTS intelligibility, lowering word and character error rates, while MSCL further exploits unlabeled data, yielding additional gains.",
+  "abstractSha256": "ceec5bfa5a06d3b5a3216eb2e1191c054d99c49795c92efb8ac2fd17e67c27c7",
+  "arxivId": "2612.10604",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10604v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多任务学习",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.multitask",
+          "label": "多任务学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.semi-supervised",
+          "label": "半监督学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多任务学习",
+      "primaryMethodId": "method.multitask",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Nara Institute of Science and Technology, Japan"
+      ],
+      "name": "Chung Tran"
+    },
+    {
+      "affiliations": [
+        "Nara Institute of Science and Technology, Japan"
+      ],
+      "name": "Bagus Tris Atmaja"
+    },
+    {
+      "affiliations": [
+        "Nara Institute of Science and Technology, Japan"
+      ],
+      "name": "Sakriani Sakti"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对低资源下大语言模型语音合成高度依赖配对数据的问题，论文提出将语音识别与语音合成统一于单个解码器并以多阶段链式循环利用无标注数据，在 LJSpeech 全量 24 层配置上将可懂度 WER 降至 10.06 并在多语多数语言上取得 1 至 2 个百分点改进，代价是伪标签质量不稳定且自然度评估仅依赖 UTMOS 神经代理而无人工听测。",
+  "originalTitle": "Speak Better via Simultaneous Listening and Speaking in Unified Decoder-Only LLMs",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10604v1.pdf",
+  "readerTitle": "边听边说：统一解码器如何改善低资源语音合成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

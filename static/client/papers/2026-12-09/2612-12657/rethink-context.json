@@ -1,0 +1,100 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12657v1",
+  "abstract": "Chinese encompasses many regional varieties, and Mandarin subdialects closely resemble Standard Mandarin in vocabulary and pronunciation. Retrieving regional speech from mixed archives therefore incurs Mandarin false alarms that researchers must review at a target recall. Because existing benchmarks omit Mandarin or pool all Mandarin speakers together, whether false-alarm estimates from cross-region Mandarin transfer to target-region speakers remains unclear. We design a speaker-disjoint protocol at fixed recall to diagnose validation shifts on KeSpeech using HuBERT and a Qwen3-ASR probe. At 50% recall, local and cross-region rates differ by up to 26.2 percentage points across all eight varieties on HuBERT and up to 20.6 points in two-detector audits on Jiang-Huai and Ji-Lu, reversing direction between detectors in Ji-Lu. Replacing half of Qwen's local training-negative speakers reversed this gap across all three refits, flipping which version cuts reviews above 84% local Mandarin. Fifteen local speakers per fold beat 84-109 cross-region speakers in over 91% of trials, whereas metadata and rereading proxies stay below 1%.",
+  "abstractSha256": "8dcd8b3d3162e4a7c8f60411fd5e0480f226d5dc8c2e4cce5040425a8d9cbb3c",
+  "arxivId": "2612.12657",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12657v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语言识别",
+    "rankBucket": "前50%",
+    "score": 7.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.language-identification",
+          "label": "语言识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.accent-dialect",
+          "label": "口音与方言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "语言识别",
+      "primaryTaskId": "task.language-identification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Imperial College London, UK",
+        "Tencent Ethereal Audio Lab, China"
+      ],
+      "name": "Qiyang Sun"
+    },
+    {
+      "affiliations": [
+        "Tencent Ethereal Audio Lab, China"
+      ],
+      "name": "Bang Zeng"
+    },
+    {
+      "affiliations": [
+        "Imperial College London, UK"
+      ],
+      "name": "Yupei Li"
+    },
+    {
+      "affiliations": [
+        "Tencent Ethereal Audio Lab, China"
+      ],
+      "name": "Jiabin Xue"
+    },
+    {
+      "affiliations": [
+        "Tencent Ethereal Audio Lab, China"
+      ],
+      "name": "Hao Yang"
+    },
+    {
+      "affiliations": [
+        "Tencent Ethereal Audio Lab, China"
+      ],
+      "name": "Yannan Wang"
+    },
+    {
+      "affiliations": [
+        "Imperial College London, UK",
+        "Technical University of Munich, Germany"
+      ],
+      "name": "Björn W. Schuller"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以说话人互斥的固定召回验证流程证明跨区普通话会系统性误估目标地区误报，八个变体上最高偏差达 26.2 个百分点且方向随训练负例改变，而每折 15 个本地说话人即可在九成以上试验中胜过上百人的跨区面板。",
+  "originalTitle": "Which Mandarin Speakers Should Validate a Dialect Detector? Estimating Local False Alarms at a Fixed Recall",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12657v1.pdf",
+  "readerTitle": "谁来验证方言检测器：固定召回下本地普通话误报为何不能用跨区数据代替",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10988v2",
+  "abstract": "Modern wearable devices and home appliances increasingly incorporate display screens to visualize information. These displays are driven by a graphics engine on the device's microcontroller (MCU), which primarily render the visual outputs. However, this hardware sits idle whenever the screen is off or static, which accounts for most of the device's runtime. We argue that this hardware can be repurposed to serve as an accelerator for processing tasks such as deep learning (DL) inference. Although desktop and mobile GPUs are widely used for computations, repurposing MCU graphics engines (GEs) for such workloads is, to our knowledge, unexplored.   To address this, we characterise five GEs on four commodity MCUs and demonstrate how their drawing operations can support core DL layers, including convolutions, activations, and pooling. Following this characterisation, we develop a compiler that maps DL model operations across the CPU and GEs to optimise for latency, energy, or CPU busy time within a specified accuracy limit. Across eight sensing models spanning audio, vision, and motion, the resulting executions run 1.16x to 1.47x faster, consume 1.17x to 1.30x less energy, and reduce CPU busy time by 1.28x to 1.80x on average, depending on the board, compared with SIMD-optimised CPU-only execution. Furthermore, a camera-and-display prototype confirms that offloading inference to the GE does not contend with the display operations. In a smart-glasses use case, the GE also complements an on-chip NPU by preparing camera frames, increasing the frame rate by 5.2x while leaving the CPU free 96% of the time. The compiler is open source at https://github.com/VIS-WA/gfxc",
+  "abstractSha256": "3e7ab2f4d4d2b4e592d78c930cbdd4c2c9724619f427013f2b6d5521d7f0b2c6",
+  "arxivId": "2612.10988",
+  "arxivVersion": 2,
+  "arxivVersionedId": "2612.10988v2",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "编译与语义保持变换",
+    "primaryTask": "音频分类",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "method",
+          "id": "method.compiler-design",
+          "label": "编译与语义保持变换"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.on-device",
+          "label": "端侧运行"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "编译与语义保持变换",
+      "primaryMethodId": "method.compiler-design",
+      "primaryTask": "音频分类",
+      "primaryTaskId": "task.audio-classification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "National University of Singapore"
+      ],
+      "name": "Savitha Viswanadh Kandala"
+    },
+    {
+      "affiliations": [
+        "National University of Singapore"
+      ],
+      "name": "Rajashekar Reddy Chinthalapani"
+    },
+    {
+      "affiliations": [
+        "National University of Singapore"
+      ],
+      "name": "Supun Kuruppu"
+    },
+    {
+      "affiliations": [
+        "National University of Singapore"
+      ],
+      "name": "Aditya Anirudh Jonnalagadda"
+    },
+    {
+      "affiliations": [
+        "National University of Singapore"
+      ],
+      "name": "Ambuj Varshney"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对带屏微控制器图形引擎长期闲置而单核争用问题，本文以绘图混合查找缩放实现卷积激活池化并用成本模型加混合整数线性规划做整模型分工，在八模型四板上取得 1.16× 至 1.47× 加速与 1.17× 至 1.30× 节能，代价是小核大核取舍留守与 1 点精度预算内外推风险。",
+  "originalTitle": "Repurposing Microcontroller Graphics Engines for Deep Learning Inference",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10988v2.pdf",
+  "readerTitle": "闲置图形引擎如何分担微控制器推理",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

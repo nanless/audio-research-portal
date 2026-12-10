@@ -1,0 +1,64 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12477v1",
+  "abstract": "Multimodal depression detection has gained significant attention; however, most existing approaches assume complete modality availability at the inference time. Addressing this limitation requires both adaptive fusion that adjusts computation based on the available modalities and temporal modeling for the long behavioral sequences typical of depression analysis, two capabilities that existing methods rarely provide jointly. We propose DepM$^3$, a modality-agnostic framework that unifies long-range temporal modeling with modality-aware conditional computation for robust multimodal depression detection. DepM$^3$ introduces a two-stage mixture-of-experts mechanism: (1) a Modality-aware MoE that adapts modality-specific features prior to fusion and (2) post-CoSSM MoE that routes fused representations based on explicit modality presence scores, enabling adaptive computation where experts specialize in different modality subsets. A diversity-regularized multi-encoder ensemble further captures complementary depression indicators, improving robustness in incomplete modality scenarios. Built on a Mamba-based state space model, the framework achieves linear-time sequence processing suited to the temporally diffuse patterns that are characteristic of depression. We conduct comprehensive experiments on two post-level benchmarks (D-Vlog and LMVD), one user-level longitudinal benchmark (MUD3), and one clinical interview benchmark (DAIC-WoZ), comparing them with both full-modality and missing-modality-oriented baselines. DepM$^3$ achieves mean F1-scores of 85.41%, 80.05%, and 50.60% on D-Vlog, MUD3, and DAIC-WoZ, respectively, outperforming full- and missing-modality baselines on these three benchmarks, remaining competitive on LMVD, and degrading gracefully under global, segment-level, and noise-corrupted modality conditions.",
+  "abstractSha256": "606be21bb8e3a19fc191a3a667911bbee542d2ecb81c4005e22ee602ca9a9d20",
+  "arxivId": "2612.12477",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12477v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "混合专家模型",
+    "primaryTask": "会话抑郁风险筛查",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.conversational-depression-screening",
+          "label": "会话抑郁风险筛查"
+        },
+        {
+          "facet": "method",
+          "id": "method.moe",
+          "label": "混合专家模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.state-space",
+          "label": "状态空间模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "混合专家模型",
+      "primaryMethodId": "method.moe",
+      "primaryTask": "会话抑郁风险筛查",
+      "primaryTaskId": "task.conversational-depression-screening",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Applied Artificial Intelligence, Sungkyunkwan University"
+      ],
+      "name": "Junyeop Cha"
+    },
+    {
+      "affiliations": [
+        "Department of Applied Artificial Intelligence, Sungkyunkwan University",
+        "Robotic Intelligence Laboratory, Jaume I University"
+      ],
+      "name": "Eunil Park"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "DepM3 针对推理时音频、视觉与文本可能缺失且抑郁线索长时弥散的问题，以三模态 Mamba 加两阶段存在感专家混合与三编码器集成为方法，在 D-Vlog 、 MUD3 与 DAIC-WoZ 上取得最高的平均 F1 分数，代价是参数量与延迟显著高于固定融合对照。",
+  "originalTitle": "DepM$^3$: Modality-Agnostic Mixture-of-Experts with Mamba for Depression Detection",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12477v1.pdf",
+  "readerTitle": "DepM3 以存在感路由与状态空间建模应对缺失模态的抑郁检测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,69 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10157v1",
+  "abstract": "When a speech-to-text (STT) model transcribes an air-traffic-control (ATC) clearance, the safety question for one transmission is: \"for this message, over the noise the very-high-frequency (VHF) radio channel will add, how likely is the decoded content to change?\" We give every message its own distribution-free certificate. For each message, model, specification, and channel quality, we count k violations among N=1000 i.i.d. noise draws, giving an exact-binomial upper limit on the probability that channel noise changes the decoded message. We certify decode robustness relative to the model's own (possibly incorrect) clean decode, under a specified channel model, rather than recognition accuracy, and we provide 452,544 per-message certificates covering four publicly available STT systems (QuartzNet15x5, DeepSpeech2, Whisper, and the 1.54B-parameter Whisper-ATC) on two public ATC datasets; none can be handled by sound, worst-case verification. We consider three specifications of equivalence between sent and received messages: exact, semantic, and call-sign. Semantic specifications delegate equivalent meaning to an unverified learned embedding; we show this relaxation is currently too dangerous to trust, as critical call-sign flips can pass the semantic floor undetected. Our audit shows the in-domain fine-tuned model produces by far the fewest call-sign flips, yet the flips it does produce are the most forgiven, i.e. the least visible to a semantic specification. As the certificate needs no ground-truth transcript, we can also certify audio that Whisper-ATC was not fine-tuned on: across seven datasets disjoint from the fine-tuning sets, including live ATC messages, certified fractions fall from 0.93 to 0.81 at 60 dB on the most closely matched pair. For the first time, our framework separates the four models by their robustness to a specified channel-noise perturbation.",
+  "abstractSha256": "57fd023c25e7c3fcc78a951436520446d86ac834bc44117a1dc301829f5b083e",
+  "arxivId": "2612.10157",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10157v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "语音识别",
+    "rankBucket": "前25%",
+    "score": 7.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "method",
+          "id": "method.formal-analysis",
+          "label": "形式化分析"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "统计分析",
+      "primaryMethodId": "method.statistical-analysis",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute for Convergent Software Integrated Systems, Vanderbilt University, USA"
+      ],
+      "name": "Ben Wooding"
+    },
+    {
+      "affiliations": [
+        "Institute for Convergent Software Integrated Systems, Vanderbilt University, USA",
+        "Reviewed on OpenReview: https: // openreview. net/ forum? id= 9Pj3FcSfgz"
+      ],
+      "name": "Taylor T. Johnson"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对单条管制语音在限定带限高斯信道噪声下解码是否改变的问题，论文用每条消息 1,000 次独立加噪重解码计数给出分布无关的克洛珀皮尔逊上界，并以严格转写与呼号双规范为可信结论，以语义余弦放宽的审计揭示微调模型残余呼号错误的隐蔽性与域外证书分数的大幅下降为代价。",
+  "originalTitle": "Roger? Probabilistic Certificates for Safety-Critical ATC Speech Recognition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10157v1.pdf",
+  "readerTitle": "逐条消息的概率证书为空管语音识别划定噪声下的解码稳定性",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

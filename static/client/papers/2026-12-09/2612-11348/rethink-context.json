@@ -1,0 +1,134 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.11348v1",
+  "abstract": "Automatic music aesthetic evaluation aims to algorithmically estimate human aesthetic judgments of music. However, existing benchmarks remain heavily skewed toward AI-generated and vocal music, which constrains model generalization to human-created and instrumental music. To address this, we introduce MusicJudge, a balanced benchmark spanning humancreated and AI-generated music across both vocal and instrumental categories. MusicJudge contains 10,532 annotated tracks (5,335 human-created and 5,197 AI-generated), comprising 7,844 vocal and 2,688 instrumental recordings balanced across diverse genres. We further propose a six-dimensional evaluation framework covering five fine-grained aspects: lyrics, melody, arrangement, singing, and mixing, plus an overall quality score. Unlike prior acoustic-centric approaches, our framework explicitly incorporates lyric quality evaluation for vocal music. Given the diversity of musical content and the subjectivity of aesthetic judgments, we establish a three-stage protocol to obtain reliable human annotations across these aesthetic dimensions. The protocol comprises independent scoring with textual rationales, score-blind revision using peer rationales, and expert adjudication. Extensive experiments demonstrate that our annotation protocol yields high correlation with expert ratings.",
+  "abstractSha256": "f60c99d2f571c1e3ba6da00151868e798ebd563b79d6f09417dd150a54472860",
+  "arxivId": "2612.11348",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.11348v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-understanding",
+          "label": "音乐分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "音乐分析",
+      "primaryTaskId": "task.music-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Xinda Wu"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Haoyu Wang"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Fangqing Teng"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Zhiyu Cui"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Chenyang Yang"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Yiyuan Peng"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Lifang Wang"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Guobin Ma"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Guochen Yu"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Yuan Zhou"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Jinjie Gu"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Huan Wang"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Pengcheng Zhu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对已有音乐审美基准偏向生成音乐与演唱形态且缺少独立歌词评价与理由反馈闭环的问题，MusicJudge 以 10,532 首均衡覆盖人类创作与生成、演唱与器乐的六维基准与三阶段标注流程，在分布外人声 0.9451 与器乐 0.9429 的排序相关上对齐专家，代价是人类创作音轨拟合系统性下降且信号规格与部署开销原文未披露。",
+  "originalTitle": "MusicJudge: A Benchmark for Music Aesthetic Evaluation of Human-Created and AI-Generated Vocal and Instrumental Music",
+  "pdfUrl": "https://arxiv.org/pdf/2612.11348v1.pdf",
+  "readerTitle": "均衡覆盖演唱与器乐的音乐审美评价基准",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10873v1",
+  "abstract": "In unscripted entertainment, editors add on-screen captions to convey dialogue, emphasize reactions, and comment on events. Producing these captions is labor-intensive: editors must repeatedly select moments, write the text, and coordinate its display times and visual appearance. We present a framework that learns to make these decisions from what participants say and do, how events unfold, and where people appear on screen. The model outputs a caption program: a set of instructions specifying what each caption says, when it appears, and how it is displayed. We construct training pairs by recovering caption programs from edited videos and removing those captions and graphics to obtain caption-removed inputs. Trained on these pairs, an audiovisual multimodal large language model (MLLM) first predicts caption wording and display times and then their appearance from video, audio, timestamped transcripts, and information linking speech to visible participants. A deterministic renderer draws the predicted program on the input video, producing editable caption tracks without generating new footage. On held-out episodes of Korean and Japanese entertainment shows, our model outperforms transcription-based captioning, zero-shot MLLMs, and editing agents in caption wording, display times, placement, size, and color. Code will be released.",
+  "abstractSha256": "d871cdb720fa5e74eb763aabe6cd55eb1e068bf9b4bd68271aad57c29db846c8",
+  "arxivId": "2612.10873",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10873v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "LoRA",
+    "primaryTask": "音频字幕生成",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-captioning",
+          "label": "音频字幕生成"
+        },
+        {
+          "facet": "task",
+          "id": "task.av-understanding",
+          "label": "音视频理解"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "method",
+          "id": "method.sft",
+          "label": "SFT"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "LoRA",
+      "primaryMethodId": "method.lora",
+      "primaryTask": "音频字幕生成",
+      "primaryTaskId": "task.audio-captioning",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "POSTECH"
+      ],
+      "name": "Oh Hyun-Bin"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Kazuki Shimada"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Yuhta Takida"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Takashi Shibuya"
+    },
+    {
+      "affiliations": [
+        "KAIST"
+      ],
+      "name": "Tae-Hyun Oh"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Yuki Mitsufuji"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把无台本综艺的编辑字幕学成可执行程序，先预测措辞与时间再补齐版式并用确定性渲染绘制，在韩日留出剧集上同时领先转写、零样本模型与编辑智能体，代价是分节目单独训练且依赖成片复原质量。",
+  "originalTitle": "Learning Editorial Decisions as Executable Caption Programs for Unscripted Entertainment",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10873v1.pdf",
+  "readerTitle": "从成片学编辑：可执行字幕程序如何决定写什么、何时显示与放在哪里",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

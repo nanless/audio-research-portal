@@ -1,0 +1,94 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10920v1",
+  "abstract": "Multimodal Emotional Support Conversation (MESC) aims to alleviate emotional issues by generating supportive and context-aware responses tailored to the client. Cognitive schema theory suggests that emotional issues are usually shaped by influential past events, significant people, and their interactions, which are gradually revealed throughout long-term conversation histories. However, existing methods typically generate responses based on current or short-term contexts, neglecting the client's long-term historical information. Furthermore, existing dialogue memory frameworks are primarily designed for general open-domain conversations, failing to capture these emotionally influential factors essential for effective MESC. To address these issues, we propose MemMESC, a novel emotional schema memory framework for MESC. We maintain a dynamic emotional schema memory bank (ESM) that organizes the client profile, important relationships, influential events, and their interactions within a coherent network. An ESM manager is trained to select appropriate ESM management skills, acting as guides for LLMs to generate schema-editing actions to update memories. An ESM management optimization module is further introduced to optimize the ESM manager and continuously evolve those ESM management skills, enhancing the system's ESM management capabilities. By retrieving relevant memories from the ESM, the system can produce more context-aware, tailored, and emotionally supportive responses. Extensive experiments on the MESC dataset demonstrate that MemMESC outperforms various baselines, validating its effectiveness.",
+  "abstractSha256": "86c5424c3789f1eb191697589125bb5d323f1cd382de7b754123575cd1b53cbd",
+  "arxivId": "2612.10920",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10920v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "检索增强",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-dialogue",
+          "label": "语音对话系统"
+        },
+        {
+          "facet": "task",
+          "id": "task.emotion-recognition",
+          "label": "语音情感识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.retrieval-augmented",
+          "label": "检索增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "检索增强",
+      "primaryMethodId": "method.retrieval-augmented",
+      "primaryTask": "语音对话系统",
+      "primaryTaskId": "task.speech-dialogue",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Harbin Institute of Technology, Shenzhen, China",
+        "Shenzhen Loop Area Institute, Shenzhen, China"
+      ],
+      "name": "Bojun Jin"
+    },
+    {
+      "affiliations": [
+        "Harbin Institute of Technology, Shenzhen, China"
+      ],
+      "name": "Geng Tu"
+    },
+    {
+      "affiliations": [
+        "Harbin Institute of Technology, Shenzhen, China"
+      ],
+      "name": "Taiyu Niu"
+    },
+    {
+      "affiliations": [
+        "TEG AIPD, Tencent"
+      ],
+      "name": "Yang Sun"
+    },
+    {
+      "affiliations": [
+        "School of Artificial Intelligence, Shenzhen Technology University, Shenzhen, China"
+      ],
+      "name": "Qianlong Wang"
+    },
+    {
+      "affiliations": [
+        "Harbin Institute of Technology, Shenzhen, China",
+        "Shenzhen Loop Area Institute, Shenzhen, China"
+      ],
+      "name": "Ruifeng Xu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多模态情绪支持对话只看当前或短期上下文而丢失长期关键人物与事件的问题，论文提出情绪图式记忆库与技能选择加技能演化的管理闭环，并在重划分为按来访者划分的 1,019 对话数据集上以零样本与微调两类评测全面超过通用记忆基线，代价是依赖多模型协作与问答式奖励带来的训练开销和有限规模验证。",
+  "originalTitle": "MemMESC: An Emotional Schema Memory Framework for Multimodal Emotional Support Conversation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10920v1.pdf",
+  "readerTitle": "以情绪图式记忆支撑长期多模态情绪支持对话",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

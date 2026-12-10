@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12241v1",
+  "abstract": "We present Conversation FM, a novel system that separates every conversation in a shared acoustic space into its own stream using audio alone, so that users and AI agents can tune into the conversation they choose, like a radio station. Our key insight is that people in the same conversation coordinate when they speak and what they say, while people in different conversations do not. Conversation FM separates speakers with a single compact microphone array, transcribes each stream with word-level timestamps, and uses a small fine-tuned language model to group speakers into conversations. It estimates the number of conversations on the fly, handles groups of variable size, including a person on a phone call, and follows people as they move between conversations. We deploy Conversation FM in a car and compare mounting the array on the ceiling and on the dashboard, where occupants at the same angle must be separated by distance. In about 2.5 h of natural, concurrent conversations among up to four people in the car, Conversation FM reduces the word error rate with two to four simultaneous talkers from over 90% to 7.8-16.1%, and gets every conversation right in 85.4% and 82.5% of decisions with the ceiling and dashboard arrays, including phone calls, merges, splits and switches. Its 0.6B-parameter grouping model also outperforms a 552B-parameter language model across multiple conditions. System demo: https://youtu.be/2xAdnHCugEQ",
+  "abstractSha256": "b1067bfb89e557a787db59c81989df6b65bbce842f564ac5161faccf5d3072eb",
+  "arxivId": "2612.12241",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12241v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "SFT",
+    "primaryTask": "语音分离",
+    "rankBucket": "前25%",
+    "score": 7.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-separation",
+          "label": "语音分离"
+        },
+        {
+          "facet": "method",
+          "id": "method.sft",
+          "label": "SFT"
+        },
+        {
+          "facet": "application",
+          "id": "application.cockpit",
+          "label": "智能座舱"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "SFT",
+      "primaryMethodId": "method.sft",
+      "primaryTask": "语音分离",
+      "primaryTaskId": "task.speech-separation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Liu Yang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Jinzhu Chen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Kamran Ali"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Fan Bai"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Shyamnath Gollakota"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对单阵列混合声中谁与谁交谈难分的问题，Conversation FM 以座位条件分离加定时文本小模型分组把约 2.5 小时车内并发交谈的词错误率从 90% 以上降至 7.8% 至 16.1% 并在 85% 左右决策中全对，代价是切换后需数十秒跟随与对少言者的不确定性。",
+  "originalTitle": "Conversation FM: Tuning into Any Conversation in Acoustic Spaces",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12241v1.pdf",
+  "readerTitle": "车内多路交谈的收音机式分离：单阵列分离与小模型分组",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

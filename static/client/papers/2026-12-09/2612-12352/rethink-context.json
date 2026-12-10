@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12352v1",
+  "abstract": "Understanding evolving physical and chemical processes is essential for applications in food manufacturing, biomanufacturing, and materials science. Yet their underlying states are often only partially observable, requiring information from multiple sensory modalities. Existing multimodal benchmarks largely focus on visual, language, and acoustic observations, with limited coverage of olfactory sensing and continuous process evolution. We introduce CookLab, a dataset and benchmark for multimodal perception of evolving physical and chemical processes. Using cooking as a controlled experimental setting, CookLab provides 26.86 hours of synchronized visual, thermal, acoustic, olfactory, humidity, and temperature measurements across nine food categories and varied conditions. We establish benchmark tasks spanning food recognition, visible- and hidden-state estimation, cross-modal prediction, hidden-surface generation, internal-temperature estimation, and temporal state tracking across repeated flips. Our experiments showed that combining visual, acoustic, and olfactory sensing reduced visible- and hidden-state estimation errors by 23.7% and 11.6%, respectively, compared with vision alone. Furthermore, surface-specific memory reduced hidden-state error between flips by 17.5%, highlighting the importance of tracking physical states across changing visibility. The benchmark also revealed challenges in learning beyond temporal priors, adapting sensory fusion across process stages, and predicting physically meaningful hidden states. CookLab establishes an accessible testbed for developing multimodal models that perceive and track evolving processes under partial observability.",
+  "abstractSha256": "b4d1491dbff9d0c42800ae039575255ec8b54c7dcf94146eab0098eecb721e33",
+  "arxivId": "2612.12352",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12352v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "声学系统参数估计",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.acoustic-parameter-estimation",
+          "label": "声学系统参数估计"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "声学系统参数估计",
+      "primaryTaskId": "task.acoustic-parameter-estimation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Duke University"
+      ],
+      "name": "Yanbaihui Liu"
+    },
+    {
+      "affiliations": [
+        "Duke University"
+      ],
+      "name": "Zhuorui Jiang"
+    },
+    {
+      "affiliations": [
+        "Duke University"
+      ],
+      "name": "Boyuan Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "CookLab 以 26.86 小时同步视觉、热成像、声音、嗅觉与温湿度记录研究连续烹饪进程，证明视觉、声音与嗅觉融合将可见与隐藏表面状态误差分别降低 23.7% 与 11.6%，而按物理表面分别记忆可将翻面间隐藏误差再降 17.5%，代价是对时间先验敏感且内部温度等推断仍不稳定。",
+  "originalTitle": "CookLab: Benchmarking Multimodal Perception of Evolving Physical and Chemical Processes",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12352v1.pdf",
+  "readerTitle": "烹饪过程如何检验多感官对连续物理化学变化的感知",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

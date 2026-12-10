@@ -1,0 +1,87 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.11716v1",
+  "abstract": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion latents autoregressively from a learned, audio-conditioned prior. We find that a subset of our latents is largely specific to head, upper-face, or lip motion. Sampling these groups at their own temperatures, which we call latent-informed sampling, increases diversity without compromising lip accuracy. Experiments show that EVATalk reduces lip vertex error by 20% over DiffPoseTalk at similar diversity, and by 4% over ARTalk while generating 1.8$\\times$ the expression diversity and 2.7$\\times$ the head-pose diversity. Our streaming variant, EVATalk-RT, reduces latency 12$\\times$ relative to ARTalk at the cost of 5% higher lip vertex error.",
+  "abstractSha256": "3ee58677359db3f4aa65b902c591548e3b44ade72c6691cab8568598f89ec9bd",
+  "arxivId": "2612.11716",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.11716v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "变分自编码器",
+    "primaryTask": "音频驱动三维对象生成",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-driven-3d-generation",
+          "label": "音频驱动三维对象生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.vae",
+          "label": "变分自编码器"
+        },
+        {
+          "facet": "method",
+          "id": "method.autoregressive",
+          "label": "自回归模型"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "变分自编码器",
+      "primaryMethodId": "method.vae",
+      "primaryTask": "音频驱动三维对象生成",
+      "primaryTaskId": "task.audio-driven-3d-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Bielefeld University"
+      ],
+      "name": "Ananta R. Bhattarai"
+    },
+    {
+      "affiliations": [
+        "Bielefeld University"
+      ],
+      "name": "Helge Rhodin"
+    },
+    {
+      "affiliations": [
+        "Bielefeld University",
+        "MPI for Informatics, SIC"
+      ],
+      "name": "Vladislav Golyanik"
+    },
+    {
+      "affiliations": [
+        "Bielefeld University",
+        "The University of Tokyo"
+      ],
+      "name": "Kaede Shiohara"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "EVATalk 以音频条件连续潜在的自回归先验建模语音到表情与头动的映射，以分组温度采样在 TFHP 上实现相近多样性下更优的唇形精度并以流式变体将延迟降至 0.34 秒代价是上半脸动态均值略逊于 ARTalk 且依赖短时风格前缀。",
+  "originalTitle": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+  "pdfUrl": "https://arxiv.org/pdf/2612.11716v1.pdf",
+  "readerTitle": "EVATalk：以经验变分自编码器兼顾唇形精度与多样性的语音驱动三维人脸动画",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

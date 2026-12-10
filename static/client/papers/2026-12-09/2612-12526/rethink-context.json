@@ -1,0 +1,104 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12526v1",
+  "abstract": "Multimodal assistants are expected to follow ongoing activities and respond to questions as visual and spoken information unfolds. However, existing benchmarks do not jointly assess multimodal grounding and conversational continuity over long video streams. We introduce **StreamMT-Bench**, a benchmark for multi-turn long-form question answering over streaming long-horizon videos. We construct timestamped dialogues through Monte Carlo tree search over a video event graph, balancing conversational quality and temporal coverage. During evaluation, models see only evidence available by each question timestamp and use their own preceding answers as history. We assess answer completeness and accuracy with atomic facts and responsiveness with request processing delay. Experiments show that StreamMT-Bench remains challenging and that performance depends on how evidence is organized over time, across modalities, and across turns. Structured streaming memory with a 4K context can match or exceed uniform sampling with a 16K context at much lower delay. Visual and spoken evidence are complementary, but their combined benefit depends on memory organization. Models gain little from their own dialogue history, whereas reference answers consistently help, suggesting that earlier errors can propagate across turns.",
+  "abstractSha256": "08939f63ad4626d7c783a3c50cc653a720d1bb56ab344a7d3f9cf2fdc8c5a4fd",
+  "arxivId": "2612.12526",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12526v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "音视频问答",
+      "primaryTaskId": "task.av-question-answering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The University of Osaka"
+      ],
+      "name": "Junhao Chen"
+    },
+    {
+      "affiliations": [
+        "The University of Osaka"
+      ],
+      "name": "Bowen Wang"
+    },
+    {
+      "affiliations": [
+        "The University of Osaka"
+      ],
+      "name": "Zhiqian Yang"
+    },
+    {
+      "affiliations": [
+        "The University of Osaka"
+      ],
+      "name": "Yupei Guo"
+    },
+    {
+      "affiliations": [
+        "Mitsubishi Electric Corporation"
+      ],
+      "name": "Misato Naito"
+    },
+    {
+      "affiliations": [
+        "Mitsubishi Electric Corporation"
+      ],
+      "name": "Ken Miyamoto"
+    },
+    {
+      "affiliations": [
+        "AIST"
+      ],
+      "name": "Shotaro Miwa"
+    },
+    {
+      "affiliations": [
+        "The University of Osaka"
+      ],
+      "name": "Yuta Nakashima"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "StreamMT-Bench 把 548 个视频组织为事件图并用蒙特卡洛树搜索生成 817 个带时间戳多轮长回答对话，在流式评测中发现结构化记忆以 4K 词元达到均匀采样 16K 词元的 F1 且延迟更低，但双模态增益与历史利用仍依赖组织方式且最优 F1 仅 35.32%。",
+  "originalTitle": "StreamMT-Bench: Benchmarking Multi-Turn Multimodal Dialogue over Long-Horizon Video Streams",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12526v1.pdf",
+  "readerTitle": "长视频直播中多轮长回答如何同时记住画面、语音与对话",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,83 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12656v1",
+  "abstract": "Robust impulse-response (IR) identification often produces responses with noisy leading and trailing samples that are unnecessary for accurate rendering. When retained in a finite impulse response implementation, these coefficients increase storage, computational cost, and delay, and may complicate tasks such as inverse filtering. This paper presents Two-sided Zeno's Crop (2ZeC), an application-agnostic post-processing algorithm that truncates measured or generated IRs without access to the system under test. 2ZeC alternately advances two temporal boundaries and accepts a crop only when the normalized $p$-norm error between the original and cropped magnitude spectra remains below a prescribed tolerance. A coarse-to-fine, stride-halving search limits the computational cost and favors delay reduction. Experiments on synthetic FIR filters and measured room impulse responses show that the spectral tolerance is the dominant hyperparameter and that the $\\ell_\\infty$ norm is an efficient default. Compared with cumulative- and sliding-window-energy baselines, 2ZeC achieves a better balance between length reduction and synthesis error. In room-response equalization, it retains, on average, 24% of the original RIR length and reduces a representative inverse-filter delay from approximately 200 to 28 ms while largely preserving the equalizer response. MATLAB and Python implementations of the algorithm are provided for reproducibility purposes and to facilitate adoption: https://github.com/fermarcosmac/2ZeC.git.",
+  "abstractSha256": "a609eab37e9f6556912cbfe43d6e8d5cbcc5d65516552bcc36fbd32540b28072",
+  "arxivId": "2612.12656",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12656v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "系统脉冲响应辨识",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.impulse-response-identification",
+          "label": "系统脉冲响应辨识"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.constrained-numerical-optimization",
+          "label": "约束数值优化"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "系统脉冲响应辨识",
+      "primaryTaskId": "task.impulse-response-identification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Signal Processing Applications Group (GAPS), Universidad Politécnica de Madrid, Spain",
+        "Information Processing and Telecommunications Center, Universidad Politécnica de Madrid, Spain",
+        "ETSI de Telecomunicación, Avda. Complutense 30, 28040 Madrid, Universidad Politécnica de Madrid, Spain"
+      ],
+      "name": "Fernando Marcos-Macías"
+    },
+    {
+      "affiliations": [
+        "Signal Processing Applications Group (GAPS), Universidad Politécnica de Madrid, Spain",
+        "Information Processing and Telecommunications Center, Universidad Politécnica de Madrid, Spain",
+        "ETSI de Telecomunicación, Avda. Complutense 30, 28040 Madrid, Universidad Politécnica de Madrid, Spain"
+      ],
+      "name": "María Pilar Daza-Llin"
+    },
+    {
+      "affiliations": [
+        "Signal Processing Applications Group (GAPS), Universidad Politécnica de Madrid, Spain",
+        "Information Processing and Telecommunications Center, Universidad Politécnica de Madrid, Spain",
+        "ETSI de Telecomunicación, Avda. Complutense 30, 28040 Madrid, Universidad Politécnica de Madrid, Spain"
+      ],
+      "name": "Mateo Cámara"
+    },
+    {
+      "affiliations": [
+        "Signal Processing Applications Group (GAPS), Universidad Politécnica de Madrid, Spain",
+        "Information Processing and Telecommunications Center, Universidad Politécnica de Madrid, Spain",
+        "ETSI de Telecomunicación, Avda. Complutense 30, 28040 Madrid, Universidad Politécnica de Madrid, Spain"
+      ],
+      "name": "José Luis Blanco"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长脉冲响应直接做 FIR 实现时存储与延迟偏大且逆滤波困难的问题，2ZeC 以归一化频谱误差容限做双端粗到细裁剪，在合成 50 dB 下保留 0.192 接近理想 0.2 且合成误差小于 0.0001，代价是每次候选需 FFT 而高于能量基线的计算量与对容限的敏感性。",
+  "originalTitle": "2ZeC: spectrally-regularized truncation of impulse responses",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12656v1.pdf",
+  "readerTitle": "2ZeC 谱保真约束下的双端脉冲响应裁剪",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

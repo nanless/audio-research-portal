@@ -1,0 +1,97 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12906v1",
+  "abstract": "Running telephone voice agents on commodity CPUs requires resolving most turns locally without a cloud LLM. Because Ermis Voice handles 99.3% of caller turns in its local voice and decision layers -- cutting voice-layer compute cost to US$ 0.0002-0.0014/min on 16-vCPU AMD EPYC Turin servers -- task success is bounded by listening (recognising short answers and dictated data over degraded 8 kHz mu-law lines) and turn-boundary control (not cutting hesitations). Chasing raw response latency undermines both: on human speech (eot-bench), the fastest-deciding profile (latency) closes 45.0% of mid-turn pauses prematurely versus 17.8% for the balanced production default, despite close calibrated latencies and a tie on simulated calls. We evaluate this across 2,039 simulated calls and 1,492 human-recorded samples in Brazilian Portuguese and English. On 240 calls paired with a text oracle, 13% (32/240, 95% CI 9.6-18.2%) failed only with audio versus 2% with perfect text (p < 0.05), while an English negative control -- an untuned 16 kHz recogniser on 8 kHz audio -- dropped completion to 39.1% (13% with untuned Zipformer) and raised interruptions to 46.5% even with 90.9% tool-selection accuracy. On 92 paired calls, the three-layer hierarchy cut LLM calls from 58% to 0.7% of turns (~80x lower LLM cost, 0.59 s lower median turn latency) with no significant difference in task success (65.2% vs. 59.8%, p = 0.38). In production, the API sustained 16 concurrent calls at p50 0.36 s / p95 0.43 s and completed 48/48 calls with Gemini 2.5 Flash answering every turn (1.1 s median). Validity limits: latency and synthesis were not varied in the same experiments, eot-bench thresholds are tuned post-hoc (exceeding the false-cut budget in 40-50% of held-out splits, as with published detectors), and production load tests ran in-cloud without live PSTN transit.",
+  "abstractSha256": "6987794f334bc7c56ef116e34eb459ce10c483c9226e0145e487338d9640a3e1",
+  "arxivId": "2612.12906",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12906v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "信号处理",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-dialogue",
+          "label": "语音对话系统"
+        },
+        {
+          "facet": "task",
+          "id": "task.turn-taking",
+          "label": "轮次切换"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "语音对话系统",
+      "primaryTaskId": "task.speech-dialogue",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Ermis Research"
+      ],
+      "name": "Lucas Rafael Stefanel Gris"
+    },
+    {
+      "affiliations": [
+        "Ermis Research"
+      ],
+      "name": "Frederico Santos De Oliveira"
+    },
+    {
+      "affiliations": [
+        "Ermis Research"
+      ],
+      "name": "Daniel Casanova"
+    },
+    {
+      "affiliations": [
+        "Ermis Research"
+      ],
+      "name": "Beatriz Almeida Felício"
+    },
+    {
+      "affiliations": [
+        "Ermis Research"
+      ],
+      "name": "Alef Iury Ferreira"
+    },
+    {
+      "affiliations": [
+        "Ermis Research"
+      ],
+      "name": "Raul César Reis Mata"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文证明在 8 kHz 电话线上把 99.3% 轮次放在本地可降低调用大模型的成本与延迟，但任务成败被听清短答与口述数据和不误切犹豫停顿所限定，单纯压低响应延迟反而在真人语音上把误切率从 17.8% 推高到 45.0%，而容量与成本结论只在特定 16 vCPU 机型与云内测试条件下成立。",
+  "originalTitle": "Ermis Voice: Listening and Turn-Boundary Control for CPU-Based Telephone Voice Agents",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12906v1.pdf",
+  "readerTitle": "电话语音智能体为何卡在听清与轮次边界：只用 CPU 本地决策的取舍",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

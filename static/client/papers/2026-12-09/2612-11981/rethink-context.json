@@ -1,0 +1,123 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.11981v1",
+  "abstract": "Piano transcription and rendering connect the acoustic and symbolic domains of music in opposite directions, but models that unify these tasks have historically lagged behind task-specific methods. One approach to unified modeling is to formulate both tasks as inverse sequence-to-sequence problems that share a token representation space; however, audio input and output formats appropriate for each task differ significantly. In this paper, we investigate this challenge and present PianoPoet, a single-checkpoint autoregressive framework that unifies both tasks with a shared transformer backbone. PianoPoet shares a common MIDI tokenizer for both directions while decoupling audio representations: continuous semantic audio frames for fine-grained transcription and discrete acoustic tokens from a piano-specific codec for realistic piano rendering. PianoPoet outperforms prior unified models, achieves the best results among the evaluated generative transcription methods, and outperforms specialized rendering methods on most evaluated metrics. It supports full-band stereo rendering, as well as acoustic style and stereo-position control through acoustic conditioning. Ablations show that the proposed framework allows both directions to share a common backbone while maintaining performance comparable to its single-task variants.",
+  "abstractSha256": "0979aecccacb5618d5aa8373c114e22c742127d89d36dfe8c86721f4d7ad31a0",
+  "arxivId": "2612.11981",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.11981v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自回归模型",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.transcription",
+          "label": "音乐转录"
+        },
+        {
+          "facet": "task",
+          "id": "task.music-generation",
+          "label": "音乐生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.autoregressive",
+          "label": "自回归模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.neural-codec",
+          "label": "神经编解码与离散单元"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "自回归模型",
+      "primaryMethodId": "method.autoregressive",
+      "primaryTask": "音乐转录",
+      "primaryTaskId": "task.transcription",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Sony Group Corporation",
+        "Queen Mary University of London"
+      ],
+      "name": "Louis Bradshaw"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Zhi Zhong"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Shuyang Cui"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Keisuke Toyama"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Kin Wai Cheuk"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Christian Simon"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Seungheon Doh"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Qiyu Wu"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Wei-Hsiang Liao"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Shusuke Takahashi"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation"
+      ],
+      "name": "Yuki Mitsufuji"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对钢琴转录与渲染因音频表示冲突而难以单模型统一的问题，PianoPoet 以共享 Transformer 主干加共享 MIDI 分词器并解耦连续语义帧与离散声学词元实现单检查点双向建模，在 MAESTRO 上取得生成式转录最优 97.94% 与渲染感知最优 LPAPS 1.83 及主观 4.15 分，代价是渲染起始 F1 仅 70.47% 且依赖 5 秒声学提示与重叠窗推理。",
+  "originalTitle": "PianoPoet: Unifying Piano Transcription and Rendering via Autoregressive Modeling",
+  "pdfUrl": "https://arxiv.org/pdf/2612.11981v1.pdf",
+  "readerTitle": "单检查点统一钢琴转录与渲染：解耦音频表示的自回归建模",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

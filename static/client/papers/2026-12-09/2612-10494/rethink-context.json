@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10494v1",
+  "abstract": "Speech emotion recognition (SER) systems lose much of their accuracy when they meet a corpus or language that was absent from training, yet the cause of this loss remains disputed. This study benchmarks eight emotional speech corpora in five languages (11,282 clips, four emotion classes) using handcrafted eGeMAPS descriptors, frozen WavLM-base+, XLS-R 300M, Whisper-small and emotion2vec-base representations, fine-tuned variants of two encoders, and a late-fusion ensemble under within-corpus, cross-corpus and leave-one-language-out (LOLO) protocols. Every result is reported under a strict protocol that uses no target information and after label-free per-corpus standardisation. Same-language source-target pairs are no easier than cross-language pairs (Holm-corrected p = 0.81-0.89), so corpus effects, not language mismatch, dominate the loss. Under an identical probe, Whisper-small reaches 70.05% unweighted average recall (UAR) in strict LOLO evaluation and outperforms WavLM-base+ (62.30%) on all eight corpora (Holm-corrected p = 0.023), whereas its lead over XLS-R (66.42%) is not statistically reliable. The emotion-specific encoder emotion2vec-base reaches only 59.38%. Fine-tuning needs 50 to 150 times more training time without improving on frozen probes, and a domain-adversarial head has no measurable effect. Label-free standardisation adds 4.8 to 10.3 points to every frozen backbone, and late fusion of Whisper and XLS-R reaches 77.3% UAR under it. SHAP cue rankings of handcrafted descriptors agree poorly across corpora (Spearman p = 0.03-0.13). Code, metadata and results are released for reproducibility.",
+  "abstractSha256": "f1c2657861000eab4da51b771e6251c16f4b85bcb2998d88e9f74a9306d801e4",
+  "arxivId": "2612.10494",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10494v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "前25%",
+    "score": 7.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.emotion-recognition",
+          "label": "语音情感识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.cross-lingual",
+          "label": "跨语言"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "语音情感识别",
+      "primaryTaskId": "task.emotion-recognition",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Electrical Engineering and Computer Science, National University of Sciences and Technology, Islamabad, Pakistan"
+      ],
+      "name": "M Azeem ud din Babar"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, National University of Modern Languages, Islamabad, Pakistan"
+      ],
+      "name": "Syeda Qanitah Naqvi"
+    },
+    {
+      "affiliations": [
+        "School of Electrical Engineering and Computer Science, National University of Sciences and Technology, Islamabad, Pakistan"
+      ],
+      "name": "Haider Javed"
+    },
+    {
+      "affiliations": [
+        "School of Electrical Engineering and Computer Science, National University of Sciences and Technology, Islamabad, Pakistan"
+      ],
+      "name": "Hafiz Arslan Ramzan"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, Emerson University, Multan, Pakistan"
+      ],
+      "name": "Sadia Ramzan"
+    },
+    {
+      "affiliations": [
+        "Department for organizing scientific research activities, Tashkent State University of Economics, Tashkent, Uzbekistan"
+      ],
+      "name": "Ilyos Kuldoshev"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "跨语料情感衰减主要来自语料整体偏移而非语言差异，同一轻量探针下 Whisper-small 以 70.05% 的严格留一语言 UAR 领先且免标签校准后融合达 77.30%，而耗时 50 至 150 倍的微调与领域对抗均无提升且声学线索排名跨语料几乎不一致。",
+  "originalTitle": "Language or Corpus? A Controlled Benchmark of Handcrafted and Pretrained Speech Representations for Cross-Lingual Emotion Recognition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10494v1.pdf",
+  "readerTitle": "语言还是语料：跨语言语音情感识别的可控基准",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

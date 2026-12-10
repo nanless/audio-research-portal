@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12641v1",
+  "abstract": "We present the UZH-CL system for the MISP 2026 Challenge on open-vocabulary, tri-modal (text, audio, and visual) query-by-example keyword spotting (QEKS). To overcome the fragility of audio-only systems in noisy environments, we replace the lightweight front-end of the official baseline with the audio and vision encoders of the Qwen3-Omni foundation model. Because the low token rate of Qwen3-Omni compresses temporal information, we introduce a learnable gated fusion module that integrates WavLM-Large features. The cross-modal matcher is optimized via a four-stage noise curriculum, culminating in a targeted out-of-vocabulary fine-tuning phase. Furthermore, we explore an alternative front-end adaptation using parameterefficient Wavelet Prompt Tuning. Evaluated on the blind Challenge Eval set, our best single model achieves an Area Under the Curve (AUC) of 0.8994 and 0.9365 on the inset and outset conditions, respectively, securing first place on the official primary ranking and demonstrating the efficacy of large-scale multimodal foundation models for keyword spotting. To support future research, our code is publicly available.",
+  "abstractSha256": "e43ad263089d0c479c09f1a6413ad180c19782d3fe79bc8659368a5b159f5ec0",
+  "arxivId": "2612.12641",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12641v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "关键词检测",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.keyword-detection",
+          "label": "关键词检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.omni-multimodal",
+          "label": "全模态模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.peft",
+          "label": "参数高效微调"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "关键词检测",
+      "primaryTaskId": "task.keyword-detection",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computational Linguistics, University of Zurich, Switzerland"
+      ],
+      "name": "Lina Na"
+    },
+    {
+      "affiliations": [
+        "Department of Computational Linguistics, University of Zurich, Switzerland"
+      ],
+      "name": "Aref Farhadipour"
+    },
+    {
+      "affiliations": [
+        "Department of Computational Linguistics, University of Zurich, Switzerland"
+      ],
+      "name": "Teodora Vukovic"
+    },
+    {
+      "affiliations": [
+        "Department of Computational Linguistics, University of Zurich, Switzerland"
+      ],
+      "name": "Srikanth Madikeri"
+    },
+    {
+      "affiliations": [
+        "Idiap Research Institute, Switzerland",
+        "Brno University of Technology, Czech Republic"
+      ],
+      "name": "Petr Motlicek"
+    },
+    {
+      "affiliations": [
+        "Department of Computational Linguistics, University of Zurich, Switzerland"
+      ],
+      "name": "Volker Dellwo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对噪声下音频易失效的开放词表 3 模态示例关键词检出，论文保留匹配器而换用 Qwen3-Omni 双流前端加 WavLM 门控融合与 4 阶段噪声课程，在盲测集上以 0.8994 与 0.9365 的 AUC 取得首位，代价是依赖额外标注微调与离线冻结特征。",
+  "originalTitle": "Multimodal Keyword Spotting: The UZH-CL Submission to the MISP 2026 Challenge",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12641v1.pdf",
+  "readerTitle": "以冻结基础模型前端加门控融合应对噪声的 3 模态示例关键词检出",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
