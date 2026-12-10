@@ -1,0 +1,82 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12748v1",
+  "abstract": "Lip-to-speech (L2S), which synthesizes synchronized speech from lip movements, plays a crucial role in assistive communication and audio reconstruction for silent video. While large-scale datasets and generative models have pushed L2S toward lower WER (Word Error Rates) and tighter lip synchronization, evaluation benchmarks remain limited to short utterances and constrained scenarios, obscuring semantic drift and cross-utterance contradictions in longer speech. In practice, however, clear, synchronized audio is insufficient without preserving the speaker's message across continuous speech, making content-level evaluation essential. To address this, we introduce AVOLA-360 (Audio-Visual One-minute Lip-to-speech Assessment), a benchmark of 360 one-minute videos across three scenarios: presentations, monologues, and dialogues. It also defines three content metrics: semantic fidelity, discourse coherence, and linguistic fluency. To improve content quality, we introduce C3LS (Cascaded LLM-Integrated Lip-to-Speech), an L2S pipeline combining Visual Speech Recognition (VSR), context-aware LLM refinement, and LTTS (Lip and Text-to-Speech) for lip-synchronized speech generation, along with its streaming mode, C3LS-stream, which mitigates API latency for real-time applications. Experiments show that AVOLA-360 exposes model errors hidden by short, constrained benchmarks. Meanwhile, C3LS achieves a state-of-the-art VSR WER of 15.53% on LRS3 among methods using only public labeled video, and outperforms prior methods in speech quality, naturalness, and content preservation, even under real-time inference with C3LS-stream.",
+  "abstractSha256": "acc553748a0f233e5de8588bf656503409f6074cbdab4f7a5c7b776620ee0233",
+  "arxivId": "2612.12748",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12748v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型融合",
+    "primaryTask": "音视频语音合成",
+    "rankBucket": "前25%",
+    "score": 7.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-synthesis",
+          "label": "音视频语音合成"
+        },
+        {
+          "facet": "task",
+          "id": "task.lip-reading",
+          "label": "唇读"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-combination",
+          "label": "模型融合"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型融合",
+      "primaryMethodId": "method.model-combination",
+      "primaryTask": "音视频语音合成",
+      "primaryTaskId": "task.av-synthesis",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Waseda University"
+      ],
+      "name": "Hayata Yuasa"
+    },
+    {
+      "affiliations": [
+        "Waseda University",
+        "National Institute of Advanced Industrial Science and Technology (AIST)"
+      ],
+      "name": "Hiroki Nishizawa"
+    },
+    {
+      "affiliations": [
+        "National Institute of Advanced Industrial Science and Technology (AIST)",
+        "Visual Geometry Group (VGG), University of Oxford"
+      ],
+      "name": "Hirokatsu Kataoka"
+    },
+    {
+      "affiliations": [
+        "Waseda University"
+      ],
+      "name": "Shigeo Morishima"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对短片段评测掩盖语义漂移与跨句矛盾的问题，论文提出 360 个一分钟视频的 AVOLA-360 基准与三项内容指标 Fi、C、Fl，并构建经由文字接口串联识别校正与唇动定时合成的 C3LS 流程，在 AVOLA-360 上将离线 Fi 损失降至 5.3% 并在流式下保持 0.564 的实时系数，代价是依赖托管大语言模型与英语有声数据的假设边界。",
+  "originalTitle": "Beyond Intelligibility: Minute-Long Lip-to-Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12748v1.pdf",
+  "readerTitle": "一分钟唇语合成为何需要内容指标与上下文校正",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

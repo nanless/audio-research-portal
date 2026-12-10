@@ -1,0 +1,87 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12661v1",
+  "abstract": "In this paper, we propose cbias, an open-source toolkit for reproducible comparison of contextual biasing (CB) methods in automatic speech recognition (ASR). CB improves the recognition of context-specific words using a keyword list. However, existing CB methods are difficult to compare because studies differ in base ASR models, keyword lists, datasets, and evaluation metrics. To address this issue, cbias implements seven representative CB methods spanning four categories, with six methods supported on Whisper-large-v3 and five on Parakeet-CTC-0.6B. We evaluate these methods on LibriSpeech and Contextual Earnings-22 using shared keyword lists and common evaluation metrics. Our experiments reveal that the effectiveness of CB methods depends on the base ASR model, domain, and keyword list size. Methods that work well on LibriSpeech do not necessarily perform well on real-world earnings calls, and improvements in keyword recognition can come at the cost of substantial degradation in non-keyword recognition. Among the evaluated methods, LM shallow fusion consistently improves both overall and biased word error rates across the two ASR models and datasets. cbias also provides a unified API that enables researchers to evaluate new CB methods under the same conditions.",
+  "abstractSha256": "28353d2d98c3daea5d78f9b57042698679ff4bcb73bade09da34903e2ee36ae4",
+  "arxivId": "2612.12661",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12661v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Sony Interactive Entertainment"
+      ],
+      "name": "Taichi Nishimura"
+    },
+    {
+      "affiliations": [
+        "Sony India Software Centre"
+      ],
+      "name": "Murugan Rajenthiran"
+    },
+    {
+      "affiliations": [
+        "Sony India Software Centre"
+      ],
+      "name": "Clarence Dsouza"
+    },
+    {
+      "affiliations": [
+        "Sony India Software Centre"
+      ],
+      "name": "Amay Trivedi"
+    },
+    {
+      "affiliations": [
+        "Sony Interactive Entertainment"
+      ],
+      "name": "Shota Nakada"
+    },
+    {
+      "affiliations": [
+        "Sony Interactive Entertainment"
+      ],
+      "name": "Jihun Choi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对上下文偏置方法因底座、数据与指标不一而难以直接比较的问题，cbias 以冻结的 Whisper-large-v3 与 Parakeet-CTC-0.6B、共享关键词表与统一评分实现七种四类方法的可复现对照，发现仅语言模型浅层融合在两套数据与两种底座上同时改善总体与偏置词错误率，而其他方法的关键词收益常伴随非关键词退化与跨域排序变化。",
+  "originalTitle": "cbias: A Unified Toolkit for Benchmarking Contextual Biasing in ASR",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12661v1.pdf",
+  "readerTitle": "上下文偏置统一评测：七种方法在两种底座与两个领域上的可复现比较",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

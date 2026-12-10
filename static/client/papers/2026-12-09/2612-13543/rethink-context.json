@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.13543v1",
+  "abstract": "This paper investigates the uneven utilization of speech and nonspeech (sound and music) audio in large audio-language models (LALMs). Existing studies primarily evaluate audio understanding through task accuracy or examine audio-text reliance at an aggregate level, leaving audio-type-specific utilization mechanisms largely unexplored. However, high accuracy on nonspeech tasks may reflect reliance on textual priors rather than audio evidence, potentially overstating audio utilization. In this work, we investigate the speech-nonspeech utilization gap by tracing audio information from encoding to final predictions through representation probing and causal information-flow analysis in LALMs. We find that nonspeech information remains decodable after audio encoding but encounters distinct bottlenecks during language-model processing: insufficient audio-to-text integration for music and ineffective answer readout for sound. Based on these findings, we propose bottleneck-targeted adaptation (BTA), which jointly adapts early and late language-model layers using LoRA and diagnosis-guided training objectives to address the corresponding bottlenecks. Experiments across three LALMs show that BTA improves average in-distribution nonspeech accuracy and audio contribution on MMAU-Pro and MMAR by 7.0 and 3.9 percentage points, while also achieving out-of-distribution accuracy gains on AIR-Bench and largely preserving speech performance with only 43-55% of the trainable parameters required by conventional LoRA. The code is available at: https://github.com/ziqiwang0908/Not-All-Audio-Counts.",
+  "abstractSha256": "1f89e6489dd0ff5750cfc47a28bdce0b62238b8af58fd622d1219f9d357d648f",
+  "arxivId": "2612.13543",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.13543v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "LoRA",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-question-answering",
+          "label": "音频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "method",
+          "id": "method.activation-intervention",
+          "label": "激活因果干预"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "LoRA",
+      "primaryMethodId": "method.lora",
+      "primaryTask": "音频问答",
+      "primaryTaskId": "task.audio-question-answering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Rutgers University"
+      ],
+      "name": "Ziqi Wang"
+    },
+    {
+      "affiliations": [
+        "Southeast University"
+      ],
+      "name": "Boyan Han"
+    },
+    {
+      "affiliations": [
+        "Southeast University"
+      ],
+      "name": "Yiwei Wang"
+    },
+    {
+      "affiliations": [
+        "University at Buffalo, SUNY"
+      ],
+      "name": "Junsong Yuan"
+    },
+    {
+      "affiliations": [
+        "Southeast University"
+      ],
+      "name": "Yujun Cai"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对同一大型音频语言模型更依赖语音而轻视声音与音乐的问题，通过从编码到作答的表示探测与因果信息流分析定位音乐融合不足与声音读出受限两处瓶颈，并提出早期与晚期低秩适配结合诊断引导目标的瓶颈针对适配，在三款模型上将分布内非语音准确率与音频贡献平均提升 7.0 个百分点与 3.9 个百分点，代价是音乐增益较小且需额外适配训练与语音保持约束。",
+  "originalTitle": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.13543v1.pdf",
+  "readerTitle": "并非所有音频都被利用：语音与非语音差距的诊断与瓶颈针对适配",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

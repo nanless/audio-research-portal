@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12298v1",
+  "abstract": "Embodied agents use gestures while speaking and listening, and thus require online motion generation conditioned only on the observed speech. However, existing methods often leak future information through their speech encoding and motion decoding. A bidirectional encoder, such as HuBERT, run over the whole window, gives every frame access to later speech despite a causal mask, and a symmetric motion decoder makes each frame depend on motion generated after it. To measure such leaks, we propose an end-to-end look-ahead audit that replaces the audio after a cut point with noise and finds the first output frame that changes. Using this approach, we show that even state-of-the-art causal models depend on future speech, one of them by at least 6.9 s. We also propose UpBeat, a streaming co-speech motion model with zero audio look-ahead, built on causally streamed speech representations and a causal residual-VQ motion decoder. To address the missing future context, we introduce on-policy privileged distillation, which trains UpBeat on its own guided rollouts with a token-level KL divergence to an offline teacher that observes the future speech context, while UpBeat observes only past speech. At inference, uncertainty-adaptive guidance lets the model rely more on speech when unsure what comes next. In addition, we build E3D-Online, an online conversational benchmark with speaking and listening subsets and a signed lead/lag timing metric. Our experiments show that on E3D-Online, UpBeat doubles the speech-motion retrieval accuracy of the strongest prior method, EMAGE (33.2% vs. 16.6%), although EMAGE observes 2 s of future speech. It also removes the 67 ms lag of our online baseline without distillation. On BEAT2, UpBeat outperforms StreamTalk run with zero look-ahead in FGD, and its beat consistency is closer to real motion than that of the offline EMAGE and LoM.",
+  "abstractSha256": "10fd393f08e3732846a038369ad3e6ad09a5565b5d406736db93f0fb23d23bee",
+  "arxivId": "2612.12298",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12298v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "语音驱动手势生成",
+    "rankBucket": "前25%",
+    "score": 7.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-driven-gesture",
+          "label": "语音驱动手势生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "method",
+          "id": "method.subjective-evaluation",
+          "label": "主观评测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "语音驱动手势生成",
+      "primaryTaskId": "task.speech-driven-gesture",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Center for Computational & Data Sciences, Independent University, Bangladesh"
+      ],
+      "name": "Md Mubtasim Ahasan"
+    },
+    {
+      "affiliations": [
+        "Therap (BD) Ltd."
+      ],
+      "name": "Pranjal Kumar Nandi"
+    },
+    {
+      "affiliations": [
+        "Amazon GenAI"
+      ],
+      "name": "Aman Chadha"
+    },
+    {
+      "affiliations": [
+        "Center for Computational & Data Sciences, Independent University, Bangladesh"
+      ],
+      "name": "Amin Ahsan Ali"
+    },
+    {
+      "affiliations": [
+        "Amazon GenAI"
+      ],
+      "name": "Md Mofijul Islam"
+    },
+    {
+      "affiliations": [
+        "Center for Computational & Data Sciences, Independent University, Bangladesh"
+      ],
+      "name": "A K M Mahbubur Rahman"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对自称在线却偷看数秒未来语音的问题，UpBeat 以流式表征加因果解码实现零前视并以特权蒸馏学习预期，在 E3D 在线对话上以零前视零滞后将语音匹配从最强生成基线 0.166 翻倍至 0.332，代价是分布距离升高与抖动高于真实动作。",
+  "originalTitle": "UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12298v1.pdf",
+  "readerTitle": "零前视流式共语手势生成：审计隐性未来泄漏与特权蒸馏预期",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

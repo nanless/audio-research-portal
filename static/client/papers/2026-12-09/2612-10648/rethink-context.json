@@ -1,0 +1,99 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10648v1",
+  "abstract": "Video-to-audio (V2A) generation has recently been extended to accept a reference audio, aiming to synthesize sound that follows the video while resembling the given reference. However, existing audio-conditioned V2A (AC-V2A) models inject the reference through representations that are semantically impoverished or not natively aligned with the other conditioning modalities, and allocate it only a marginal share of the joint attention. We address both issues by building on PE_AV, a foundation encoder family contrastively trained over video, audio, and text. We replace MMAudio's CLIP-based features with mutually aligned PE_AV features and reallocate the attention budget wasted on padded text tokens to an expanded reference stream, aggregated by a Q-Former-style Adaptive Token Resampler. We further identify Reference-Induced Desynchronization (RID), where injecting a reference degrades audio--visual synchronization, and show that it reflects an adherence--synchronization trade-off governed by the reference's token budget in the joint attention. Validated against this trade-off, our design choices trace a Pareto frontier. The resulting model, ACMAudio, adopts its adherence-maximal point, whose synchronization nevertheless matches or exceeds all reference-conditioned baselines and remains the most stable across reference conditions. ACMAudio attains the best results on most metrics on FoleyBench and VGGSound-test in reference-conditioned scenarios, and a human study confirms its practical effectiveness.",
+  "abstractSha256": "273f9c0fb8fb5f37d56a41b8132a17e2ce15ae78d8d3fde129c613fdfc0a2b60",
+  "arxivId": "2612.10648",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10648v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "视频到声音生成",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-to-audio",
+          "label": "视频到声音生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "method",
+          "id": "method.human-evaluation",
+          "label": "人类参与评测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "视频到声音生成",
+      "primaryTaskId": "task.video-to-audio",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Sogang University, Republic of Korea"
+      ],
+      "name": "Insung Lee"
+    },
+    {
+      "affiliations": [
+        "NC AI Co., Ltd, Republic of Korea"
+      ],
+      "name": "Minsu Kang"
+    },
+    {
+      "affiliations": [
+        "Sogang University, Republic of Korea"
+      ],
+      "name": "Taeyoung Jeong"
+    },
+    {
+      "affiliations": [
+        "Sogang University, Republic of Korea"
+      ],
+      "name": "HaeJun Yoo"
+    },
+    {
+      "affiliations": [
+        "Sogang University, Republic of Korea",
+        "NC AI Co., Ltd, Republic of Korea"
+      ],
+      "name": "Namhyun Cho"
+    },
+    {
+      "affiliations": [
+        "Sogang University, Republic of Korea"
+      ],
+      "name": "Du-Seong Chang"
+    },
+    {
+      "affiliations": [
+        "Sogang University, Republic of Korea"
+      ],
+      "name": "Myoung-Wan Koo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对参考音频注入导致音画失同步的问题，ACMAudio 以三模态对齐的 PEAV 编码替换割裂编码并把文本填充预算转给 32 个参考令牌，在 FoleyBench 与 VGGSound-test 的检索参考场景取得贴合度与同步性的帕累托最优点，代价是无参考时对空嵌入的依赖加深与远距离音色迁移仍失效。",
+  "originalTitle": "ACMAudio: Navigating Reference-Induced Desynchronization in Audio-Conditioned Video-to-Audio Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10648v1.pdf",
+  "readerTitle": "参考音色与画面同步兼得：ACMAudio 的对齐编码与预算重分配",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

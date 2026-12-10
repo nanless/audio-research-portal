@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.13366v1",
+  "abstract": "We present MultiCover, a framework for generating music covers across both cultural domains and instruments. Our framework provides a foundation for music arrangement systems that can bridge diverse musical traditions and instrumentation styles. Building on the recent Pop2Piano model for piano cover generation, we extend its capabilities in three key directions: (1) developing Greek2Piano through fine-tuning on our new Greek music dataset to adapt to Greek repertoire; (2) creating Pop2Guitar by adapting the model using a guitar covers dataset; and (3) introducing an evaluation methodology that leverages pre-trained cover identification and acoustic music understanding models for objective quality assessment. Our experiments demonstrate that MultiCover successfully generalizes to new cultural and instrumental domains, with Greek2Guitar suggesting cross-domain adaptability. Quantitative evaluation indicates that generated covers maintain essential musical characteristics of the original pieces while adapting to target stylistic conventions, improving over baselines, most clearly in melodic fidelity. All datasets are made publicly available.",
+  "abstractSha256": "078bf67ec64c02acc7c88e34ac32ff61542d665e6d3d8295d3dbf2a7f43dfd14",
+  "arxivId": "2612.13366",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.13366v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "符号音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.symbolic-music",
+          "label": "符号音乐生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.transfer",
+          "label": "迁移学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "迁移学习",
+      "primaryMethodId": "method.transfer",
+      "primaryTask": "符号音乐生成",
+      "primaryTaskId": "task.symbolic-music",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Electrical and Computer Engineering National Technical University of Athens Athens, Greece"
+      ],
+      "name": "Gerasimos Markantonatos"
+    },
+    {
+      "affiliations": [
+        "School of Electrical and Computer Engineering National Technical University of Athens Institute for Language and Speech Processing, Athena Research Center Athens, Greece"
+      ],
+      "name": "Charilaos Papaioannou"
+    },
+    {
+      "affiliations": [
+        "School of Electrical and Computer Engineering National Technical University of Athens Athens, Greece"
+      ],
+      "name": "Alexandros Potamianos"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对流行钢琴之外缺少同步配对数据与统一评价的问题，MultiCover 以 T5 为主干用部分与全部微调适配希腊钢琴与流行吉他并以翻奏识别与音乐理解模型做客观评价，在旋律保真上最清晰地超越基线，代价是客观相似度与人工艺术性评价背离且小数据下易过拟合。",
+  "originalTitle": "MultiCover: Cross-Cultural and Cross-Instrumental Music Cover Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.13366v1.pdf",
+  "readerTitle": "跨文化与跨乐器翻奏生成：MultiCover 如何把流行钢琴知识迁移到希腊音乐与吉他",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

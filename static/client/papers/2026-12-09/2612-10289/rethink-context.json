@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10289v1",
+  "abstract": "A dance is shaped not only by its movements but also by how its energy is allocated over the body and over time. Existing music-to-dance methods leave this allocation implicit, and users have no direct control over it. Their dances carry less energy than real dance, distort its distribution across body parts and show little fluctuation within a song. We present EnergyDance, which sets the allocation in an editable energy plan before generating the motion. The plan gives the rotational energy of each joint over short temporal segments. These energies add up to budgets for a body part, a passage or the whole dance. Many movements can realise the same plan, so the choice of movement is left to the generator. A unified Energy Planner samples the plan from the music or completes it from a user's coarse budgets. A Plan-Modulated Generator is trained to realise the plan, while its differentiable Compatible-Root Layer keeps the root coordinated with the supporting feet. On FineDance, EnergyDance more than halves the kinetic FID of the best baseline. Its dances reach 90% of the positional energy of real dance, against at most 79% for three recent baselines. The within-song fluctuation of this energy is also closer to that of real dance. Users can also edit the plan over time and by body part, and the generated motion follows these edits.",
+  "abstractSha256": "b977611d9614c3952bd659694386eea7c5e320819dee92434250fe31cfbf62ce",
+  "arxivId": "2612.10289",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10289v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "音乐驱动演奏动作生成",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-driven-motion",
+          "label": "音乐驱动演奏动作生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        },
+        {
+          "facet": "method",
+          "id": "method.subjective-evaluation",
+          "label": "主观评测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "扩散模型",
+      "primaryMethodId": "method.diffusion",
+      "primaryTask": "音乐驱动演奏动作生成",
+      "primaryTaskId": "task.music-driven-motion",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tohoku University"
+      ],
+      "name": "Yangyang Cai"
+    },
+    {
+      "affiliations": [
+        "Tohoku University"
+      ],
+      "name": "Yifei Zhu"
+    },
+    {
+      "affiliations": [
+        "The University of Hong Kong"
+      ],
+      "name": "Mingyi Shi"
+    },
+    {
+      "affiliations": [
+        "Tohoku University"
+      ],
+      "name": "Miao Cheng"
+    },
+    {
+      "affiliations": [
+        "The University of Hong Kong"
+      ],
+      "name": "Taku Komura"
+    },
+    {
+      "affiliations": [
+        "Tohoku University"
+      ],
+      "name": "Yoshifumi Kitamura"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对舞蹈生成能量不足且不可控的问题，EnergyDance 用关节旋转能量计划先定分配再生成动作，在 FineDance 上把动力学 FID 从 29.73 降到 12.35 并达到真舞 90% 的位置能量，代价是大幅加能量时打滑仍上升且躯干跟随较差。",
+  "originalTitle": "Plan, Then Dance: Editable Energy Allocation for Music-Driven Dance Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10289v1.pdf",
+  "readerTitle": "先定能量再编动作：可编辑能量分配的音乐舞蹈生成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

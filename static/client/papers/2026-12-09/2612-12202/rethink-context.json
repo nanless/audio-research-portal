@@ -1,0 +1,105 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12202v1",
+  "abstract": "Speech language models now hold fluent spoken conversations, but speech alone does not determine how an embodied agent should move. Voice largely sets when to move, yet what kind of behavior to produce depends on whether the agent is speaking or listening, and how much to move varies between people. We present LISMO, which gives a frozen voice language model a controllable whole body, on avatars and humanoid robots alike. The agent's and its partner's speech are routed by role into the voice model, and four motion experts for the face, upper body, hands, and lower body attend to it through one-way shared attention; the voice model is unchanged, and instructions it processes reach the body without a separate text encoder. An annotation-free activity level, computed from motion, controls how much each region moves in each role. Motion is generated in 4 s chunks of block-causal latents with rectified flow and is never revised once emitted, as required for execution on a robot. On held-out conversations, LISMO more than halves the upper-body velocity Fréchet distance of the closest of three released conversational models (6.0 vs. 14.0), is the only one whose speaking motion is synchronized with its own speech, and follows a person's activity level when given it ($R^2$ 0.51-0.78 vs. at most 0.28 without it). The same motion is retargeted to three humanoid robots and tracked on two, with its activity control preserved.",
+  "abstractSha256": "9a01ade1325b211bc0468d5ece86fab4ec05e9c02d76f4d9f9052a2fd4b8e5d3",
+  "arxivId": "2612.12202",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12202v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "语音驱动手势生成",
+    "rankBucket": "前25%",
+    "score": 7.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-driven-gesture",
+          "label": "语音驱动手势生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "语音驱动手势生成",
+      "primaryTaskId": "task.speech-driven-gesture",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Stanford University",
+        "IntBot Inc."
+      ],
+      "name": "David D. Yuan"
+    },
+    {
+      "affiliations": [
+        "Stanford University"
+      ],
+      "name": "Juze Zhang"
+    },
+    {
+      "affiliations": [
+        "Stanford University"
+      ],
+      "name": "Heng Yu"
+    },
+    {
+      "affiliations": [
+        "Stanford University"
+      ],
+      "name": "Ali Sartaz Khan"
+    },
+    {
+      "affiliations": [
+        "Stanford University"
+      ],
+      "name": "Nihar Mudigonda"
+    },
+    {
+      "affiliations": [
+        "Stanford University"
+      ],
+      "name": "Logan Wang"
+    },
+    {
+      "affiliations": [
+        "Stanford University"
+      ],
+      "name": "Yue Zhao"
+    },
+    {
+      "affiliations": [
+        "Stanford University"
+      ],
+      "name": "Ehsan Adeli"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对语音定得了节拍却定不了行为类型与幅度的问题，LISMO 以冻结语音模型加四路区域专家与活动量控制实现 4 s 因果全身生成，在上半身速度分布距离上以 6.0 对 14.0 超过最近基线并保留跨三款人形机器人的活动控制，代价是 4 s 分块响应与 2.2 s 首包延迟且依赖起始姿态与客观运动学评测。",
+  "originalTitle": "Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12202v1.pdf",
+  "readerTitle": "给具身对话智能体装上可控的全身：LISMO 如何听与说并移动",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

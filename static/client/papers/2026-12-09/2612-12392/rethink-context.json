@@ -1,0 +1,135 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12392v1",
+  "abstract": "Consumer agentic health advocacy applications rely on medical ambient AI scribes to faithfully capture the most clinically relevant information from audio recordings. Standard Automatic Speech Recognition metrics like Word Error Rate (WER) treat all errors equally, and does not distinguish clinically benign phrasing variations from critical medical errors that could introduce misleading information to downstream agents and potentially cause harm. We present a pair of LLM-as-a-Judge metrics tailored for clinical conversations: Critical Medical Word Error (CMWE) capturing errors that alter the clinical meaning of the conversation by evaluating discrepancies within their surrounding conversational context, and Critical Medical Fact Error (CMFE) quantifying how these transcription discrepancies impact the user-facing take-home messages. The proposed metrics are adopted to evaluate Scribe Agent - an agentic ambient medical AI scribe system. Across 200 real-life doctor-patient medical dialogues, CMWE and CMFE not only successfully identify critical transcription errors and highlight the performance gap but also offer deeper insights for clinical decision-making. Beyond demonstrating promising results, we detail our design decisions and underlying experiments to highlight key limitations of alternatives and emphasize the need for understanding metric robustness, establishing a foundation for future fact-based LLM-as-a-Judge metric studies.",
+  "abstractSha256": "278ddda8ecff5b9fc0f189dabccd78c66ef7c135e13bc4d683c91467caea0950",
+  "arxivId": "2612.12392",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12392v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "application",
+          "id": "application.medical",
+          "label": "医疗音频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Google Research"
+      ],
+      "name": "Trung-Hieu Hoang"
+    },
+    {
+      "affiliations": [
+        "Google for Health"
+      ],
+      "name": "Ernest Lim"
+    },
+    {
+      "affiliations": [
+        "Google for Health"
+      ],
+      "name": "Matthew Thompson"
+    },
+    {
+      "affiliations": [
+        "Google Research"
+      ],
+      "name": "Xincheng Tan"
+    },
+    {
+      "affiliations": [
+        "Google Research"
+      ],
+      "name": "Priya Gupta"
+    },
+    {
+      "affiliations": [
+        "Google Research"
+      ],
+      "name": "Ines Mezerreg"
+    },
+    {
+      "affiliations": [
+        "Google Research"
+      ],
+      "name": "Xiang Ji"
+    },
+    {
+      "affiliations": [
+        "Google Research"
+      ],
+      "name": "Michael A. Sanchez"
+    },
+    {
+      "affiliations": [
+        "Google Research"
+      ],
+      "name": "Yossi Matias"
+    },
+    {
+      "affiliations": [
+        "Google Research"
+      ],
+      "name": "Avinatan Hassidim"
+    },
+    {
+      "affiliations": [
+        "Google Research"
+      ],
+      "name": "Dale R. Webster"
+    },
+    {
+      "affiliations": [
+        "Google Research"
+      ],
+      "name": "Jackie M. Barr"
+    },
+    {
+      "affiliations": [
+        "Google Research"
+      ],
+      "name": "Quang Duong"
+    },
+    {
+      "affiliations": [
+        "Google Research"
+      ],
+      "name": "Yun Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对传统词错误率无法区分临床轻重的问题，论文提出关键医学词错误与关键医学事实错误两套大模型评价度量，并在 200 段真实医患对话上证明新度量能拉开转录系统差距，其成立依赖于直接从转录本抽取事实与 40 片段上下文等特定配置，代价是多轮模型调用与事实抽取本身的波动。",
+  "originalTitle": "Measuring What Matters: Introducing LLM-as-a-Judge Metrics for Ambient Medical AI Scribe",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12392v1.pdf",
+  "readerTitle": "诊室转录错在哪里才算数：上下文感知的关键医学词与事实错误度量",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

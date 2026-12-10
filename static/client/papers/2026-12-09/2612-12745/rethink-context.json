@@ -1,0 +1,87 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12745v1",
+  "abstract": "Dysarthria is a motor speech disorder that impairs speech intelligibility through imprecise articulation and atypical timing. Dysarthric speech reconstruction (DSR) aims to restore intelligibility so that listeners can recover the speaker's intended message. However, recognition--synthesis cascades can propagate transcription errors, while direct speech-to-speech systems face the joint challenge of recovering the intended words from impaired speech and rendering them with clear articulation, appropriate duration, and natural prosody. To address this, we propose Continuous-Prefix Dysarthric Speech Reconstruction (CP-DSR), a modular framework that uses linguistic alignment to guide pre-trained text-to-speech (TTS) models while retaining acoustic cues from the source speech. Specifically, using connectionist temporal classification (CTC) alignment, we discard blank-aligned frames and pool the encoder features within each run of identical non-blank labels into one vector, reducing the influence of prolonged sounds. A speech adaptor maps these vectors to a continuous prefix, allowing each TTS backbone to generate speech with its learned timing and prosody. We further refine the generator with group relative policy optimization (GRPO), rewarding reconstructions whose ASR transcripts more closely match the intended words. We evaluate CP-DSR with four pre-trained TTS backbones on TORGO. All four variants outperform the strongest baseline, fine-tuned ASR--TTS, with the best variant achieving 30.43\\% word error rate (WER) versus 40.51\\% for the baseline. This variant also outperforms the strongest published comparator on UASpeech isolated-word reconstruction (57.38\\% vs.\\ 62.19\\% WER) and achieves the lowest overall character error rate (41.88\\%) among the reconstruction systems compared on Mandarin CDSD.",
+  "abstractSha256": "72526e6ec9f75d122f2baef15e86f060e987fb0fe783cc50a25fc37a63ad04ee",
+  "arxivId": "2612.12745",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12745v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Adapter",
+    "primaryTask": "语音转换",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.voice-conversion",
+          "label": "语音转换"
+        },
+        {
+          "facet": "method",
+          "id": "method.adapter",
+          "label": "Adapter"
+        },
+        {
+          "facet": "method",
+          "id": "method.verifiable-reward-rl",
+          "label": "可验证奖励强化学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "Adapter",
+      "primaryMethodId": "method.adapter",
+      "primaryTask": "语音转换",
+      "primaryTaskId": "task.voice-conversion",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Hong Kong Polytechnic University, Hong Kong SAR, China"
+      ],
+      "name": "Haoshen Wang"
+    },
+    {
+      "affiliations": [
+        "Nanjing University, China",
+        "Shenzhen Loop Area Institute, China"
+      ],
+      "name": "Shuai Wang"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong Polytechnic University, Hong Kong SAR, China",
+        "Shenzhen SolidMind Technology Co., Ltd., Shenzhen 518057, China"
+      ],
+      "name": "Nizhuan Wang"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong Polytechnic University, Hong Kong SAR, China"
+      ],
+      "name": "Wai Ting Siok"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对构音障碍语音可懂度低且级联转写易传播错误的问题，连续前缀重建框架以连通时序分类对齐压缩保留声学证据并交由预训练合成重建韵律，在 TORGO 上以 CosyVoice2 主干将词错误率降至 0.3043，代价是依赖完整话语输入与伪目标音色且未实现流式与患者音色保持。",
+  "originalTitle": "Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12745v1.pdf",
+  "readerTitle": "绕开硬转写的可连续接口让预训练语音合成重建构音障碍语音",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

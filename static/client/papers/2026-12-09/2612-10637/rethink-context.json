@@ -1,0 +1,106 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10637v1",
+  "abstract": "Most general-purpose Audio Large Language Models (Audio LLMs) accept only single-channel audio and therefore cannot use inter-channel spatial cues. Existing approaches to spatial audio understanding internalize these cues by feeding dense features extracted from multichannel First-Order Ambisonics (FOA) recordings into the model, at a potential cost to general audio understanding. Spatial measurement can instead be externalized: signal-processing estimators compute quantities such as sound direction directly from FOA recordings and provide their outputs to an unchanged Audio LLM. To reliably measure the queried target, however, such an estimator must operate on a target-informative window in which the queried sound is clear and overlap is limited. We introduce SONATINE, a tool-integrated reasoning framework in which spatial estimators act as tools and the Audio LLM, which receives only the question and the mono channel, specifies a time window as an argument to each tool call. To teach this adaptive window selection and general spatial tool use, we construct SONATINE-15k, a dataset of 14,990 tool-use trajectories, and use it for Supervised Fine-Tuning (SFT), followed by Group Relative Policy Optimization (GRPO). On SO-Bench, our 7B model surpasses all evaluated internalized spatial baselines while using far fewer spatial QA examples, with its largest advantage under heavy source overlap. By externalizing spatial measurement, SONATINE also enables spatial audio understanding in closed-source models through prompting alone, helps retain general audio understanding, and supports transfer from FOA to a six-channel format without further training by changing only the tool implementations.",
+  "abstractSha256": "d0fcfd88609bb8c698dcfd742dd6fbb005115c4e4acae4b45da56e86bd4a36b6",
+  "arxivId": "2612.10637",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10637v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-question-answering",
+          "label": "音频问答"
+        },
+        {
+          "facet": "task",
+          "id": "task.localization",
+          "label": "声源定位"
+        },
+        {
+          "facet": "method",
+          "id": "method.tool-augmentation",
+          "label": "工具增强与约束解码"
+        },
+        {
+          "facet": "method",
+          "id": "method.verifiable-reward-rl",
+          "label": "可验证奖励强化学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "工具增强与约束解码",
+      "primaryMethodId": "method.tool-augmentation",
+      "primaryTask": "音频问答",
+      "primaryTaskId": "task.audio-question-answering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, Seoul National University"
+      ],
+      "name": "Donghun Kang"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, Seoul National University"
+      ],
+      "name": "Che Hyun Lee"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, Seoul National University"
+      ],
+      "name": "Sangkwon Park"
+    },
+    {
+      "affiliations": [
+        "Interdisciplinary Program in Artificial Intelligence, Seoul National University"
+      ],
+      "name": "Youngho Cho"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, Seoul National University"
+      ],
+      "name": "Jiheum Yeom"
+    },
+    {
+      "affiliations": [
+        "Interdisciplinary Program in Artificial Intelligence, Seoul National University"
+      ],
+      "name": "Junho Kim"
+    },
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, University of Seoul"
+      ],
+      "name": "Heeseung Kim"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, Seoul National University",
+        "Interdisciplinary Program in Artificial Intelligence, Seoul National University",
+        "AIIS, ASRI, INMC, and ISRC, Seoul National University"
+      ],
+      "name": "Sungroh Yoon"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对单通道音频大语言模型缺失通道间线索且全段估计易被干扰源主导的问题，SONATINE 让模型只听 W 单声道并以时间窗为参数调用外部空间工具，在 SO-Bench 上以约 52 倍更少的空间问答样本超越 Spatial-Omni-7B，尤其在重度重叠下领先约 9 个百分点，代价是多轮推理增加延迟与上下文开销。",
+  "originalTitle": "SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10637v1.pdf",
+  "readerTitle": "SONATINE 以时间窗为参数的外化空间测量与工具推理",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

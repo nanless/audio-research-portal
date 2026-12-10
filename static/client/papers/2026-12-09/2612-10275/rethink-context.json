@@ -1,0 +1,88 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10275v1",
+  "abstract": "Zero-shot singing voice cloning aims to synthesize singing in the voice of an unseen speaker from a short reference recording. Existing approaches often require either singing recordings from the target speaker or explicit melody conditions, such as symbolic musical scores, note-level pitch and duration, or frame-level $F_0$ contours. Methods that use speech references typically rely on dedicated models trained with both speech and singing data. These requirements limit practical accessibility, particularly for non-expert users. In this work, we propose R$^2$Sing, a training-free framework that enables a pretrained music generation model to generate singing in the voice of an unseen speaker from a short speech reference. At inference time, R$^2$Sing requires only a speech reference, lyrics, and a style caption, without target-speaker singing recordings, explicit melody conditions, or parameter updates. To bridge the speech--singing condition gap, R$^2$Sing introduces low-rank direction transfer and reward-guided conditional sampling while preserving the vocal identity of the target speaker. We further introduce CDTS-Prob, a probabilistic metric for evaluating cross-domain timbre consistency between reference speech and generated singing. Experiments show that R$^2$Sing outperforms competing generative methods and achieves performance comparable to dedicated singing voice conversion systems, while maintaining a strong balance among singing quality, lyric fidelity, and timbre consistency. Our code is released at https://github.com/Chaolei98/R2Sing.",
+  "abstractSha256": "e80f32e0deb5822c6d36ea6a90357f8617814a7a07168db68e947c1d2ba474a6",
+  "arxivId": "2612.10275",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10275v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "语音克隆",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.voice-cloning",
+          "label": "语音克隆"
+        },
+        {
+          "facet": "task",
+          "id": "task.singing",
+          "label": "歌唱生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "扩散模型",
+      "primaryMethodId": "method.diffusion",
+      "primaryTask": "语音克隆",
+      "primaryTaskId": "task.voice-cloning",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Cyber Science and Engineering, Southeast University"
+      ],
+      "name": "Chaolei Han"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Southeast University",
+        "Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications (Southeast University), Ministry of Education"
+      ],
+      "name": "Hongsong Wang"
+    },
+    {
+      "affiliations": [
+        "School of Electrical and Automation Engineering, Nanjing Normal University"
+      ],
+      "name": "Lei Zhang"
+    },
+    {
+      "affiliations": [
+        "School of Cyber Science and Engineering, Southeast University",
+        "Purple Mountain Laboratories",
+        "Engineering Research Center of Blockchain Application, Supervision and Management (Southeast University), Ministry of Education"
+      ],
+      "name": "Jie Gui"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对仅有短语音参考而无目标歌唱样本与显式旋律条件的歌声克隆问题，R2Sing 在冻结 ACE-Step 1.5 上用低秩方向迁移与奖励引导条件采样 bridging 语音与歌唱条件，同语与跨语评测中以无训练代价取得质量、可懂度与音色更均衡的结果，但高质量领先仍属于两阶段转换与全曲生成模型且结论仅依赖神经代理分数。",
+  "originalTitle": "One Voice, Unlimited Singing: Zero-Shot Speech-Based Singing Voice Cloning",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10275v1.pdf",
+  "readerTitle": "只用几秒说话录音克隆歌声的免训练适配",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,119 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.13684v1",
+  "abstract": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench v1.0, v1.5, and v3, $τ$-Voice, VoiceBench, and OpenAudioBench, AmphionLive-1.0-9B delivers low latency with natural turn-taking and leads evaluated open full-duplex models on tool use. We open-source the dataset, models, and the AmphionLive agent harness, which integrates directly into DeepSeek Harness, Pi, Claude Code, and Codex CLI. The release is at https://github.com/AmphionTeam/AmphionLive and the live demo page is at https://amphionlive.github.io",
+  "abstractSha256": "7035b7f06c961f91962083482e403627fb0526b69e980d55c9ba5960420996fb",
+  "arxivId": "2612.13684",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.13684v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "LoRA",
+    "primaryTask": "全双工语音交互",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.full-duplex",
+          "label": "全双工语音交互"
+        },
+        {
+          "facet": "task",
+          "id": "task.voice-agent-planning",
+          "label": "语音代理规划与工具使用"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "LoRA",
+      "primaryMethodId": "method.lora",
+      "primaryTask": "全双工语音交互",
+      "primaryTaskId": "task.full-duplex",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Amphion Technology Co., Ltd.",
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Jiaqi Li"
+    },
+    {
+      "affiliations": [
+        "Amphion Technology Co., Ltd.",
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Yutong Bian"
+    },
+    {
+      "affiliations": [
+        "Amphion Technology Co., Ltd."
+      ],
+      "name": "Yanglin Zhang"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Zihao Wang"
+    },
+    {
+      "affiliations": [
+        "Amphion Technology Co., Ltd."
+      ],
+      "name": "Wancheng Niu"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Luoyuan Zhang"
+    },
+    {
+      "affiliations": [
+        "Amphion Technology Co., Ltd."
+      ],
+      "name": "Junjie Ma"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Yingda Shen"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Yuxiang Wang"
+    },
+    {
+      "affiliations": [
+        "Amphion Technology Co., Ltd.",
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Zhizheng Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长任务下单模型无法保持即时响应的难题，AmphionLive 以 80 ms 常开语音前端搭配异步后端智能体实现边说边听边转交，9B 版在轮转与工具评测中领跑已评开源全双工模型，代价是真人停顿接管与无关重叠语音拒绝仍弱且复杂工具链落后于闭源系统。",
+  "originalTitle": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+  "pdfUrl": "https://arxiv.org/pdf/2612.13684v1.pdf",
+  "readerTitle": "边说边听边做事的全双工语音交互体设计与验证",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

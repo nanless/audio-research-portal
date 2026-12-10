@@ -1,0 +1,104 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12517v1",
+  "abstract": "A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conclusions. We build this division of labour into one full-duplex audio-language model: in Sophon-Realtime v2, a single 27B model on one GPU judges when the user has finished, reasons privately from the user's audio as the EP, and speaks as the anchor, clause by clause, reading whatever reasoning has arrived. The central question is when a spoken utterance may commit to an answer, since once heard it can only be retracted. Our commitment policy lets the anchor talk freely but not state a verdict or a number until the EP supports it. On the same weights and 1,000 Big Bench Audio questions, with thinking while speaking already in place, this policy alone raises the accuracy of the spoken answer from 83.1% to 97.6% and cuts retractions from 11.6% to 2.2% (159 questions corrected, 14 lost), for 0.34 s of extra delay to the first sound. Pacing, which lets the anchor write its next clause only when the queued speech is about to run out, holds its output to the speed of speech and leaves the compute to the EP. Against answering directly, the full structure raises Big Bench Audio from 52.7% to 97.6% (+40 to +51 points in each question type), VoiceBench BBH from 68.0 to 88.5 and MMSU from 59.2 to 82.3, and speaks 4.4 s earlier than thinking first. The released 29B system scores 97.1% judged on the audio it actually speaks, above every OpenAI realtime model on the public leaderboard. We also describe how the roles are trained to cooperate, where the structure helps and where it does not, and engineering lessons. Weights, code and evaluation scripts are released (Apache-2.0).",
+  "abstractSha256": "0153db9db1d150ac7c4968d6fd86ee7539d6e4e8f212bee103558e621ec2fdf4",
+  "arxivId": "2612.12517",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12517v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "全双工语音交互",
+    "rankBucket": "前25%",
+    "score": 7.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.full-duplex",
+          "label": "全双工语音交互"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-dialogue",
+          "label": "语音对话系统"
+        },
+        {
+          "facet": "method",
+          "id": "method.tool-augmentation",
+          "label": "工具增强与约束解码"
+        },
+        {
+          "facet": "method",
+          "id": "method.verifiable-reward-rl",
+          "label": "可验证奖励强化学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "工具增强与约束解码",
+      "primaryMethodId": "method.tool-augmentation",
+      "primaryTask": "全双工语音交互",
+      "primaryTaskId": "task.full-duplex",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Adventists AI"
+      ],
+      "name": "Jie Jin"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science and Technology, Zhejiang University"
+      ],
+      "name": "Ziyin Ma"
+    },
+    {
+      "affiliations": [
+        "Future Design Lab, Zhejiang University"
+      ],
+      "name": "Min Yin"
+    },
+    {
+      "affiliations": [
+        "University of Virginia"
+      ],
+      "name": "Jinyu Chen"
+    },
+    {
+      "affiliations": [
+        "Adventists AI"
+      ],
+      "name": "Haigang Song"
+    },
+    {
+      "affiliations": [
+        "Adventists AI"
+      ],
+      "name": "Zhaoyi Zhang"
+    },
+    {
+      "affiliations": [
+        "Adventists AI"
+      ],
+      "name": "Shude Yang"
+    },
+    {
+      "affiliations": [
+        "The University of Sydney Corresponding author.adventists.ai"
+      ],
+      "name": "Yu Yao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把电视主播与执行制作人的分工装进同一套 27B 音频语言模型，用边说边想加承诺策略与语音节拍，在同权重同卡同 1,000 题上把实说准确率从 52.7% 抬到 97.6%，代价是答案说出更晚且书面格式指令跟随下降。",
+  "originalTitle": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12517v1.pdf",
+  "readerTitle": "早开口晚承诺：边说边想的全双工语音应答结构",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

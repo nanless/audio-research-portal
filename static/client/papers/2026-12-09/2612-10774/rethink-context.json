@@ -1,0 +1,94 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10774v1",
+  "abstract": "Diffusion Transformers have become a core architecture for high-quality generative modeling, but training them from scratch remains computationally expensive. Prior representation analyses and our Centered Kernel Alignment (CKA) measurements show that pretrained Diffusion Transformers develop contiguous depth-wise regions with high within-region similarity. Motivated by this observation, we study whether pretrained blocks from these regions can be reused as parameter-level initialization units for a target generative model. We introduce RegGraft, a region-aware block reuse method that supports two transfer settings. When donor and target blocks have compatible parameter shapes, RegGraft directly copies the selected pretrained blocks and provides early-optimization gains on the target task. When their attention-head counts or dimensions differ, RegGraft applies deterministic tensor-subspace mapping, while unmatched parameter entries retain the target-native initialization. After grafting, all parameters are optimized end-to-end with the original generative objective, without auxiliary representation losses, frozen teachers, or inference-time modules. Experiments on image, robot action, and audio generation demonstrate that block-level parameter reuse can accelerate early training and that cross-model grafting with heuristic parameter mapping can retain useful initialization information.",
+  "abstractSha256": "7a97a751bb0925387bd3fe440218a51b39696aae650bf6bd8a8cc1f88f7b49c2",
+  "arxivId": "2612.10774",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10774v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "音频生成",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-generation",
+          "label": "音频生成"
+        },
+        {
+          "facet": "task",
+          "id": "task.robot-skill-learning-adaptation",
+          "label": "机器人技能学习与适配"
+        },
+        {
+          "facet": "method",
+          "id": "method.transfer",
+          "label": "迁移学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "迁移学习",
+      "primaryMethodId": "method.transfer",
+      "primaryTask": "音频生成",
+      "primaryTaskId": "task.audio-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Academy of Artificial Intelligence and Advanced Technology, Xi’an Jiaotong-Liverpool University, Suzhou, China",
+        "School of Computer Science and Informatics, University of Liverpool, Liverpool, United Kingdom"
+      ],
+      "name": "Donghao Song"
+    },
+    {
+      "affiliations": [
+        "Academy of Artificial Intelligence and Advanced Technology, Xi’an Jiaotong-Liverpool University, Suzhou, China"
+      ],
+      "name": "Dongxiao Hu"
+    },
+    {
+      "affiliations": [
+        "Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang, China",
+        "University of Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Yaoxu Wang"
+    },
+    {
+      "affiliations": [
+        "Academy of Artificial Intelligence and Advanced Technology, Xi’an Jiaotong-Liverpool University, Suzhou, China"
+      ],
+      "name": "Jia Wang"
+    },
+    {
+      "affiliations": [
+        "Academy of Artificial Intelligence and Advanced Technology, Xi’an Jiaotong-Liverpool University, Suzhou, China"
+      ],
+      "name": "Min Chen"
+    },
+    {
+      "affiliations": [
+        "School of Advanced Manufacturing and Robotics, Peking University, Beijing, China"
+      ],
+      "name": "Zhibo Pang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文研究在只能保留有限连续块时应复用供体哪个深度区域，提出先用供体侧 CKA 选定中部再一次性拷贝参数的 RegGraft，在图像 80 个轮次将 SiT-XL/2 的 FID 从 17.97 降至 10.47，代价是长预算增益衰减且依赖可用供体与目视定界。",
+  "originalTitle": "RegGraft: Region-Aware Block Reuse in Diffusion Transformers",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10774v1.pdf",
+  "readerTitle": "RegGraft 按区域复用扩散变换器中间块做一次性初始化",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

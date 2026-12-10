@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12696v1",
+  "abstract": "We describe our system for the Face-voice Association across LAnguages and Gender (FLAG) 2027 Challenge. We keep the baseline FOP network and change its inputs and training recipe: besides the official identity embeddings, a second group of models uses CLIP image embeddings and self-supervised WavLM hidden states, which may keep attributes shared by faces and voices. The score averages ten seeds per group plus a fixed gender-consistency term on no_gender trials. The average equal error rate is 28.24% on development (baseline 36.92%) and 33.70% on evaluation (baseline 35.32%), where only the no_gender tracks improve. Submitted code: https://github.com/Daniel-Tsai-9487/flag2027-face-voice",
+  "abstractSha256": "3f41f09b677902abb71b98de91073094ad0883af47442c56264565f65265cc80",
+  "arxivId": "2612.12696",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12696v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "模型集成",
+    "primaryTask": "人脸与声音身份关联",
+    "rankBucket": "后50%",
+    "score": 5.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.face-voice-association",
+          "label": "人脸与声音身份关联"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-ensemble",
+          "label": "模型集成"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.cross-lingual",
+          "label": "跨语言"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型集成",
+      "primaryMethodId": "method.model-ensemble",
+      "primaryTask": "人脸与声音身份关联",
+      "primaryTaskId": "task.face-voice-association",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electrical Engineering, Yuan Ze University, Taoyuan, Taiwan"
+      ],
+      "name": "Min-Yu Tsai"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical Engineering, Yuan Ze University, Taoyuan, Taiwan"
+      ],
+      "name": "Chung-Che Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对跨语言且性别受控的人脸语音归属验证，保留基线融合网络并以身份嵌入加外观语音属性嵌入做双组集成，在开发集平均等错误率降低 8.7 个百分点而评测集仅降低 1.6 个百分点，且增益全部来自无性别限制赛道并依赖性别线索。",
+  "originalTitle": "Appearance and Voice-Attribute Embeddings for Cross-Lingual Face-Voice Association",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12696v1.pdf",
+  "readerTitle": "外观与语音属性嵌入如何辅助跨语言人脸语音关联",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

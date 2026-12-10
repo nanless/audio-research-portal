@@ -1,0 +1,101 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10652v1",
+  "abstract": "Despite inheriting safety mechanisms from their language backbones, VLMs remain vulnerable to harmful visual inputs due to the modality mismatch between the textual and multimodal activations. To mitigate this mismatch, most existing inference-time steering methods rely on full-space additive translations or subspace projections. However, applying translations across the full activation space may affect safety-irrelevant components, inducing over-refusal or utility degradation. Moreover, additive translations and projections may fail to capture more complex geometric relationships between textual and multimodal representations. We therefore introduce TransSpec, to our knowledge the \\emph{first} framework that systematically formulates and optimizes a subspace transformation family to enhance inference-time VLM safety, spanning from translation to diverse linear transformations and nonlinear mappings. Specifically, we formulate a first-order objective under a fixed-dimensionality constraint to extract a provably optimal safety-relevant subspace via spectral decomposition. Within this subspace, TransSpec formulates a least-squares problem to derive the optimal subspace linear transformations, including translation, rotation, and anisotropic scaling. We further observe that the residuals after linear transformations exhibit locally coherent nonlinear structures. Thus, TransSpec employs kernel-based nonlinear functions to model the residuals, leveraging kernel similarity to capture the nonlinear local coherence. Extensive experiments across multiple VLMs and benchmarks demonstrate that \\method{} reduces the average ASR from 35.7% to 7.0% with only 0.4% utility degradation, outperforming the strongest baseline by 12.9%.",
+  "abstractSha256": "779b0b4b3dbb264db24ad874a004b2ba60ae98351e603968997ee8c1eb93124b",
+  "arxivId": "2612.10652",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10652v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "激活因果干预",
+    "primaryTask": "音频系统攻击与防御",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-system-attack-defense",
+          "label": "音频系统攻击与防御"
+        },
+        {
+          "facet": "method",
+          "id": "method.activation-intervention",
+          "label": "激活因果干预"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "激活因果干预",
+      "primaryMethodId": "method.activation-intervention",
+      "primaryTask": "音频系统攻击与防御",
+      "primaryTaskId": "task.audio-system-attack-defense",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The State Key Laboratory of Blockchain and Data Security, Zhejiang University"
+      ],
+      "name": "Kedong Xiu"
+    },
+    {
+      "affiliations": [
+        "The State Key Laboratory of Blockchain and Data Security, Zhejiang University"
+      ],
+      "name": "Weiwei Qi"
+    },
+    {
+      "affiliations": [
+        "The State Key Laboratory of Blockchain and Data Security, Zhejiang University",
+        "Hangzhou High-Tech Zone (Binjiang) Institute of Blockchain and Data Security"
+      ],
+      "name": "Tianhang Zheng"
+    },
+    {
+      "affiliations": [
+        "Shanghai Artificial Intelligence Laboratory"
+      ],
+      "name": "Dongrui Liu"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China"
+      ],
+      "name": "Xiang Wang"
+    },
+    {
+      "affiliations": [
+        "The State Key Laboratory of Blockchain and Data Security, Zhejiang University",
+        "Hangzhou High-Tech Zone (Binjiang) Institute of Blockchain and Data Security"
+      ],
+      "name": "Zhan Qin"
+    },
+    {
+      "affiliations": [
+        "The State Key Laboratory of Blockchain and Data Security, Zhejiang University",
+        "Hangzhou High-Tech Zone (Binjiang) Institute of Blockchain and Data Security"
+      ],
+      "name": "Kui Ren"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对视觉输入绕过语言骨干安全对齐的模态失配问题，TransSpec 在固定维度安全相关子空间内渐进拟合质心平移、旋转与各向异性缩放及核非线性残差，将五模型平均攻击成功率从 35.7% 降至 7.0%，仅带来 0.4 个百分点的通用能力下降。",
+  "originalTitle": "Beyond Steering Vectors: Linear-to-Nonlinear Subspace Transformation for Inference-Time VLM Safety",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10652v1.pdf",
+  "readerTitle": "超越转向向量：子空间线性到非线性变换保障推理时视觉语言模型安全",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

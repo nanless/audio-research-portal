@@ -1,0 +1,116 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12018v1",
+  "abstract": "Streaming generation faces a trade-off: larger temporal chunks can improve temporal coherence, while smaller chunks reduce output latency. Plan-then-synthesis designs offer a way to ease this tension by using compact long-range plans to guide synthesis in shorter chunks. However, real-time long streaming poses two challenges: waiting for the full plan delays output, while using all accumulated plans increases cost and extends the plan context beyond the lengths seen during training. To address these challenges, we present Plan2Stream, a two-stage system that continuously plans ahead of synthesis, so synthesis begins once the first plan chunk is ready and each short synthesis chunk receives future guidance throughout denoising. Our Training-Aligned Rolling Guidance and Plan-Aligned RoPE keep the plan context bounded and temporally aligned with synthesis while preserving the short-clip training layout. To enable high-quality output in real time, we jointly distill both stages for four-step generation using an on-policy hybrid formulation that unifies distinct audio and video objectives through their respective conditional moments. We extend training to long self-generated rollouts and use a distributed runtime to overlap planning, synthesis, and decoding for continuous output. Plan2Stream supports eight text-, image-, and audio-conditioned tasks with a single model, and generates hour-scale streams with an end-to-end throughput of 58 FPS at $640 \\times 352$ and 24 FPS at $960 \\times 544$.",
+  "abstractSha256": "1637cac645970fc15da5e1578767c1a490e5ca41ac17fa74c76b98bdb182da8a",
+  "arxivId": "2612.12018",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12018v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前25%",
+    "score": 7.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "task",
+          "id": "task.video-generation",
+          "label": "视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Lin Zhao"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Xinru Jiang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Zhengang Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Hyeonho Jeong"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Hongwu Peng"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Haoran You"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Ohiremen Dibua"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Yan Kang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Xue Lin"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Yifan Gong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长流式生成中大块连贯与小块低延迟的矛盾，Plan2Stream 以并发的粗规划与细合成结合滚动窗口与对齐位置编码实现未来引导，并以音视频混合蒸馏将两阶段压缩至 4 步，在 10 秒至 180 秒评测中保持质量并在 4 卡上达到 960×544 下 24.12 FPS 的端到端吞吐，代价是训练依赖内部数据且部分长尾任务并非全面最优。",
+  "originalTitle": "Plan2Stream: Real-Time Long Audio-Video Generation with Continuous Planning",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12018v1.pdf",
+  "readerTitle": "连续规划如何实现长时音视频流的实时合成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

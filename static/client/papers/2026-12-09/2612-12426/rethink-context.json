@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12426v1",
+  "abstract": "Speech recognition performs unevenly across speaker groups, but it is unclear how these disparities change when speech representations enter a language model. We study this transition in LLM-based ASR, where a trainable projector connects a frozen speech encoder to a frozen language model, by probing representations from the encoder through the projector into the language model. We control temporal resolution, probe capacity, and feature width, normalise disparity by recognition error, and include an untrained projector as a reference. Recognition improves through the encoder, but disparity shows no consistent increase across the projector. Projector outputs do not resemble readable text under nearest token lookup, and apparent group differences in insertion errors are driven by individual speakers. Matched probes and speaker-level analysis are therefore essential before attributing disparity to the modality boundary.",
+  "abstractSha256": "324f0c527c8c82029404eb3d329d549f023575ef9fbb4f14a7e1f6c6a8bca1e1",
+  "arxivId": "2612.12426",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12426v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.fairness",
+          "label": "公平性"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.accent-dialect",
+          "label": "口音与方言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "表示探测",
+      "primaryMethodId": "method.representation-probing",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Indiana University"
+      ],
+      "name": "Bo Su"
+    },
+    {
+      "affiliations": [
+        "University of California, San Diego"
+      ],
+      "name": "Ziyao Chen"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Ruiyang Xu"
+    },
+    {
+      "affiliations": [
+        "Michigan State University"
+      ],
+      "name": "Shimeng Dai"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Xinyu Qiu"
+    },
+    {
+      "affiliations": [
+        "Sofia University"
+      ],
+      "name": "Chuhong Xu"
+    },
+    {
+      "affiliations": [
+        "Northwestern University"
+      ],
+      "name": "Zhe-chen Guo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该文以冻结语音编码器加冻结语言模型且仅训练投影器的语音识别系统为对象，用匹配时间分辨率、探针容量与特征宽度的层间探测证明识别误差下降时相对差异未在下采样器到投影器边界系统性跃升，而最近词元不可读与个别说话人主导插入均值的现象说明归因需匹配探针与说话人级分析，代价是单次训练与每组仅 4 人的小样本朗读面板限制了灵敏度与适用范围。",
+  "originalTitle": "Does Bias Jump at the Modality Boundary in LLM-based ASR?",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12426v1.pdf",
+  "readerTitle": "模态边界处差异是否跃升的冻结主干语音识别公平性探测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

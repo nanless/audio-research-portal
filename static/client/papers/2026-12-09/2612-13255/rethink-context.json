@@ -1,0 +1,103 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.13255v1",
+  "abstract": "Persistent Musical Metaverses are immersive virtual environments where musicians create, collaborate, and develop musical projects over extended periods. While existing Musical XR systems have primarily focused on immersive interaction and virtual instruments, they provide limited support for organizing collaborative activities and ensuring the long-term continuity of creative work. This paper proposes a multi-dimensional framework for designing Persistent Musical Metaverses, structured around three complementary design dimensions: Interaction, Collaboration, and Creative Space Organization. Unlike these functional dimensions, Persistence is treated as a transversal design principle preserving their state across successive sessions and enabling creative continuity over time. The framework is instantiated through WAM Jam Party, an open WebXR platform based on the Web Audio Modules (WAM) standard. The Interaction dimension supports modular immersive instruments and expressive gesture-to-sound mappings; the Collaboration dimension introduces workspace awareness, acoustic territories, and configurable collaborative roles; and the Creative Space Organization dimension structures persistent identities, projects, reusable collaborative sessions, and sharing mechanisms supporting long-term creative communities. A formative qualitative evaluation has been designed with musicians and instructors from the Nice Conservatory of Music to assess the artistic and pedagogical relevance of the proposed framework. Beyond its implementation, this work argues that future Musical Metaverses should be designed by jointly considering interaction, collaboration, creative space organization, and transversal persistence as complementary foundations.",
+  "abstractSha256": "ff6e83ed6fa21f3af830e01c02392f3700977be8792f957e422fae5812047e9f",
+  "arxivId": "2612.13255",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.13255v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "信号处理",
+    "primaryTask": "音频交互",
+    "rankBucket": "后50%",
+    "score": 4.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-interaction",
+          "label": "音频交互"
+        },
+        {
+          "facet": "task",
+          "id": "task.music-generation",
+          "label": "音乐生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.open-source-tool",
+          "label": "开源工具"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "音频交互",
+      "primaryTaskId": "task.audio-interaction",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Université Côte d’Azur"
+      ],
+      "name": "Michel Buffa"
+    },
+    {
+      "affiliations": [
+        "Université Côte d’Azur"
+      ],
+      "name": "Adam Mir-Sadjadi"
+    },
+    {
+      "affiliations": [
+        "Université Côte d’Azur"
+      ],
+      "name": "Samuel Demont"
+    },
+    {
+      "affiliations": [
+        "Université Côte d’Azur"
+      ],
+      "name": "Yassine Qat"
+    },
+    {
+      "affiliations": [
+        "Université Côte d’Azur"
+      ],
+      "name": "Pierre Constantin"
+    },
+    {
+      "affiliations": [
+        "Université Côte d’Azur"
+      ],
+      "name": "Florent Robert"
+    },
+    {
+      "affiliations": [
+        "Université Côte d’Azur"
+      ],
+      "name": "Marco Winckler"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对沉浸式音乐协作缺乏可持续且可比较的互操作试验场的问题，WAM Jam Party 以基于 WAM 标准的浏览器化 WebXR 平台统一交互、实时协作与持久空间组织三个维度，并以多头显局域共演验证了免保存进出与同时编辑的可行性，代价是未提供任何量化性能与听感评估且依赖头显与低延迟组网条件。",
+  "originalTitle": "Designing Persistent Musical Metaverses: A Multi-Dimensional Framework for Interaction, Collaboration and Creative Space Organization",
+  "pdfUrl": "https://arxiv.org/pdf/2612.13255v1.pdf",
+  "readerTitle": "从单次演奏到长期共创：WAM Jam Party 持久音乐世界的三维设计解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

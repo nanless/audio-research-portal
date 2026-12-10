@@ -1,0 +1,63 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10569v1",
+  "abstract": "Understanding how multilingual speakers manage conversational information flow requires moving beyond individual utterances to capture broader discourse dynamics. We introduce a novel framework for interpreting the informativeness of code-switched speech, and apply it to the Mandarin-English SEAME corpus. We combine acoustic-prosodic and discourse features, including dialogue acts, discourse topics, and code-switching (CSW) style metrics, through temporal transition modeling and graph embeddings, to identify four interpretable discourse states defined primarily by multilingual style, discourse content, and function. Transitions between these states suggest that informativeness fluctuates in structured, recurring patterns, implying that CSW is not a form of random stylistic variation, but rather a potential mechanism for managing information flow in multilingual speech. Such macro-level conversational dynamics could have implications for modeling multilingual speech in other language pairs and conversational settings.",
+  "abstractSha256": "ce9de3e224350e3b585c06602e6a05c1babf49c120479e50c0054c62b9008214",
+  "arxivId": "2612.10569",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10569v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "聚类与类别匹配",
+    "primaryTask": "口语理解",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.spoken-understanding",
+          "label": "口语理解"
+        },
+        {
+          "facet": "method",
+          "id": "method.clustering",
+          "label": "聚类与类别匹配"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.code-switching",
+          "label": "代码转换"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "聚类与类别匹配",
+      "primaryMethodId": "method.clustering",
+      "primaryTask": "口语理解",
+      "primaryTaskId": "task.spoken-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science, Columbia University, New York, NY, USA"
+      ],
+      "name": "Ziyuan Chen"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, Columbia University, New York, NY, USA"
+      ],
+      "name": "Julia Hirschberg"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把语码转换对话的信息量定义为内容承载与功能维持的相对关系，用 5 秒切分加话语聚类与图路径建模在 SEAME 子集上发现四类可解释状态与低信息维持主导的转移规律，并证明声学韵律只能弱恢复该结构而语码转换风格特征不可或缺。",
+  "originalTitle": "Capturing the Informativeness of Spoken Code-Switched Conversations: A Case Study of Mandarin-English Discourse Styles",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10569v1.pdf",
+  "readerTitle": "普通话英语语码转换对话的信息量如何被话语状态与转移刻画",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,93 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10316v1",
+  "abstract": "Optimization-based acoustic jailbreaks can achieve high attack success against undefended large audio-language models (LALMs), but their effectiveness under test-time defenses remains unclear. We evaluate this transfer by optimizing each adversarial input only against the undefended model, freezing it, and evaluating it without adaptation across four defenses and three LALMs. Under this protocol, we find that existing acoustic perturbation attacks lose much of their effectiveness once defenses are introduced. We therefore propose Behavioral Acoustic Cloak (Cloak), which combines a target-continuation loss that encourages a fixed affirmative response with a behavioral loss that guides the model's hidden representation toward a compliance region calibrated from refusal and compliance examples. We further show that perturbation design materially affects defense transfer: attacks with similar undefended success can behave differently when optimized in waveform versus log-Mel space or when applied to a fixed-size region versus the full utterance. With direct write access to log-Mel features, Cloak (log-Mel) achieves the highest mean attack success rate (ASR) across the four defenses on all three LALMs: 64.5% on Qwen2-Audio, 79.4% on Kimi-Audio, and 40.1% on Qwen2.5-Omni. Compared with the strongest evaluated prior baseline on each model, Cloak improves this defended-average ASR by 21.9, 42.2, and 11.4 percentage points, respectively. Our code is available at https://github.com/snooow1029/cloak.",
+  "abstractSha256": "3c6534e275b86aa30d549d94bb6adb38efc1ab1ae0eb30017d806c69cb55bf45",
+  "arxivId": "2612.10316",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10316v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对抗攻击构造",
+    "primaryTask": "音频系统攻击与防御",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-system-attack-defense",
+          "label": "音频系统攻击与防御"
+        },
+        {
+          "facet": "method",
+          "id": "method.adversarial-attack",
+          "label": "对抗攻击构造"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.audio-language",
+          "label": "音频大模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对抗攻击构造",
+      "primaryMethodId": "method.adversarial-attack",
+      "primaryTask": "音频系统攻击与防御",
+      "primaryTaskId": "task.audio-system-attack-defense",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Graduate Institute of Communication Engineering, National Taiwan University"
+      ],
+      "name": "Jia-Kai Dong"
+    },
+    {
+      "affiliations": [
+        "University of California, Los Angeles"
+      ],
+      "name": "Zhao Xu"
+    },
+    {
+      "affiliations": [
+        "University of California, Los Angeles"
+      ],
+      "name": "Tong Xie"
+    },
+    {
+      "affiliations": [
+        "University of California, Los Angeles"
+      ],
+      "name": "Neiv Gupta"
+    },
+    {
+      "affiliations": [
+        "University of California, Los Angeles"
+      ],
+      "name": "Cho-Jui Hsieh"
+    },
+    {
+      "affiliations": [
+        "Graduate Institute of Communication Engineering, National Taiwan University",
+        "AICoRE, National Taiwan University"
+      ],
+      "name": "Hung-yi Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文研究只在无防御模型上优化并冻结的声学扰动在四种测试时防御下迁移衰减的问题，提出把固定肯定前缀延续与顺从方向行为损失相结合的全局对数梅尔 Cloak，在三个模型上均取得最高的防御平均成功率，代价是需要白盒梯度与特征接口写入权限且跨模型迁移弱。",
+  "originalTitle": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10316v1.pdf",
+  "readerTitle": "冻结声学扰动向未知测试时防御迁移与行为声学斗篷",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

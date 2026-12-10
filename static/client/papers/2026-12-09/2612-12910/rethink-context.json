@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12910v1",
+  "abstract": "Pipelines that compute individual head-related transfer functions (HRTFs) from 3D head scans use pinna landmarks for anthropometry, parametric pinna models and mesh processing. We present an estimator for the dense 205-point scheme of Fantini et al. on 3D head meshes. It fits a dense shape model as a prior, refines it with a DiffusionNet on the ear mesh and with heatmap networks on multi-view depth renders, and fuses the two estimates. As we know of no public benchmark for dense pinna landmarks on 3D meshes, we evaluate it on one built from public data: we lift the published labels from lateral depth images of the HUTUBS head meshes onto the meshes, and fix five subject folds, a metric that separates the error along a contour from the error across it, and six baselines. In subject-level cross-validation on 55 subjects, the estimator reaches 1.65 mm (95% subject-bootstrap interval 1.53-1.77 mm). The shape-model fit, an active shape model, a PointNet++-style regression and a single-view network reach 2.07, 3.12, 3.15 and 1.88 mm. In registered ablations, three elements of the design brought at most 0.007 mm. Of the squared error, 83% lies along the contours. To check what this error does to the HRTF, we warp 10 real scans, selected across the error range without the 8 largest errors, by their out-of-fold residuals and simulate them with the boundary-element method: the HRTF changes by a median of 1.99 dB (range 1.51-3.82) and its first notch moves by 2.6%, against 5.98 dB and 17.0% between subjects. We release the code, lifted labels, folds, out-of-fold predictions, trained models and simulation results.",
+  "abstractSha256": "31cba77f329c03c8f1d1e2dcf4618b3b211f0cb45342da317db23dd0fdd72d81",
+  "arxivId": "2612.12910",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12910v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型融合",
+    "primaryTask": "空间音频渲染",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.spatial-rendering",
+          "label": "空间音频渲染"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-combination",
+          "label": "模型融合"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型融合",
+      "primaryMethodId": "method.model-combination",
+      "primaryTask": "空间音频渲染",
+      "primaryTaskId": "task.spatial-rendering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "LVA, UR677, INSA Lyon, France"
+      ],
+      "name": "Zhenxian Li"
+    },
+    {
+      "affiliations": [
+        "CREATIS, UMR5220, U1294, INSA Lyon, France"
+      ],
+      "name": "Yi Zhu"
+    },
+    {
+      "affiliations": [
+        "ELICO, UR4147, Université Claude Bernard Lyon 1, France"
+      ],
+      "name": "Yuanyuan Bao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文为 Fantini 等人的 205 点耳廓方案建立首个三维公开基准与固定折划分，提出形状先验加表面线与图像线双线精修再方向融合的估计器，在 55 个受试者上达到 1.65 mm，而沿轮廓误差占平方误差的 83 %，并用边界元仿真说明残差使频谱改变约 1.99 dB 且首个陷波移动约 2.6 %，代价是小样本、非完全嵌套评价与大误差耳未覆盖声学验证。",
+  "originalTitle": "Estimation of Dense Pinna Landmarks from 3D Head Meshes",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12910v1.pdf",
+  "readerTitle": "三维头网格上的耳廓稠密标志估计与头相关传输函数影响",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

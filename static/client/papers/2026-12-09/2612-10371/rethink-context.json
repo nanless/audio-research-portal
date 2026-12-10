@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10371v1",
+  "abstract": "Prior studies on age group differences in speech timing come from small-scale analysis of individual languages, leaving it unclear whether the same patterns appear across languages. Public multilingual speech collections make broader comparisons possible. To examine this question more broadly, we analyze speech from Japanese, English, German, French, and Spanish in the Common Voice corpus. Within each language, we compare speakers in their 20s and 50s who read the same sentences. Combining the results across languages, we estimate that vowels lasted 6.36% longer in the 50s group. When we examined all age groups and gave each speaker equal weight, vowel duration shows an upward trend from the teens through the 50s in Japanese and German. We use Bournemouth Forced Aligner (BFA) and Montreal Forced Aligner (MFA) to match a written sentence to its recording and mark where each speech sound begins and ends. Vowels are significantly longer in the 50s group than in the 20s group in four languages when measured with BFA and in Japanese alone when measured with MFA. Our results point to longer vowels in middle adulthood than in early adulthood and provide a reference point for comparing age group differences in vowel duration across languages and speaking styles.",
+  "abstractSha256": "439136b9aa5ee45280af65a31efd70c9e360da9c5dc1756e25a1fe8d7d322507",
+  "arxivId": "2612.10371",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10371v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-attributes",
+          "label": "语音属性识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "统计分析",
+      "primaryMethodId": "method.statistical-analysis",
+      "primaryTask": "语音属性识别",
+      "primaryTaskId": "task.speech-attributes",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Eastern Michigan University, Ypsilanti, MI, USA"
+      ],
+      "name": "Arabi Rahman Rafi"
+    },
+    {
+      "affiliations": [
+        "Earlham College, Richmond, IN, USA"
+      ],
+      "name": "Samuel Kim"
+    },
+    {
+      "affiliations": [
+        "Earlham College, Richmond, IN, USA"
+      ],
+      "name": "Oghenemaro Imieye"
+    },
+    {
+      "affiliations": [
+        "Eastern Michigan University, Ypsilanti, MI, USA"
+      ],
+      "name": "Yunting Yin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以 Common Voice 五语言同句朗读比较 50 多岁组与 20 多岁组单母音时长，跨语言合并估计长 6.36%，但显著性与工具有关且预测增益有限。",
+  "originalTitle": "Do Vowels Last Longer in Older Speakers? A Cross-Sectional Study Across Languages",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10371v1.pdf",
+  "readerTitle": "年长者元音更长吗：五语言同句对照的横断面研究",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10461v1",
+  "abstract": "We study conversation structure understanding in narrative videos (TV and films) by recovering who said what to whom: linking each utterance to a speaker face and estimating its addressee(s). We propose a framework that uses audiovisual features to link utterances to speaker identities and vision-language reasoning to refine speaker assignments and estimate addressees based in the video context. Our approach outperforms existing Vision Language Models (+14.4 average absolute improvement compared to the best open-weights VLM) and Diarization-based approaches (+11.6 vs the best system) for utterance attribution and addressee prediction (+11.9 vs best open system). Finally, we show that providing models with structured dialogue that includes predicted speaker-role information positively impacts multimodal social reasoning on existing VLMs, including social-dynamics classification and Theory-of-Mind QA.",
+  "abstractSha256": "5ba31b1d6773a64e1b80746334dc900aabbbc2ecfb1b6e8842a705a0271ee04a",
+  "arxivId": "2612.10461",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10461v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "说话人识别",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speaker-identification",
+          "label": "说话人识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.clustering",
+          "label": "聚类与类别匹配"
+        },
+        {
+          "facet": "task",
+          "id": "task.video-social-reasoning",
+          "label": "视频社会状态推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "说话人识别",
+      "primaryTaskId": "task.speaker-identification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "MBZUAI"
+      ],
+      "name": "Emilio Villa-Cueva"
+    },
+    {
+      "affiliations": [
+        "Netflix"
+      ],
+      "name": "Santiago Castro"
+    },
+    {
+      "affiliations": [
+        "University of Michigan"
+      ],
+      "name": "Rada Mihalcea"
+    },
+    {
+      "affiliations": [
+        "MBZUAI"
+      ],
+      "name": "Thamar Solorio"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文解决无剧本无姓名条件下把每句对白对应到画面人物并推断收件人的问题，提出先用声纹与人脸特征起草说话人再用语言模型修正并推断收件人的两阶段框架，在两套数据上说话人准确率达到 73.1% 与 76.5%、收件人宏观 F1 达到 63.2% 与 68.0%，代价是仍需每位说话人的人脸快照且依赖冻结编码器与局部窗口推理。",
+  "originalTitle": "Who Said What to Whom? Recovering Conversation Structure in Videos via Audiovisual and Language Grounding",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10461v1.pdf",
+  "readerTitle": "谁对谁说了什么：叙事视频对话结构的显式复原",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

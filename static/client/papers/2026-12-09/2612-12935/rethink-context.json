@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12935v1",
+  "abstract": "Subword tokenizers for end-to-end speech recognition are commonly orthographic (i.e., byte-pair- or character-based) and reused across encoder/decoder sizes, while the use of phonologically-grounded (e.g., syllable-based) units and scaling effects remain underexplored. We fine-tune German wav2vec 2.0 encoder-only CTC models on read speech (i.e., Common Voice and Spoken Wikipedia) and evaluate both regular conversational and on six atypical speech corpora. The results suggest that phonological granularity is gated by encoder capacity. At 300M, the standard byte-pair baseline and the best syllable-based tokenizers yield a similar WER; however, at 1B, the syllable-based tokenizers improve while the baseline degrades. Tokenizer vocabulary size does not co-scale: a small vocabulary is optimal at 1B. We frame this as a double dissociation across encoder sizes, and give an inexpensive in-domain predictor of which tokenizers benefit from scale.",
+  "abstractSha256": "f01518fbaf211c1cf94d3ba6dfe1376b9f59b02439dcb6412f0f32f79c410f0d",
+  "arxivId": "2612.12935",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12935v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "CTC",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.pathological-speech",
+          "label": "病理语音评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.ctc",
+          "label": "CTC"
+        },
+        {
+          "facet": "method",
+          "id": "method.self-supervised",
+          "label": "自监督学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "CTC",
+      "primaryMethodId": "method.ctc",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg, Germany"
+      ],
+      "name": "Christopher Witzl"
+    },
+    {
+      "affiliations": [
+        "Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg, Germany"
+      ],
+      "name": "Tobias Bocklet"
+    },
+    {
+      "affiliations": [
+        "Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg, Germany"
+      ],
+      "name": "Korbinian Riedhammer"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对德语非典型语音在仅朗读微调下识别鲁棒性不足的问题，研究对照八种正字与音节词元在 300M 与 1B 联接时序分类模型上的表现，发现 1B 下软音节以 31.6 对 42.6 反超基线且训练集每词词元数以 +0.84 预测增益，代价是最优词表仍须保持 512 左右小词表且结论仅限德语与两个容量点。",
+  "originalTitle": "Syllable-based Tokenization Improves Robustness for Atypical Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12935v1.pdf",
+  "readerTitle": "音节词元在十亿参数下改善非典型语音鲁棒性但依赖编码器容量",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

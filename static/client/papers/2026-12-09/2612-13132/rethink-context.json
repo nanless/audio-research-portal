@@ -1,0 +1,62 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.13132v1",
+  "abstract": "Cantonese lyricists must align lexical tones with melodic pitch to prevent misheard words. The 0243 ladder is a rule that groups the six Cantonese tones onto four pitch levels, and it is used by lyricists and AI lyric tools. We test whether 0243 predicts that the melody rises, holds, or falls between neighboring syllables in a corpus of 105 released Cantopop songs. The ladder predicts melodic direction in 80.4% of held-out pairs, while the measured pair table reaches 81.9%, a gain of +1.5 points (95% CI +0.5 to +2.5). However, the ladder fails to capture interval distance (tone 4 sits 2.97 semitones below tone 6), and same-rung pairs do not always hold: at the top rung the melody tends to fall, and at the bottom rung it tends to rise, toward the middle of the song's range. We build JyutFit, a writing assistant that flags rule violations and suggests a note change first, then dictionary words that fit the tones, instead of generating lyrics for the writer.",
+  "abstractSha256": "bc68a6011ae10c3d2f7955e4e3bb874ac262921f3bee2280d5e01decd7603559",
+  "arxivId": "2612.13132",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.13132v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "音乐分析",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-understanding",
+          "label": "音乐分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "统计分析",
+      "primaryMethodId": "method.statistical-analysis",
+      "primaryTask": "音乐分析",
+      "primaryTaskId": "task.music-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "New York University"
+      ],
+      "name": "Candy Xie"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以 105 首粤语流行曲的 37,772 个相邻音节对检验 0243 梯子对旋律走向的预测，发现其准确率为 80.36% 而实测成对表仅高出 1.48 个百分点，真正的增量在于距离与同阶漂移，并据此做了一个只提示不代笔的检查工具。",
+  "originalTitle": "JyutFit: Measuring Tone-Melody Fit in Cantopop Beyond the 0243 Ladder",
+  "pdfUrl": "https://arxiv.org/pdf/2612.13132v1.pdf",
+  "readerTitle": "粤语声调与旋律是否相合：0243 梯子的成对检验与 JyutFit 提示工具",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

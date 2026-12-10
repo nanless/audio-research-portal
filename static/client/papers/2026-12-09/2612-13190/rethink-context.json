@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.13190v1",
+  "abstract": "Global Latent Workspace (GLW) architectures are multimodal systems that connect pretrained specialist representations through a shared latent space. Previous work has demonstrated extensive robustness to input corruption and transfer of learned capabilities, but their performance on large-scale naturalistic multimodal datasets remains insufficiently characterized. Here, we evaluate GLW at ImageNet-scale, with five heterogeneous frozen specialists across vision, language and symbolic modalities. Our benchmark covers ImageNet classification, spatially controlled class-conditioned image generation, text-to-image generation, and image captioning. To assess whether jointly learning multiple translation directions compromises performance, we compare the GLW with dedicated unidirectional baselines. GLW outperforms selected baselines in spatial control and text-to-image generation, and remains competitive with an architecture-matched ImageNet classifier and a dedicated captioning baseline. We then compare GLW with other recent shared-latent approaches, finding that GLW achieves the best results in image classification, text-to-image generation, and spatially controlled image generation, while remaining competitive in image captioning. A similar qualitative outcome is obtained on an independently established image-text-audio benchmark. Thus, we show that GLW can connect several frozen specialists across multiple modalities, and provide competitive multimodal representations on ImageNet-scale naturalistic datasets.",
+  "abstractSha256": "5ad93f6b772bc13df05064b4f3215ac78485ec8aeb91be39586f51d55b409a45",
+  "arxivId": "2612.13190",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.13190v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "文本到音频生成",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.text-to-audio",
+          "label": "文本到音频生成"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-captioning",
+          "label": "音频字幕生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "文本到音频生成",
+      "primaryTaskId": "task.text-to-audio",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Roland Bertin-Johannet"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Rufin VanRullen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以冻结五专家经加权融合与广播解码的全局隐工作空间在增强 ImageNet 与重建图像文本音频基准上实现多方向翻译，在分类、文生图与空间控制上数值最好或相当并保持单步低推理代价，代价是仍落后于线性探针与大参数先验且缺乏人工听测支撑。",
+  "originalTitle": "Unlocking Global Latent Workspaces at Scale for Naturalistic Multimodal Datasets",
+  "pdfUrl": "https://arxiv.org/pdf/2612.13190v1.pdf",
+  "readerTitle": "大规模自然数据上的全局隐工作空间多向翻译",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

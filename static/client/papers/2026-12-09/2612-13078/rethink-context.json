@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.13078v1",
+  "abstract": "Sound carries rich geographic information - acoustic patterns correlate with environments, making audio a natural cue for geo-localization. While this task may never be solved at high precision, deep learning approaches enable soundscape mapping for urban planning, noise monitoring, and biodiversity assessment. To advance sound-driven cross-view geo-localization and soundscape mapping, especially for biodiversity assessment, we introduce the BiggerGeoSound dataset, new continent-aware metrics, and our Spectrum4Geo approach. BiggerGeoSound comprises over 1.47 million recordings totaling more than 14,000 hours of audio, with an emphasis on animal vocalizations drawn from over 1.28 million observations. Our continent-aware metrics reveal continent-level bias in the model's retrieval behavior. This matters for sound-driven geo-localization, where such bias can be amplified by the task's high uncertainty. Spectrum4Geo avoids textual metadata and modality-specific branches by using a shared-weight Vision Transformer trained with contrastive learning to align mel-spectrograms and overhead imagery. Its spectrogram chunking strategy supports variable-length audio in training and evaluation, with the largest retrieval gains on long recordings. Spectrum4Geo achieves state-of-the-art retrieval on GeoSound without metadata and even surpasses metadata-based approaches on SoundingEarth. Altogether, our contributions form a continent-aware framework for sound-driven cross-view geo-localization and large-scale soundscape mapping. We demonstrate its soundscape mapping potential, including a showcase distinguishing acoustically similar sister species, while the metrics provide new insights into geographic bias. Our code, model weights and dataset metadata are publicly available at https://github.com/Strolchii/Spectrum4Geo.",
+  "abstractSha256": "14d0bd1c08a5b72fcf30f83955dd3b036adf4dca6a611e6111214ae16510cdc8",
+  "arxivId": "2612.13078",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.13078v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "对比学习",
+    "primaryTask": "音频检索",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-retrieval",
+          "label": "音频检索"
+        },
+        {
+          "facet": "application",
+          "id": "application.bioacoustics",
+          "label": "生物声学监测"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对比学习",
+      "primaryMethodId": "method.contrastive",
+      "primaryTask": "音频检索",
+      "primaryTaskId": "task.audio-retrieval",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute of Distributed Intelligent Systems (ETTI 2), University of the Bundeswehr Munich, Neubiberg, Germany"
+      ],
+      "name": "Robin-Nico Kampa"
+    },
+    {
+      "affiliations": [
+        "Institute of Distributed Intelligent Systems (ETTI 2), University of the Bundeswehr Munich, Neubiberg, Germany"
+      ],
+      "name": "Fabian Deuser"
+    },
+    {
+      "affiliations": [
+        "Institute of Distributed Intelligent Systems (ETTI 2), University of the Bundeswehr Munich, Neubiberg, Germany"
+      ],
+      "name": "Konrad Habel"
+    },
+    {
+      "affiliations": [
+        "Institute of Distributed Intelligent Systems (ETTI 2), University of the Bundeswehr Munich, Neubiberg, Germany"
+      ],
+      "name": "Anna Bößendörfer"
+    },
+    {
+      "affiliations": [
+        "Chair for Human-Centered Artificial Intelligence, University of Augsburg, Augsburg, Germany"
+      ],
+      "name": "Tobias Hallmen"
+    },
+    {
+      "affiliations": [
+        "Institute of Distributed Intelligent Systems (ETTI 2), University of the Bundeswehr Munich, Neubiberg, Germany"
+      ],
+      "name": "Norbert Oswald"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以 1,475,822 条录音与共享权重 DINOv3 对齐梅尔频谱块和卫星图，在 SoundingEarth 上以无元数据检索反超三模态方法，代价是严格观测者与图块隔离后全局 R@1 仍仅约 1.59% 且非洲与大洋洲召回显著偏低。",
+  "originalTitle": "BiggerGeoSound: Scaling and Rethinking Bioacoustic Cross-View Geo-Localization",
+  "pdfUrl": "https://arxiv.org/pdf/2612.13078v1.pdf",
+  "readerTitle": "声音跨视角定位中长音频利用与洲级偏差的联合处理",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

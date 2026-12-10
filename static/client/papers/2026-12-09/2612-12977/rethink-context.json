@@ -1,0 +1,81 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12977v1",
+  "abstract": "Cochlear implants (CIs) restore hearing in severe-to-profound sensorineural hearing loss by converting acoustic input into patterns of electrical stimulation delivered to the auditory nerve. Modern CI sound processors increasingly include an automatic scene classification (ASC) system that steers downstream signal-processing modules according to the acoustic environment, integrating over multi-second windows for stability. These ASC systems can benefit from a frame-level voice activity detection (VAD), which supplies a per-frame speech/non-speech decision. The CI sound processor on which a VAD must run imposes severe constraints, typically a few kilobytes (KB) of weight memory and well under one million multiply-accumulate operations per second (MMACs/s). We present a 1,309-parameter causal VAD that operates directly on the per-channel envelope signals already produced inside the CI processor, requiring no auxiliary feature extraction. The model has a weight footprint of 1.28 KB at 8-bit integer (INT8) precision and a compute cost of 0.12 MMACs/s, comparable to the per-module budget documented for hearing digital signal processing (DSP)-class processors. Trained by knowledge distillation from a 27 times larger teacher network, it recovers teacher-class accuracy and substantially outperforms two widely-used industry baselines, with the gap widening at adverse signal-to-noise ratios. These results show that frame-level VAD is feasible within a single per-module memory and compute budget, as documented for DSP-class sound processors, alongside the other running modules.",
+  "abstractSha256": "fb34e333e9de11af86ac1b18c396d39773410d049629fc509b926fc140860c0a",
+  "arxivId": "2612.12977",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12977v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "语音活动检测",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.vad",
+          "label": "语音活动检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.cnn",
+          "label": "CNN"
+        },
+        {
+          "facet": "method",
+          "id": "method.quantization",
+          "label": "模型量化"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "语音活动检测",
+      "primaryTaskId": "task.vad",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Budapest University of Technology and Economics (BME), Hungary",
+        "NEMO Labs Nonprofit Kft, 1137 Budapest, Hungary"
+      ],
+      "name": "Kashif Ali"
+    },
+    {
+      "affiliations": [
+        "Cologne University of Applied Sciences, Cologne, Germany"
+      ],
+      "name": "Garima Verma"
+    },
+    {
+      "affiliations": [
+        "Budapest University of Technology and Economics (BME), Hungary"
+      ],
+      "name": "Géza Németh"
+    },
+    {
+      "affiliations": [
+        "NEMO Labs Nonprofit Kft, 1137 Budapest, Hungary"
+      ],
+      "name": "Paul Oomen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对助听器级芯片每模块仅数 KB 与远低于 1 MMACs/s（每秒百万次乘加运算）预算的约束，TinyCIVAD 直接复用 22 通道包络并经知识蒸馏以 1,309 参数与 0.12 MMACs/s 达到 0.9615 总体 F1 紧追教师且在负 5 dB 下大幅领先业界基线，代价是 INT8 量化损失约 0.46 个百分点且未经片上并发实测与临床听测验证。",
+  "originalTitle": "A Lightweight Voice Activity Detection Model for Scene-Aware Cochlear Implant Processing",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12977v1.pdf",
+  "readerTitle": "千参数因果检测器复用耳蜗包络的帧级语音判决",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

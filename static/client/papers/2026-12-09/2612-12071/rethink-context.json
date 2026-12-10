@@ -1,0 +1,75 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12071v1",
+  "abstract": "Mel-spectrograms are widely used as acoustic targets for alignment-free flow-matching text-to-speech (TTS). We explore continuous neural codec latents as an alternative, demonstrating improvements in synthesis quality and training convergence with AudioDec. Within A-DMA, we replace mel-spectrogram targets with continuous AudioDec latents and reconstruct speech through a frozen codec decoder. On LibriSpeech-PC test-clean, the AudioDec-based system achieves 1.74% word error rate and 4.16 UTMOS, compared with 2.24% and 4.05 for the mel-based baseline. A 23-listener study further supports improved perceived speech quality, with MOS increasing from 3.90 to 4.14. Under the adopted frame-based batching configuration, the system reaches the baseline's final word error rate in approximately 180k rather than 400k updates. Improvements in intelligibility and predicted quality also extend to noisy and bandwidth-degraded reference conditions. Reconstruction studies across AudioDec, EnCodec, and DAC, together with a learned DAC bottleneck experiment, provide complementary analysis of acoustic target selection. These results demonstrate the potential of continuous AudioDec targets and motivate acoustic target design as a practical direction for improving alignment-free TTS.",
+  "abstractSha256": "afd3d7e883474b8f56b57250dfd959db508742543a3c558d3f20eb0c15bf94a3",
+  "arxivId": "2612.12071",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12071v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.neural-codec",
+          "label": "神经编解码与离散单元"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "SPRING Lab, Indian Institute of Technology Madras, India"
+      ],
+      "name": "Gauri Tripathi"
+    },
+    {
+      "affiliations": [
+        "SPRING Lab, Indian Institute of Technology Madras, India"
+      ],
+      "name": "Akash Paswan"
+    },
+    {
+      "affiliations": [
+        "SPRING Lab, Indian Institute of Technology Madras, India"
+      ],
+      "name": "Adarsh Arigala"
+    },
+    {
+      "affiliations": [
+        "SPRING Lab, Indian Institute of Technology Madras, India"
+      ],
+      "name": "Srinivasan Umesh"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把无对齐 A-DMA 框架的声学目标由梅尔频谱图换成冻结 AudioDec 连续隐变量并沿用编解码器自带解码器，在 LibriSpeech-PC 跨句生成上把词错误率由 2.24% 降到 1.74% 且把 UTMOS 由 4.05 提升到 4.16，主观平均意见分由 3.90 提升到 4.14，代价是基于向量相似度的说话人相似度由 0.603 降到 0.564 且结论限于单基线英语受控设定与帧预算口径下的收敛比较。",
+  "originalTitle": "Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12071v1.pdf",
+  "readerTitle": "连续编解码隐变量替代梅尔频谱图的无对齐流匹配语音合成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,104 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12673v1",
+  "abstract": "An ideal speech recognizer should get better at listening by listening in the domain it serves. The key is to independently detect its own errors and learn to avoid repeating them in future transcriptions. To this end, we introduce RSI-ASR to investigate whether an automatic speech recognition (ASR) model can achieve recursive self-improvement (RSI) from unlabelled speech without relying on external models for data filtering or training supervision. Specifically, RSI-ASR builds on the ability of an ASR model to recover words it initially misrecognized when given plausible alternatives. With candidates from a domain dictionary, the model re-decodes the original audio, replaces uncertain words with high-confidence corrections, and masks unresolved words in the training loss. The model trained on these refined pseudo-labels then detects and corrects errors in the next round. Experimental results show that RSI-ASR consistently improves recognition across four ASR models and two distinct domains. Without dictionary assistance at inference time, RSI-ASR reduces word error rate by 3.61--10.24 percentage points compared with the original models using dictionary-assisted decoding.",
+  "abstractSha256": "25f16bcea698df03c6bea8d963b9bfeb952456fa278338e89c193f2ba49f6a20",
+  "arxivId": "2612.12673",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12673v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "无监督学习",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.unsupervised",
+          "label": "无监督学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.domain-adaptation",
+          "label": "领域适应"
+        },
+        {
+          "facet": "method",
+          "id": "method.retrieval-augmented",
+          "label": "检索增强"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "无监督学习",
+      "primaryMethodId": "method.unsupervised",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Donghang Wu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Yizhou Peng"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Aulia Adila"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Kunat Pipatanakul"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Anocha Sutaveephamochanon"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Yixian Tan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Jonathan Heng"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Eng-Siong Chng"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对领域专有名词被系统性听错且伪标签自训练只会加固旧错的问题， RSI-ASR 让同一模型依次完成不确定标记、词典检索重解码验证与掩码学习并递归多轮，在两个领域四个模型上相对带词典解码降低 3.61 至 10.24 个百分点且推理不再需要词典，代价是通用英语能力下降与小数据重复训练下的格式漂移风险。",
+  "originalTitle": "Listen, Look Up, Learn: Towards Recursively Self-Improving Automatic Speech Recognition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12673v1.pdf",
+  "readerTitle": "听见不确定 查到候选项 学会不再错的递归语音识别",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

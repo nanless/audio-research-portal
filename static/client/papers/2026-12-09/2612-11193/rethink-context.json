@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.11193v1",
+  "abstract": "Neural audio codecs (NACs) achieve high-quality signal reconstruction at low bitrates and provide discrete representations for downstream tasks, such as automatic speech recognition (ASR). As NACs can serve as a foundation for diverse audio-processing tasks, their adversarial robustness is crucial but remains insufficiently understood. To assess the effects of adversarial perturbations on both NAC reconstruction and token-based downstream processing, we investigate white-box attacks in two settings: signal reconstruction and token-based ASR. We generated task-specific adversarial examples using a projected gradient method and evaluated their effects. Experimental results show that these examples degrade both reconstruction quality and ASR accuracy more severely than examples by uniform noise. These findings highlight the importance of the robustness of both NACs and downstream systems using discrete representations.",
+  "abstractSha256": "f4006797c09756240473a543bec66ef11315ec27054afc37d0380a4273211835",
+  "arxivId": "2612.11193",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.11193v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对抗攻击构造",
+    "primaryTask": "音频编码",
+    "rankBucket": "后50%",
+    "score": 5.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-coding",
+          "label": "音频编码"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.adversarial-attack",
+          "label": "对抗攻击构造"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对抗攻击构造",
+      "primaryMethodId": "method.adversarial-attack",
+      "primaryTask": "音频编码",
+      "primaryTaskId": "task.audio-coding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Tomoki Tanaka"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Natsuki Yoshino"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Kohei Yatabe"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Tomohiko Nakamura"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对神经音频编码器兼做压缩器与下游字符来源的双重角色，用白盒投影梯度法分别定制重建与识别对抗扰动，在相同 5% 幅度约束下证明其退化显著大于均匀噪声，其中识别分支 WER 升至 70.7%，代价是仅 100 个话语的小样本、离线万次迭代且无人工听测与防御验证。",
+  "originalTitle": "Adversarial Vulnerabilities of Neural Audio Codecs in Waveform Reconstruction and Downstream Tasks",
+  "pdfUrl": "https://arxiv.org/pdf/2612.11193v1.pdf",
+  "readerTitle": "对抗扰动如何同时破坏神经音频编码器的重建与字符识别",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

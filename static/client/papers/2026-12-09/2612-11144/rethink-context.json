@@ -1,0 +1,70 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.11144v1",
+  "abstract": "Local differential privacy (LDP) provides a formal $(\\varepsilon,δ)$-guarantee. Under pure LDP ($δ=0$), mechanisms with the same $\\varepsilon$ satisfy the same worst-case indistinguishability bound, yet this does not imply the same empirical re-identification risk. We design two $\\varepsilon$-LDP randomised-response mechanisms for melodies that act independently on each note (per-note $\\varepsilon$-LDP over pitch classes): with probability $p(\\varepsilon)$ the note is kept, otherwise it is replaced by a note drawn from a replacement set. The mechanisms differ only in this set: a structure-agnostic one uses a random set of seven pitch classes drawn per melody, while a structure-aware one uses the C-major scale. Using a 1-nearest-neighbour retrieval attack with a length-normalised melodic distance on 200 Essen folksongs, we show that the structure-aware mechanism leaks up to 2.9x more melodic identity at $\\varepsilon=\\ln 4$ (572 vs. 195 correct retrievals of 6,000 queries; non-monotonic in $\\varepsilon$). A naive mechanism-agnostic evaluator would overstate this gap (up to 4.8x). On Meertens 500 (Dutch folk, $χ=8.8\\%$, where $χ$ is the fraction of notes outside C major) and SymbTr 200 (Turkish makam, $χ=21.5\\%$), the gap varies with chromaticity, reaching 3.4x and 2.1x respectively, with the SymbTr gap shrinking to parity or a slight reversal at high $\\varepsilon$. On the highly chromatic Weimar Jazz Database ($χ=37.9\\%$), the effect reverses under our retrieval-based attackers (ratio $<1$ for all $\\varepsilon$), although a likelihood-based attacker restores a modest ratio $>1$, so the direction depends on the attacker as well as the corpus. Equal $\\varepsilon$ therefore does not ensure equal privacy exposure: risk also depends on the structural relationship between the corpus and the replacement set, which practitioners must audit independently of $\\varepsilon$.",
+  "abstractSha256": "2b69bfb076c2f3fc4090719f3e4352d7ebff9cb23f529042ee8d54dffe0b81f9",
+  "arxivId": "2612.11144",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.11144v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "形式化分析",
+    "primaryTask": "音频隐私攻击与防御",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.privacy-attack-defense",
+          "label": "音频隐私攻击与防御"
+        },
+        {
+          "facet": "method",
+          "id": "method.formal-analysis",
+          "label": "形式化分析"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "形式化分析",
+      "primaryMethodId": "method.formal-analysis",
+      "primaryTask": "音频隐私攻击与防御",
+      "primaryTaskId": "task.privacy-attack-defense",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science",
+        "University of Oxford"
+      ],
+      "name": "Najla Sadek"
+    },
+    {
+      "affiliations": [
+        "Department of Mathematics and Systems Analysis",
+        "Aalto University"
+      ],
+      "name": "Razane Tajeddine"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文比较仅替换集合不同的两种逐音符本地差分隐私旋律扰动机制，发现固定 C 大调集合的结构感知机制在近全音阶语料上经长度归一化检索最多多出约 3.4 倍正确重识别，而在高度半音化爵士语料上方向反转且结论随攻击者知识与长度处理变化，说明相等预算不保证相等暴露且须独立审计语料与字母表关系。",
+  "originalTitle": "Equal ε, Unequal Exposure: Re-identification Disparities in LDP for Music",
+  "pdfUrl": "https://arxiv.org/pdf/2612.11144v1.pdf",
+  "readerTitle": "相同隐私预算下旋律重识别风险为何不同",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

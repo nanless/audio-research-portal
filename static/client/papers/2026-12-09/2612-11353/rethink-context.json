@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.11353v2",
+  "abstract": "Text-to-speech (TTS) technology has increasingly been used and investigated in speech research. Here we pursue and evaluate a novel application of TTS: the generation of phonetic continua for speech perception research by interpolation through a TTS embedding space. This process creates continua between /p/ and /b/ (for example) by interpolating the internal TTS representation for those phones, without manual manipulation or resynthesis. Focusing on word-initial cues to stop voicing, we assess the acoustic result of TTS interpolation, finding high-variability but generally-expected variation in three measured cues to word-initial stop voicing: voice onset time (VOT), post-release F0, and following vowel duration. To examine how these continua are perceived, we carry out a conceptual replication of a classic Ganong effect study. We find similar response patterns for the TTS interpolations to a highly-controlled and more-traditional manipulation of VOT. Despite variability in the acoustics of TTS interpolations, listeners evidence a similar influence of lexical information to the controlled comparison case (which used TTS outputs as base files for manipulation). Listeners also exhibit expected cue weighting for the three measured cues to voicing. We conclude by considering the benefits, drawbacks, and use cases for this novel application of TTS in speech research.",
+  "abstractSha256": "19983953628e39f2fe31baa71f3b20c54af113f6135198e41d8ee310f06483ee",
+  "arxivId": "2612.11353",
+  "arxivVersion": 2,
+  "arxivVersionedId": "2612.11353v2",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "生成模型",
+    "primaryTask": "语音合成",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-synthesis",
+          "label": "语音合成"
+        },
+        {
+          "facet": "method",
+          "id": "method.generative",
+          "label": "生成模型"
+        },
+        {
+          "facet": "scientific_topic",
+          "id": "scientific_topic.speech-perception",
+          "label": "言语感知"
+        },
+        {
+          "facet": "method",
+          "id": "method.human-evaluation",
+          "label": "人类参与评测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "生成模型",
+      "primaryMethodId": "method.generative",
+      "primaryTask": "语音合成",
+      "primaryTaskId": "task.speech-synthesis",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The University of Edinburgh"
+      ],
+      "name": "Ariadna Sanchez"
+    },
+    {
+      "affiliations": [
+        "The University of Edinburgh"
+      ],
+      "name": "Nicholas Sanders"
+    },
+    {
+      "affiliations": [
+        "The University of Edinburgh"
+      ],
+      "name": "Jeremy Steffman"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对传统语音连续体手工耗时且难处理多线索共变的问题，本文提出在 Matcha-TTS 音素嵌入空间做 11 步线性插值生成词首清浊连续体，并以 Ganong 效应为检验发现其词汇效应与传统切除拼接相当且线索权重符合 VOT 为主的预期，代价是声学高变异而不适合单线索精确控制。",
+  "originalTitle": "Examining Phone Interpolation in Text-to-Speech Continua for Speech Perception Research: A Test of the Ganong Effect",
+  "pdfUrl": "https://arxiv.org/pdf/2612.11353v2.pdf",
+  "readerTitle": "用语音合成嵌入插值生成语音感知连续体：以 Ganong 效应检验词首清浊感知",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

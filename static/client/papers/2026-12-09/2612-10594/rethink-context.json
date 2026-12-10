@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10594v1",
+  "abstract": "This paper addresses reference-free accent conversion (AC), which aims to modify the accent of an input utterance toward a specified target accent while preserving its linguistic content and speaker identity, without requiring target-accent reference speech at inference time. We focus on a non-parallel training setting, where no paired source- and target-accent utterances are required. To achieve reference-free AC in this setting, we propose AccentGrad, a diffusion-based AC framework that explicitly controls accent characteristics at both the distribution and representation levels. The first key idea is density ratio guidance, in which speech samples with the target accent are treated as positive examples and those with non-target accents as negative examples. The reverse diffusion process is guided toward a distribution obtained by weighting the overall data distribution by the density ratio between the positive and negative distributions, thereby emphasizing target-accent characteristics while suppressing non-target-accent characteristics. The second key idea is phonetic embedding conversion (PEC), which transforms the phonetic embedding sequence used to condition the diffusion model so that it more strongly reflects the target accent while preserving linguistic content. Experimental evaluations across multiple speakers and conversion directions demonstrate the effectiveness of AccentGrad in modifying accent characteristics.",
+  "abstractSha256": "1d7e73c68f182c8fe1bf972d1d3a5ac3c699c54ced3e917fece745bc2b9e8768",
+  "arxivId": "2612.10594",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10594v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "语音转换",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.voice-conversion",
+          "label": "语音转换"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.accent-dialect",
+          "label": "口音与方言"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.vae",
+          "label": "变分自编码器"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "扩散模型",
+      "primaryMethodId": "method.diffusion",
+      "primaryTask": "语音转换",
+      "primaryTaskId": "task.voice-conversion",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "NTT, Inc., Atsugi, Kanagawa, 243-0198 Japan"
+      ],
+      "name": "Hirokazu Kameoka"
+    },
+    {
+      "affiliations": [
+        "NTT, Inc., Atsugi, Kanagawa, 243-0198 Japan"
+      ],
+      "name": "Takuhiro Kaneko"
+    },
+    {
+      "affiliations": [
+        "NTT, Inc., Atsugi, Kanagawa, 243-0198 Japan"
+      ],
+      "name": "Kou Tanaka"
+    },
+    {
+      "affiliations": [
+        "NTT, Inc., Atsugi, Kanagawa, 243-0198 Japan"
+      ],
+      "name": "Yuto Kondo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对无目标参考且无平行数据的口音转换，AccentGrad 以密度比引导在分布层面推向目标口音并以音素嵌入转换在表示层面改写条件，在非美国到美国任务上达到 CommonAccent 目标类率 74.42% 与 Vevo 相当并在印度与苏格兰目标上大幅领先，代价是更强引导与转换会轻微降低说话人相似度并升高字符错误率且需三网络推理开销。",
+  "originalTitle": "AccentGrad: Diffusion-Based Accent Conversion with Density Ratio Guidance and Phonetic Embedding Conversion",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10594v1.pdf",
+  "readerTitle": "无参考非平行口音转换的双路控制：分布引导与表示改写如何分工",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

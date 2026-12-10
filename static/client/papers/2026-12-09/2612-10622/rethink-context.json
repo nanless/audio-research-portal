@@ -1,0 +1,115 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10622v1",
+  "abstract": "Pre-screening training data for speech and music generation models requires identifying and localizing four sound classes based on human vocalization and musicality: speech, vocals, instruments, and environmental sound (hereafter sound). Visual information can provide useful cues for this process, yet which sound classes benefit from it remains unclear. To investigate this question, we compare audio-only and audio-visual detection pathways on the same frozen audio-visual backbone. In this setting, we find that visual information benefits the detection of speech, vocals, and instruments, whereas the audio-only pathway performs better for sound overall. Further analysis reveals that sound sources are off-screen far more frequently than those of other classes. Crucially, incorporating visual information increases false positives in these clips. Motivated by these findings, we propose AVPick, a class-conditional audio-visual pre-screening model. AVPick employs two lightweight detection heads on a shared frozen backbone, using fused audio-visual features to predict speech, vocals, and instruments, and audio-only features to predict sound. The model produces frame-level multi-label predictions, allowing multiple co-occurring classes to be identified within each frame. We also release AudioSet-FrameGold, a human-annotated dataset supporting reproducible frame-level multi-label evaluation. Across two human-annotated test sets and AudioSet mapped to our four classes, AVPick achieves the best performance among all evaluated systems, including multimodal LLMs, audio-only detectors trained on the same task, and strongly supervised AudioSet detectors with label mapping. Project page: https://avpick.github.io.",
+  "abstractSha256": "2f72af618b079f10c2ea937a25b0e8729ef81a64f04100aa07a554dec989de59",
+  "arxivId": "2612.10622",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10622v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音频事件检测",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.event-detection",
+          "label": "音频事件检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "音频事件检测",
+      "primaryTaskId": "task.event-detection",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of the Chinese Academy of Sciences"
+      ],
+      "name": "Ziyang Chen"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Taihui Wang"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Zihao Yi"
+    },
+    {
+      "affiliations": [
+        "King’s College London, University of London"
+      ],
+      "name": "Yun Chen"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Jinzheng Zhao"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Tong Lei"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Shan Yang"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Rilin Chen"
+    },
+    {
+      "affiliations": [
+        "University of the Chinese Academy of Sciences"
+      ],
+      "name": "Min Huang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对语音与音乐生成训练数据所需的帧级多标签预筛选问题，AVPick 在冻结的 PE-AV 主干上为语音、歌声与乐器固定视听融合路径、为环境声固定仅音频路径，在三个测试集上取得最高的宏平均 F1 并以更宽的阈值稳定区和更少的检测头参数实现该增益，代价是在可见环境声片段上低于全融合对照且需额外一次音频子模块前向。",
+  "originalTitle": "Which Sounds Should Be Seen? Class-Conditional Audio-Visual Pre-Screening for Speech and Music Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10622v1.pdf",
+  "readerTitle": "哪些声音需要被看见：面向语音与音乐的类别条件视听预筛选",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

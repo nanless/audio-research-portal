@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10625v1",
+  "abstract": "Visual and spoken storytelling supports cognitive development and contextual vocabulary acquisition. However, existing approaches that rely on decoupled text-to-image and text-to-speech pipelines can lead to architectural complexity, while recent large multimodal models are unsuitable for resource-constrained environments. To address these limitations, we propose UniGen, a unified and efficient model for generating high-fidelity images and natural speech from textual input. UniGen leverages a shared language model with dual dedicated branches for multimodal synthesis. We also introduce the Synaptic-Adaptive Layer, a parameter-efficient adaptation mechanism that enables the acquisition of new modalities while preserving the model's original core generative integrity. Additionally, we propose a multimodal ranking metric to evaluate cross-modal contextual alignment, demonstrating that UniGen's synchronized tri-modal outputs (text, image, speech) effectively enhance knowledge acquisition.",
+  "abstractSha256": "169ccb4dcf55d97bf36c02a182d341cf2443fdc3a0cab0066e68ce781b81ad36",
+  "arxivId": "2612.10625",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10625v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "LoRA",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "method",
+          "id": "method.autoregressive",
+          "label": "自回归模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "LoRA",
+      "primaryMethodId": "method.lora",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Nara Institute of Science and Technology, Japan"
+      ],
+      "name": "Chung Tran"
+    },
+    {
+      "affiliations": [
+        "Agency for Science, Technology and Research (A*STAR), Singapore"
+      ],
+      "name": "Xiaoxue Gao"
+    },
+    {
+      "affiliations": [
+        "Nara Institute of Science and Technology, Japan"
+      ],
+      "name": "Sakriani Sakti"
+    },
+    {
+      "affiliations": [
+        "Agency for Science, Technology and Research (A*STAR), Singapore"
+      ],
+      "name": "Nancy F. Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "UniGen 以冻结的 LlamaGen 图像主干加低秩突触自适应层与 8 层语音分支实现文本到图像与语音的同时生成，在 1B 参数下语音自然度达 4.03 分且图像得分为 7.15 分，代价是可懂度与推理速度仍不及专用小模型且信号规格披露不全。",
+  "originalTitle": "UniGen: Towards Unified Multimodal Generative Modeling for Simultaneous Language-Guided Speech and Image Synthesis",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10625v1.pdf",
+  "readerTitle": "同一文本同时长出图像与语音：UniGen 的共享主干与双分支解码",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

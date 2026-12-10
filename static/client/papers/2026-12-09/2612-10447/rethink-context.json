@@ -1,0 +1,110 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10447v1",
+  "abstract": "The translation capability of large language models (LLMs) has improved rapidly, with open-source models approaching closed-source performance on major language pairs such as Chinese-English. Real business translation, however, is far more varied than existing benchmarks: inputs span plain text, structured documents, web pages, and the output of speech and text recognizers, each with distinct capability requirements. Existing benchmarks are disconnected from business scenarios and their discriminability is saturated. We propose BizTrans-Bench, to our knowledge the first benchmark that taxonomizes business translation input modalities and establishes a traceable derivation chain from business input modality to capability requirements to a layered framework to test sets. Thirteen capability items are organized into three tiers -- Base Fidelity -> Constraint Adherence -> Cognitive Understanding -- and instantiated as 14 test sets. Agents automatically build every item from real-world text with minimal human effort; cyclic enhancement rewrites candidates a strong-to-weak model panel fails to separate, and special-source subsets use real speech- and text-recognizer output without synthetic noise. Experiments on seven systems show overall-average spreads of 22.21 (ZH->EN) and 26.76 (EN->ZH) points: mainstream LLMs are saturated on the Base Fidelity tier but diverge markedly on Constraint Adherence, and the Cognitive Understanding tier is uniformly weak.",
+  "abstractSha256": "3e09bd8daa3f3eb1f3c56ad31d8beb5cfa1c1f6f9a4eeb8807a27e04c56057b2",
+  "arxivId": "2612.10447",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10447v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音翻译",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-translation",
+          "label": "语音翻译"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "语音翻译",
+      "primaryTaskId": "task.speech-translation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute of Media Technology and Experience Design, Huawei"
+      ],
+      "name": "Yuanchang Luo"
+    },
+    {
+      "affiliations": [
+        "School of Cybersecurity, Northwestern Polytechnical University"
+      ],
+      "name": "Duoyang Li"
+    },
+    {
+      "affiliations": [
+        "Institute of Media Technology and Experience Design, Huawei"
+      ],
+      "name": "Hengchao Shang"
+    },
+    {
+      "affiliations": [
+        "Institute of Media Technology and Experience Design, Huawei"
+      ],
+      "name": "Jiaxin Guo"
+    },
+    {
+      "affiliations": [
+        "Institute of Media Technology and Experience Design, Huawei"
+      ],
+      "name": "Zongyao Li"
+    },
+    {
+      "affiliations": [
+        "Institute of Media Technology and Experience Design, Huawei"
+      ],
+      "name": "Jinlong Yang"
+    },
+    {
+      "affiliations": [
+        "Institute of Media Technology and Experience Design, Huawei"
+      ],
+      "name": "Sijing Liu"
+    },
+    {
+      "affiliations": [
+        "Institute of Media Technology and Experience Design, Huawei"
+      ],
+      "name": "Zhanglin Wu"
+    },
+    {
+      "affiliations": [
+        "Institute of Media Technology and Experience Design, Huawei"
+      ],
+      "name": "Daimeng Wei"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对通用句子评测与商务场景脱节且区分度饱和的问题，提出从业务输入模态到三层能力再到测试集的可追溯框架，并以多智能体加循环增强构建 5,600 条真实文本评测，证明底层已饱和而约束中层分化与认知顶层薄弱，代价是仅覆盖中英且依赖判定模型与锚定小组。",
+  "originalTitle": "BizTrans-Bench: A Traceable, Layered Benchmark for Evaluating LLM Translation in Real-World Business Scenarios",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10447v1.pdf",
+  "readerTitle": "商务翻译评测为何需要可追溯分层与真实噪声",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

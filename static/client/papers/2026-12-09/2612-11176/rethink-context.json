@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.11176v1",
+  "abstract": "Multimodal embedding models are usually built from separate towers, with a language model, a vision encoder and an audio encoder that together run hundreds of millions of parameters per input. We present OmniDeBERTa, a family of compact encoders in which text, images and speech pass through one DeBERTa trunk with a feed-forward expert per modality. The encoder is trained from scratch, and the only pre-trained network used in training is a multi-tower teacher, EmbeddingGemma-2, which supervises two depths of the student. A middle layer predicts discrete codes of the teacher's patch and frame features, and the top layer matches the teacher's embeddings and their neighbourhoods. Masked language modelling and cross-modal reconstruction in the same trunk let the encoder also make token-level decisions and write captions and transcripts without a decoder. With 115M active parameters, OmniDeBERTa-300M-A115M-Embedder scores 66.3 on MTEB(eng, v2), 1.2 points below the teacher's public results, reaches 91.5% of the teacher on the English non-OCR tasks of MIEB with 2.7x fewer active parameters per image, and comes within 1.2 points of it on the English speech tasks of MAEB. The 4-layer OmniDeBERTa-100M-A30M-Embedder, with 30M active parameters, keeps 96.7% of the teacher's MTEB score. OmniDeBERTa-300M-A115M-Base transcribes LibriSpeech with 3.6% and 7.3% WER on test-clean and test-other, close to Whisper small.en, and reaches 79.0 CIDEr zero-shot on NoCaps with selection among six candidates. All Embedders share the teacher's vector space and, on GPU with our fused kernels, encode images and speech 4-18x faster than the teacher.",
+  "abstractSha256": "74700903325e68518ae893bc39a7e6f0ec93eb01d8f1244cb3654288e617c0bb",
+  "arxivId": "2612.11176",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.11176v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "统一多模态检索",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.unified-multimodal-retrieval",
+          "label": "统一多模态检索"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.moe",
+          "label": "混合专家模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "统一多模态检索",
+      "primaryTaskId": "task.unified-multimodal-retrieval",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Knowledgator Engineering, Kyiv, Ukraine"
+      ],
+      "name": "Mykhailo Shtopko"
+    },
+    {
+      "affiliations": [
+        "Knowledgator Engineering, Kyiv, Ukraine"
+      ],
+      "name": "Ihor Stepanov"
+    },
+    {
+      "affiliations": [
+        "Knowledgator Engineering, Kyiv, Ukraine"
+      ],
+      "name": "Dmytro Vodianytskyi"
+    },
+    {
+      "affiliations": [
+        "Knowledgator Engineering, Kyiv, Ukraine"
+      ],
+      "name": "Oleksandr Lukashov"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多塔嵌入模型按模态堆叠参数带来的部署负担，OmniDeBERTa 用一条 16 层 DeBERTa 主干加固定模态专家统一处理文本图像与语音，在教师 EmbeddingGemma-2 的双深度监督下以 115M 活动参数达到教师文本 66.3 对比 67.53 与语音 51.7 对比 52.9 以及图像 91.5% 的水平，并以无解码器的掩码填充实现接近 Whisper small.en 的转写与 79.0 CIDEr 的零样本描述，代价是固定 256 像素输入无法读取图中文字且仅覆盖英文语音与短描述生成。",
+  "originalTitle": "OmniDeBERTa: Replacing Modality Towers with One Efficient Encoder that Embeds, Decides and Writes across Text, Images and Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2612.11176v1.pdf",
+  "readerTitle": "单主干编码器替代三塔实现文本图像语音统一嵌入与书写",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

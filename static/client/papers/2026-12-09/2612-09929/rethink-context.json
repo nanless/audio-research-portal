@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.09929v1",
+  "abstract": "One-class audio-visual forensics authenticates media by testing conformity to the conditional law of natural recordings without synthetic supervision. Yet existing detectors rely on one-sided density or synchronization scores that invert across the guidance spectrum: weak classifier-free guidance contracts conditional variance deep inside the authentic high-density core, while joint audio-visual attention enforces tighter cross-modal coupling than natural speech. Live monitoring further requires strictly causal representations and finite-sample false-alarm control over heterogeneous framing contexts. We introduce Multimodal Conditional Typicality Flows (M-CTF) to test prefix conditional typicality on authentic data alone. M-CTF pairs a temporal innovation flow that captures step-to-step drift under variance contraction with a cross-modal Schur residual flow equipped with two-sided and dead-zone typicality shells. Calibrating these scores via motion-free 2-D framing localization and trajectory-excess order statistics unifies offline authentication and live $t=0$ streaming detection, recovering one-sided likelihoods, static synchronization, 1-D scale localization, and unadjusted sequential rules as special cases. In controlled guidance sweeps and held-out benchmarks, M-CTF restores sensitivity in variance-contracted and joint audio-visual regimes while maintaining calibrated real-time false-alarm control.",
+  "abstractSha256": "66a050bd4c089ed0094a2ab8f2954e7afde6ebaf200deb1a0084bdd4891bee70",
+  "arxivId": "2612.09929",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.09929v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "生成模型",
+    "primaryTask": "视频伪造检测与溯源",
+    "rankBucket": "前25%",
+    "score": 7.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-forgery-detection-attribution",
+          "label": "视频伪造检测与溯源"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-forgery",
+          "label": "音频伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.generative",
+          "label": "生成模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "生成模型",
+      "primaryMethodId": "method.generative",
+      "primaryTask": "视频伪造检测与溯源",
+      "primaryTaskId": "task.video-forgery-detection-attribution",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Beihang University, Beijing, China"
+      ],
+      "name": "Chao Chen"
+    },
+    {
+      "affiliations": [
+        "Beihang University, Beijing, China"
+      ],
+      "name": "Yiqi Tong"
+    },
+    {
+      "affiliations": [
+        "Beihang University, Beijing, China"
+      ],
+      "name": "Fuzhen Zhuang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以仅用真实样本的前缀条件典型性检验统一离线与 t=0 流式音视频取证，用创新流与跨模态 Schur 残差流恢复弱引导与联合过耦合下的灵敏度，并在 5,196 个公开与 held-out 片段上以 75.4% 平均 AUROC 与 5.0% 以内误报实现校准，代价是 0.8 秒粒度和局部篡改上接近 chance 且依赖大规模真实数据与因果算子约束。",
+  "originalTitle": "Beyond One-Sided Likelihoods: Multimodal Conditional Typicality Flows for Causal One-Class Audio-Visual Forensics",
+  "pdfUrl": "https://arxiv.org/pdf/2612.09929v1.pdf",
+  "readerTitle": "单类前缀典型性检验如何同时应对弱引导收缩与联合视听过耦合",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

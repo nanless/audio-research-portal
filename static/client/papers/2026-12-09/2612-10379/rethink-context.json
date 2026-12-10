@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10379v1",
+  "abstract": "Long video comprehension has emerged as a vital frontier in multimodal intelligence, yet existing Large Multimodal Models (LMMs) face severe scalability bottlenecks in high-throughput scenarios with massive concurrent queries. Conventional paradigms redundantly re-encode lengthy visual-audio streams for every incoming request or rely on fragile, fragmented pipelines across disparate models. In this paper, we propose the Reflective Memory-Augmented Video Agent (ReMAVA), an end-to-end framework enabling synergistic visual-audio reasoning within a unified model architecture. ReMAVA introduces a decoupled dual-level memory: an asynchronous recorder pre-builds a query-agnostic persistent memory as a reusable chronological index across queries, while the unified agent maintains a query-specific working memory online to track dynamic reasoning traces and cross-step evidence. By seamlessly toggling between structured memory retrieval and selective fine-grained inspection over raw multimodal streams, ReMAVA effectively resolves the trade-off between perception efficiency and fine-grained localization. To train the agent over extensive temporal horizons, we introduce a Proximity-aware Localization Reward under reinforced learning. Compared to conventional IoU-based reward, our reward provides dense, scale-invariant distance guidance, steering the agent toward precise evidence localization. Extensive experiments across four challenging long video benchmarks demonstrate that ReMAVA consistently outperforms competitive baselines. Further analysis confirms its strong reflective reasoning capability, exhibiting notable robustness against corrupted persistent memories while maintaining superior efficiency-accuracy trade-offs.",
+  "abstractSha256": "3b56d5ebc1b3f148a6609e306b0d0a0e268b2dbcead58b31191651776c8fccd7",
+  "arxivId": "2612.10379",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10379v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.tool-augmentation",
+          "label": "工具增强与约束解码"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "工具增强与约束解码",
+      "primaryMethodId": "method.tool-augmentation",
+      "primaryTask": "音视频问答",
+      "primaryTaskId": "task.av-question-answering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong",
+        "Hong Kong SAR, China"
+      ],
+      "name": "Chulun Zhou"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong",
+        "Hong Kong SAR, China"
+      ],
+      "name": "Chunkang Zhang"
+    },
+    {
+      "affiliations": [
+        "Xiamen University",
+        "Xiamen, Fujian, China"
+      ],
+      "name": "Xingjie Zhuang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group",
+        "Hangzhou, Zhejiang, China"
+      ],
+      "name": "Jialong Tang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group",
+        "Hangzhou, Zhejiang, China"
+      ],
+      "name": "Baosong Yang"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong",
+        "Hong Kong SAR, China"
+      ],
+      "name": "Wai Lam"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长视频高并发下逐查询重编码的瓶颈，本文提出异步持久记忆加在线工作记忆的统一视听智能体并以邻近感知奖励优化定位，在四基准上以 35.4% 平均准确率领先同级智能体，代价是单查询 200 秒量级延迟与对合成数据及文本索引质量的依赖。",
+  "originalTitle": "Reflective Dual-level Memory-augmented Agent for Long Video Comprehension",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10379v1.pdf",
+  "readerTitle": "反射式双层记忆智能体如何兼顾长视频效率与精细定位",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

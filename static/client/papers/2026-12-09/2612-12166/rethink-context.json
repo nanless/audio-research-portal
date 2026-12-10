@@ -1,0 +1,106 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.12166v1",
+  "abstract": "Descriptive speech quality assessment (SQA) bridges numerical ratings with natural-language reasoning but is severely constrained by the cost of human annotation. To overcome this scalability limit, we introduce an automated dataset construction framework, leveraging controlled synthetic degradations, multi-dimensional pseudo-labeling via pretrained SQA models, and LLM-driven text generation. Using this framework, we create AutoSQA-1k, a 1,000-hour multilingual dataset comprising 246k speech clips. We validate this dataset by fine-tuning a large audio language model and compare it against the human-annotated QualiSpeech baseline. Results show that training on AutoSQA-1k yields absolute Pearson correlation coefficient (PCC) gains of 0.055 to 0.312 across six unseen human-rated datasets. Further, our experiments suggest improvement in noise and distortion detection, as well as interval of occurrence.",
+  "abstractSha256": "ddbfc7b21e0a4105ba32a641569eb75cf8eda4faaa6fa3739e9f1cf50e9a2f7e",
+  "arxivId": "2612.12166",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.12166v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音质量评估",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-quality",
+          "label": "语音质量评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.audio-language",
+          "label": "音频大模型"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "语音质量评估",
+      "primaryTaskId": "task.speech-quality",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "KTH Royal Institute of Technology",
+        "Lorex Labs AB"
+      ],
+      "name": "Yijie Li"
+    },
+    {
+      "affiliations": [
+        "Lorex Labs AB"
+      ],
+      "name": "Xinyu Liang"
+    },
+    {
+      "affiliations": [
+        "Lorex Labs AB"
+      ],
+      "name": "Pol Grau Jurado"
+    },
+    {
+      "affiliations": [
+        "KTH Royal Institute of Technology",
+        "Lorex Labs AB"
+      ],
+      "name": "Fredrik Cumlin"
+    },
+    {
+      "affiliations": [
+        "Lorex Labs AB"
+      ],
+      "name": "Christoffer Ottersten"
+    },
+    {
+      "affiliations": [
+        "Google LLC"
+      ],
+      "name": "Victor Ungureanu"
+    },
+    {
+      "affiliations": [
+        "Google LLC"
+      ],
+      "name": "Christian Schuldt"
+    },
+    {
+      "affiliations": [
+        "KTH Royal Institute of Technology"
+      ],
+      "name": "Saikat Chatterjee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对描述性语音质量评价依赖昂贵人工标注的问题，该工作以受控退化加专家伪标签加文本大模型自动构建 1,000 h 级多语 AutoSQA-1k 并微调音频语言模型，在 6 个未见人工评分集上整体质量 PCC 提升 0.055 至 0.312，代价是监督仍源于模型伪标签且噪声细分类与描述忠实度存在明显损失。",
+  "originalTitle": "Towards Scalable Speech Quality Assessment with Natural Language Reasoning and Descriptions",
+  "pdfUrl": "https://arxiv.org/pdf/2612.12166v1.pdf",
+  "readerTitle": "以合成退化与伪标签实现可扩展的描述性语音质量评价",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

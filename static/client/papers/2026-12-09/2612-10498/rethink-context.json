@@ -1,0 +1,103 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.10498v1",
+  "abstract": "Continual multilingual automatic speech recognition (MASR) expansion aims to extend pretrained MASR models to new languages while preserving previously acquired capabilities. Existing methods commonly freeze the encoder and adapt decoder components to reduce update costs and mitigate forgetting. However, we identify two underexplored challenges that become particularly critical under language-agnostic inference. First, decoder-side language identification (LID) may be biased toward acoustically similar seen languages. Second, acoustic shifts may make encoder outputs less aligned with the pretrained decoder. To address these challenges, we propose IGA, an identity-guided acoustic residual modulation framework for continual MASR expansion with a frozen encoder. IGA employs a decoder-independent Dual-Scale Attention (DSA) Router that captures complementary global and local temporal cues for accurate LID, together with Similarity-Defense Dynamic Weighting (SD-DW) to mitigate LID forgetting of confusable historical languages. It further introduces language-specific Acoustic Residual Modulation (ARM), conditioned on the router-derived identity feature, to reduce encoder-decoder mismatch before LoRA-based decoding. Extensive experiments on the CL-MASR benchmark with Whisper-small and Whisper-large-v2 demonstrate that IGA consistently outperforms existing state-of-the-art continual MASR methods while maintaining a favorable stability-plasticity balance.",
+  "abstractSha256": "1d4cec238b768562581c806a9aebe9884b50ad7aadd6e45cc42047d8f5415eec",
+  "arxivId": "2612.10498",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.10498v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "持续学习",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.continual",
+          "label": "持续学习"
+        },
+        {
+          "facet": "task",
+          "id": "task.language-identification",
+          "label": "语言识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "持续学习",
+      "primaryMethodId": "method.continual",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Software, Shandong University, Jinan, China"
+      ],
+      "name": "Hong Han"
+    },
+    {
+      "affiliations": [
+        "School of Software, Shandong University, Jinan, China"
+      ],
+      "name": "Bo-Lin Zhang"
+    },
+    {
+      "affiliations": [
+        "School of Software, Shandong University, Jinan, China"
+      ],
+      "name": "Xin Luo"
+    },
+    {
+      "affiliations": [
+        "Jinan Inspur Data Technology Co., Ltd"
+      ],
+      "name": "Bingheng Yan"
+    },
+    {
+      "affiliations": [
+        "Jinan Inspur Data Technology Co., Ltd"
+      ],
+      "name": "Guanquan Xu"
+    },
+    {
+      "affiliations": [
+        "Jinan Inspur Data Technology Co., Ltd"
+      ],
+      "name": "Jianxun Jiang"
+    },
+    {
+      "affiliations": [
+        "School of Software, Shandong University, Jinan, China"
+      ],
+      "name": "Xin-Shun Xu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对语言无关推理下易混语言识别偏置与声学偏移失配，IGA 以双尺度路由加相似度防御加权做语言分流，再以身份条件残差调制衔接冻结编码器与解码器低秩适配，在 CL-MASR 十步扩展上把平均词错误率降至 46.92% 与 37.22%，代价是仍需 10% 重演数据与分语言调制参数。",
+  "originalTitle": "Continual Multilingual Automatic Speech Recognition Expansion via Identity-Guided Acoustic Modulation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.10498v1.pdf",
+  "readerTitle": "冻结编码器下多语种识别持续扩展的身份引导声学调制",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
