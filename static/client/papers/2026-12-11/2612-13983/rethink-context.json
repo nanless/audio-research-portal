@@ -1,0 +1,63 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.13983v1",
+  "abstract": "Serial residual vector quantization (RVQ) decoding takes 65% of static-KV CUDA graph latency in Qwen3-Omni-30B-A3B, 82% in Sesame CSM-1B, and up to 89% under fused vLLM-Omni Talker decoding. Naive truncation breaks closed-loop generation; single-space resynthesis and isotropic L2 bridges degrade at shallow depths. Jacobian analysis identifies two causes: consumers respond on low-rank slices (1.9-36.4x effective-rank compression) with 33%-93% disjoint subspaces, while 90%-98% of dropped variance is unpredictable ($R^2 < 0.10$), shrinking L2 norms to 0.33x. We introduce DCMD-Bridge, pairing two stateless single-frame heads with optional frozen linear anchors trained via end-to-end nonlinear distillation through each frozen consumer. With pretrained weights frozen, each truncated frame compiles into a single full-frame static CUDA graph. On Qwen3-Omni, K=4 accelerates standalone graphs 1.9x and fused vLLM-Omni Talker decoding 2.1x-2.8x with near-native automated quality on bilingual (4.20 vs. 4.27 UTMOS; 3.8% vs. 3.3% word/character error rate, ERR) and zero-shot multimodal speech (4.18 vs. 4.25 UTMOS; 0.8% ERR). On 32-codebook CSM-1B across 31 unseen speakers, K=8/4 reach 2.5x/3.3x speedups, outperforming tuned L2 MLPs by up to +1.93 UTMOS; omitting only the backbone anchor (Asym-Skip) cuts bridge weights, eliminates runaways (100% EOS), reaches 3.74/3.52 UTMOS (3.76 native; 2.25%/1.72% WER), and transfers zero-shot to expressive bilingual prosody and 3-turn conversations.",
+  "abstractSha256": "72c2b0fa483327554a481671e76509a59330e34bafb80b4f622de2e029607e8a",
+  "arxivId": "2612.13983",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.13983v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "语音合成",
+    "rankBucket": "前50%",
+    "score": 7.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-synthesis",
+          "label": "语音合成"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "语音合成",
+      "primaryTaskId": "task.speech-synthesis",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Jinan University",
+        "Checkpoints & Audio Demos:"
+      ],
+      "name": "Yixuan Tang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对冻结分层残差量化语音模型串行深度循环占帧延迟六至八成的瓶颈，DCMD-Bridge 以两个无状态单帧头分别穿过冻结自回归骨干与波形解码器做消费者蒸馏并编译进全帧静态计算图，在 Qwen3-Omni 双语上以深度 4 实现 1.87 倍独立加速且保持 4.20 对 4.27 的 UTMOS，在 CSM-1B 未见说话人上以深度 8 实现 2.46 倍加速，代价是极浅截断仍低于原生质量且校准成本随说话人多样性增长。",
+  "originalTitle": "Decoupled Dual-Consumer Manifold Distillation: Accelerating Frozen Hierarchical Speech Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.13983v1.pdf",
+  "readerTitle": "冻结分层语音模型的解耦双头流形蒸馏加速",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

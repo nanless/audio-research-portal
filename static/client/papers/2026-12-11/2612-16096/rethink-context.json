@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.16096v1",
+  "abstract": "Neural network-based mean opinion score (MOS) predictors are increasingly used not only to evaluate speech processing systems but also as training objectives. In this work, we investigate whether optimizing predicted MOS improves perceived speech quality or merely raises the predicted values. We first study the vulnerability of nine MOS predictors using test-time adversarial attacks. We show that perturbations constrained to a minimum local SNR of 40 dB can increase predicted MOS values when targeting one predictor at a time or all nine jointly. Furthermore, attacks on a self-supervised learning (SSL)-based predictor can overoptimize held-out predictors built on the same pretrained SSL checkpoint, raising concerns about their reliability as independent evaluation metrics. We then fine-tune a target speaker extraction model with an auxiliary loss derived from either one or five MOS predictors. Single-predictor fine-tuning increases predicted MOS values for both optimized and held-out predictors without consistent perceptual gains in human listening tests. Jointly optimizing five predictors likewise raises all five predicted MOS values without statistically significant perceptual improvements. These findings show that higher predicted MOS values, even across multiple predictors, do not necessarily reflect better perceived speech quality, reinforcing the importance of human listening tests when evaluating MOS-optimized speech processing models. The attack code and MOS loss functions are available on GitHub.",
+  "abstractSha256": "41f1232632d80a81314fe6de0c0a8ec8d84440ed56463f46d3abd8fef3d29412",
+  "arxivId": "2612.16096",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.16096v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对抗攻击构造",
+    "primaryTask": "语音质量评估",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-quality",
+          "label": "语音质量评估"
+        },
+        {
+          "facet": "task",
+          "id": "task.target-speaker",
+          "label": "目标说话人提取"
+        },
+        {
+          "facet": "method",
+          "id": "method.adversarial-attack",
+          "label": "对抗攻击构造"
+        },
+        {
+          "facet": "method",
+          "id": "method.subjective-evaluation",
+          "label": "主观评测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对抗攻击构造",
+      "primaryMethodId": "method.adversarial-attack",
+      "primaryTask": "语音质量评估",
+      "primaryTaskId": "task.speech-quality",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Dominik Klement"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Yoshiki Masuyama"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Christoph Boeddeker"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Julius Richter"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Kohei Saijo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Gordon Wichern"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Jonathan Le Roux"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以 40 dB 约束攻击与目标说话人提取微调证明 9 个 MOS 预测器均可被抬高且共享自监督主干会连带留出预测器，但 160 个句子的人耳听测无一致改善且高权重恶化 WER 与 PESQ。",
+  "originalTitle": "MOSmaxxing: On the Pitfalls of Optimizing Predicted Speech Quality Scores",
+  "pdfUrl": "https://arxiv.org/pdf/2612.16096v1.pdf",
+  "readerTitle": "抬高预测语音质量分为何不等于变好听",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

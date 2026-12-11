@@ -1,0 +1,75 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.16012v1",
+  "abstract": "Large language models (LLMs) are increasingly shaping voice-based assistance, yet how they should support older adults in consequential mobile-banking transactions remains unclear. While conversational AI may reduce interaction barriers, fluent and proactive assistance can also obscure transaction states and blur the boundary between support and authorization. We conducted a design-probe study with 12 older adults using SafeVoice, an LLM-based voice assistant for mobile banking. Participants completed a simulated transfer, reflected on assistant behavior, and reconfigured preferred assistance through design cards. Analysis revealed tensions between supportive assistance and financial agency, voice convenience and transaction inspectability, and social warmth and professional restraint. Participants expected AI behavior to shift from brief orientation to verification support and greater restraint near final authorization. Based on these findings, we conceptualize this shift as risk-adaptive conduct and provide design considerations for consequential voice assistance. While situated in mobile banking, our insights extend to broader applications of voice-based AI.",
+  "abstractSha256": "a3e5276fccf6ad1b73f40fd5c36974b24782b3d4e4d7c8f1e6bc4e093546d37e",
+  "arxivId": "2612.16012",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.16012v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "用户研究",
+    "primaryTask": "语音交互",
+    "rankBucket": "后50%",
+    "score": 5.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-interaction",
+          "label": "语音交互"
+        },
+        {
+          "facet": "method",
+          "id": "method.user-study",
+          "label": "用户研究"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "用户研究",
+      "primaryMethodId": "method.user-study",
+      "primaryTask": "语音交互",
+      "primaryTaskId": "task.speech-interaction",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu, China"
+      ],
+      "name": "Yuxiang Li"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu, China"
+      ],
+      "name": "Liang Luo"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu, China"
+      ],
+      "name": "Yu Gu"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu, China"
+      ],
+      "name": "Fuji Ren"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对流畅语音可能遮蔽交易状态并侵蚀财务自主的问题，研究以 SafeVoice 设计探针让 12 位老年人在模拟转账中体验与重构协助，发现期待从简短引导转向可见核对再转向克制等待，代价是样本小、情境模拟且无法分离生成语言与多通道呈现的各自作用。",
+  "originalTitle": "When Should Voice Assistant Step Back? Exploring Risk-Adaptive AI Voice Assistance with Older Adults in Mobile Banking",
+  "pdfUrl": "https://arxiv.org/pdf/2612.16012v1.pdf",
+  "readerTitle": "语音助手何时应当后退：老年手机银行中的风险自适应行为",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

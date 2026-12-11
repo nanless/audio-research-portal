@@ -1,0 +1,128 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.15097v1",
+  "abstract": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher distillation with joint training that incorporates closed-set decision tasks into the same bi-encoder model. WeMM-Embedding-Omni achieves state-of-the-art performance across extensive public evaluations. Our 35B-A3B model reaches 65.4 on MMEB-v3, significantly surpassing all prior models, and even the 0.9B model exceeds most larger baselines. The family outperforms existing baselines by nearly 10 points on the MAEB audio and MVEB audio--visual video benchmarks, with joint audio--visual encoding consistently improving over visual-only representations. It also leads omnimodal models on MIEB-lite and MTEB retrieval, and shows solid generalization in our initial exploration of closed-set decision-making. On in-house tasks across real-world WeChat applications, the models deliver substantial gains over strong baselines. We release the model weights and code to facilitate future research.",
+  "abstractSha256": "0078466a999c73a96fcc8f2fe5259ce3884a6db555f0a0933a4b8d87293422f1",
+  "arxivId": "2612.15097",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.15097v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "统一多模态检索",
+    "rankBucket": "前25%",
+    "score": 8.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.unified-multimodal-retrieval",
+          "label": "统一多模态检索"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-retrieval",
+          "label": "音频检索"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "统一多模态检索",
+      "primaryTaskId": "task.unified-multimodal-retrieval",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "WeChat Vision, Tencent Inc."
+      ],
+      "name": "Junjie Zhou"
+    },
+    {
+      "affiliations": [
+        "WeChat Vision, Tencent Inc."
+      ],
+      "name": "Ke Mei"
+    },
+    {
+      "affiliations": [
+        "WeChat Vision, Tencent Inc."
+      ],
+      "name": "Lei Li"
+    },
+    {
+      "affiliations": [
+        "WeChat Vision, Tencent Inc."
+      ],
+      "name": "Tianyi Wang"
+    },
+    {
+      "affiliations": [
+        "WeChat Vision, Tencent Inc."
+      ],
+      "name": "Qijie Wei"
+    },
+    {
+      "affiliations": [
+        "WeChat Vision, Tencent Inc."
+      ],
+      "name": "Guanyou He"
+    },
+    {
+      "affiliations": [
+        "WeChat Vision, Tencent Inc."
+      ],
+      "name": "Jinjing Huang"
+    },
+    {
+      "affiliations": [
+        "WeChat Vision, Tencent Inc."
+      ],
+      "name": "Chen Ling"
+    },
+    {
+      "affiliations": [
+        "WeChat Vision, Tencent Inc."
+      ],
+      "name": "Rihong Qiu"
+    },
+    {
+      "affiliations": [
+        "WeChat Vision, Tencent Inc."
+      ],
+      "name": "Feng Lin"
+    },
+    {
+      "affiliations": [
+        "WeChat Vision, Tencent Inc."
+      ],
+      "name": "Fengyun Rao"
+    },
+    {
+      "affiliations": [
+        "WeChat Vision, Tencent Inc."
+      ],
+      "name": "Jing Lyu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以 WeMM-Video 为主干构建 0.9B 至 35B-A3B 家族，用指令引导的跨模态对与三阶段对齐蒸馏联合训练把文本、图像、独立音频与原生音视频映射到同一向量空间，原文报告在 MMEB-v3、MAEB 与 MVEB 等公开基准上取得领先，而小规模文本表示、非单调扩展与内部任务不可复核构成主要前提与代价。",
+  "originalTitle": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+  "pdfUrl": "https://arxiv.org/pdf/2612.15097v1.pdf",
+  "readerTitle": "一个向量空间装下文本图像音频视频：WeMM-Embedding-Omni 的统一表征与三阶段训练",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

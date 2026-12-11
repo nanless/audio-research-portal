@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.15993v1",
+  "abstract": "Current speech deepfake detectors built on frozen backbones often do not transfer effectively across corpora, and the geometric factors behind this behavior remain poorly understood. We show that a detector's cross-corpus transferability can be diagnosed directly from its frozen embedding space, using a Linear Discriminant Analysis (LDA) projection to generate two interpretable proxies for the decision boundary. These proxies closely track detector behavior, providing a low-cost diagnostic of cross-corpus transfer across six widely used backbones. Direction alignment and transfer gap define four interpretable regimes, explaining why cross-corpus pairs transfer well or poorly and why some backbones generalize more consistently than others. These regimes remain informative under audio perturbations, showing that the underlying geometry largely persists under distribution shift. Our results support embedding geometry as a practical, interpretable lens on cross-corpus generalization in speech deepfake detection.",
+  "abstractSha256": "9c32d73979c9bf3b7f22b4eb62f4bbb74c3b5d78689bab0a35f357324c9f222a",
+  "arxivId": "2612.15993",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.15993v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "method",
+          "id": "method.self-supervised",
+          "label": "自监督学习"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "表示探测",
+      "primaryMethodId": "method.representation-probing",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electronics, Information and Bioengineering, Politecnico di Milano - Milano, Italy"
+      ],
+      "name": "Viola Negroni"
+    },
+    {
+      "affiliations": [
+        "Department of Information Engineering, University of Padova - Padova, Italy"
+      ],
+      "name": "Mattia Tamiazzo"
+    },
+    {
+      "affiliations": [
+        "Department of Electronics, Information and Bioengineering, Politecnico di Milano - Milano, Italy"
+      ],
+      "name": "Paolo Bestagini"
+    },
+    {
+      "affiliations": [
+        "Department of Information Engineering, University of Padova - Padova, Italy"
+      ],
+      "name": "Simone Milani"
+    },
+    {
+      "affiliations": [
+        "Amped Software - Trieste, Italy"
+      ],
+      "name": "Massimo Iuliani"
+    },
+    {
+      "affiliations": [
+        "Amped Software - Trieste, Italy"
+      ],
+      "name": "Marco Fontani"
+    },
+    {
+      "affiliations": [
+        "Department of Electronics, Information and Bioengineering, Politecnico di Milano - Milano, Italy"
+      ],
+      "name": "Stefano Tubaro"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对冻结语音表征在跨语料伪造检测中性能骤降但原因不明的问题，该文用线性判别分析闭式方向构造方向对齐度与迁移差距的四象限诊断，证明统计代理与真实训练探针在 30 个跨语料对上呈强相关并揭示骨干与扰动下的保持规律，代价是结论仅在冻结线性可分范围内成立。",
+  "originalTitle": "A Geometric Lens on Cross-Corpus Transferability for Speech Deepfake Detection",
+  "pdfUrl": "https://arxiv.org/pdf/2612.15993v1.pdf",
+  "readerTitle": "用嵌入几何诊断语音伪造检测的跨语料迁移",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.14390v1",
+  "abstract": "Accurate indoor floorplans are foundational for emerging smart home applications. Yet, acquiring this geometry typically relies on intrusive dedicated hardware or active crowdsourced scanning, rendering widespread adoption impractical. In this paper, we present Loom, the first neural floorplan inference system that recovers room geometry using in-situ, commodity smart speakers without any active user intervention. However, translating sparse, stationary acoustic signals into geometric boundaries is a highly ambiguous, ill-posed inverse problem. Loom breaks this physical barrier through three core innovations. First, we formulate the layout reconstruction as a physics-guided conditional generation task. At its core, we design a proxy network to model acoustic propagation and constrain the structural search space. Second, we opportunistically leverage channels from mobile interactions as dynamic acoustic observations, unlocking multi-view spatial parallax without dense spatial sampling. Third, we introduce a geometry-free acoustic calibration and multi-session inference pipeline that bridges the sim-to-real gap and progressively refines reconstructions in unseen real-world rooms. Extensive evaluations show that Loom achieves an SSIM of 0.83 in furnished rooms. We believe Loom will pave the way for ubiquitous spatial intelligence.",
+  "abstractSha256": "71fa7c9e8644f33d25a5686e1be303d7d20f6546dbe82f6902299476ba6ad637",
+  "arxivId": "2612.14390",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.14390v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "声学系统参数估计",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.acoustic-parameter-estimation",
+          "label": "声学系统参数估计"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.vae",
+          "label": "变分自编码器"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "扩散模型",
+      "primaryMethodId": "method.diffusion",
+      "primaryTask": "声学系统参数估计",
+      "primaryTaskId": "task.acoustic-parameter-estimation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science, The University of Hong Kong"
+      ],
+      "name": "Sheng Lyu"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, The University of Hong Kong"
+      ],
+      "name": "Yuemin Yu"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, The University of Hong Kong"
+      ],
+      "name": "Chenshu Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对固定音箱单点声观测恢复户型这一欠定逆问题，Loom 以物理似然与几何先验的条件生成结合移动视角聚合与仿真到真实校准实现推断，在有家具房间取得 0.826 的 SSIM 与 0.650 的边界交并比，代价是需要数十个移动交互视角与约 439.79 ms 的扩散推理延迟。",
+  "originalTitle": "Loom: Leveraging In-situ Smart Speakers for Scalable Neural Floorplan Inference",
+  "pdfUrl": "https://arxiv.org/pdf/2612.14390v1.pdf",
+  "readerTitle": "固定智能音箱如何仅凭日常交互声推断房间平面图",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

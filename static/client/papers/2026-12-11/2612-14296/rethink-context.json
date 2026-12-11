@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.14296v1",
+  "abstract": "Spontaneous speech conveys acoustic biomarkers as well as temporal cues that have been shown relevant to detecting cognitive decline. Detection systems typically employ large self-supervised pre-trained foundation models as feature extractors, to overcome data scarcity issues. Two unresolved issues with using such models are the importance of silence to the detection task, and the optimal layer-wise semantic level of feature embeddings. This paper firstly conducts layer probing on the efficacy of the twelve transformer layers of wav2vec~2.0, and secondly compares silence inclusion with ablation (removal of non-speech intervals), on the DementiaBank Pitt Corpus dementia detection task. Specifically, we extract frozen hidden states, temporally pooled via mean-variance aggregation, with regularized logistic regression and linear support vector machines under a speaker-independent five-fold cross-validation. Non-speech intervals exceeding 0.5~seconds are either retained or are excised using a neural voice activity detector. Results indicate that the diagnostic signal peaks at the sixth transformer layer, while silence ablation yielded small improvements over unablated speech for the logistic-regression probe at most layers, although the effect is configuration-dependent rather than uniform. These results suggest that mid-depth transformer embeddings, rather than the commonly used final layer, are the most discriminative for cognitive impairment, consistent with the hypothesis that they carry stronger paralinguistic information. Furthermore, silence ablation can modestly benefit detection performance.",
+  "abstractSha256": "c2ed88db140ba859c90e66ec3610c6fe4cc35220b721c8dfa126201e1747f24d",
+  "arxivId": "2612.14296",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.14296v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "病理语音评估",
+    "rankBucket": "前50%",
+    "score": 6.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.pathological-speech",
+          "label": "病理语音评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "表示探测",
+      "primaryMethodId": "method.representation-probing",
+      "primaryTask": "病理语音评估",
+      "primaryTaskId": "task.pathological-speech",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electrical Engineering and Department of Computer Science and Engineering, Nirma University, India"
+      ],
+      "name": "Kabir Murjani"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical Engineering and Department of Computer Science and Engineering, Nirma University, India"
+      ],
+      "name": "Parth Vyas"
+    },
+    {
+      "affiliations": [
+        "Singapore Institute of Technology, Singapore"
+      ],
+      "name": "Akshita Abrol"
+    },
+    {
+      "affiliations": [
+        "Department of CE-AI and Big Data, Marwadi University, India"
+      ],
+      "name": "Rajesh Gupta"
+    },
+    {
+      "affiliations": [
+        "Department of CE-AI and Big Data, Marwadi University, India"
+      ],
+      "name": "Sudeep Tanwar"
+    },
+    {
+      "affiliations": [
+        "Singapore Institute of Technology, Singapore"
+      ],
+      "name": "Daniel Wang Zhengkui"
+    },
+    {
+      "affiliations": [
+        "Singapore Institute of Technology, Singapore"
+      ],
+      "name": "Ian McLoughlin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文在完整非均衡 DementiaBank Pitt 语料上冻结探测 wav2vec 2.0 十二层表示，发现第六层 ROC-AUC 达到 0.736 的峰值且切除长静音带来小幅条件性增益，代价是峰值经同折选择存在乐观偏倚且结论限于声学单模态与单任务人群。",
+  "originalTitle": "Hierarchical Probing of Cognitive Biomarkers: Acoustic-Phonetic Signal Extraction in Speech Transformers",
+  "pdfUrl": "https://arxiv.org/pdf/2612.14296v1.pdf",
+  "readerTitle": "中间层语音表示与静音切除如何影响痴呆检测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

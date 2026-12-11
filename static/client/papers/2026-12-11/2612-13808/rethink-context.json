@@ -1,0 +1,75 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.13808v1",
+  "abstract": "Statistical acoustics (SA) models diffuse energy exchange between weakly coupled rooms, whereas auralisation requires pressure-domain processing. In this paper we develop a systematic approach to translating energy-domain coupling modelled by SA to a pressure-domain delay network that emulates the coupling behaviour. To this end, we derive a physics-inspired Grouped Feedback Delay Network (GFDN) by matching its expected energy dynamics to that of the underlying SA model. Exact matching of the energy dynamics of the GFDN and the corresponding SA requires the aggregate delays of GFDN groups to be proportional to the volumes of the corresponding rooms. For the pressure-domain GFDN to realise these energy dynamics, two further statistical conditions must be satisfied: locally uniform delay-cell second moments within each GFDN group, and negligible inter-group cross-correlation terms. Under these assumptions, we show that the orthonormal coupling matrix can be exactly designed to match the SA predicted coupling behaviour for the 2-room case and up to leading order for the N-room case. Controlled three-room experiments investigate the effects of intra-group feedback matrix modulation, source rooms and initialisation strategies. Across the tested lossless cases, time-varying intra-group mixing reduces ensemble-mean trajectory errors from approximately 11-16 to 0.1-0.4 percentage points of initial energy. The results demonstrate approximate emulation of SA energy envelopes under the stated closure assumptions. The resulting GFDN can be used for efficient auralisation of coupled room acoustics in extended reality (XR) applications and gaming.",
+  "abstractSha256": "5ecd420c579c5cb5747dd45f1a744582b4563d6381916b97dde1a90639266428",
+  "arxivId": "2612.13808",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.13808v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "空间音频渲染",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.spatial-rendering",
+          "label": "空间音频渲染"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "scientific_topic",
+          "id": "scientific_topic.physical-acoustics",
+          "label": "物理声学与声信号机理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "空间音频渲染",
+      "primaryTaskId": "task.spatial-rendering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Dept. of Engineering at King’s College London"
+      ],
+      "name": "Orchisama Das"
+    },
+    {
+      "affiliations": [
+        "Dept. of Multimedia and Signal Processing at the Friedrich-Alexander-Universität Erlangen-Nürnberg, Germany"
+      ],
+      "name": "Sebastian J. Schlecht"
+    },
+    {
+      "affiliations": [
+        "Graduate School of Informatics at the Middle East Technical University, Turkey"
+      ],
+      "name": "Hüseyin Hacıhabiboğlu"
+    },
+    {
+      "affiliations": [
+        "Dept. of Engineering at King’s College London"
+      ],
+      "name": "Zoran Cvetković"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以统计声学能量交换为基准设计分组反馈延迟网络的房间耦合矩阵，在延迟总量正比于体积与组内均匀和组间去相关的闭包下复现能量包络，三房间时变混合把集合平均误差降至占初始能量 0.046% 至 0.220%，代价是依赖扩散初态与近似多房间耦合。",
+  "originalTitle": "Matching Diffuse Energy Exchange in Coupled Rooms using Grouped Feedback Delay Networks",
+  "pdfUrl": "https://arxiv.org/pdf/2612.13808v1.pdf",
+  "readerTitle": "用分组反馈延迟网络复现耦合房间的扩散能量交换",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

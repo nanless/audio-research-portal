@@ -1,0 +1,100 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.14354v1",
+  "abstract": "Personal AI assistants must perceive and understand changes in their surroundings while interacting with them and simultaneously maintaining a conversation with the user. Existing benchmarks do not evaluate full-duplex audio-visual interaction in evolving environments where an assistant's actions shape subsequent events and task outcomes. We introduce DuplexWorld-Omni, a benchmark for real-time audio-visual full-duplex interaction comprising 360 three-stage tasks across five simulated environments: computer use, smart homes, Minecraft, pedestrian navigation and in-car assistance. Each task evaluates tool use across three stages and audio-visual perception through three cues that require agents to distinguish relevant events from distractors. We extend the $τ^2$-bench framework with streaming video and interactive simulated environments to evaluate audio-visual perception and tool use during ongoing conversations. The strongest audio-visual speech system, a closed cascaded baseline, completes all three task stages in only 31.7% of tasks, handles 49.0% of user audio cues and only 32.6% of positive visual cues. Through extensive evaluation across 9 systems over 1,133 hours of live audio-visual evaluation, we show that models struggle to perceive audio-visual cues and complete tasks while maintaining full-duplex interaction.",
+  "abstractSha256": "453c59f7991be8c4fbafe5161f9b12c2d9806be67734fc9e532f7f1a821d37df",
+  "arxivId": "2612.14354",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.14354v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "全双工语音交互",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.full-duplex",
+          "label": "全双工语音交互"
+        },
+        {
+          "facet": "task",
+          "id": "task.av-interaction",
+          "label": "音视频交互"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "全双工语音交互",
+      "primaryTaskId": "task.full-duplex",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Maryland, College Park",
+        "Centific Global Solutions, Inc."
+      ],
+      "name": "Aryan Vijay Bhosale"
+    },
+    {
+      "affiliations": [
+        "University of Maryland, College Park",
+        "Centific Global Solutions, Inc."
+      ],
+      "name": "Kaousheik Jayakumar"
+    },
+    {
+      "affiliations": [
+        "Centific Global Solutions, Inc."
+      ],
+      "name": "Harshit Rajgarhia"
+    },
+    {
+      "affiliations": [
+        "Centific Global Solutions, Inc."
+      ],
+      "name": "Akhil Pothanapalli"
+    },
+    {
+      "affiliations": [
+        "University of Maryland, College Park"
+      ],
+      "name": "Ramani Duraiswami"
+    },
+    {
+      "affiliations": [
+        "Centific Global Solutions, Inc."
+      ],
+      "name": "Abhishek Mukherji"
+    },
+    {
+      "affiliations": [
+        "University of Maryland, College Park"
+      ],
+      "name": "Dinesh Manocha"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文提出 DuplexWorld-Omni，用 360 个三阶段任务与 1,080 个线索在五个实时仿真世界中检验边通话边感知边调用工具的能力，最强音视频语音系统单次运行三阶段全过仅 31.7%，而流畅对话与做对任务相互分离且视觉行动线索最难。",
+  "originalTitle": "DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks",
+  "pdfUrl": "https://arxiv.org/pdf/2612.14354v1.pdf",
+  "readerTitle": "边说话边看边动手：全双工音视频智能体为何需要会演变的世界",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.15384v1",
+  "abstract": "Partial spoof detection is harder than full-utterance detection because only a small part of the signal is manipulated. At the same time, the rest stays bonafide, so a detector needs to decide both whether an utterance is manipulated and where it happens. Existing systems do well on PartialSpoof, but newer datasets use more realistic attacks (LLM-guided word replacement, modern multilingual TTS, neural speech editing), so it is unclear whether cues learned from older attacks still transfer or whether different architectures fail in different ways. We audit three representative localization detectors, MRM, BAM, and CFPRF, across PartialSpoof, LlamaPartialSpoof, PartialEdit, and the English subset of HQ-MPSD, with thresholds calibrated in-domain and applied without target-domain recalibration. Detectors that perform well on PartialSpoof degrade sharply once the attack distribution changes. BAM and MRM fall below 1 % utterance-level EER on PartialSpoof, but on LlamaPartialSpoof, utterance-level EER reaches 12.26 - 27.65 % and segment-level EER 24.52 - 43.82 %, and PartialEdit pushes segment-level EER to 32.71 - 45.15 %. Majority-vote fusion does not recover performance because the detectors fail on the same utterances, and per-utterance IoU shows that a detector can flag an utterance while still missing the manipulated region. PartialSpoof-trained cues therefore transfer unevenly, and the audit protocol used here offers a practical way to test detector generalization before deployment.",
+  "abstractSha256": "67616c02b8595520c618333a76b3e3fadc556c85b91d1acc2ab9f0ef4ef0f7ad",
+  "arxivId": "2612.15384",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.15384v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "task",
+          "id": "task.forgery-localization",
+          "label": "伪造片段定位"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, Clarkson University, Potsdam, NY 13699, USA"
+      ],
+      "name": "Yash Sukhdeve"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, Clarkson University, Potsdam, NY 13699, USA"
+      ],
+      "name": "Ajan Ahmed"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, Clarkson University, Potsdam, NY 13699, USA"
+      ],
+      "name": "Masudul H. Imtiaz"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本研究以固定阈值审计 BAM、CFPRF 与 MRM 在四种部分伪造分布上的话语检测与时间定位，发现域内低于 1 % 的话语级 EER 在跨域后升至 12.26 % 至 27.65 % 且多数投票与 Oracle 重校准均无法恢复，代价是真实语音被大规模误拒与定位区间完全错位。",
+  "originalTitle": "How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.15384v1.pdf",
+  "readerTitle": "部分伪造检测器跨域还可信吗，一次固定阈值的运行审计",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

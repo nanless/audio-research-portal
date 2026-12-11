@@ -1,0 +1,93 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.13907v1",
+  "abstract": "Separating individual singers from a vocal ensemble is challenging due to their shared timbre and extensive overlap in pitch and harmonics. Most separators are agnostic to the pitch and identity of each voice, while pitch-conditioned systems typically require externally supplied pitch contours or fixed voice assignments. We introduce VESPA, a transcribe-then-separate framework that repurposes the identity-consistent pitch slots of a frozen voice-flexible multi-pitch estimator to guide waveform reconstruction. VESPA converts each predicted F0 trajectory into a harmonic prior and refines it with a lightweight temporal mask head operating on the mixture STFT. The system outputs per-voice pitch, activity, timbre embeddings, and waveforms while training only a 3.6 million parameter separation head. On the jaCappella test songs, VESPA achieves a mean per-voice SI-SDR of 8.6 dB, comparable to an in-domain TF-GridNet baseline overall while increasingly outperforming it as the number of voices grows. VESPA also estimates the number of active sources without oracle knowledge and is preferred over TF-GridNet in a MUSHRA listening test by 8.5 points on average.",
+  "abstractSha256": "f0791599a77d2776eb81e59de272b4019248a0ae69bad5e16dfcfc3be1e9638a",
+  "arxivId": "2612.13907",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.13907v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "时频分析",
+    "primaryTask": "音乐源分离",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-separation",
+          "label": "音乐源分离"
+        },
+        {
+          "facet": "method",
+          "id": "method.time-frequency",
+          "label": "时频分析"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "时频分析",
+      "primaryMethodId": "method.time-frequency",
+      "primaryTask": "音乐源分离",
+      "primaryTaskId": "task.music-separation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Michigan",
+        "Yonsei University",
+        "MAAP"
+      ],
+      "name": "Junyoung Koh"
+    },
+    {
+      "affiliations": [
+        "Yonsei University",
+        "MAAP"
+      ],
+      "name": "Jungwoo Kim"
+    },
+    {
+      "affiliations": [
+        "Deezer Research",
+        "LTCI, Télécom Paris, Institut Polytechnique de Paris",
+        "MAAP"
+      ],
+      "name": "Thomas Sesmat"
+    },
+    {
+      "affiliations": [
+        "University of Oxford",
+        "MAAP"
+      ],
+      "name": "Zeynel Tok"
+    },
+    {
+      "affiliations": [
+        "Seoul National University",
+        "MAAP"
+      ],
+      "name": "Carl S. Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音色相近且音高重叠的人声合唱分离问题，VESPA 复用冻结转录器的身份一致音高槽位与谐波先验，仅训练 3.6 M 参数掩蔽头，在 jaCappella 未见歌曲上取得平均每声部 8.9 dB 的 SI-SDR（尺度不变信号失真比），随声部增多拉开与域内 TF-GridNet 的差距，代价是依赖自动提取的每声部基频监督并在密集复调下受限于基频精度与幅度掩蔽误差。",
+  "originalTitle": "VESPA: Voice-flexible Ensemble Separation via Pitch-informed Analysis",
+  "pdfUrl": "https://arxiv.org/pdf/2612.13907v1.pdf",
+  "readerTitle": "先转录后分离的人声合唱解析：VESPA 用身份一致槽位重建可变人数歌声",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

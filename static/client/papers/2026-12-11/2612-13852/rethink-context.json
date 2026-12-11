@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.13852v1",
+  "abstract": "We present VaniSetu, a human-AI collaborative framework for constructing high-quality speech corpora in low-resource languages. As a case study, we apply VaniSetu to create KrishiVani, a Hindi dataset of agricultural speech. VaniSetu integrates automatic speech recognition (ASR), lightweight and large language model-based post-correction, and structured multi-stage human validation implemented through an enhanced annotation tool, Vagyojaka. Our key technical contribution is a role-separated, incentive-linked validation architecture (Annotator to Validator to Verifier) with threshold-gated quality control, which, to our knowledge, has not been previously deployed for low-resource Indic conversational speech corpus creation. In a controlled annotation study, we show that mT5-based post-correction yields a 61.1% reduction in annotation effort, while preserving transcript fidelity. We further show that smaller fine-tuned LMs outperform larger LLMs for in-domain correction.",
+  "abstractSha256": "b837d526d2234239b8da2e84a72880230580ef644b0c8839aa4b5f5d0fbbab0e",
+  "arxivId": "2612.13852",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.13852v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "method",
+          "id": "method.data-annotation",
+          "label": "数据标注"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "IIT Bombay"
+      ],
+      "name": "Rishabh Kumar"
+    },
+    {
+      "affiliations": [
+        "IIT Bombay"
+      ],
+      "name": "Dhruv Kudale"
+    },
+    {
+      "affiliations": [
+        "UST"
+      ],
+      "name": "Chriss Philip Saji"
+    },
+    {
+      "affiliations": [
+        "University of Delhi"
+      ],
+      "name": "Abhinav Painuli"
+    },
+    {
+      "affiliations": [
+        "BharatGen"
+      ],
+      "name": "John Nirmal"
+    },
+    {
+      "affiliations": [
+        "IIT Bombay"
+      ],
+      "name": "Ganesh Ramakrishnan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对乡村印地语农业会话数据稀缺与转写代价高的问题，瓦尼塞图以识别初稿加轻量模型预校正与三角色激励校验构建 100 小时语料，在领域内实现 61.1% 标注工时节省与最优词错误率，代价是领域外仍需通用模型且大模型校正更慢并可能退化。",
+  "originalTitle": "VaniSetu: A Human-AI Collaborative Framework for Scalable Conversational Speech Corpus Creation in Low-Resource Settings",
+  "pdfUrl": "https://arxiv.org/pdf/2612.13852v1.pdf",
+  "readerTitle": "人机协作如何低成本构建农业对话语音语料：瓦尼塞图解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

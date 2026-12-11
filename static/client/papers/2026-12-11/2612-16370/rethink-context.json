@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.16370v1",
+  "abstract": "Speech changes are an early sign of Parkinson's disease (PD), and acoustic features of sustained vowels are widely used to detect it. An earlier version of this work, which received a best paper award, reported 0.885 accuracy for XGBoost on the 252-speaker UCI dataset and less than one percentage point of accuracy difference between women and men. That evaluation split recordings rather than people, and 85.5% of the test recordings came from speakers who were also in the training set. We re-evaluate the study at the speaker level and extend it. Over 100 random splits, the original pipeline averaged 0.885 accuracy when recordings were split and 0.829 when speakers were split, and all ten model families we tested showed the same inflation. In nested speaker-level cross-validation, XGBoost and LightGBM performed best (AUC 0.877, 95% CI 0.833-0.916). In all ten families, healthy men were more often classified as having PD than healthy women (XGBoost specificity 0.657 against 0.827), and PD was more often missed in women. The features predict sex with an AUC of 0.962, and healthy men received higher PD scores than healthy women. Of eleven gender-aware and mitigation strategies, sex-conditional feature standardisation reduced the equalized-odds difference from 0.170 to 0.075 without loss of AUC or balanced accuracy, although with 23 healthy men this reduction is statistically uncertain; post-processing equalised error rates further but lowered men's sensitivity. Out-of-fold SHAP attributions relied stably on energy-dynamics, MFCC and TQWT features. Code, folds and predictions are released.",
+  "abstractSha256": "ab6a91215bcb69f0bc9ebcb3cc59fd08275d32ba98db5f271b800cc04a97e243",
+  "arxivId": "2612.16370",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.16370v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "病理语音评估",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.pathological-speech",
+          "label": "病理语音评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.fairness",
+          "label": "公平性"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.interpretability",
+          "label": "可解释性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "病理语音评估",
+      "primaryTaskId": "task.pathological-speech",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computing, Wichita State University, Wichita, KS 67260, USA"
+      ],
+      "name": "Parisa Rostami"
+    },
+    {
+      "affiliations": [
+        "School of Computing, Wichita State University, Wichita, KS 67260, USA"
+      ],
+      "name": "Aishwarya Fursule"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对持续元音检测帕金森研究中按录音划分导致同一说话人跨训练测试集的泄漏与被总体准确率掩盖的性别误差，本文以 252 位说话人的嵌套说话人级交叉验证重估十族模型并比较十一种性别感知策略，发现录音级划分将 XGBoost 准确率从 0.829 虚增至 0.885 且所有模型对健康男性的误诊率系统性高于女性，而按性别标准化可在不损失 AUC 的前提下将均衡几率差异从 0.170 降至 0.075，代价是仅 23 位健康男性的小样本使缩减在统计上仍不确定且后处理均衡以降低男性灵敏度为代价。",
+  "originalTitle": "Gender-Aware Explainable AI for Parkinson's Disease Detection from Speech: A Speaker-Level Re-evaluation with Bias Mitigation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.16370v1.pdf",
+  "readerTitle": "按说话人重估帕金森嗓音检测：录音划分泄漏与性别误差的审计",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

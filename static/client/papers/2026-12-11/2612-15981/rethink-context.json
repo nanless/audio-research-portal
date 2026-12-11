@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.15981v1",
+  "abstract": "Machine learning models offer advancements and streamlining of medical diagnose by providing a cost efficient, noninvasive way to detect and diagnose an individual for Neurological, Respiratory, Voice, and Mood Disorders. This study investigates whether a speech-based model can use acoustic biomarkers in such a way to detect and pre-screen speakers for broad clinical categories. We use the Bridge2AI Dataset\\cite{Bensoussan2026}, which contains 17 different diagnoses that we can split into 4 broad categories.",
+  "abstractSha256": "d412ebe1e9be6770747537c277ffba91875ca6183388a92b1fe74aa4bc46f7c9",
+  "arxivId": "2612.15981",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.15981v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "病理语音评估",
+    "rankBucket": "后50%",
+    "score": 5.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.pathological-speech",
+          "label": "病理语音评估"
+        },
+        {
+          "facet": "application",
+          "id": "application.medical",
+          "label": "医疗音频"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "统计分析",
+      "primaryMethodId": "method.statistical-analysis",
+      "primaryTask": "病理语音评估",
+      "primaryTaskId": "task.pathological-speech",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, Clarkson University, Potsdam, NY, USA"
+      ],
+      "name": "Dylan James Iverson"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, Clarkson University, Potsdam, NY, USA"
+      ],
+      "name": "Masudul Imtiaz"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该研究用 Bridge2AI-Voice 数据集中每人一段指定任务的 128 维声学特征为呼吸、神经、嗓音与情绪 4 类各训练独立的是非分类器，12 个随机森林、支持向量机与逻辑回归模型取得 0.617 至 0.760 的测试准确率，代价是随机森林的严重记忆与小样本情绪模型的过拟合及跨类混淆。",
+  "originalTitle": "ML Model to Identify Neurological, Respiratory, Voice, and Mood Disorders from Voice Signals",
+  "pdfUrl": "https://arxiv.org/pdf/2612.15981v1.pdf",
+  "readerTitle": "仅用一段语音初筛四类疾病在 Bridge2AI-Voice 上的尝试与边界",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

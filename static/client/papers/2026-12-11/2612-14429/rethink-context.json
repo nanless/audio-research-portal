@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.14429v1",
+  "abstract": "Joint audio-video generators can produce coherent conversations while assigning lines to the wrong people, even when the script explicitly specifies which person in the input image should speak each line. We address this gap by grounding the same speaker assignments in both visual states and textual contrasts. Visual references derived from the first frame depict the designated characters speaking while the others listen. Contrastive script guidance reinforces these roles by comparing the requested script with a counter-script that reallocates the same lines. Together, these conditions redirect a pretrained generator during sampling, without task-specific training, supplied speech, or a driving video. We apply references locally in space and time, and on LTX use audio-to-text attention to place them within the ongoing generation. We construct a benchmark with paired scripts that keep the input image and spoken words fixed while changing speaker assignments. On LTX, joint conditioning improves whole-script adherence by 75\\% and increases the rate of satisfying both assignments by a factor of 3.3 relative to native generation. It also follows scripts for which both individual components misassign the same line, while retaining comparable measured motion and audiovisual synchronization. On the MOVA model, the method improves per-line speaker adherence by 13.2\\% relative to native generation, extending speaker control to a second backbone.",
+  "abstractSha256": "c643fa25685845f4da3bb9d8fd4ed05597ffcba3c6316ea14a21bc56f5cfe4b5",
+  "arxivId": "2612.14429",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.14429v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "生成模型",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.generative",
+          "label": "生成模型"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "生成模型",
+      "primaryMethodId": "method.generative",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Indiana University Bloomington"
+      ],
+      "name": "Yu Wang"
+    },
+    {
+      "affiliations": [
+        "Indiana University Bloomington"
+      ],
+      "name": "Juhyung Ha"
+    },
+    {
+      "affiliations": [
+        "Indiana University Bloomington"
+      ],
+      "name": "Frangil M Ramirez"
+    },
+    {
+      "affiliations": [
+        "Indiana University Bloomington"
+      ],
+      "name": "Chaoqi Zhang"
+    },
+    {
+      "affiliations": [
+        "State University of New York at Stony Brook"
+      ],
+      "name": "Manikya Venkata Gnaneswar Villuri"
+    },
+    {
+      "affiliations": [
+        "Indiana University Bloomington"
+      ],
+      "name": "David J. Crandall"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对联合音视频生成中指定说话人常被场景先验覆盖的问题，论文以冻结采样下的视觉说话状态参考与对比剧本引导联合约束角色，在 LTX 上将整剧本依从相对提升 75% 并将双重赋值满足提高至 3.3 倍，在 MOVA 上将逐句依从提升 4.3 个百分点，代价是约五成至近八成的额外生成耗时与 MOVA 转写精度的轻微下降。",
+  "originalTitle": "Who Says What? Controlling Speaker Assignment in Joint Audio-Video Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.14429v1.pdf",
+  "readerTitle": "谁在说话：冻结采样下视觉与文本联合控制对话角色",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

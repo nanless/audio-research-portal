@@ -1,0 +1,81 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.14923v1",
+  "abstract": "Driving simulators model visual rendering and dynamics in detail, yet vehicle and traffic acoustics remain largely absent. Because Car Learning to Act (CARLA) lacks native audio, researchers must run silent simulations or maintain custom engine forks. We present CARLAcoustics, a modular client-side framework that adds dynamic vehicle and environmental audio to CARLA via its Python application programming interface (API) and Open Audio Library (OpenAL) without modifying simulator source code. CARLAcoustics maps telemetry to combustion and electric powertrains, tire-pavement contact, wind, Doppler shifts, and semantic ambient zones, and approximates cabin attenuation with a two-stage biquad filter. Evaluation covers three parts: (1) pitch-resampled engine harmonic verification and single-vehicle cabin calibration (3.52 dB root mean square error (RMSE) over 100 Hz-16 kHz, tied with a single high-shelf stage while the 45 Hz peaking stage lowers 40 Hz-16 kHz error from 4.65 to 4.08 dB, plus filter-before-resampling drift analysis); (2) co-hosted runtime benchmarks up to 50 spawned vehicles (10-vehicle render cap), giving 5.13 ms median and 6.91 ms p95 client main-loop execution time (not end-to-end audio latency) at 14.2 Hz traffic-state refresh, and 1.27 ms/6.85 ms perspective switches; and (3) an exploratory fixed-order online perception study (N = 52), where out-of-view hazard identification was higher for audio-enabled than preceding silent clips, pure-audio lateral localization exceeded chance, and highway speed estimates shifted upward from visual underestimation, with asymmetric front-back ambiguity under static generic head-related transfer functions (HRTFs). MIT-licensed code and open-licensed demonstration audio assets are available at https://git.ieem-ka.de/simulator-environments/carlaverse/carlacoustics.",
+  "abstractSha256": "e53ae32e14c2772084838022c1eae64ea1824eee0416fda9df882afb0c9a7e7d",
+  "arxivId": "2612.14923",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.14923v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "信号处理",
+    "primaryTask": "空间音频生成",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.spatial-audio-generation",
+          "label": "空间音频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.human-evaluation",
+          "label": "人类参与评测"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.open-source-tool",
+          "label": "开源工具"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "空间音频生成",
+      "primaryTaskId": "task.spatial-audio-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Patrick Rebling"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Lino Merz"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Philipp Nenninger"
+    },
+    {
+      "affiliations": [
+        "Institute of Energy Efficient Mobility",
+        "Karlsruhe University of Applied Sciences"
+      ],
+      "name": "Reiner Kriesten"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对 CARLA 原生缺声导致的视野外危险漏检与速度感知缺失，CARLAcoustics 以零分叉 Python 与 OpenAL 客户端从标准遥测重建燃油电驱轮胎风噪与两级座舱衰减，在 50 车同机下主循环中位 5.13 ms 且 95 分位 6.91 ms，52 人探索性研究显示有声危险识别与速度估计上移，但单车标定、固定顺序与未批量轮询限制了推广。",
+  "originalTitle": "CARLAcoustics: An Open-Source, Modular Approach to Dynamic Acoustic Generation for the CARLA Simulator",
+  "pdfUrl": "https://arxiv.org/pdf/2612.14923v1.pdf",
+  "readerTitle": "CARLAcoustics 为 CARLA 补上可复现的车辆与环境声",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,87 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.14438v1",
+  "abstract": "Individual recognition is a vital component of social cognition in group-living species, particularly in chimpanzees (Pan troglodytes), which live in dynamic fission--fusion societies. Recent advances in machine learning, and deep learning in particular, have shown that individual identity can be learned from vocalizations across a range of species, including from long-distance chimpanzee pant-hoots. We asked how reliably classifiers could identify known males from travel pant-hoots and which acoustic differences between callers recurred across dates. We analyzed 501 pant-hoot clips from 11 field-identified adult males recorded on 85 dates in Loango National Park, Gabon. On held-out dates, a support vector machine using pretrained Perch 2.0 features achieved 61.7% macro-F1, compared with 40.4% for mel-frequency cepstral coefficients. Perch achieved 60.7% macro-F1 when entire months and a seven-day buffer on either side were excluded from training. We adjusted 29 acoustic measurements for recording date, clip duration, sound level, and the spectrum of quiet frames. Caller differences in spectral shape, median pitch, and peak timing persisted in within-date permutation tests corrected for multiple comparisons. For males recorded on the same day, we used other dates to predict which member of each pair would have the higher value. With dates weighted equally, agreement reached 74.7% for spectral entropy and 69.4% for the proportion of energy between 250 and 500 Hz. Agreement for peak spacing varied with the detection settings. The distribution of energy across frequencies distinguished callers across dates, although recording distance and background sound may have contributed. Playback experiments that vary low-frequency energy while preserving call timing could test whether chimpanzees use this cue to recognize familiar males.",
+  "abstractSha256": "46485b478f1cb419a58c328682d24ff61da11138ee993a8c653be0411ebcce16",
+  "arxivId": "2612.14438",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.14438v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "说话人识别",
+    "rankBucket": "前50%",
+    "score": 6.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speaker-identification",
+          "label": "说话人识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.transfer",
+          "label": "迁移学习"
+        },
+        {
+          "facet": "scientific_topic",
+          "id": "scientific_topic.bioacoustics",
+          "label": "生物声学"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "迁移学习",
+      "primaryMethodId": "method.transfer",
+      "primaryTask": "说话人识别",
+      "primaryTaskId": "task.speaker-identification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Computer Vision, Institute of Cognitive Science, Osnabrück University, Osnabrück, Germany",
+        "Comparative BioCognition, Institute of Cognitive Science, Osnabrück University, Osnabrück, Germany"
+      ],
+      "name": "Yusuf Brima"
+    },
+    {
+      "affiliations": [
+        "Comparative BioCognition, Institute of Cognitive Science, Osnabrück University, Osnabrück, Germany"
+      ],
+      "name": "Lara M. Southern"
+    },
+    {
+      "affiliations": [
+        "Computer Vision, Institute of Cognitive Science, Osnabrück University, Osnabrück, Germany"
+      ],
+      "name": "Ulf Krumnack"
+    },
+    {
+      "affiliations": [
+        "Computer Vision, Institute of Cognitive Science, Osnabrück University, Osnabrück, Germany"
+      ],
+      "name": "Gunther Heidemann"
+    },
+    {
+      "affiliations": [
+        "Comparative BioCognition, Institute of Cognitive Science, Osnabrück University, Osnabrück, Germany"
+      ],
+      "name": "Simone Pika"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对野外旅行 pant-hoot 跨日期识别已知雄性易受同日背景泄漏的问题，本文以冻结 Perch 2.0 嵌入加日期分组嵌套支持向量机在 501 段 11 只 85 个日期上达 61.7% macro-F1 并发现谱熵与 250–500 Hz 能量排序一致率达 74.7% 与 69.4%，代价是单群小名单、单观察者标注与录音条件混杂尚未排除。",
+  "originalTitle": "Recognizing Male Chimpanzees from Wild Pant-hoot Calls using Artificial Intelligence",
+  "pdfUrl": "https://arxiv.org/pdf/2612.14438v1.pdf",
+  "readerTitle": "野生黑猩猩旅行 pant-hoot 跨日期身份识别与可重复声学线索",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

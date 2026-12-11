@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.14442v1",
+  "abstract": "End-to-End Speech Translation (ST) relies on speech encoders to capture semantic information for target-language generation. Although pre-trained speech encoders provide strong acoustic representations, they often contain less semantic knowledge than text encoders trained on large-scale text data. Knowledge Distillation (KD) from text encoders offers a promising approach to transfer such knowledge to speech encoders. However, existing methods mainly rely on the sequence-level representations and discard token-level semantic features due to the lack of fine-grained alignment between speech frames and text tokens. In this work, we propose a CTC-based token-to-frame cross-modal KD framework for ST. We use alignment probabilities derived from Connectionist Temporal Classification (CTC) to align text tokens with speech frames. We then introduce a frame-level KD objective for fine-grained semantic knowledge transfer and further combine it with the conventional sequence-level objective. Experiments on Libri-Trans, CoVoST2, and MuST-C show better performance than conventional sequence-level KD.",
+  "abstractSha256": "7fd9c5fed3e5012d93925a1b7390a150cb8e1ad70264cc2dd22d9ca874ba1250",
+  "arxivId": "2612.14442",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.14442v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "语音翻译",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-translation",
+          "label": "语音翻译"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.ctc",
+          "label": "CTC"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "语音翻译",
+      "primaryTaskId": "task.speech-translation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Kyoto University, School of Informatics, Kyoto, Japan"
+      ],
+      "name": "Jianan Chen"
+    },
+    {
+      "affiliations": [
+        "Kyoto University, School of Informatics, Kyoto, Japan"
+      ],
+      "name": "Chenhui Chu"
+    },
+    {
+      "affiliations": [
+        "Kyoto University, School of Informatics, Kyoto, Japan"
+      ],
+      "name": "Tatsuya Kawahara"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对语音帧与文本词元长度错位导致序列蒸馏丢失细节的问题，论文用连带时间分类后验构造软硬对齐矩阵并引入帧级余弦蒸馏，在三个语料上超越序列做法且与序列叠加后最优，代价是训练依赖源语转写且缺乏流式与听感验证。",
+  "originalTitle": "CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.14442v1.pdf",
+  "readerTitle": "连带时间分类如何为语音翻译架起词元到帧的蒸馏桥梁",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

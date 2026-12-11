@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.16022v1",
+  "abstract": "Post-training for diffusion-based text-to-speech (TTS) relies on reinforcement learning (RL) and few-step distillation. However, existing literature largely investigates these components in isolation, lacking a cohesive post-training paradigm. To bridge this gap, we present a fully unsupervised, unified post-training framework applicable to both autoregressive (AR) and non-autoregressive (NAR) diffusion TTS. Initially, we extend the NAR LongCat-AudioDiT to an AR variant utilizing block-wise flow matching. We then introduce a diffusion-tailored RL algorithm to enhance generation capabilities, followed by Distribution Matching Distillation (DMD) to distill the model into a few-step generator for rapid inference. To ensure training stability, we design architecture-specific strategies, notably employing a Self-Forcing mechanism to mitigate the exposure bias inherent in AR diffusion TTS. Furthermore, we leverage Low-Rank Adaptation to enable parameter-efficient post-training, achieving performance on par with full-parameter fine-tuning at a fraction of the parameter cost. Extensive evaluations indicate that incorporating simple reward functions significantly improves model robustness and speech quality, while distillation yields a 7x to 20x speedup. Crucially, integrating RL mitigates the performance degradation typically associated with distillation, with the entire pipeline requiring no supervised data. Finally, our ablation shows that reinforcing the teacher before distillation yields larger gains than adding RL to student distillation, suggesting that teacher quality is the main factor limiting few-step student performance in our setting. The model weights, training code, and inference code will be publicly released.",
+  "abstractSha256": "a751525d624f633dea903c15a9e063110707b3f2870b61f34c16f12e3ef87bad",
+  "arxivId": "2612.16022",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.16022v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Detai Xin"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Chengzuo Yang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Chen Huang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Guoqiao Yu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Guanglu Wan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Xunliang Cai"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对扩散语音合成中强化学习与少步蒸馏长期割裂的问题，提出只用纯文本数据的统一后训练流程，先用扩散定制强化学习增强教师，再用分布匹配蒸馏并行联合优化得到两步学生，在种子评测上保持质量的同时实现 7 倍至 20 倍加速，而消融证明教师质量才是决定学生上限的主因。",
+  "originalTitle": "LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS",
+  "pdfUrl": "https://arxiv.org/pdf/2612.16022v1.pdf",
+  "readerTitle": "统一后训练如何让自回归与非自回归扩散语音合成又快又稳",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

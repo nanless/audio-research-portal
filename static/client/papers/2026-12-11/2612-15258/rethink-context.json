@@ -1,0 +1,81 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.15258v1",
+  "abstract": "Motion tubes are a novel input representation for controlling speech-driven video generated from a reference image. A motion tube defined by a 2D trajectory and radius, constrains the motion of a reference image pixel in generated video to remain within the tube. Increasing tube radius allows generated video to deviate from the tube trajectory, to produce richer, speech correlated motion detail. To train such a model, we synthesize motion tube inputs by fitting smooth curves with bounded error to detailed motion trajectories in a video corpus. We adapt a pretrained audio-video foundation model to a joint image+audio+tube driven motion generator, using lightweight training and in-context conditioning. To evaluate, we curate the Speak and Steer Bench dataset to measure control adherence and motion quality across real and synthetic (counterfactual) trajectories. Quantitative evaluation and a user study show motion tubes to achieve both natural motion and trajectory adherence. Motion tubes enable diverse applications, from reblocking, retargeting, to redubbing.",
+  "abstractSha256": "31d0624e9ed53f2ad9a273a9618112e42bb5727b4213fa92d7785991af054bd3",
+  "arxivId": "2612.15258",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.15258v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.talking-portrait",
+          "label": "语音驱动人像视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "语音驱动人像视频生成",
+      "primaryTaskId": "task.talking-portrait",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Toronto",
+        "Max Planck Institute for Informatics"
+      ],
+      "name": "Yifang Pan"
+    },
+    {
+      "affiliations": [
+        "Max Planck Institute for Informatics"
+      ],
+      "name": "Rishabh Dabral"
+    },
+    {
+      "affiliations": [
+        "University of Toronto"
+      ],
+      "name": "Karan Singh"
+    },
+    {
+      "affiliations": [
+        "Max Planck Institute for Informatics"
+      ],
+      "name": "Christian Theobalt"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对精确点轨迹与语音韵律细节不可调和的冲突，运动管以中心轨迹加半径的表示配合有界贝塞尔拟合与轻量上下文条件训练，在 Speak and Steer Bench 反事实任务上以 2.3 px 至 3.2 px 端点误差实现所展示行中的最优跟随并用增大半径换取自然度，代价是分布距离指标在平移任务中失真以及长视频遮挡与恒定半径带来的漂移与表达局限。",
+  "originalTitle": "Motion Tubes: Spatiotemporal Control for Steering Speech-driven Human Video",
+  "pdfUrl": "https://arxiv.org/pdf/2612.15258v1.pdf",
+  "readerTitle": "运动管：以半径松绑点轨迹的语音驱动人物视频控制",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.16002v1",
+  "abstract": "Quantum machine learning models for biosignals encode signal descriptors into a few qubits, but it is unclear how accurately physiological parameters can be recovered after this step. We compared five quantum encoders across voice, electrocardiography (ECG), photoplethysmography (PPG) and electroencephalography (EEG). Synthetic signals with 33 known generating parameters enabled recovery assessment. Separate analyses evaluated prediction changes on four clinical datasets. At 12 qubits, half-range product encoding kept 85\\% of raw-descriptor recovery for voice and at least 95\\% for ECG, PPG and EEG. Classical principal component analysis (PCA) matched to the product-state dimension bound lost at most 6\\%. Angle encoding after PCA kept 33--80\\%. Halving the rotation range raised mean recovery in all four signals. Moving qubits towards the vocal-tract register increased F1 and F3 recovery by 8\\% and 19\\% but reduced speed-quotient and return-phase recovery by 18\\% and 28\\% relative to equal allocation. These directions recurred on a separately generated 1,500-item test set. In angle-PCA with fixed inputs, adding controlled-Z (CZ) gates lowered mean recovery by 5--43\\% relative to no CZ under the standard readout. Adjusting the observables restored no-CZ scores. Half-range product encoding changed clinical breathiness and PPG age $R^2$ by $-0.049$ (95\\% paired interval $[-0.080,-0.018]$) and $-0.064$ ($[-0.127,-0.007]$), approximately 11\\% below raw scores. Angle-PCA lowered these scores by 79\\% and 85\\%. Encoder studies should report rotation range, qubit allocation and measured observables.",
+  "abstractSha256": "7790aa2621ae0f0b6a70207024b5d79da4c725416f481425e3c603af68247be2",
+  "arxivId": "2612.16002",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.16002v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "声学系统参数估计",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.acoustic-parameter-estimation",
+          "label": "声学系统参数估计"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.biosignal",
+          "label": "生理信号"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "声学系统参数估计",
+      "primaryTaskId": "task.acoustic-parameter-estimation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Science, Engineering, and Digital Technologies, University of Southern Queensland, Springfield, Australia"
+      ],
+      "name": "Deepak Bolleddu"
+    },
+    {
+      "affiliations": [
+        "School of Science, Engineering, and Digital Technologies, University of Southern Queensland, Springfield, Australia"
+      ],
+      "name": "Yan Li"
+    },
+    {
+      "affiliations": [
+        "School of Science, Engineering, and Digital Technologies, University of Southern Queensland, Springfield, Australia"
+      ],
+      "name": "Prabal Datta Barua"
+    },
+    {
+      "affiliations": [
+        "Department of Medicine, Columbia University, New York, USA"
+      ],
+      "name": "Edward J. Ciaccio"
+    },
+    {
+      "affiliations": [
+        "School of Science, Engineering, and Digital Technologies, University of Southern Queensland, Springfield, Australia"
+      ],
+      "name": "U Rajendra Acharya"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本研究以 33 个已知生理参数为真值比较 5 种少比特量子编码器，发现 12 比特半幅积编码保留原始描述子恢复的 85% 至近 100% 而角度编码仅保留 33% 至 80%，临床气息声与脉搏波年龄预测分别损失约 11%，而旋转范围、比特分配与测量选择显著改写恢复格局。",
+  "originalTitle": "Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals",
+  "pdfUrl": "https://arxiv.org/pdf/2612.16002v1.pdf",
+  "readerTitle": "少比特量子编码后生理参数还能读回多少",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

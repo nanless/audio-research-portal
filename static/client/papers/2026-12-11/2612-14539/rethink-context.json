@@ -1,0 +1,170 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.14539v1",
+  "abstract": "We introduce AfricanHealth Lingual, a parallel scripted speech corpus for maternal health, child health, and vaccination communication in four Nigerian languages: Yoruba, Hausa, Igbo, and Nigerian Pidgin. The corpus comprises 200,000 utterances totaling 546.59 hours of 16 kHz mono speech from 233 speakers, balanced at 50,000 utterances per language (~4.36 million whitespace-delimited tokens). De-identified English healthcare texts from clinical question banks, maternal-health guidelines, medical literature, electronic medical records, and chatbot conversations were clinically reviewed by 13 contracted female physicians and an internal physician team over ten working days (140,085 candidates; 106,637 approved prompts). All four language teams followed a unified four-stage platform workflow (native translation, translation validation, speech recording, and recording validation), preserving native orthography and diacritic tone marks while linking every recording to its English prompt. Deterministic audio auditing and parallel-first selection yield 49,980 four-language recording groups spanning 48,545 distinct English sentences. We establish matched-size speaker-disjoint ASR benchmarks by fine-tuning Whisper-small (244M) and XLS-R-300M (300M) separately per language under identical splits and diacritic-preserving NFC scoring. Full-test WER ranges from 10.75% to 13.98% on Yoruba, Hausa, and Nigerian Pidgin, and 40.27% to 40.68% on Igbo (CER 3.75%-13.34%). Across all four languages, XLS-R achieves 11.2%-24.2% lower CER and 13-32x faster greedy decoding than Whisper, whereas Whisper attains lower WER on Yoruba and Nigerian Pidgin. Restricting evaluation to strictly unseen scripts shifts WER by less than 0.9 percentage points across all eight models.",
+  "abstractSha256": "16b853dfe1f823f6e3022f0894fb4653d7e308a635826ea57924f32447fd2597",
+  "arxivId": "2612.14539",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.14539v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Thanni Adewuyi"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Lily Aimas-Love"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Samuel Omolaiye"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Abdulquddus Ajibade"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Oluwasegun Oguntuase"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Eniola Benson"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Ruth Ijeoma"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Ifeoma Nwabueze"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Oluwafunke Akinbuwa"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Oluwamayowa Owoo"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Sandra Oko-oba"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Ekene Achebe"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Sylvia Essessien"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Jeremiah Adepoju"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "AbdulQahhar Okenla"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Chibike Aniagor"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Nicholas Bature"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Princess Emmanuella Anyanwu"
+    },
+    {
+      "affiliations": [
+        "HelpMum Africa"
+      ],
+      "name": "Abiodun Adereni"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对尼日利亚母婴健康场景缺少临床可靠平行语音的问题，论文构建 200,000 条共 546.59 小时的四语平行朗读语料并在说话人不重叠划分上微调 Whisper-small 与 XLS-R-300M，最强证据是三语词错误率低至 10.75% 至 13.98% 且字错误率上 XLS-R 四语更优，代价是伊博语词错误率高达约 40% 且自回归解码慢 13 至 32 倍。",
+  "originalTitle": "AfricanHealth Lingual: A 546-Hour Parallel Scripted Maternal and Child Health Speech Corpus for Four Nigerian Languages",
+  "pdfUrl": "https://arxiv.org/pdf/2612.14539v1.pdf",
+  "readerTitle": "四语平行母婴健康语音语料的构建与识别评测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

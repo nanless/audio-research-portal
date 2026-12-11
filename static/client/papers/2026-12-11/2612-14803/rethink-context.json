@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.14803v1",
+  "abstract": "Automatic speech recognition (ASR) faces a dual divide in deployment and evaluation: cloud APIs incur recurring costs and require connectivity, server-scale models exceed mobile budgets, and mainstream benchmarks and compact models remain skewed toward clean read speech -- leaving noisy, far-field, accented, code-switched, and child/senior speech underserved. We show that sub-30M models can narrow this gap across diverse real-world domains while running faster than real time even on budget phones. We make three contributions: (1) we release VoxNexus-ASR-zh-28M-v1 and VoxNexus-ASR-en-24M-v1, open-weight Zipformer transducers supporting 0.96 s causal streaming and offline decoding from one set of weights; (2) we open-source Open VN, a unified Chinese Mandarin and English ASR benchmark (47 components, 1,246 h) scoring 115 streaming and offline configurations across on-device, server-scale, and cloud systems; and (3) we profile on-device efficiency across six phones down to a 2 GB, 32-bit entry device. On Open VN, our models reach 12.76% Chinese Mandarin CER and 13.09% English WER in 0.96 s streaming -- beating 154M X-ASR (0.96 s), 809M Whisper large-v3-turbo, and 4.4B X2Streaming-ASR (0.08 s) -- and 11.35% / 11.81% offline (also beating 980M Canary-1B-v2 on English), with the widest gains outside clean read speech. On the seven public Open ASR Leaderboard sets, VoxNexus-ASR-en-24M-v1 reaches 8.03% offline (9.00% streaming) WER, beating Whisper large-v3-turbo while rivaling Canary-1B-v2. Across all six phones, quantized exports run faster than real time on open-source runtimes, while the VoxNexus-proprietary engine reaches 7.5-185x real time with sub-second English first-word latency.   Models (ONNX and 8-bit MNN): https://huggingface.co/collections/voxnexusai/voxnexus-asr Open VN benchmark: https://github.com/VoxNexusAI/voxnexus-asr-bench",
+  "abstractSha256": "3ea5ede52a8079d27b71621357e4782da399a5986ba301ccf8b8432767528d58",
+  "arxivId": "2612.14803",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.14803v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "前25%",
+    "score": 7.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "VoxNexusAI"
+      ],
+      "name": "Mingjie Chen"
+    },
+    {
+      "affiliations": [
+        "VoxNexusAI"
+      ],
+      "name": "Hengyao Bao"
+    },
+    {
+      "affiliations": [
+        "VoxNexusAI"
+      ],
+      "name": "Xiao Li"
+    },
+    {
+      "affiliations": [
+        "VoxNexusAI"
+      ],
+      "name": "Yuanzhong Zheng"
+    },
+    {
+      "affiliations": [
+        "VoxNexusAI"
+      ],
+      "name": "Youhai Jiang"
+    },
+    {
+      "affiliations": [
+        "VoxNexusAI"
+      ],
+      "name": "Xuemin Zhao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对云端成本与干净朗读评测偏斜问题，论文以不变的 Zipformer 结合多场景数据与统一流离线训练推出 28M 中文与 24M 英文模型，在 Open VN 上以 0.96 s 流式达到 12.76% 中文 CER 与 13.09% 英文 WER 并在六款手机上实现超实时推理，代价是离线转流式约 1 个百分点以上的损失与小分块精度下降。",
+  "originalTitle": "VoxNexus-ASR-v1: Compact On-Device Streaming Speech Recognition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.14803v1.pdf",
+  "readerTitle": "不足 30M 参数的端侧流式识别如何逼近服务端精度",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

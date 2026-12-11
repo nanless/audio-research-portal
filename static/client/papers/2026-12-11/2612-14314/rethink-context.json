@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.14314v2",
+  "abstract": "Audio-visual forgery detectors increasingly achieve high detection accuracy, but forensic analysis requires more than deciding whether a video is manipulated: it requires localising the evidence in space and time, attributing it to a source when possible, and recognising when that evidence does not match known manipulations. We address these tasks through a unified memory-guided architecture with evolving manipulation-family evidence for localisation and discovery, and stable source-specific evidence for attribution. Forensic-consistency gating evolves known-family evidence using representation compatibility, localisation reliability, and cross-modal consistency, while label-free discovery expands the taxonomy for unexplained deployment evidence. We also introduce FOCAL, a controlled benchmark spanning face-region, off-face, and narrative-audio manipulations with matched controls. Across LAV-DF, AV-Deepfake1M, and DDL, our method improves temporal localisation, with particularly large gains at strict temporal IoU: AP@0.95 reaches 69.21 versus 45.84 on LAV-DF and 38.95 versus 12.13 on AV-Deepfake1M. On FOCAL, the margin over the strongest baseline increases as the manipulated evidence moves away from conventional face and voice priors. Existing baselines do not jointly provide generator attribution and open-world forensic discovery; our frozen attribution bank achieves 90.8% generator attribution accuracy, while unseen generators are routed to their correct family at 96.5--97.8% and a fully held-out manipulation family is recovered with an OSCR of 0.75 or above.",
+  "abstractSha256": "e9ad4400d8032717cd4ad3b9d2d74f9d3f39e8a72e8b435d49f5d3703ef7ae30",
+  "arxivId": "2612.14314",
+  "arxivVersion": 2,
+  "arxivVersionedId": "2612.14314v2",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "聚类与类别匹配",
+    "primaryTask": "视频伪造检测与溯源",
+    "rankBucket": "前50%",
+    "score": 7.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-forgery-detection-attribution",
+          "label": "视频伪造检测与溯源"
+        },
+        {
+          "facet": "task",
+          "id": "task.forgery-localization",
+          "label": "伪造片段定位"
+        },
+        {
+          "facet": "method",
+          "id": "method.clustering",
+          "label": "聚类与类别匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "聚类与类别匹配",
+      "primaryMethodId": "method.clustering",
+      "primaryTask": "视频伪造检测与溯源",
+      "primaryTaskId": "task.video-forgery-detection-attribution",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Tharindu Fernando"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Clinton Fookes"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音视频伪造只判真假不够、证据分散且未知操纵无法组织的问题，论文用分模态层级记忆统一检测与时空定位、归因与开放世界发现，在 LAV-DF 上 AP@0.95 达到 69.21 对比最强基线 45.84，而代价是归因与发现都依赖定位质量且冻结编码器可能漏掉细微痕迹。",
+  "originalTitle": "Beyond Detection: Unified Memory-Guided Forensics for Localising, Attributing, and Discovering Audio-Visual Forgeries",
+  "pdfUrl": "https://arxiv.org/pdf/2612.14314v2.pdf",
+  "readerTitle": "记忆如何把检测、定位、归因与新家族发现连成同一取证流程",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

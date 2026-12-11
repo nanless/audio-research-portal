@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.13797v1",
+  "abstract": "Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified mixtures, and their outputs were evaluated using SI-SDR, SI-SIR, SI-SAR, BSS Eval v4, global SDR, spectral distances, and CLAP-based Fréchet Audio Distance (FAD). Statistical comparisons employed paired Wilcoxon signed-rank tests with Holm correction and bootstrap confidence intervals. NeuralSound achieved higher scores on most objective metrics, with median paired SI-SDR improvements of 0.51 dB for vocals (95% CI: [0.31, 0.67]; 39/50 tracks) and 0.96 dB for accompaniment (95% CI: [0.70, 1.31]; 43/50 tracks). BSS Eval SDR and CLAP-FAD also favoured NeuralSound on both stems. However, A-weighted mel-spectral distance and residual levels during vocal-free passages showed no significant differences, while Moises performed better on individual tracks by up to 6.4 dB in vocal SI-SDR. Overall, NeuralSound demonstrated a modest but consistent objective advantage under the tested conditions, although perceptual superiority remains unverified. Disclosure: this comparison was conducted by NeuralSound, which has a commercial interest in the results; independent verification is encouraged.",
+  "abstractSha256": "e186e38cbe4f763e09b595194cbaa05f5c6bcad43d99f8b6ab3c1da92ee9c9f5",
+  "arxivId": "2612.13797",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.13797v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音乐源分离",
+    "rankBucket": "前50%",
+    "score": 6.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-separation",
+          "label": "音乐源分离"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "音乐源分离",
+      "primaryTaskId": "task.music-separation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "NeuralSound LLC"
+      ],
+      "name": "Anik Ekka"
+    },
+    {
+      "affiliations": [
+        "NeuralSound LLC"
+      ],
+      "name": "Tashin Ahamed"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在 MUSDB18-HQ 全部 50 首的两路人声伴奏受控对照中，NeuralSound 以人声正 0.51 dB 与伴奏正 0.96 dB 的配对 SI-SDR 中值优势及更优的 CLAP 嵌入距离领先 Moises，但 A 计权梅尔距离与无声段残留无显著差异且存在个别大幅反例，听感优势未经验证。",
+  "originalTitle": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.13797v1.pdf",
+  "readerTitle": "受控对照下的双轨音乐分离评测，NeuralSound 与 Moises 的客观差异与边界",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

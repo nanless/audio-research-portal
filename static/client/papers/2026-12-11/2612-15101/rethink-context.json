@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.15101v1",
+  "abstract": "Assessing stuttering severity requires knowing when dysfluencies occur and how long they last, yet most stuttering detection methods classify only speech clips with limited temporal resolution. We study frame-level stuttering event detection, which labels short segments of audio to identify the duration of each dysfluency. The main obstacle is the scarcity of timestamped training data, which is costly to label by hand. Using two model architectures based on a fine-tuned Whisper speech encoder, a native frame-level classifier and an attention-based multiple-instance model, we systematically evaluated four supervision strategies: fully-supervised training on real and synthetic timestamped data, weak supervision from clip-level labels, and a combination of weak and full supervision, across two frame-level datasets (CASA and KSoF-T). We further study cross-language adaptation from English to German as a low-resource language case. Fully-supervised training with long input windows performed best on both CASA and KSoF-T. Speech Efficiency Scores computed from the best models' output agreed closely with those computed from the reference annotations. Training on real stuttered speech outperformed far larger amounts of synthetic rule-based strongly-labeled speech. Mixed-supervision training on weakly- and strongly-labeled data improved cross-dataset performance under equal-length input windows. In a cross-language adaptation scenario with unavailable strongly-labeled target language data, zero-shot transfer with long input windows was the best overall approach. However, under the equal window length constraint, weakly-supervised fine-tuning recovered most of the performance gap on KSoF-T. Together, these findings give practical guidance for building frame-level stuttering event detection systems under limited, heterogeneous data.",
+  "abstractSha256": "f062ba733409201a934f2edeb36f63478f24955bfee0b8f50ce19793818e1849",
+  "arxivId": "2612.15101",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.15101v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "弱监督学习",
+    "primaryTask": "病理语音评估",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.pathological-speech",
+          "label": "病理语音评估"
+        },
+        {
+          "facet": "task",
+          "id": "task.event-detection",
+          "label": "音频事件检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.weak-supervised",
+          "label": "弱监督学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.transfer",
+          "label": "迁移学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "弱监督学习",
+      "primaryMethodId": "method.weak-supervised",
+      "primaryTask": "病理语音评估",
+      "primaryTaskId": "task.pathological-speech",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Petar Sušac"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Hrvoje Džapo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Sebastian P. Bayerl"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以帧级口吃起止检测为目标，系统比较全监督、弱监督、混合监督与合成预训练及英语到德语适配，发现 30 s 长窗全监督最强而弱标签仅在等窗跨库与跨语言时带来收益，且远量合成数据仍不敌少量真实数据。",
+  "originalTitle": "Frame-Level Stuttering Event Detection: A Study of Strong, Weak, Mixed, and Cross-Lingual Supervision",
+  "pdfUrl": "https://arxiv.org/pdf/2612.15101v1.pdf",
+  "readerTitle": "帧级口吃事件检测：强监督、弱监督、混合监督与跨语言适配的系统比较",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

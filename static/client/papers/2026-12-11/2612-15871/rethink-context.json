@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.15871v1",
+  "abstract": "Sleep stage monitoring supports the assessment of sleep quality and sleep disorders, but clinical polysomnography (PSG) is costly and intrusive for routine, long-term use. Alternative systems estimate sleep stages using physiological signals collected by wearable and contactless sensors. This survey examines the relationship between these signals and sleep stages, and reviews sensing modalities including EEG headbands, ECG chestbands, wrist-worn devices, smart rings, bed-based vibration sensors, microphones, and radio-frequency systems. We compare their signal acquisition methods, processing and learning pipelines, validation practices, and deployment trade-offs. The surveyed studies illustrate a central tension between physiological specificity and monitoring convenience: direct neural measurements support fine-grained staging, whereas less intrusive systems rely on indirect cardiovascular, respiratory, and movement cues. Reported performance also varies with the number of stage classes, reference labels, participant populations, and evaluation settings, limiting direct comparisons across systems. We highlight the need for independent, standardized validation and robust evaluation under real-world conditions. Rather than identifying a universally superior modality, this survey provides a framework for selecting sleep monitoring systems according to the required staging detail, acceptable sensing burden, and intended deployment context.",
+  "abstractSha256": "3911c83c7f93de3ace18fb78885bfe6f2e49d8e5705ffa82ce61b33ae3408821",
+  "arxivId": "2612.15871",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.15871v1",
+  "assessment": {
+    "documentType": "综述",
+    "primaryMethod": "文献综述方法",
+    "primaryTask": "音频分类",
+    "rankBucket": "后50%",
+    "score": 5.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "method",
+          "id": "method.literature-review",
+          "label": "文献综述方法"
+        },
+        {
+          "facet": "application",
+          "id": "application.medical",
+          "label": "医疗音频"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.biosignal",
+          "label": "生理信号"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "文献综述方法",
+      "primaryMethodId": "method.literature-review",
+      "primaryTask": "音频分类",
+      "primaryTaskId": "task.audio-classification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Michigan, Ann Arbor, USA"
+      ],
+      "name": "Alec Zettel"
+    },
+    {
+      "affiliations": [
+        "University of Michigan, Ann Arbor, USA"
+      ],
+      "name": "Matthew Greenbaum"
+    },
+    {
+      "affiliations": [
+        "University of Michigan, Ann Arbor, USA"
+      ],
+      "name": "Yihang Yin"
+    },
+    {
+      "affiliations": [
+        "University of Michigan, Ann Arbor, USA"
+      ],
+      "name": "Jiale Zhang"
+    },
+    {
+      "affiliations": [
+        "University of Michigan, Ann Arbor, USA"
+      ],
+      "name": "Pei Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本综述围绕临床多导睡眠监测成本高与侵入性强而难以长期使用的问题，系统比较头带、胸带、腕表、指环、床垫振动、声音与射频七类系统从信号采集到时段分类的链条，以 Dreem 头带 5 分类 83.5% 接近人工 86.4% 与床垫信号相对 PSG 约 10 个百分点下降为关键证据，指出生理特异性与监测便利性之间的权衡及跨研究不可比带来的选型代价。",
+  "originalTitle": "Sleep Stage Monitoring: Sensing Modalities, Systems, and Trade-offs",
+  "pdfUrl": "https://arxiv.org/pdf/2612.15871v1.pdf",
+  "readerTitle": "睡眠分期监测：传感模态、系统与权衡",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

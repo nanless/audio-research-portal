@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.14852v1",
+  "abstract": "A fixed-window detector can apply the same padding rule to genuine and cloned speech yet receive padded inputs from only one class. We examined this effect on an English-language corpus with 20 target speakers and three cloning systems. On the original recordings, the non-speech share of the input window, used alone as a detection score, yielded an equal error rate (EER) of 3.6%, compared with 4.7% for the best of 14 spoofing countermeasures. After we matched the duration of leading and trailing non-speech, 906 of 1,000 genuine recordings but none of 1,500 clones required padding. On these same files, mean EER across four ASVspoof 2019 LA models fell from 51.7% with repeat padding to 27.8% with zero padding. In a separate control that also matched file duration, pooled EERs ranged from 40.7% to 48.5% for the eight single-corpus detectors and from 15.9% to 21.2% for the two multi-corpus detectors tested. Pooled performance did not predict acceptance for individual generators: on silence-matched files, the six multi-corpus detectors accepted 67.4-99.4% of clones from one unseen generator at their default threshold. Six speaker verification configurations also accepted most clones at thresholds selected on a separate calibration pool. We recommend reporting padding exposure by class, the EER of the non-speech score under each padding rule, performance after silence and duration matching, and acceptance by generator at the operating threshold.",
+  "abstractSha256": "d9b55ca8833b37f9ca24c717194adb1e1f5885e90fe40a448f170c6d46a36603",
+  "arxivId": "2612.14852",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.14852v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "task",
+          "id": "task.speaker-verification",
+          "label": "说话人验证"
+        },
+        {
+          "facet": "task",
+          "id": "task.voice-cloning",
+          "label": "语音克隆"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Telecommunications, Faculty of Electrical Engineering and Computer Science, VŠB – Technical University of Ostrava, 17"
+      ],
+      "name": "Jaromir Tovarek"
+    },
+    {
+      "affiliations": [
+        "Department of Telecommunications, Faculty of Electrical Engineering and Computer Science, VŠB – Technical University of Ostrava, 17"
+      ],
+      "name": "Pavol Partila"
+    },
+    {
+      "affiliations": [
+        "Department of Telecommunications, Faculty of Electrical Engineering and Computer Science, VŠB – Technical University of Ostrava, 17"
+      ],
+      "name": "Michal Pytlik"
+    },
+    {
+      "affiliations": [
+        "Department of Telecommunications, Faculty of Electrical Engineering and Computer Science, VŠB – Technical University of Ostrava, 17"
+      ],
+      "name": "Juliana Mikesova"
+    },
+    {
+      "affiliations": [
+        "Department of Telecommunications, Faculty of Electrical Engineering and Computer Science, VŠB – Technical University of Ostrava, 17"
+      ],
+      "name": "Miroslav Voznak"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本研究针对固定窗口对策在真实与克隆时长不对称时因单侧填充而产生可利用线索的问题，通过静音匹配、时长匹配、长前导内容与三种填充的受控对比证明仅切换填充即可使四种 ASVspoof 2019 模型的组均值大幅移动，而时长匹配后单语料模型仍难跨生成器泛化且固定阈值下多语料与验证系统仍放行多数未见克隆，代价是匹配时长大幅缩短可用语音并依赖特定边界估计。",
+  "originalTitle": "Beyond Silence: How Duration and Input Padding Affect the Evaluation of Spoofing Countermeasures Against Voice Clones",
+  "pdfUrl": "https://arxiv.org/pdf/2612.14852v1.pdf",
+  "readerTitle": "单侧填充如何夸大语音伪造检测的分离度",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

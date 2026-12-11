@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.15424v1",
+  "abstract": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities together to answer questions or control a robot. To evaluate how well agents can write and interpret code representing multimodal contexts, we propose OmniRead, which tests reconstructors and solvers across five multimodal tasks. We found that OmniSyntax enables perception without a modality encoder, allowing models to reason over modalities they were never trained on: GPT-6-Astra, which cannot accept audio input, achieves 62% accuracy on a video-audio question answering subtask, comparable to the performance of the native multimodal model Gemini 4 Argon at 64%. OmniSyntax also enhances cross-modal fusion: for GPT-6-Astra, it outperforms the original context by 3.0, 4.0 and 16.7 points on image-table, image-3D and image-robot-state fusion, respectively. Together, these results establish executable code as a unified, universal, inspectable medium for multimodal perception and fusion.",
+  "abstractSha256": "2bfc6d41c8e1ec419c4c79c37fe6744d1b0c459c804e8a1f422350f2cb1d5c05",
+  "arxivId": "2612.15424",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.15424v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "通用多模态问答",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.generic-multimodal-qa",
+          "label": "通用多模态问答"
+        },
+        {
+          "facet": "task",
+          "id": "task.robot-skill-learning-adaptation",
+          "label": "机器人技能学习与适配"
+        },
+        {
+          "facet": "method",
+          "id": "method.tool-augmentation",
+          "label": "工具增强与约束解码"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "工具增强与约束解码",
+      "primaryMethodId": "method.tool-augmentation",
+      "primaryTask": "通用多模态问答",
+      "primaryTaskId": "task.generic-multimodal-qa",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of California, Los Angeles"
+      ],
+      "name": "Yuanhao Ban"
+    },
+    {
+      "affiliations": [
+        "University of California, Los Angeles"
+      ],
+      "name": "Hengguang Zhou"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Jiaqi Feng"
+    },
+    {
+      "affiliations": [
+        "University of California, Los Angeles"
+      ],
+      "name": "Xiaohuan Pei"
+    },
+    {
+      "affiliations": [
+        "University of California, Los Angeles"
+      ],
+      "name": "Justin Cui"
+    },
+    {
+      "affiliations": [
+        "University of California, Los Angeles"
+      ],
+      "name": "Cho-Jui Hsieh"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "OmniSyntax 以可执行程序替代可学习编码器实现无训练多模态感知与融合，GPT-6-Astra 借助代码在音视频问答达 68.0% 准确率并在机器人融合提升 16.7 个百分点，但长视频超长与精密接触仍受限。",
+  "originalTitle": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+  "pdfUrl": "https://arxiv.org/pdf/2612.15424v1.pdf",
+  "readerTitle": "代码作为统一多模态表征的无训练智能体框架",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

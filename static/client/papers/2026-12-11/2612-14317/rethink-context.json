@@ -1,0 +1,104 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.14317v1",
+  "abstract": "Speech generators are usually built on representations chosen for how faithfully they reconstruct audio: acoustic codec tokens or semantic speech tokens. We argue for a second criterion: how close a generator trained under a fixed budget gets to the representation's own reconstruction reference, which we call writability. We train the same 350M autoregressive talker, with the same data, architecture, steps and audio exposure, to write ten targets. With reconstruction references within 0.4 CER points, the writability gap on long Chinese and English replies is +0.4-0.8 points for the audio encoder space of a speech LLM (before or after its projector), +1.9 for semantic S3 tokens at a matching frame rate, and +2.9 for codec tokens, across two training seeds. Discreteness accounts for a large part of the codec's gap: regressing the continuous latent of the same codec, rendered by the same decoder, lowers it to +0.9-1.2, though independent recognisers still place it behind the encoder spaces. Continuity is not sufficient either: off-the-shelf Whisper features are as hard as semantic tokens (+2.2), whereas two encoders initialised from the same Whisper model and then trained inside audio LLMs, Qwen2-Audio and Kimi-Audio, are as easy to write as ours (+0.4 and +0.8). Fine-tuning Whisper on in-domain transcription roughly halves its gap whether it is read by its own decoder (+1.0) or by an LLM (+0.7); the difference between readers is within run-to-run variation. On short read sentences only the token targets stay clearly behind, and in a listening test the codec path is rated least natural. We then describe a full-duplex system that speaks in a speech LLM's own audio-input embedding: a 350M talker writes it (2.6% CER), a streaming decoder renders it with a prompted voice, the same frozen LLM reads its own output without re-encoding audio, and first audio arrives in 0.24 s on one H100.",
+  "abstractSha256": "f1979fc78b3029a7721818fa6c9df9176841f9c7a0812a8647b36c044cfc969d",
+  "arxivId": "2612.14317",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.14317v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前25%",
+    "score": 7.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "task",
+          "id": "task.full-duplex",
+          "label": "全双工语音交互"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "method",
+          "id": "method.autoregressive",
+          "label": "自回归模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Adventists AI"
+      ],
+      "name": "Jie Jin"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science and Technology, Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Ziyin Ma"
+    },
+    {
+      "affiliations": [
+        "Future Design Lab, ZJU Yangtze Delta Region Institute, Zhejiang University, China"
+      ],
+      "name": "Min Yin"
+    },
+    {
+      "affiliations": [
+        "University of Virginia, Charlottesville, VA, USA"
+      ],
+      "name": "Jinyu Chen"
+    },
+    {
+      "affiliations": [
+        "Adventists AI"
+      ],
+      "name": "Haigang Song"
+    },
+    {
+      "affiliations": [
+        "Adventists AI"
+      ],
+      "name": "Zhaoyi Zhang"
+    },
+    {
+      "affiliations": [
+        "Adventists AI"
+      ],
+      "name": "Shude Yang"
+    },
+    {
+      "affiliations": [
+        "The University of Sydney, Sydney, Australia"
+      ],
+      "name": "Yu Yao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文提出可写性差距以衡量固定预算下生成器接近自身重建参考的程度，用同一 350M 讲述器证明语音大模型编码器空间比编解码器与语义词元更易写，而连续隐变量与领域内微调可大幅缩小差距，但二步部署以自然度与音色为代价。",
+  "originalTitle": "Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets",
+  "pdfUrl": "https://arxiv.org/pdf/2612.14317v1.pdf",
+  "readerTitle": "易重建难生成：语音生成目标的可写性测量",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

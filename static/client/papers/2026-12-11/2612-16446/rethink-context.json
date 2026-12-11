@@ -1,0 +1,81 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.16446v1",
+  "abstract": "Spoken dialogue models need clean per-speaker audio. Collecting such data from in-the-wild monaural audio is challenging. This is because not only is the speech degraded, but the number of speakers is also often unknown. To acquire per-speaker clean audio from such recordings, we need a separation and restoration model that is robust to in-the-wild recordings with an unknown number of speakers. To this end, we propose MT-Sidon. MT-Sidon extends the speech restoration model Sidon to speaker-activity-guided joint target speech extraction and restoration, with the speaker activity estimated by a diarization model. To achieve this, we use speaker kernels that condition the restoration model on the estimated activity to restore one speaker's track per forward pass. We evaluated MT-Sidon on tasks ranging from single-speaker restoration to speech extraction from multi-speaker conversations. The results show competitive performance on single-speaker restoration and improved performance on speech extraction from multi-speaker conversations.",
+  "abstractSha256": "2206401f509ab751f0a9d40079d6f0e6f47e5682afa33c892583b1c655809d70",
+  "arxivId": "2612.16446",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.16446v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Adapter",
+    "primaryTask": "目标说话人提取",
+    "rankBucket": "前50%",
+    "score": 7.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.target-speaker",
+          "label": "目标说话人提取"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-enhancement",
+          "label": "语音增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.adapter",
+          "label": "Adapter"
+        },
+        {
+          "facet": "method",
+          "id": "method.self-supervised",
+          "label": "自监督学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.vae",
+          "label": "变分自编码器"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "Adapter",
+      "primaryMethodId": "method.adapter",
+      "primaryTask": "目标说话人提取",
+      "primaryTaskId": "task.target-speaker",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The University of Tokyo, Japan",
+        "National Institute of Advanced Industrial Science and Technology (AIST), Japan"
+      ],
+      "name": "Wataru Nakata"
+    },
+    {
+      "affiliations": [
+        "The University of Tokyo, Japan",
+        "National Institute of Advanced Industrial Science and Technology (AIST), Japan"
+      ],
+      "name": "Yuki Saito"
+    },
+    {
+      "affiliations": [
+        "The University of Tokyo, Japan"
+      ],
+      "name": "Hiroshi Saruwatari"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对野外单声道对话说话人数未知且退化复杂的问题，MT-Sidon 以冻结日志模型的帧级活动经说话人内核调制修复模型、每位说话人单次前向输出 24 kHz 干净音轨，在双人对话与 REAL-T 多人抽取上降低词错误率与可懂度误差，代价是说话人相似度与部分定时分数未占优且依赖日志质量。",
+  "originalTitle": "MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration",
+  "pdfUrl": "https://arxiv.org/pdf/2612.16446v1.pdf",
+  "readerTitle": "MT-Sidon：以说话人活动为引导的联合目标语音抽取与修复",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

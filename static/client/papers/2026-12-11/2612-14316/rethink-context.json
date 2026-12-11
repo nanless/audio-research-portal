@@ -1,0 +1,87 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.14316v1",
+  "abstract": "Existing speech separation systems predominantly rely on low-level acoustic cues such as speaker identity, pitch, and timbre, limiting their effectiveness in real-world conversations where speakers may be better distinguished by communicative roles than by voice characteristics. We propose IntentSep, a semantic-guided speech separation framework that incorporates high-level communicative intent as an additional supervisory signal. IntentSep leverages large language models (LLMs) to infer speaker intent from transcripts, encodes intent descriptions into semantic embeddings, and injects them into a SepFormer backbone through Feature-wise Linear Modulation (FiLM). We further introduce a contrastive audio-text alignment objective to encourage separated speech to remain semantically consistent with the intended communicative role, jointly optimizing acoustic fidelity and semantic discrimination. Experiments on Libri2Mix demonstrate that IntentSep improves speech separation performance, achieving a 0.60 dB SI-SDRi gain over the SepFormer baseline with only modest additional parameters. These results demonstrate that high-level semantic priors provide complementary information to acoustic features, establishing semantic-guided speech separation as a promising direction for conversational AI applications in healthcare, education, and collaborative environments.",
+  "abstractSha256": "6962bdec68715cc62a3ac3cf32cb8a8b4ad932c3766b0680c343465f04993586",
+  "arxivId": "2612.14316",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.14316v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "语音分离",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-separation",
+          "label": "语音分离"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对比学习",
+      "primaryMethodId": "method.contrastive",
+      "primaryTask": "语音分离",
+      "primaryTaskId": "task.speech-separation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Singapore Institute of Technology, Singapore"
+      ],
+      "name": "Sk Ahammad Fahad"
+    },
+    {
+      "affiliations": [
+        "Singapore Institute of Technology, Singapore"
+      ],
+      "name": "Akshita Abrol"
+    },
+    {
+      "affiliations": [
+        "Singapore University of Social Sciences, Singapore"
+      ],
+      "name": "Yu Haotong"
+    },
+    {
+      "affiliations": [
+        "Marwadi University, Department of CE–AI and Big Data, Rajkot, India"
+      ],
+      "name": "Rajesh Gupta"
+    },
+    {
+      "affiliations": [
+        "Singapore University of Social Sciences, Singapore"
+      ],
+      "name": "Wen Shan"
+    },
+    {
+      "affiliations": [
+        "Singapore Institute of Technology, Singapore"
+      ],
+      "name": "Zhengkui Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对仅靠音色难以分离角色重叠语音的问题，IntentSep 以 GPT-4o-mini 推断的交际意图经 Sentence-BERT 与特征线性调制注入 SepFormer 并以冻结 CLAP 对比损失联合优化，在 Libri2Mix 双人干净测试集上以额外 1.4 M 参数取得 0.60 dB 的 SI-SDRi 提升，但依赖外部意图供给且未经对话场景与人工听测验证。",
+  "originalTitle": "IntentSep: Semantic Intent-Guided Speech Separation with Contrastive Alignment",
+  "pdfUrl": "https://arxiv.org/pdf/2612.14316v1.pdf",
+  "readerTitle": "交际意图如何为语音分离提供语义约束",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

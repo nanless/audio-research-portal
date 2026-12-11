@@ -1,0 +1,151 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.14149v1",
+  "abstract": "Body-worn cameras (BWCs) document large volumes of police-civilian interactions, yet access restrictions and labor-intensive review limit their use for systematic traffic-stop analysis. We introduce Trustworthy Speech AI for Traffic Stop Analysis (TSA2), a large-scale speech-based analysis of real-world traffic stops comprising data annotation, pipeline development, and empirical evaluation. We annotate more than 1,000 traffic-stop BWC recordings from the Los Angeles Police Department using a standardized annotation workflow with quality assurance. Using these annotations, we develop a cascaded pipeline combining foreground/background speaker diarization, automatic speech recognition, and large language model (LLM)-based event identification to locate officer speech, transcribe its content, and identify key procedural events. We evaluate individual components and the full pipeline under varying levels of human annotation and automation to examine how upstream errors affect downstream event identification. Across five event categories, the fully automatic pipeline achieves a macro-F1 of 0.749, compared with 0.745 when the same LLM uses human-annotated inputs. These results indicate that automated speech-processing outputs preserve sufficient semantic information for event identification, supporting scalable analysis of real-world traffic-stop recordings.",
+  "abstractSha256": "8176bdbaa17b897ec2217d92a7e6ed51eea60014a9247b302b0e32f4b4dd0795",
+  "arxivId": "2612.14149",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.14149v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "SFT",
+    "primaryTask": "口语理解",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.spoken-understanding",
+          "label": "口语理解"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.diarization",
+          "label": "说话人分离标注"
+        },
+        {
+          "facet": "method",
+          "id": "method.sft",
+          "label": "SFT"
+        },
+        {
+          "facet": "method",
+          "id": "method.peft",
+          "label": "参数高效微调"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "SFT",
+      "primaryMethodId": "method.sft",
+      "primaryTask": "口语理解",
+      "primaryTaskId": "task.spoken-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Southern California, Los Angeles, CA, USA"
+      ],
+      "name": "Shih-Heng Wang"
+    },
+    {
+      "affiliations": [
+        "University of Southern California, Los Angeles, CA, USA"
+      ],
+      "name": "Tiantian Feng"
+    },
+    {
+      "affiliations": [
+        "University of Southern California, Los Angeles, CA, USA"
+      ],
+      "name": "Aditya Kommineni"
+    },
+    {
+      "affiliations": [
+        "University of Southern California, Los Angeles, CA, USA"
+      ],
+      "name": "Jackson Trager"
+    },
+    {
+      "affiliations": [
+        "University of Southern California, Los Angeles, CA, USA"
+      ],
+      "name": "Sajjad Shahabi"
+    },
+    {
+      "affiliations": [
+        "University of Southern California, Los Angeles, CA, USA"
+      ],
+      "name": "Hong Nguyen"
+    },
+    {
+      "affiliations": [
+        "University of Southern California, Los Angeles, CA, USA"
+      ],
+      "name": "Chenhao Wu"
+    },
+    {
+      "affiliations": [
+        "University of Southern California, Los Angeles, CA, USA"
+      ],
+      "name": "Ameya Godbole"
+    },
+    {
+      "affiliations": [
+        "University of Southern California, Los Angeles, CA, USA"
+      ],
+      "name": "Parsa Hejabi"
+    },
+    {
+      "affiliations": [
+        "University of California, Los Angeles, Los Angeles, CA, USA"
+      ],
+      "name": "Kerby Bennett"
+    },
+    {
+      "affiliations": [
+        "机构信息未能在本次解析中与作者逐人可靠绑定"
+      ],
+      "name": "Georgios Chochlakis"
+    },
+    {
+      "affiliations": [
+        "University of California, Riverside, Riverside, CA, USA"
+      ],
+      "name": "Nick Weller"
+    },
+    {
+      "affiliations": [
+        "University of Southern California, Los Angeles, CA, USA"
+      ],
+      "name": "Benjamin A. T. Graham"
+    },
+    {
+      "affiliations": [
+        "University of Southern California, Los Angeles, CA, USA"
+      ],
+      "name": "Morteza Dehghani"
+    },
+    {
+      "affiliations": [
+        "University of Southern California, Los Angeles, CA, USA"
+      ],
+      "name": "Shrikanth Narayanan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对随身录像难以规模化审查的问题，本文构建前景背景区分加转写加大语言模型判定的级联流程，在 1,005 个洛杉矶截停视频上实现全自动宏平均 0.749 与人工 0.745 相当的事件判定，但视频级词错率 59.94% 表明逐字问责可靠性仍不足。",
+  "originalTitle": "$\\text{TSA}^2$: Trustworthy Speech AI for Traffic Stop Analysis",
+  "pdfUrl": "https://arxiv.org/pdf/2612.14149v1.pdf",
+  "readerTitle": "可信语音分析如何支撑大规模截停录像的事件初筛",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

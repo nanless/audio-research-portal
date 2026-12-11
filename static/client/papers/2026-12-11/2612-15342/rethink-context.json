@@ -1,0 +1,87 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.15342v1",
+  "abstract": "Speech spoofing detectors are known to exploit the non-speech around an utterance as a shortcut. Yet a detector is trained not on the stored recordings but on what the recipe delivers: common training pipelines cut, repeat and augment the audio, whereas evaluation usually uses full recordings. This data delivery step sets a cue's statistical association with the class. To know whether a detector learns the synthesis trace or a protocol artefact, the cue must be followed along this pipeline. A unified graph describes how the corpus is generated and how each phase delivers it. $\\mathcal{V}$-usable information measures how much class information a family of models can extract at each stage. The study focuses on boundary non-speech, the best-documented shortcut. In training, a self-supervised detector is retrained on ASVspoof 2019 LA with its association kept, removed or reversed. At test, non-speech is inserted or removed in paired evaluation recordings, and pointwise usable information measures the shift in what the scores convey about each class. Over five training seeds per detector, the delivered association sets the direction of the detector's dependency on the cue when adopted, while development sets sharing the training delivery fail to distinguish oppositely biased models. Because non-speech co-varies with the mechanism that produced it, passive observation alone cannot separate generative traces from artefactual cues, so generalization should also be tested under active interventions. The approach is not specific to speech: it could apply wherever a training recipe transforms data before a model receives it.",
+  "abstractSha256": "97421e8130c784327a92d979f43f2f108d12a7f2d2152081e2a010379ab01242",
+  "arxivId": "2612.15342",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.15342v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "前50%",
+    "score": 7.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "ViVoLab, Aragón Institute for Engineering Research (I3A), University of Zaragoza, Zaragoza, Spain"
+      ],
+      "name": "Santiago Rubio"
+    },
+    {
+      "affiliations": [
+        "ViVoLab, Aragón Institute for Engineering Research (I3A), University of Zaragoza, Zaragoza, Spain"
+      ],
+      "name": "Antonio Almudévar"
+    },
+    {
+      "affiliations": [
+        "BTS, Business Telecommunications Services, Spain"
+      ],
+      "name": "Dayana Ribas"
+    },
+    {
+      "affiliations": [
+        "ViVoLab, Aragón Institute for Engineering Research (I3A), University of Zaragoza, Zaragoza, Spain"
+      ],
+      "name": "Antonio Miguel"
+    },
+    {
+      "affiliations": [
+        "ViVoLab, Aragón Institute for Engineering Research (I3A), University of Zaragoza, Zaragoza, Spain"
+      ],
+      "name": "Eduardo Lleida"
+    },
+    {
+      "affiliations": [
+        "ViVoLab, Aragón Institute for Engineering Research (I3A), University of Zaragoza, Zaragoza, Spain"
+      ],
+      "name": "Alfonso Ortega"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文追踪边界非语音这一捷径线索从语料存储经训练递交到检测决策的完整链条，证明递交方式设定了线索与类别的关联方向并决定跨库排序的反转，而标准开发集选择对此完全不可见，须以配对波形干预加中性对照才能判定是否真正使用了合成痕迹，代价是结论仅限一种检测器族、一种训练语料与一种被干预线索且运行间差异较大。",
+  "originalTitle": "Tracing Shortcut Cues from Corpus to Decision in Speech Deepfake Detection: Usable Information and Interventions",
+  "pdfUrl": "https://arxiv.org/pdf/2612.15342v1.pdf",
+  "readerTitle": "语音伪造检测学到的是合成痕迹还是递交方式：边界静音线索的追踪与干预",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
