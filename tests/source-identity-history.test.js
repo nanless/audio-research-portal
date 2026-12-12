@@ -30,7 +30,9 @@ function fixture(t) {
   fs.copyFileSync(path.join(identityTemplateRepository, 'layouts/_default/index.json'), path.join(root, 'layouts/_default/index.json'));
   fs.writeFileSync(path.join(root, 'layouts/index.html'), '{{ partial "tag_concept_counts.html" . | jsonify }}');
   fs.writeFileSync(path.join(root, 'layouts/_default/single.html'), '{{ partial "paper_tags.html" . }}');
-  for (const file of ['taxonomy-registry.json', 'taxonomy-catalog.json']) fs.copyFileSync(path.join(repository, 'data', file), path.join(root, 'data', file));
+  // Keep the historical vocabulary pair, but use the actual protocol catalogue:
+  // tag_flat_contract.html must recognize the issued compatibility header.
+  for (const file of ['taxonomy-registry.json', 'taxonomy-catalog.json', 'paperdigest-protocols.json']) fs.copyFileSync(path.join(repository, 'data', file), path.join(root, 'data', file));
   fs.writeFileSync(path.join(root, 'hugo.yaml'), 'baseURL: https://example.test/\nbuildFuture: true\ndisableKinds: [section, taxonomy, term, RSS, sitemap, robotsTXT, "404"]\noutputs:\n  home: [HTML, JSON]\nmarkup:\n  goldmark:\n    renderer:\n      unsafe: true\n');
   return root;
 }
@@ -252,6 +254,53 @@ test('actual independently replayed arXiv and conference identity batch accepts 
   assert.ok(counts.every(r => r.direct === 0 && r.sub === 0));
 });
 
+function assertIssuedRoles(index, records) {
+  const expected = new Map(records.map(record => [record.proofSha256, record]));
+  assert.equal(expected.size, records.length);
+  for (const row of index) {
+    const record = expected.get(row.tagProofSha256);
+    assert.ok(record, 'missing, duplicate or unexpected classification proof: ' + row.permalink);
+    assert.equal(row.paperId, record.paperId, row.permalink);
+    assert.equal(row.tagPageSha256, record.pageSha256, row.permalink);
+    assert.ok(row.primaryTaskId && row.primaryMethodId, row.permalink);
+    assert.equal(row.primaryTaskId, record.primaryTaskId, row.permalink);
+    assert.equal(row.primaryMethodId, record.primaryMethodId, row.permalink);
+    assert.deepEqual(row.tagConcepts, record.concepts, row.permalink);
+    expected.delete(row.tagProofSha256);
+  }
+  assert.equal(expected.size, 0);
+}
+
+// Exercise the same role lookup in the default suite, without loading thousands
+// of pages. Keep both vocabulary generations, as in the published site.
+test('历史分类须匹配登记的兼容协议，身份和原标签不能替代主角色核验', t => {
+  const root = fixture(t);
+  const history = JSON.parse(fs.readFileSync(path.join(repository, 'data/taxonomy-history.json')));
+  const [key, record] = Object.entries(history.records).find(([, r]) => r.paperId === 'arxiv:2605.12987');
+  fs.copyFileSync(path.join(repository, key), path.join(root, key));
+  for (const file of ['tag-catalog-snapshot.json', 'tag-catalog-versions.json']) {
+    fs.copyFileSync(path.join(repository, 'data', file), path.join(root, 'data', file));
+  }
+  fs.writeFileSync(path.join(root, 'data/taxonomy-history.json'), JSON.stringify({ ...history, records: { [key]: record } }));
+  const accepted = build(root);
+  assertIssuedRoles(accepted, [record]);
+  assert.equal(accepted[0].tagContract, 'paper-taxonomy-flat-tags-compat-v1');
+
+  const file = path.join(root, 'data/paperdigest-protocols.json');
+  const registry = JSON.parse(fs.readFileSync(file));
+  const family = registry.families['paper-tag-flat-tags'];
+  family.formats = family.formats.filter(format => format.tag !== accepted[0].tagContract);
+  fs.writeFileSync(file, JSON.stringify(registry));
+  const rejected = build(root);
+  assert.equal(rejected.length, 1);
+  assert.equal(rejected[0].identityStatus, 'verified');
+  assert.equal(rejected[0].tagProofSha256, record.proofSha256);
+  assert.equal(rejected[0].primaryTaskId, undefined);
+  assert.equal(rejected[0].primaryMethodId, undefined);
+  const counts = JSON.parse(fs.readFileSync(path.join(root, 'public/index.html')));
+  assert.ok(counts.length && counts.every(r => r.direct === 0 && r.sub === 0));
+});
+
 test('complete canonical supplement agrees with browser unique paper and subtree counts', { skip: !process.env.CANONICAL_HISTORY_SAMPLE }, t => {
   const root = fixture(t);
   const history = JSON.parse(fs.readFileSync(process.env.CANONICAL_HISTORY_SAMPLE));
@@ -260,7 +309,7 @@ test('complete canonical supplement agrees with browser unique paper and subtree
   const index = build(root);
   assert.equal(index.length, Object.keys(history.records).length);
   assert.ok(index.every(r => r.tagEvidenceContract === history.contract && r.identityStatus === 'verified'));
-  assert.ok(index.every(r => r.primaryTaskId && r.primaryMethodId));
+  assertIssuedRoles(index, Object.values(history.records));
   const core = require(path.join(repository, 'assets/js/tag-core'));
   const graph = core.createRegistry(JSON.parse(fs.readFileSync(path.join(root, 'data/taxonomy-registry.json'))), JSON.parse(fs.readFileSync(path.join(root, 'data/taxonomy-catalog.json'))));
   const groups = core.groupPapers(index, graph);
@@ -318,17 +367,30 @@ test('real source-only classifications use source quotes and accepted independen
   fs.writeFileSync(path.join(root, 'data/taxonomy-history.json'), JSON.stringify({ ...history, records }));
   const index = build(root);
   const accepted = index.filter(r => r.tagEvidenceContract);
+  assert.equal(index.length, Object.keys(records).length);
   assert.equal(accepted.length, Object.keys(history.records).length);
+  assertIssuedRoles(accepted, Object.keys(history.records).map(key => records[key]));
   assert.ok(accepted.every(r => r.tagEvidenceType === 'source-only-taxonomy' && r.primaryTaskId && r.primaryMethodId && r.identityStatus === 'verified'));
   assert.ok(index.filter(r => !r.tagEvidenceContract).every(r => !r.primaryTaskId && !r.primaryMethodId && !r.tagConcepts.length));
   const core = require(path.join(repository, 'assets/js/tag-core'));
   const graph = core.createRegistry(JSON.parse(fs.readFileSync(path.join(root, 'data/taxonomy-registry.json'))), JSON.parse(fs.readFileSync(path.join(root, 'data/taxonomy-catalog.json'))));
   const counts = JSON.parse(fs.readFileSync(path.join(root, 'public/index.html'))).map(r => ({ id: r.id, direct: r.direct, subtree: r.sub }));
   assert.deepEqual(counts, core.counts(core.groupPapers(index, graph), graph).concepts);
-  const outputs = fs.readdirSync(path.join(root, 'public/posts'));
-  assert.ok(outputs.some(name => /只补研究分类：依据原论文与独立审核，导读正文未重写或重新审核。/.test(fs.readFileSync(path.join(root, 'public/posts', name, 'index.html'), 'utf8'))));
-  assert.ok(outputs.some(name => /路径末项为直接分类，前面的名称表示上级方向。/.test(fs.readFileSync(path.join(root, 'public/posts', name, 'index.html'), 'utf8'))));
-  assert.ok(outputs.some(name => /封存原文来源披露在已完成分类页仍可见/.test(fs.readFileSync(path.join(root, 'public/posts', name, 'index.html'), 'utf8'))));
+  const originalHtml = fs.readFileSync(path.join(root, 'public/posts', path.basename(originalKey, '.md'), 'index.html'), 'utf8');
+  assert.match(originalHtml, /封存原文来源披露在已完成分类页仍可见/);
+  for (const row of accepted) {
+    const html = fs.readFileSync(path.join(root, 'public', row.permalink, 'index.html'), 'utf8');
+    assert.match(html, /只补研究分类：依据原论文与独立审核，导读正文未重写或重新审核。/);
+    assert.match(html, /仅展示本篇研究方向及其上级；带底色的标签为直接分类，点击名称可在论文库筛选。/);
+    assert.ok(html.includes('data-classification-presentation="hierarchy-cards-v1"'));
+    const direct = [...html.matchAll(/<li data-classification-concept="([^"]+)" data-direct-classification="true">\s*<a [^>]*href="([^"]+)"[^>]*>(.*?)<\/a>/g)];
+    assert.deepEqual(direct.map(m => m[1]).sort(), row.tagConcepts.map(c => c.id).sort(), row.permalink);
+    for (const [, id, href, label] of direct) {
+      assert.equal(href, '/papers/?concept=' + id, row.permalink);
+      if (id === row.primaryTaskId) assert.match(label, /<span class="classification-role">主任务<\/span>/);
+      if (id === row.primaryMethodId) assert.match(label, /<span class="classification-role">主方法<\/span>/);
+    }
+  }
 });
 
 // This is an actual independently accepted record. Negative copies only rehash
@@ -361,7 +423,10 @@ test('actual version-binding classification preserves paths, exact citation and 
   fs.writeFileSync(path.join(root, 'layouts/_default/single.html'), '{{ partial "paper_tags.html" . }}<pre id="citation">{{ partial "citation_source.html" . | jsonify }}</pre>');
   const index = build(root);
   const accepted = index.filter(r => r.tagEvidenceType === 'source-only-taxonomy');
+  assert.equal(index.length, mutations.length + 1);
   assert.equal(accepted.length, 1);
+  assertIssuedRoles(accepted, [original]);
+  assert.equal(index.filter(r => !r.tagEvidenceContract).length, mutations.length);
   assert.equal(accepted[0].primaryTaskId, original.primaryTaskId);
   assert.equal(accepted[0].primaryMethodId, original.primaryMethodId);
   assert.ok(index.filter(r => !r.tagEvidenceContract).every(r => !r.primaryTaskId && !r.primaryMethodId));
