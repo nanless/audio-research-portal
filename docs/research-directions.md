@@ -1,6 +1,6 @@
 # 研究方向浏览与多级筛选
 
-`/tags/` 展示研究方向及其上下级关系。点击方向名称进入论文库，点击箭头只展开下级；没有 JavaScript 时，目录也能展开阅读。方向入口使用 `/papers/?concept=method.peft`，不要求上级概念有对应的 Hugo 标签页。已有 `/tags/<名称>/` 地址仍可供历史外链访问，目录不再提供旧的扁平标签清单。
+`/tags/` 按九个维度展示研究方向。点击方向名称进入论文库，例如 `/papers/?concept=method.peft`。没有 JavaScript 时仍可展开分类并阅读静态树，已有 `/tags/<名称>/` 地址继续可用。方向查询加载词表后，箭头可切换下级显示并展示说明。
 
 ## 分类与查询
 
@@ -16,7 +16,11 @@
 
 上级方向的数量取该方向及全部下级所含论文的并集，不能直接相加下级数量。列表、方向计数和角色筛选共用 `assets/js/tag-core.js`；Hugo 统计采用相同的分类与身份规则，测试使用真实页面样本和完整语料对照。旧标签网址显示的页面数与按论文身份去重的方向数含义不同，不能相加。
 
-普通关键词搜索包含历史文章；选择研究方向后，只使用已经核验的分类。此外，八大音频专题导航（`/hubs/`，由 `scripts/build-sota-hubs.js` 预计算，覆盖 15 个重点来源/顶会统计与近 6 个月趋势）与跨论文知识图谱（`data/related-graph.json`，由 `scripts/build-related-graph.js` 预计算）同样通过 `scripts/lib/research-corpus.js` 复用这份已核验分类与身份去重口径，并严格排除暂缓展示分类（withheld）的论文。
+普通关键词可查历史文章。方向筛选、专题和推荐的范围各有不同。
+
+- **方向筛选**只使用核验后的分类。暂缓分类的导读不能凭旧关键词命中方向。
+- **八个专题**由 `scripts/build-sota-hubs.js` 逐篇检查。暂缓分类的导读不入选。其余导读先看有效概念及上级，缺少有效概念时才可按专题的旧标签匹配。命中后按身份去重。专题主按钮携带 `hub` 成员文件名，带数量的筛选链接另带 `chip`。论文库先校验文件摘要并限制导读范围，再应用其他条件。链接失效时请从专题页重新进入，或点“清除专题范围”返回全库。
+- **相关推荐**由 `scripts/build-related-graph.js` 用身份合并后的概念或旧关键词计算。零向量条目保留空列表。暂缓某篇导读的分类，不保证同一身份下其他导读的关联全部消失。
 
 ## 显示词表与历史词表
 
@@ -24,13 +28,15 @@
 
 上下级筛选、方向计数、路径显示和关键词中的上级名称使用当前目录关系。原来的上级链仍保留在分类对象中，供历史核验使用。同一论文的不同导读仍须各自满足全部筛选条件，不能把对应到当前目录的结果拼在一起。目录显示并不表示每篇历史论文都已重新进行科学分类审查。
 
-当前资源为 `tag-catalog-snapshot.json`、`tag-catalog-versions.json` 和 `tag-presentation-policy.json`。`layouts/partials/tag_display_assets.html` 通过 `protocol_header_valid.html` 校验显示资源头，同时支持现行去版本化契约（`paper-tag-catalog-snapshot` / `paper-tag-catalog-versions` 及其 `schemaFingerprint`）与历史 `-v2` 契约，并在头部缺失、指纹漂移或快照内容不一致时 fail-closed 阻断构建。显示快照与按来源 SHA 选择的原快照分开使用；版本目录保留原完整对象。旧资源和证明继续按原内容读取。
+`layouts/partials/tag_display_assets.html` 成对检查 `data/tag-catalog-snapshot.json` 和 `data/tag-catalog-versions.json`。这两份显示资源使用已登记的 `-v2` 头。模板也支持现行协议名 `paper-tag-catalog-snapshot`、`paper-tag-catalog-versions` 及对应的 `schemaFingerprint`。只有两份新文件都不存在时才选旧资源。缺一件、协议不符或当前快照内容不一致会阻断构建。展示策略由 `tag-presentation-policy.json` 单独描述。
+
+新页面用 `tag-resource-pair` 声明 `client/navigation/` 下两份带摘要的 JSON。浏览器核对路径、大小、SHA-256、协议和快照关系。方向页的静态树不依赖下载，聚焦或输入查询时加载词表，带查询参数时也可提前加载。已声明的资源损坏时不混用旧表。
 
 ## 模板与资源
 
 `tag_valid_records.html` 核验记录格式、概念 ID、分类维度、首选名称及有效状态；`tag_navigation_records.html` 在核验后返回当前目录节点；`tag_catalog_index.html` 缓存词表索引，避免为每篇论文遍历整个词表。统计先按论文分组，再累积直接方向及上级方向的集合。
 
-目录由 `layouts/_default/terms.html` 依次加载 `protocol-registry`、`tag-core` 和 `tag-browser`。脚本不能放进按 Kind 缓存的主题 footer 后再按 Type 判断，否则 tags 与 categories 可能共用错误的缓存结果。论文库由 `layouts/_default/library.html` 依次加载 `protocol-registry`、`tag-core`、`index-shard-cache`、`search-index-loader`（配合 Web Worker `search-index-worker`）、`citation-source`、`reading-export` 和 `paper-library`。所有资源保留内容指纹和完整性校验（SRI）。
+目录页依次加载 `protocol-registry`、`tag-core` 和 `tag-browser`。要保留 `layouts/_default/terms.html` 中的页面级加载顺序，避免按 Kind 缓存的页脚让标签与分类共用错误的脚本。论文库的加载顺序见 [library.html](../layouts/_default/library.html)。页面脚本使用内容指纹和完整性属性。分片解析线程与搜索线程通过带指纹的地址加载。
 
 搜索索引保留中英文检索字段，省略重复原题；上级名称和别名从共享快照读取。历史首选名称仍可检索，上级名称则使用当前目录。方向搜索没有结果时，目录仍可浏览。论文库筛选和全文关键词搜索需要 JavaScript；没有 JavaScript 时，时间归档、目录和论文原链接仍可访问。
 
@@ -38,12 +44,24 @@
 
 ## 搜索索引分片
 
-搜索索引入口使用 `paper-search-index-manifest` 合同，当前变体为 `sha-bound-ordered-shards`。`client/index.json` 是当前入口；构建同时写出的旧 `index.json` 使用历史合同名 `paper-search-index-manifest-v1`，供已发布客户端继续读取。浏览器仍可读取更早的普通数组，但只在当前入口返回 404 或 410 时回退，不能把旧入口当成当前格式。
+`client/index.json` 使用现行 `paper-search-index-manifest` 头，根目录 `index.json` 使用历史 `paper-search-index-manifest-v1` 头。构建先将兼容记录转换成旧字段，再分别分片。两套记录的字段、字节和分片边界可以不同。浏览器当前入口拒绝普通数组。配置旧入口后，只有请求当前入口返回 HTTP 404 或 410 才改读旧地址。网络失败、500、摘要错误或缺片均不能触发这种回退。
 
 `scripts/shard-search-index.js` 把原 `index.json` 数组按原记录顺序切成若干 JSON 数组。每片最多 1 MiB，最多 128 片，全部合计最多 64 MiB；单条记录连同数组括号和分隔逗号也必须放得进一片。分片编号按原顺序递增，记录不重排、不拆分；分片文件名形如 `search-index/part-0001-<sha256 前 12 位>.json`，文件名中的前缀必须与清单里的完整 SHA-256 对应。清单记录 `recordCount`、`totalBytes` 和 `shards`；每个分片记录 `url`、`bytes`、`sha256` 和 `recordCount`。
 
-浏览器 `assets/js/search-index-loader.js` 最多同时读取四片，逐片核对实际字节数、SHA-256、UTF-8 和记录数，全部通过后才接受整份索引。构建后的 `scripts/verify-build.js` 重新读取清单和每个分片：文件必须是普通文件而不是符号链接，实际字节数、SHA-256 和记录数必须与清单一致，分片之间不能有重复的 `permalink`，所有分片字节与记录数之和必须等于 `totalBytes` 和 `recordCount`。它还按分片顺序重算记录顺序的 SHA-256，要求新旧入口的页面集合和顺序一致；旧数组入口仍受 8 MiB 上限。
+`assets/js/search-index-loader.js` 最多并发读取四片，逐片检查字节数、SHA-256、UTF-8 和记录数，全部通过后才接受完整索引。浏览器入口按 64 MiB 上限读取。构建核验另将根目录 `index.json` 限制为 8 MiB，包括旧数组。`scripts/verify-build.js` 还检查普通文件、重复永久链接、总字节及记录数，并比较两套索引按顺序排列的永久链接列表摘要。
+
+## 编号检索与关键词查询
+
+在搜索页输入 `2612.13859` 可查同一编号的解读，输入 `2612.13859v1` 限定版本。`assets/js/paper-lookup.js` 把 `client/numbers/index.json` 与主清单摘要比对，只读取所需编号分片。小索引不可用时通过已校验的全库精确匹配。无该版本时不会改查相近编号。论文库直接打开仅含编号的 `?q=` 网址也可走此路径。其他筛选可能需要全库。
+
+关键词搜索并行加载索引和词表，支持工作线程时在线程中复用 Fuse，失败可回到主线程。短词先列精确名称、别名及标题词，再列模糊匹配。点击“显示更多结果”会把焦点移到新增的第一条。论文库入口保留查询词。
+
+## 离线阅读
+
+在支持服务工作线程和缓存存储的安全连接中，打开搜索页的“离线阅读”可保存搜索资源、词表和索引。在单篇页保存时，还会加入该篇正文、清单列出的本站图和附件。外部 PDF、外站图片和未保存页面不保证离线可读。浏览器清理站点存储后需要重新保存。
+
+`client/offline.json` 描述搜索资源和分组的导读文件清单。下载按文件检查长度及摘要，通过后切换活动缓存。更新失败时保留原包。可切换到上一份，也可删除本站离线包。读取时优先请求网络，只有网络请求失败才尝试缓存。在线返回 404 或 410 时不会用旧正文替代。断网时请以显示的保存时间为准，无法确认之后的撤下或修订。
 
 ## 验证
 
-在沙箱外运行 `npm test` 与 `npm run build:verify`。`npm run build` 在调用 Hugo 前依次运行 `verify-tags-v2.js`、`verify-tags-v3.js`、`verify-fullsite-tags.js`，选择每日选读封面并经共享语料生成关联图谱与 8 大专题导航；Hugo 成功后依次运行 `scripts/shard-search-index.js`、`scripts/export-desktop-details.js`、`scripts/export-resource-badges.js`、公开关联图谱导出与 `scripts/build-pagefind.js`。`npm run build:verify` 还先运行 `npm run audit:content`，并在构建后运行 `npm run verify` 核验页面、专题导航、客户端数据包与索引分片。检查上下级关系、别名、各维度组合、主要角色、不同导读隔离、论文计数、未知身份、旧标签回退及脚本顺序。浏览器还须检查实际文章、390 像素宽的手机页面、展开和筛选操作、应用与取消、刷新恢复以及页面是否溢出。
+完整检查顺序见[门户构建和核验](publishing.md#门户构建和核验)。人工验收还应检查别名、上下级、主要角色、跨导读条件隔离、未知身份和专题计数。在 390 像素宽的页面试用筛选、应用、取消、刷新和键盘翻页，检查是否溢出。保存一篇后关闭浏览器，断网重开，分别访问搜索页、已保存和未保存的文章。
