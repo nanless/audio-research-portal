@@ -72,6 +72,8 @@
 <link crossorigin="anonymous" href="{{ $stylesheet.RelPermalink }}" rel="preload stylesheet" as="style">
 {{- end }}
 
+{{- $lookup := resources.Get "js/paper-lookup.js" | fingerprint }}
+<script defer src="{{ $lookup.RelPermalink }}" integrity="{{ $lookup.Data.Integrity }}" crossorigin="anonymous"></script>
 {{- /* Search: sharded client/index.json loaded by search-index-loader; avoid unused ../index.json preload */}}
 {{- if (eq .Layout `search`) -}}
 {{- $fastsearch := resources.Get "js/fastsearch.js" | js.Build (dict "params" (dict "fuseOpts" site.Params.fuseOpts)) | resources.Minify }}

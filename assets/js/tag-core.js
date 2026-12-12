@@ -67,7 +67,36 @@
     return keys.length === Object.keys(right).filter(function (key) { return !['contract','schemaFingerprint'].includes(key); }).length
       && keys.every(function (key) { return own(right, key) && sameValue(left[key], right[key]); });
   }
-  function loadDisplayAssets(indexUrl, fetchImpl) {
+  function declaredPair() {
+    const node = root.document?.getElementById?.('tag-resource-pair');
+    return node ? JSON.parse(node.textContent) : undefined;
+  }
+  async function loadDeclaredPair(indexUrl, fetchImpl, pair) {
+    if (!Array.isArray(pair) || pair.length !== 2) throw Error('词表声明不完整');
+    const base = new URL(indexUrl);
+    base.pathname = base.pathname.replace(/(?:client\/)?index\.json$/, 'client/navigation/');
+    const values = await Promise.all(pair.map(async (ref,i) => {
+      const name = i ? 'versions' : 'snapshot';
+      const family = 'paper-tag-catalog-' + name;
+      if (!Number.isSafeInteger(ref.bytes) || ref.bytes < 1 || ref.bytes > 16*1024*1024 ||
+          !/^[a-f0-9]{64}$/.test(ref.sha256) || ref.url !== base.pathname + name + '.' + ref.sha256 + '.json') {
+        throw Error('词表路径或大小不正确');
+      }
+      const response = await fetchImpl(new URL(ref.url,base), {credentials:'same-origin',redirect:'error'});
+      if (!response.ok) throw Error('词表读取失败');
+      const bytes = await response.arrayBuffer();
+      if (bytes.byteLength !== ref.bytes) throw Error('词表长度不符');
+      const hash = new Uint8Array(await root.crypto.subtle.digest('SHA-256', bytes));
+      if (Array.from(hash,b=>b.toString(16).padStart(2,'0')).join('') !== ref.sha256) throw Error('词表摘要不符');
+      const value = JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes));
+      if (value.contract !== ref.contract || !protocols.hasValidHeader(value,family)) throw Error('词表协议错误');
+      return value;
+    }));
+    createRegistry(values[0],values[1]);
+    return {snapshot:values[0],versions:values[1]};
+  }
+  function loadDisplayAssets(indexUrl, fetchImpl, refs = declaredPair()) {
+    if (refs !== undefined) return loadDeclaredPair(indexUrl, fetchImpl, refs);
     var options = { credentials: 'same-origin', redirect: 'error' };
     var rootIndex=new URL(indexUrl);
     rootIndex.pathname=rootIndex.pathname.replace(/\/client\/index\.json$/, '/index.json');
@@ -428,6 +457,6 @@
   }
   return { contract: CONTRACT, legacyContract: LEGACY_CONTRACT, v2Contract: V2_CONTRACT, v3Contract: V3_CONTRACT, qualified1028Contract: QUALIFIED_CONTRACT, primaryRoleLabel: primaryRoleLabel, facetLabels: facetLabels, researchTypeLabels: researchTypeLabels,
     domainLabels: domainLabels, roleLabels: roleLabels, isActive: isActive, readerScopeNote: readerScopeNote,
-    createRegistry: createRegistry, buildRegistry: createRegistry, loadDisplayAssets: loadDisplayAssets, arxivBase: arxivBase,
+    createRegistry: createRegistry, buildRegistry: createRegistry, loadDisplayAssets: loadDisplayAssets, declaredPair: declaredPair, arxivBase: arxivBase,
     readTagFields: readTagFields, identity: identity, groupPapers: groupPapers, query: query, counts: counts };
 }));

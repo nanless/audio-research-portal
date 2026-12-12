@@ -6,6 +6,11 @@
 {{- $rawHubs := index hugo.Data "sota-hubs-auto" | default dict -}}
 {{- $hasLive := and (eq ($rawHubs.contract | default "") "sota-hubs-auto-v1") (eq ($rawHubs.basePath | default "") $siteBasePath) (eq (int ($rawHubs.totalN | default 0)) $catalog.totalN) (reflect.IsMap $rawHubs.hubs) -}}
 {{- $hub := cond $hasLive (index ($rawHubs.hubs | default dict) $slug | default dict) dict -}}
+{{- $scope := "" -}}
+{{- with $hub.members -}}
+  {{- $asset := resources.FromString (printf "client/hubs/%s.json" $slug) (jsonify .) | fingerprint "sha256" -}}
+  {{- $scope = path.Base $asset.RelPermalink -}}
+{{- end -}}
 {{- $feedFormats := dict
   "feeds/topic-asr.xml" "RSSTopicASR"
   "feeds/topic-tts.xml" "RSSTopicTTS"
@@ -33,8 +38,8 @@
     {{- with $hub.subtitle }}<p class="sota-hub-header__subtitle" lang="en">{{ . }}</p>{{ end }}
     <p class="sota-hub-header__desc">{{ $hub.description | default .Description }}</p>
     <div class="sota-hub-header__actions">
-      {{- if and $papersPage $hub.primaryConceptId }}
-      <a class="rw-action rw-action--primary" href="{{ printf "%s?concept=%s" $papersPage.RelPermalink ($hub.primaryConceptId | urlquery) }}">在论文库按方向筛选 →</a>
+      {{- if and $papersPage $scope }}
+      <a class="rw-action rw-action--primary" href="{{ printf "%s?hub=%s" $papersPage.RelPermalink $scope }}">在论文库按方向筛选 →</a>
       {{- else if $papersPage }}
       <a class="rw-action rw-action--primary" href="{{ $papersPage.RelPermalink }}">进入论文库浏览 →</a>
       {{- end }}
@@ -104,7 +109,7 @@
       <div class="sota-hub-chip-list">
         {{- range . }}
           {{- if $papersPage }}
-          <a class="sota-hub-chip sota-hub-chip--link" href="{{ printf "%s?concept=%s" $papersPage.RelPermalink (.id | urlquery) }}">{{ .zh }} <em>{{ .count }}</em></a>
+          <a class="sota-hub-chip sota-hub-chip--link" href="{{ printf "%s?hub=%s&chip=%s" $papersPage.RelPermalink $scope (.id | urlquery) }}">{{ .zh }} <em>{{ .count }}</em></a>
           {{- else }}
           <span class="sota-hub-chip">{{ .zh }} <em>{{ .count }}</em></span>
           {{- end }}
@@ -118,7 +123,7 @@
       <div class="sota-hub-chip-list">
         {{- range . }}
           {{- if $papersPage }}
-          <a class="sota-hub-chip sota-hub-chip--link" href="{{ printf "%s?concept=%s" $papersPage.RelPermalink (.id | urlquery) }}">{{ .zh }} <em>{{ .count }}</em></a>
+          <a class="sota-hub-chip sota-hub-chip--link" href="{{ printf "%s?hub=%s&chip=%s" $papersPage.RelPermalink $scope (.id | urlquery) }}">{{ .zh }} <em>{{ .count }}</em></a>
           {{- else }}
           <span class="sota-hub-chip">{{ .zh }} <em>{{ .count }}</em></span>
           {{- end }}

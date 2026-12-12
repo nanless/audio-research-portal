@@ -1282,6 +1282,11 @@ function loadPostFrontMatterMap(repoRoot) {
       const retractedAt = scalarFrontMatter(frontMatter, 'paper_digest_retracted_at');
       map.set(appearanceId, {
         file: full,
+        clientDeclaration: scalarFrontMatter(frontMatter, 'paper_digest_workbench_contract') === 'researcher-workbench'
+          || frontMatter.lines.some(line => line.startsWith('paper_digest_sidecars:') && line.includes('/client/papers/')),
+        declaredFiles: parseJsonFrontMatterLine(frontMatter.lines, 'paper_digest_sidecars'),
+        arxivBase: scalarFrontMatter(frontMatter, 'paper_digest_arxiv_id'),
+        conferencePaper: scalarFrontMatter(frontMatter, 'paper_digest_workbench_paper_id'),
         draft: isDraft,
         publishDate: typeof publishDateRaw === 'string' && publishDateRaw.trim() ? publishDateRaw.trim() : null,
         expiryDate: typeof expiryDateRaw === 'string' && expiryDateRaw.trim() ? expiryDateRaw.trim() : null,
@@ -2414,5 +2419,6 @@ module.exports = {
   collapseKatexToMathML,
   sanitizeArticleHtml,
   assertSafeArticleHtml,
+  loadPostFrontMatterMap,
   exportDesktopDetails
 };

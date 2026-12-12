@@ -288,8 +288,17 @@ function buildSotaHubs(repoRoot = process.cwd(), options = {}) {
     const methodCounts = new Map();
     const artifactSettingCounts = new Map();
 
-    for (const g of allGroups) {
-      if (!paperMatchesHub(g, hub, conceptSet, rootSet, legacySet)) continue;
+    const members = [];
+    const eligible = new Map();
+    for (const page of corpus.paperPages) {
+      if (!paperMatchesHub(page, hub, conceptSet, rootSet, legacySet)) continue;
+      members.push([page.relPermalink, page.validConcepts.map(c => c.id)]);
+      if (!eligible.has(page.identity)) eligible.set(page.identity, {page, identity:page.identity, concepts:new Map()});
+      const group = eligible.get(page.identity);
+      for (const concept of page.validConcepts) group.concepts.set(concept.id, concept);
+    }
+    for (const g of eligible.values()) {
+      g.validConcepts = [...g.concepts.values()];
       matched.push(g);
       const p = g.page;
       if (p.resources && p.resources.hasCode) openSourceCount += 1;
@@ -394,7 +403,7 @@ function buildSotaHubs(repoRoot = process.cwd(), options = {}) {
         subtitle: hub.subtitle,
         description: hub.description,
         primaryConceptId: hub.primaryConceptId,
-        libraryFilterUrl: `papers/?concept=${encodeURIComponent(hub.primaryConceptId)}`,
+        members,
         feedPath: hub.feedPath,
         feedLabel: hub.feedLabel,
         totalPapers: matched.length,

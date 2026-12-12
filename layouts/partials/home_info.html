@@ -22,7 +22,7 @@
     </div>
     {{- if or (gt $paperCount 0) (gt (len $editions) 0) (gt $confCount 0) }}
     <div class="edition-masthead__telemetry" aria-label="站点语料统计">
-      {{- if gt $paperCount 0 }}<span class="masthead-stat"><strong>{{ $paperCount }}</strong> 篇论文</span>{{ end }}
+      {{- if gt $paperCount 0 }}<span class="masthead-stat"><strong>{{ $paperCount }}</strong> 篇论文解读</span>{{ end }}
       {{- if gt (len $editions) 0 }}<span class="masthead-stat"><strong>{{ len $editions }}</strong> 期日报</span>{{ end }}
       {{- if gt $confCount 0 }}<span class="masthead-stat"><strong>{{ $confCount }}</strong> 届顶会</span>{{ end }}
     </div>
@@ -30,6 +30,7 @@
     <p>每日精选研究 · 逐篇深入阅读 · 国际顶会专题</p>
     {{- end }}
   </header>
+  <a class="rw-action portal-search-jump" href="#home-query">跳到论文检索</a>
   <div class="research-home-hero">
     {{- range $latest }}
     {{- $count := "" }}
@@ -89,7 +90,7 @@
         <div class="rw-eyebrow">RESEARCH WORKBENCH</div>
         <h2>找到下一篇值得细读的论文</h2>
       </div>
-      <form class="home-search" action="{{ "papers/" | relURL }}" role="search">
+      <form id="portal-search" class="home-search" action="{{ "papers/" | relURL }}" role="search">
         <label class="sr-only" for="home-query">搜索论文</label>
         <input id="home-query" type="search" name="q" placeholder="题目、arXiv / IEEE 编号" required>
         <button class="rw-action rw-action--primary" type="submit">搜索</button>

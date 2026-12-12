@@ -145,12 +145,15 @@
   }
 
   function filterEntries(entries, state) {
+    var lookup = typeof window !== 'undefined' && window.PaperLookup;
+    var exact = lookup && lookup.identifier(state.query);
     var tokens = searchText(state.query).split(/\s+/).filter(Boolean);
     var minScoreVal = state.minScore && state.minScore !== 'all' ? Number(state.minScore) : NaN;
     var hasMinScore = Number.isFinite(minScoreVal);
     var sourceFilter = state.source || 'all';
     var ossFilter = state.oss || 'all';
     return entries.filter(function (entry) {
+      if (state.members && (!state.members.has(entry.permalink) || entry.tagPublicationStatus === 'withheld')) return false;
       if (state.type !== 'all' && entry.type !== state.type) return false;
       if (state.year !== 'all' && entry.year !== state.year) return false;
       if (hasMinScore && !(entry.score >= minScoreVal)) return false;
@@ -159,6 +162,7 @@
       if (ossFilter === 'code' && !entry.hasCode) return false;
       if (ossFilter === 'demo' && !entry.hasDemo) return false;
       if (ossFilter === 'any' && !(entry.hasCode || entry.hasDemo)) return false;
+      if (exact) return lookup.matches(entry,exact);
       return tokens.every(function (token) { return entry.searchText.includes(token); });
     }).sort(function (a, b) {
       var tie = a.title.localeCompare(b.title, 'zh-CN') || a.permalink.localeCompare(b.permalink);
@@ -235,6 +239,7 @@
         return api.query(api.groupPapers([article], graph), directions, graph).length > 0;
       }) : group.articles;
       var representative = matchingArticles.slice().sort(function (a, b) { return ranks.get(a.permalink) - ranks.get(b.permalink); })[0];
+      if (!representative) return null;
       var guides = original.articles.slice().sort(function (a, b) {
         if (a.permalink === representative.permalink) return -1;
         if (b.permalink === representative.permalink) return 1;
@@ -242,7 +247,7 @@
           - (ranks.has(b.permalink) ? ranks.get(b.permalink) : Infinity) || b.date.localeCompare(a.date);
       });
       return Object.assign({}, representative, { guides: guides, paperGroup: group, rank: ranks.get(representative.permalink) });
-    });
+    }).filter(Boolean);
     if (!hasDirection) eligible.filter(function (entry) { return entry.type !== 'paper'; }).forEach(function (entry) {
       matched.push(Object.assign({}, entry, { rank: ranks.get(entry.permalink) }));
     });
@@ -450,6 +455,7 @@
 
   function writeState(push) {
     var params = new URLSearchParams();
+    for (const key of ['hub','chip']) if (scopeParams.has(key)) params.set(key,scopeParams.get(key));
     if (queryInput.value.trim()) params.set('q', queryInput.value.trim());
     if (typeSelect.value !== 'paper') params.set('type', typeSelect.value);
     if (yearSelect.value !== 'all') params.set('year', yearSelect.value);
@@ -497,7 +503,7 @@
     var meta = document.createElement('div');
     meta.className = 'library-result__meta';
     meta.textContent = [typeLabel(entry.type), entry.date, entry.task, entry.method,
-      entry.arxivId ? 'arXiv ' + entry.arxivId : ''].filter(Boolean).join(' · ');
+      entry.arxivId ? 'arXiv ' + (entry.citation?.arxivId || entry.arxivId) : ''].filter(Boolean).join(' · ');
     body.appendChild(meta);
     var venue = venueLabel(entry);
     if (venue || entry.hasCode || entry.hasDemo) {
@@ -638,6 +644,12 @@
   }
 
   function applyFilters(preservePage, push, restoring) {
+    if (window.PaperLookup && !allEntries.length && !restoring) {
+      writeState(push);
+      if (previewNumber()) return;
+      if (!loading) startLoad();
+      return;
+    }
     if (domainSelect) domainSelect.value = directions.domainScope || 'all';
     if (researchTypeSelect) researchTypeSelect.value = directions.researchType || 'all';
     var filterSummary = document.getElementById('library-filter-summary');
@@ -687,6 +699,7 @@
 
   function resultState() {
     return {
+      members: scopedMembers,
       query: queryInput.value,
       type: typeSelect.value,
       year: yearSelect.value,
@@ -978,7 +991,15 @@
   });
   var form = document.getElementById('paper-library-filters');
   if (form) form.addEventListener('submit', function (event) { event.preventDefault(); applyFilters(); });
-  window.addEventListener('popstate', function () { readState(); if (panel) panel.open = false; applyFilters(true, false, true); });
+  window.addEventListener('popstate', function () {
+    if (panel) panel.open = false;
+    if (!allEntries.length) {
+      if (!previewNumber()) startLoad();
+      return;
+    }
+    readState();
+    applyFilters(true, false, true);
+  });
 
   var selectVisible = document.getElementById('library-select-visible');
   if (selectVisible) selectVisible.addEventListener('click', function () {
@@ -1026,6 +1047,7 @@
         return fetch(url, String(url).endsWith('/taxonomy-catalog.json') ? { credentials: 'same-origin', redirect: 'error' } : options);
       });
     }
+    if (document.getElementById('tag-resource-pair')) return Promise.reject(Error('方向词表脚本未加载'));
     function readOld(filename) {
       return fetch(new URL('data/' + filename, legacyIndexUrl), filename === 'taxonomy-catalog.json'
         ? { credentials: 'same-origin', redirect: 'error' } : { credentials: 'same-origin' })
@@ -1054,6 +1076,33 @@
     });
   }
 
+  const scopeParams = new URLSearchParams(window.location.search);
+  let scopedMembers = null;
+  async function loadScope() {
+    if (!scopeParams.has('hub') && !scopeParams.has('chip')) return null;
+    const banner = document.getElementById('hub-filter');
+    const status = document.getElementById('hub-status');
+    if (banner) banner.hidden = false;
+    try {
+      const name = scopeParams.get('hub') || '';
+      const chip = scopeParams.get('chip');
+      const match = /^([a-z0-9-]+)\.([a-f0-9]{64})\.json$/.exec(name);
+      if (!match || scopeParams.getAll('hub').length !== 1 || scopeParams.getAll('chip').length > 1) throw Error();
+      const response = await fetch(new URL('client/hubs/'+name,legacyIndexUrl),{redirect:'error',credentials:'same-origin'});
+      if (!response.ok) throw Error();
+      const bytes = await response.arrayBuffer();
+      const sha = new Uint8Array(await window.crypto.subtle.digest('SHA-256',bytes));
+      if (Array.from(sha,b=>b.toString(16).padStart(2,'0')).join('') !== match[2]) throw Error();
+      const rows = JSON.parse(new TextDecoder().decode(bytes));
+      const members = new Set(rows.filter(row=>chip === null || row[1].includes(chip)).map(row=>new URL(row[0],window.location.origin).href));
+      if (!members.size) throw Error();
+      status.textContent = '当前专题 ' + match[1] + (chip ? ' · '+chip : '');
+      return members;
+    } catch (_) {
+      if (status) status.textContent = '专题链接已失效或暂时无法读取。请返回专题重新进入。';
+      return new Set();
+    }
+  }
   var loading = false;
   function startLoad() {
   if (loading) return; loading = true;
@@ -1061,9 +1110,10 @@
   renderLoadingSkeleton();
   return Promise.all([
     loadIndex(),
-    loadTagAssets(),
+    loadTagAssets(), loadScope(),
   ])
     .then(function (results) {
+      scopedMembers = results[2];
       return { items: results[0], assets: results[1] };
     })
     .then(function (payload) {
@@ -1092,15 +1142,48 @@
         seen.add(entry.permalink);
         return true;
       });
+      if (scopedMembers && (!graph || [...scopedMembers].some(url=>!seen.has(url)))) {
+        scopedMembers.clear();
+        const hubStatus = document.getElementById('hub-status');
+        if (hubStatus) hubStatus.textContent = '专题与论文库版本不同，请从专题页重新进入。';
+      }
       registryRecords = registryIndex(registry);
       groups = graph ? api.groupPapers(allEntries, graph) : [];
       while (yearSelect.options && yearSelect.options.length > 1) yearSelect.remove(1);
       populateYears();
       readState();
-      applyFilters(true);
+      applyFilters(true, false, true);
       loading = false;
     })
     .catch(function (error) { loading = false; renderLoadError(error); });
   }
-  startLoad();
+  let previewGeneration = 0;
+  function previewNumber() {
+    const generation = ++previewGeneration;
+    const requested = window.location.search;
+    const lookup = window.PaperLookup;
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get('q');
+    if (!lookup || !lookup.identifier(q) || [...params.keys()].some(k => k !== 'q')) return false;
+    queryInput.value = q;
+    resultsNode.setAttribute('aria-busy','true');
+    countNode.textContent = '正在核对论文编号…';
+    resultsNode.textContent = '';
+    lookup.find(q,indexUrl).then(rows => {
+      if (generation !== previewGeneration || allEntries.length || queryInput.value !== q || window.location.search !== requested) return;
+      resultsNode.replaceChildren();
+      resultsNode.setAttribute('aria-busy','false');
+      for (const row of rows) {
+        const link = document.createElement('a');
+        link.href = row.permalink;
+        link.className = 'post-entry';
+        link.textContent = row.arxivId + ' · ' + row.title;
+        resultsNode.appendChild(link);
+      }
+      countNode.textContent = rows.length ? '按编号找到 ' + rows.length + ' 篇解读' : '没有这个编号或版本的解读。';
+      moreButton.hidden = true;
+    }).catch(() => { if (generation === previewGeneration && queryInput.value === q && !allEntries.length) startLoad(); });
+    return true;
+  }
+  if (!previewNumber()) startLoad();
 }());

@@ -1,9 +1,11 @@
 {{- define "main" }}
+{{ partialCached "tag_asset_links.html" "global" }}
 <section class="research-library" id="paper-library" data-index-url="{{ "client/index.json" | relURL }}" data-legacy-index-url="{{ "index.json" | relURL }}">
   <header class="research-library__header">
     {{ partial "breadcrumbs.html" . }}
     <div class="rw-eyebrow">Research Library</div>
     <h1>论文库</h1>
+    <p id="hub-filter" hidden><span id="hub-status" role="status"></span> <a href="{{ "papers/" | relURL }}">清除专题范围</a></p>
     <p>检索中英文题目、arXiv ID 与摘要，按多级研究方向筛选。同一论文的已核实解读合并展示。</p>
   </header>
 

@@ -127,6 +127,7 @@ function createMiniDom(locationHref = 'https://nanless.github.io/audio-paper-dig
         this.dataset[camel] = val;
       }
     }
+    removeAttribute(k) { delete this.attributes[String(k).toLowerCase()]; }
     getAttribute(k) {
       const key = String(k).toLowerCase();
       if (Object.prototype.hasOwnProperty.call(this.attributes, key)) return this.attributes[key];
@@ -673,6 +674,11 @@ test('Track 13.4b: figure-viewer supports dark-mode theme toggle, 1x-6x wheel/pi
   assert.equal(dialog.getAttribute('aria-modal'), 'true');
   assert.equal(ctrl.state.scale, 1);
 
+  for (const [key,flag] of [['=','metaKey'], ['0','ctrlKey'], ['-','ctrlKey'], ['ArrowRight','altKey'], ['+','isComposing']]) {
+    dialog.dispatch('keydown', { key, [flag]:true, preventDefault(){ assert.fail('modified key intercepted'); } });
+    assert.equal(ctrl.state.scale,1);
+  }
+
   // Double click toggles 1x <-> 2.5x
   const stage = dialog.querySelector('.rw-lightbox__stage');
   stage.dispatch('dblclick');
@@ -771,6 +777,15 @@ test('Track 13.4b: table-workbench parses scientific cells, sorts 3-state pinnin
   assert.equal(ctrl.shell.getAttribute('data-sticky-col'), 'true');
   assert.equal(ctrl.scrollBox.getAttribute('data-scroll-left'), 'true');
   assert.equal(ctrl.scrollBox.getAttribute('data-scroll-right'), 'true');
+
+  assert.match(ctrl.scrollBox.getAttribute('aria-label'),/左右还有列/);
+  assert.equal(ctrl.scrollBox.getAttribute('tabindex'),'0');
+  ctrl.scrollBox.scrollLeft=500;
+  ctrl.updateScrollState();
+  assert.match(ctrl.scrollBox.getAttribute('aria-label'),/左侧还有列/);
+  ctrl.scrollBox.clientWidth=900;
+  ctrl.updateScrollState();
+  assert.equal(ctrl.scrollBox.getAttribute('tabindex'),null);
 
   // 3-state sort on WER column (index 1): asc -> desc -> none
   const werSortBtn = hRow.children[1].querySelector('.rw-table-sort-btn');

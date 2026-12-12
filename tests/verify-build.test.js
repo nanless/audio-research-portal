@@ -172,3 +172,94 @@ test('coverage rejects retired reading UI and scripts even outside the source to
     assert.throws(() => verifyPaperToolCoverage([file]), /浏览器阅读资料/);
   }
 });
+
+test('附件按导读地址核对，拒绝等量串页、坏声明和错版', t => {
+  const {verifySidecarBindings} = require('../scripts/verify-build');
+  const {legacySidecarBytes} = require('../assets/js/public-legacy-projection');
+  const {loadPostFrontMatterMap} = require('../scripts/export-desktop-details');
+  const fs = require('node:fs');
+  const repo = fs.realpathSync(join(__dirname,'..'));
+  const root = fs.realpathSync(mkdtempSync(join(tmpdir(), 'bound-sidecar-')));
+  t.after(() => rmSync(root,{recursive:true,force:true}));
+  const sample = [...loadPostFrontMatterMap(repo)].filter(([,fm]) => fm.arxivBase && fm.clientDeclaration && fm.arxivVersionedId && fm.declaredFiles['citation.json'].url.startsWith('/audio-research-portal/')).slice(0,2);
+  assert.equal(sample.length,2);
+  const sources = new Map(sample), rendered = new Map(), index = [];
+  for (const [key,fm] of sample) {
+    const citation = {paperKey:'arxiv:'+fm.arxivBase,arxivId:fm.arxivVersionedId};
+    const files = fm.declaredFiles;
+    rendered.set(key,{citation,files});
+    index.push({permalink:'/audio-research-portal/'+key,citation,clientSidecars:files});
+    for (const [name,ref] of Object.entries(files)) {
+      const rel = ref.url.replace('/audio-research-portal/','');
+      const bytes = fs.readFileSync(join(repo,'static',rel));
+      mkdirSync(require('node:path').dirname(join(root,rel)),{recursive:true});
+      writeFileSync(join(root,rel),bytes);
+      const file = join(root,rel.replace('client/','data/'));
+      mkdirSync(require('node:path').dirname(file),{recursive:true});
+      writeFileSync(file,name.endsWith('json') ? legacySidecarBytes(bytes,name==='citation.json'?'citation':'context') : bytes);
+    }
+  }
+  const verify = () => verifySidecarBindings(sources,rendered,index,root,repo);
+  verify();
+  const [a,b] = index;
+  a.clientSidecars = b.clientSidecars;
+  assert.throws(verify,/附件声明/);
+  a.clientSidecars = sample[0][1].declaredFiles;
+  a.citation.arxivId += 'v2';
+  assert.throws(verify,/论文版本/);
+  a.citation.arxivId = sample[0][1].arxivVersionedId;
+  const file = join(root,a.clientSidecars['citation.bib'].url.replace('/audio-research-portal/client/','data/'));
+  const canonical = file.replace('/data/papers/','/client/papers/');
+  const saved = fs.readFileSync(canonical);
+  writeFileSync(canonical,'corrupt');
+  assert.throws(verify,/当前附件/);
+  writeFileSync(canonical,saved);
+  const corrupt = fs.readFileSync(file); corrupt[0] ^= 1; writeFileSync(file,corrupt);
+  assert.throws(verify,/兼容附件/);
+  fs.unlinkSync(file);
+  assert.throws(verify,/ENOENT/);
+});
+
+test('本地图片绑定映射、尺寸与实际字节，无法解析的图不填比例', t => {
+  const root = mkdtempSync(join(tmpdir(),'figure-size-'));
+  t.after(()=>rmSync(root,{recursive:true,force:true}));
+  const url = '/images/papers/2611.12345/figure-1-0000000000000000.svg';
+  mkdirSync(join(root,'static/images/papers/2611.12345'),{recursive:true});
+  mkdirSync(join(root,'data'));
+  writeFileSync(join(root,'data/arxiv_image_map.json'),JSON.stringify({'https://arxiv.org/source.svg':url}));
+  const file = join(root,'static',url);
+  writeFileSync(file,'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 35 20"></svg>');
+  const read = ()=>require('../scripts/select-edition-feature').figureSizes(root);
+  const {figures} = read();
+  const verify = w=>require('../scripts/verify-build').verifyFigureSizes('<img src="'+url+'" width='+w+' height=20>',figures,join(root,'static'),new Set());
+  verify(35);
+  assert.throws(()=>verify(3),/尺寸/);
+  writeFileSync(file,'bad');
+  assert.throws(()=>verify(35),/摘要/);
+  assert.equal(read().skipped.unknown,1);
+});
+
+test('完整标题只对 HTML 解码一次，索引中的字面实体保持原样',t=>{
+  const {verifyTitles}=require('../scripts/verify-build');
+  const dir=mkdtempSync(join(tmpdir(),'portal-titles-'));
+  t.after(()=>rmSync(dir,{recursive:true,force:true}));
+  mkdirSync(join(dir,'posts/demo'),{recursive:true});
+  const row={title:'Children&#39;s & Audio',pageType:'paper',permalink:'/audio-research-portal/posts/demo/'};
+  writeFileSync(join(dir,'posts/demo/index.html'),'<title>Children&amp;#39;s &amp; Audio | 门户</title>');
+  verifyTitles(dir,[row],'门户');
+  assert.throws(()=>verifyTitles(dir,[{...row,title:"Children's & Audio"}],'门户'),/完整标题/);
+});
+
+test('专题按同一导读过滤，缺成员或把两个身份计作一篇都会阻断',()=>{
+  const {verifyHubCounts}=require('../scripts/verify-build');
+  const graph=require('../assets/js/tag-core').createRegistry(require('../data/tag-catalog-snapshot.json'),require('../data/tag-catalog-versions.json'));
+  const records=['one','two'].map(slug=>({pageType:'paper',title:'重复标题',permalink:'/audio-research-portal/posts/'+slug+'/'}));
+  const hub={slug:'test',totalPapers:2,members:records.map(r=>[r.permalink,['test']]),topMethods:[{id:'test',count:2}],topBenchmarksAndSettings:[]};
+  const verify=()=>verifyHubCounts({hubs:{test:hub}},records,graph);
+  verify();
+  hub.topMethods[0].count=1;
+  assert.throws(verify,/专题与论文库计数不符/);
+  hub.topMethods[0].count=2;
+  records.pop();
+  assert.throws(verify,/专题与论文库计数不符/);
+});

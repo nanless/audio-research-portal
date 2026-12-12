@@ -1,0 +1,11 @@
+{{- $assets := partialCached "tag_display_assets.html" "global" -}}
+{{- if $assets.current -}}
+  {{- $files := slice -}}
+  {{- range $name := slice "snapshot" "versions" -}}
+    {{- $value := index $assets $name -}}
+    {{- $text := jsonify $value -}}
+    {{- $asset := resources.FromString (printf "client/navigation/%s.json" $name) $text | fingerprint "sha256" -}}
+    {{- $files = $files | append (dict "url" $asset.RelPermalink "contract" $value.contract "bytes" (len $text) "sha256" (crypto.SHA256 $text)) -}}
+  {{- end -}}
+  <script type="application/json" id="tag-resource-pair">{{ $files | jsonify | safeJS }}</script>
+{{- end -}}

@@ -110,8 +110,32 @@
       heading.setAttribute('tabindex', '-1');
       heading.scrollIntoView({ block: 'start', behavior: 'auto' });
       heading.focus({ preventScroll: true });
+      showReturnLink(false);
     }
     var headingsById = new Map(headings.map(function (heading) { return [heading.id, heading]; }));
+    // A chapter fragment is portable across sessions without storing reading history.
+    var returnLink = document.getElementById('chapter-return');
+    function showReturnLink(focus) {
+      if (!returnLink) return;
+      var id;
+      try { id = decodeURIComponent(window.location.hash.slice(1)); } catch (_) { id = ''; }
+      var heading = headingsById.get(id);
+      returnLink.hidden = !heading;
+      if (!heading) return;
+      returnLink.href = '#' + encodeURIComponent(id);
+      returnLink.textContent = '继续阅读 · ' + headingLabel(heading).slice(0,24);
+      if (focus && !inClosedDisclosure(heading)) {
+        heading.setAttribute('tabindex','-1');
+        heading.focus({preventScroll:true});
+      }
+    }
+    showReturnLink(false);
+    window.addEventListener('hashchange', function () { showReturnLink(true); });
+    if (returnLink) returnLink.addEventListener('click', function (event) {
+      if (event.defaultPrevented || event.button > 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const heading = headingsById.get(decodeURIComponent(returnLink.hash.slice(1)));
+      if (heading) { event.preventDefault(); jumpTo(heading,false); }
+    });
     desktopLinks.forEach(function (link) {
       link.addEventListener('click', function (event) {
         // Keep native fragments and modified/new-tab clicks untouched unless
@@ -249,8 +273,11 @@
         link.classList.toggle('active', selected);
         if (selected) {
           link.setAttribute('aria-current', 'location');
-          if (shouldAutoScroll && desktopLinkSet.has(link) && !(tocDetails && tocDetails.open === false) && typeof link.scrollIntoView === 'function') {
-            link.scrollIntoView({ block: 'nearest' });
+          if (shouldAutoScroll && desktopLinkSet.has(link) && tocDetails && tocDetails.open && window.innerWidth > 860) {
+            const box = tocDetails.getBoundingClientRect();
+            const row = link.getBoundingClientRect();
+            if (row.top < box.top) tocDetails.scrollTop += row.top - box.top;
+            else if (row.bottom > box.bottom) tocDetails.scrollTop += row.bottom - box.bottom;
           }
         } else {
           link.removeAttribute('aria-current');

@@ -494,7 +494,7 @@ test('Deliverable 2 (Wave 14.2B): 8 verified SOTA hubs respect catalog IDs & wit
 
   const destWithAuto = path.join(workspace, 'public-with-auto');
   runHugo(repo, destWithAuto);
-  const hubCheck = verifySotaHubs(destWithAuto);
+  const hubCheck = verifySotaHubs(destWithAuto, {hubManifest: builtHubs.manifest});
   assert.equal(hubCheck.hubCount, 8);
   verifyPageNavigation(destWithAuto);
 

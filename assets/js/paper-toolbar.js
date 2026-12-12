@@ -95,7 +95,7 @@
           link.download = (id ? 'arxiv_' + id.replace(/[^a-z0-9]/g, '_') : 'paper_' + String(citationRecord && citationRecord.paperKey || 'reference').replace(/[^a-z0-9]/gi, '_')) + '.' + format;
           document.body.appendChild(link);
           link.click();
-          announce(citationRecord ? '已请求下载引用；仅包含当前有来源记录的字段，缺失信息请核对官方记录。' : '已请求浏览器下载简要引用；作者与出版日期未提供，请到 arXiv 核对补全。');
+          announce(citationRecord ? '已请求下载本页生成的简要引用。缺失信息请核对官方记录。' : '已请求浏览器下载简要引用；作者与出版日期未提供，请到 arXiv 核对补全。');
         } catch (error) {
           if (text) {
             showFallback(text);

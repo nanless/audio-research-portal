@@ -31,6 +31,12 @@
   {{- $alt = partial "plain_summary.html" $alt -}}
 {{- end -}}
 {{- $attributes := merge .Attributes (dict "alt" $alt "src" $src "title" .Title "loading" "lazy") -}}
+{{- with index hugo.Data "edition-features-auto" -}}
+  {{- $local := replaceRE "^/(audio-research-portal|audio-paper-digest-blog)/" "/" $src -}}
+  {{- with index ((index (.figureSizes | default dict) "figures") | default dict) $local -}}
+    {{- $attributes = merge $attributes (dict "width" (printf "%d" (int .width)) "height" (printf "%d" (int .height))) -}}
+  {{- end -}}
+{{- end -}}
 <img
   {{- range $k, $v := $attributes -}}
     {{- if or $v (eq $k "alt") -}}

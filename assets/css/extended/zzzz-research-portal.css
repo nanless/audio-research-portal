@@ -9,7 +9,7 @@
   --rw-border: #cdd3ce;
   --rw-brand: #315f67;
   --rw-brand-soft: #e4edeb;
-  --rw-accent: #92553f;
+  --rw-accent: #78402e;
   --rw-accent-soft: #f0e7dd;
   --rw-high: #315f67;
   --rw-focus: #326e7b;
@@ -481,7 +481,7 @@ input, select, textarea { min-width: 0; }
   .edition-masthead { padding-bottom: 20px; }
   .edition-masthead h1 { font-size: 28px; line-height: 1.5; }
   .edition-masthead .rw-eyebrow { font-size: 11px; letter-spacing: .06em; }
-  .edition-frontpage .research-home-hero { grid-template-columns: 1fr; gap: 25px; margin-top: 22px; }
+  .edition-frontpage .research-home-hero { grid-template-columns: minmax(0, 1fr); gap: 25px; margin-top: 22px; }
   .edition-focus { padding: 24px; border-radius: 3px 14px 3px 3px; }
   .edition-focus__topline time { display: none; }
   .edition-focus__date { margin-top: 20px; gap: 15px; }
@@ -563,3 +563,27 @@ input, select, textarea { min-width: 0; }
   .research-article img { filter: none !important; }
   .audio-spec-quick-bar, .implementation-specs-card, .digest-brief-card, .digest-reading-tiers, .digest-spotlight-card, .scoring-audit-card, .scoring-evidence-grid, .scoring-strengths-box, .scoring-defects-box { break-inside: avoid; }
 }
+
+/* Keep controls reachable when the viewport or text scale changes. */
+.edition-frontpage :is(.edition-focus,.edition-feature,.portal-tools,.home-search,input),
+.research-paper-header, .research-main { min-width: 0; overflow-wrap: anywhere; }
+.edition-frontpage .home-search input { max-width: 100%; }
+.edition-frontpage .edition-focus__date, .research-paper-header__actions,
+.paper-tools__primary-actions { flex-wrap: wrap; }
+.research-paper-tags > summary { cursor: pointer; padding-block: .65rem; }
+.research-version { font-size: .95rem; color: var(--rw-text); }
+.portal-search-jump { display: none; }
+@media (max-width: 860px) {
+  .edition-frontpage .portal-search-jump { display: inline-flex; margin-block: .5rem; }
+  .edition-frontpage .rw-action, .research-paper-header .rw-action, .paper-tools .paper-tool {
+    white-space: normal; max-width: 100%; overflow-wrap: anywhere; height: auto;
+  }
+}
+.main :is(a,button,summary,input,select,[tabindex]):focus-visible {
+  outline: 3px solid var(--rw-focus); outline-offset: 2px; scroll-margin-block: 5rem;
+}
+.edition-focus :focus-visible { --rw-focus: #fff; }
+
+.post-content img[width][height] { max-width: 100%; height: auto; object-fit: contain; }
+
+#chapter-return[hidden], #search-more[hidden] { display: none; }

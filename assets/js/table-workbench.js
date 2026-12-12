@@ -296,6 +296,7 @@
       bar.appendChild(hint);
       bar.appendChild(actions);
 
+      const defaultHint = hint.textContent;
       var scrollBox = doc.createElement('div');
       scrollBox.className = 'rw-table-scroll';
 
@@ -317,6 +318,16 @@
         }
         scrollBox.setAttribute('data-scroll-left', String(hasLeft));
         scrollBox.setAttribute('data-scroll-right', String(hasRight));
+        const message = hasLeft && hasRight ? '左右还有列' : hasRight ? '右侧还有列' : hasLeft ? '左侧还有列' : '';
+        const text = message ? message + '，可横向滚动' : defaultHint;
+        if (hint.textContent !== text) hint.textContent = text;
+        if (overflows) {
+          scrollBox.setAttribute('tabindex','0');
+          scrollBox.setAttribute('role','region');
+          scrollBox.setAttribute('aria-label', (table.caption?.textContent || '数据表格') + '，' + text);
+        } else {
+          for (const name of ['tabindex','role','aria-label']) scrollBox.removeAttribute(name);
+        }
         var sticky = freezable && overflows;
         if (shell.dataset) shell.dataset.stickyCol = String(sticky);
         shell.setAttribute('data-sticky-col', String(sticky));

@@ -49,7 +49,7 @@ function browserFixture(kind, items, suffix = '', fail = false, registry = null,
     add('library-sort', 'select', ['newest', 'score', 'title']);
     ['library-count', 'library-results', 'library-more', 'paper-library-filters'].forEach((id) => add(id));
   } else {
-    add('searchInput', 'input');
+    add('searchInput', 'input'); add('search-more'); add('search-library');
     parent.appendChild(add('searchResults', 'ul'));
   }
   document = {
@@ -342,4 +342,45 @@ test('无分类脚本时搜索仍保留指纹，并拒绝只通过指纹混用�
   await rejected.ready();
   assert.equal(rejected.fuseLoads.length, 0);
   assert.match(rejected.parent.textContent, /搜索暂时不可用/);
+});
+
+test('经典搜索翻页保留查询，同一结果只展示一次', async () => {
+  const browser = browserFixture('search', Array.from({length:41},(_,i)=>record(i)), '?q=Paper');
+  await browser.ready();
+  const nodes = browser.nodes;
+  assert.equal(nodes.searchResults.children.length,20);
+  assert.match(nodes['search-library'].href,/papers\/\?q=Paper/);
+  nodes['search-more'].dispatch('click');
+  nodes['search-more'].dispatch('click');
+  assert.equal(nodes['search-more'].hidden,true);
+  assert.equal(new Set(nodes.searchResults.children.map(row=>row.children.at(-1).href)).size,41);
+});
+
+test('检索线程用真实 Fuse 复用索引，先列精确缩写并忽略上一查询的翻页', async () => {
+  const messages = [];
+  let reads = 0;
+  const self = {
+    location:new URL(record().permalink), postMessage:packet=>messages.push(packet),
+    ResearchTags:{loadDisplayAssets:async()=>({}), createRegistry:()=>null},
+    ResearchSearchIndex:{load:async()=>{ reads++; return [{...record(),title:'ASR system'},{...record(1),title:'ASR'}]; }}
+  };
+  const ctx = vm.createContext(Object.assign(self,{self,params:{},fetch,URL}));
+  vm.runInContext(fs.readFileSync('themes/PaperMod/assets/js/fuse.basic.min.js','utf8'),ctx);
+  vm.runInContext(fs.readFileSync('assets/js/fastsearch.js','utf8').replace(/^import .*@params.*;\n/, ''),ctx);
+  await self.onmessage({data:{init:true,base:'/audio-paper-digest-blog/'}});
+  const send = (generation,offset)=>self.onmessage({data:{generation,query:'ASR',offset,limit:1}});
+  await send(1,0); await send(1,1); await send(2,0); await send(1,1);
+  assert.deepEqual(messages.map(m=>m.rows[0].item.title),['ASR','ASR system','ASR']);
+  assert.equal(reads,1);
+});
+
+test('失效专题不扩大为全库，同一导读须同时满足专题和分数', async () => {
+  const browser = browserFixture('library',[record()], '?hub=expired');
+  await browser.ready();
+  assert.doesNotMatch(browser.nodes['library-results'].textContent,/论文 0/);
+  const {filterEntries} = require('../assets/js/paper-library');
+  const rows = [record(0),record(1)].map((r,i)=>({...r,score:i+7,type:'paper',searchText:''}));
+  const state = {query:'',type:'paper',year:'all',members:new Set([rows[0].permalink]),minScore:'8'};
+  assert.equal(filterEntries(rows,state).length,0);
+  assert.equal(filterEntries(rows,{...state,minScore:'7'}).length,1);
 });

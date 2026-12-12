@@ -1,0 +1,10 @@
+<details data-offline-root="{{ "" | relURL }}" data-pagefind-ignore="all">
+  <summary>离线阅读</summary>
+  <p>保存全站搜索索引{{ if eq .Type "posts" }}和这篇解读、本站原图及附件{{ end }}。外链 PDF 和外站图片仍需联网。离线结果仅代表保存时的内容。</p>
+  <button type="button" class="rw-action" data-pack="save">保存或更新</button>
+  <button type="button" class="rw-action" data-pack="previous">切换到上一份</button>
+  <button type="button" class="rw-action" data-pack="delete">删除本站离线包</button>
+  <p role="status" data-pack-status></p>
+</details>
+{{ $script := resources.Get "js/offline-controls.js" | minify | fingerprint }}
+<script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}" crossorigin="anonymous"></script>

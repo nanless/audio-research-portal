@@ -67,6 +67,7 @@
     {{- else if and (eq $source.sourceKind "conference") $source.paperKey }}
     <div class="paper-tools__group"><span class="paper-tools__identifier">论文 ID <code>{{ $source.paperKey }}</code></span><button class="paper-tool paper-tool-copy" type="button" data-copy-text="{{ $source.paperKey }}" data-copy-label="论文 ID" hidden>复制 ID</button></div>
     {{- end }}
+    {{ if eq (len $clientSidecars) 4 }}<p class="paper-tools__note">下方提供兼容下载。客户端按本页声明读取四份发布原件。引用版号来自发布记录，请与原论文核对。</p>{{ end }}
     <div class="paper-tools__group" aria-label="下载引用">
       {{- if and $validWorkbench $sidecarRoot (reflect.IsMap $sidecars) }}
         {{- range $filename, $label := dict "citation.json" "Citation JSON" "citation.bib" "BibTeX" "citation.ris" "RIS" }}

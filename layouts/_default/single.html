@@ -73,6 +73,15 @@
         {{- end -}}
         {{- with $listAnchor }}<a class="rw-action rw-action--primary" href="{{ . | safeURL }}">{{ $listLabel }}</a>{{ end -}}
       {{- end -}}
+      {{- if $isPaper }}
+        {{- range findRE `(?s)<a\b[^>]*>.*?</a>` (printf "%s" .TableOfContents) }}
+          {{- if in (. | plainify) "核心摘要" }}
+            {{- with findRE `href="#[^"]+"` . 1 }}<a class="rw-action" href="{{ replaceRE `^href="([^"]+)"$` "$1" (index . 0) | safeURL }}">直达核心摘要</a>{{ end }}
+            {{- break }}
+          {{- end }}
+        {{- end }}
+      {{- end }}
+      <a class="rw-action" id="chapter-return" hidden></a>
       <a class="rw-action" href="{{ "papers/" | absURL }}">浏览论文库</a>
       {{- if $isDaily }}<a class="rw-action" href="{{ "index.xml" | absURL }}">订阅日报</a>{{ end }}
     </div>
@@ -87,7 +96,10 @@
       <p>{{ $intro | markdownify }}</p>
     </section>
     {{- end }}
-    {{- if $isPaper }}{{ partial "paper_tags.html" . }}{{ end }}
+    {{- if $isPaper }}
+      {{- with .Params.paper_digest_arxiv_versioned_id }}<p class="research-version">引用版本 {{ . }}</p>{{ end }}
+      {{- with partial "paper_tags.html" . }}<details class="research-paper-tags"><summary>研究分类</summary>{{ . }}</details>{{ end }}
+    {{- end }}
     {{- if $isDaily }}{{ partial "daily_edition_navigation.html" . }}{{ end }}
     {{- if not $isDaily }}{{ partial "conference_page_navigation.html" . }}{{ end }}
   </header>
@@ -115,7 +127,7 @@
     <div class="research-main">
       {{- if $isDaily }}{{ partial "daily_podcast_player.html" . }}{{ end }}
       {{- if or $isDaily $isConference }}{{ partial "daily_edition_tools.html" . }}{{ end }}
-      {{- if $isPaper }}{{ partial "paper_toolbar.html" . }}{{ end }}
+      {{- if $isPaper }}{{ partial "paper_toolbar.html" . }}{{ partial "offline_controls.html" . }}{{ end }}
       {{- $isHidden := (.Param "cover.hiddenInSingle") | default (.Param "cover.hidden") | default false }}
       {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $isHidden) }}
       {{- if .Content }}

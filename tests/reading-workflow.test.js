@@ -61,7 +61,7 @@ function browserFixture({ stored = true, hash = '', disabledStorage = false, cou
       setAttribute(name, value) { this.mutations++; this.attrs[name] = value; }, removeAttribute(name) { this.mutations++; delete this.attrs[name]; },
       focus() { document.activeElement = this; }, scrollIntoView() { this.scrolled = true; } };
   }
-  const nodes = Object.fromEntries(['reading-resume', 'reading-resume-note', 'reading-resume-continue', 'reading-resume-dismiss',
+  const nodes = Object.fromEntries(['chapter-return','reading-resume', 'reading-resume-note', 'reading-resume-continue', 'reading-resume-dismiss',
     'reading-chapters-trigger', 'reading-chapters-panel', 'reading-chapters-close', 'reading-chapters-links',
     'reading-chapters-search-group', 'reading-chapters-search', 'reading-chapters-clear', 'reading-chapters-empty'].map(id => [id, node(id)]));
   nodes['reading-chapters-search'].value = '';
@@ -364,4 +364,39 @@ test('boot sequence defers only on readyState === loading and mounts immediately
   assert.equal(listeners.DOMContentLoaded.opts?.once, true);
   listeners.DOMContentLoaded.fn();
   assert.equal(queriedEarly, 1);
+});
+
+test('跨章只移动宽屏目录自身，不让页面跟随目录滚动', () => {
+  for (const width of [390,860,861]) {
+    const toc = {open:true,scrollTop:0,getBoundingClientRect:()=>({top:0,bottom:100})};
+    let link;
+    const f = browserFixture({count:2,configure({node,document,headings,window}){
+      window.innerWidth=width;
+      link=node('desktop');link.hash='#'+headings[1].id;
+      link.getBoundingClientRect=()=>({top:125,bottom:150});
+      document.querySelectorAll=()=>[link];
+      const query=document.querySelector;
+      document.querySelector=q=>q.includes('details.toc')?toc:query(q);
+      headings[0].getBoundingClientRect=()=>({top:-400});
+    }});
+    f.headings[1].getBoundingClientRect=()=>({top:0});
+    f.events.scroll();
+    assert.equal(link.attrs['aria-current'],'location');
+    assert.equal(link.scrolled,undefined);
+    assert.equal(toc.scrollTop,width>860?50:0);
+  }
+});
+
+test('续读仅使用当前地址的有效章节锚点，普通跳转聚焦且不二次滚动',()=>{
+  const f=browserFixture({disabledStorage:true,hash:'#'+encodeURIComponent('第二章')});
+  const link=f.nodes['chapter-return'];
+  assert.equal(link.hidden,false);
+  assert.match(link.textContent,/第二章/);
+  f.window.location.hash='#'+encodeURIComponent('第一章');
+  f.events.hashchange();
+  assert.equal(f.document.activeElement,f.headings[0]);
+  assert.equal(f.headings[0].scrolled,undefined);
+  f.window.location.hash='#%zz';
+  f.events.hashchange();
+  assert.equal(link.hidden,true);
 });

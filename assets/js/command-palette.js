@@ -173,7 +173,7 @@
       pageType: pageType,
       score: scoreNum,
       task: String(item.task || ''),
-      arxivId: String(item.arxivId || ''),
+      arxivId: String(item.citation?.arxivId || item.arxivId || ''),
       hasCode: item.hasCode === true,
       hasDemo: item.hasDemo === true,
       haystack: haystack
@@ -562,8 +562,12 @@
         updateModeUi('输入论文标题、关键词或 arXiv ID；支持 ↑↓ 选择、Enter 打开');
         return Promise.resolve();
       }
-      function renderClientResults(queryStr) {
-        var ranked = rankClientEntries(state.clientEntries, queryStr, state.facet);
+      const lookup = win.PaperLookup;
+      const exact = lookup && lookup.identifier(query);
+      function renderClientResults(queryStr, exactEntries) {
+        var ranked = exact ? (exactEntries || state.clientEntries).filter(entry =>
+          lookup.matches(entry,exact) && matchesFacet(entry,state.facet)) :
+          rankClientEntries(state.clientEntries, queryStr, state.facet);
         var mappedClient = ranked.map(function (entry) {
           var metaParts = [
             entry.pageType === 'daily' ? '每日研究' : entry.pageType === 'conference' ? '会议专题' : '论文解读',
@@ -582,6 +586,16 @@
         });
         renderResultCards(mappedClient, splitQueryTokens(queryStr), false);
         updateModeUi('索引检索显示 ' + mappedClient.length + ' 条匹配结果');
+      }
+      if (exact) {
+        const full = () => (state.clientEntries ? Promise.resolve() : loadClientIndexFallback()).then(() => {
+          if (seq === state.searchSeq) renderClientResults(query);
+        });
+        const result = state.facet === 'all' ? lookup.find(query,new URL(indexUrl,origin),fetcher)
+          .then(rows => {
+            if (seq === state.searchSeq) renderClientResults(query,rows.map(row => normalizeClientEntry(row,origin,basePath)).filter(Boolean));
+          }).catch(full) : full();
+        return result.catch(() => { if (seq === state.searchSeq) updateModeUi('编号索引不可用，请重试'); });
       }
       return ensureSearchBackend().then(function (mode) {
         if (seq !== state.searchSeq) return;
@@ -815,7 +829,7 @@
         runSearch();
       } else {
         renderQuickCommands();
-        ensureSearchBackend().then(function () {
+        if (!win.PaperLookup) ensureSearchBackend().then(function () {
           if (state.open && (input.value.trim() || state.facet !== 'all')) {
             runSearch();
           }

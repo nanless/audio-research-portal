@@ -248,15 +248,56 @@ function verifySearchManifest(manifest, buildDir) {
     recordOrderSha256: createHash('sha256').update(JSON.stringify([...records])).digest('hex') };
 }
 
-function countDeclaredClientSidecarSources() {
-  const posts = path.join(__dirname, '..', 'content', 'posts');
-  let count = 0;
-  for (const file of walkFiles(posts)) {
-    if (!file.endsWith('.md')) continue;
-    const text = fs.readFileSync(file, 'utf8');
-    if (text.includes('paper_digest_sidecars') && text.includes('/client/papers/')) count += 1;
+// Compare the same appearance across the source, rendered toolbar and current index.
+function verifySidecarBindings(sources, rendered, records, root, repo) {
+  const { isDeepStrictEqual } = require('node:util');
+  const { legacySidecarBytes } = require('../assets/js/public-legacy-projection');
+  const indexed = new Map();
+  for (const record of records) {
+    if (!Object.hasOwn(record, 'clientSidecars')) continue;
+    const key = new URL(record.permalink, SITE_ORIGIN).pathname.slice(SITE_PREFIX.length);
+    invariant(!indexed.has(key), '重复附件页面 ' + key);
+    indexed.set(key, record);
   }
-  return count;
+  rendered = new Map(rendered);
+  for (const [key, fm] of sources) {
+    if (!fm.clientDeclaration || fm.draft) continue;
+    const item = indexed.get(key), page = rendered.get(key);
+    invariant(item && page && fm.declaredFiles, '源页、索引或网页缺少附件声明 ' + key);
+    const declared = structuredClone(fm.declaredFiles);
+    for (const file of Object.values(declared)) {
+      file.url = file.url.replace(/^\/audio-paper-digest-blog\//, SITE_PREFIX);
+    }
+    invariant(isDeepStrictEqual(page.files, declared) && isDeepStrictEqual(item.clientSidecars, declared),
+      '附件声明与原页面不符 ' + key);
+    invariant(Object.keys(declared).sort().join(',') === 'citation.bib,citation.json,citation.ris,rethink-context.json' &&
+      indexProtocols.hasValidHeader(declared['rethink-context.json'], 'paper-research-context'), '附件协议不合法 ' + key);
+    const proof = item.citation;
+    invariant(proof.paperKey === page.citation.paperKey && proof.arxivId === page.citation.arxivId &&
+      proof.pdfUrl === page.citation.pdfUrl && proof.sourceUrl === page.citation.sourceUrl, '引用来源不一致 ' + key);
+    const version = fm.arxivVersionedId === 'null' ? null : fm.arxivVersionedId;
+    const expected = fm.arxivBase ? 'arxiv:' + fm.arxivBase : fm.conferencePaper;
+    invariant(expected && proof.paperKey === expected &&
+      (!fm.arxivBase || (proof.arxivId === (version || fm.arxivBase) &&
+        (version ? version === fm.arxivBase + 'v' + fm.arxivVersion : [null,'null'].includes(fm.arxivVersion)))),
+      '论文版本或身份不一致 ' + key);
+    for (const [name,file] of Object.entries(declared)) {
+      const rel = file.url.slice(SITE_PREFIX.length);
+      invariant(file.url.startsWith(SITE_PREFIX) && /^client\/papers\/\d{4}-\d\d-\d\d\/[a-z0-9-]+\/(?:citation\.(?:json|bib|ris)|rethink-context\.json)$/.test(rel)
+        && path.basename(rel) === name, '附件路径错误 ' + key);
+      const original = path.join(fs.realpathSync(repo),'static',rel);
+      invariant(fs.realpathSync(original) === original && fs.lstatSync(original).isFile(), '附件原件路径不合法 ' + key);
+      const bytes = fs.readFileSync(original);
+      invariant(createHash('sha256').update(bytes).digest('hex') === file.sha256, '附件原件摘要不符 ' + key);
+      const published = path.join(root,rel);
+      invariant(fs.realpathSync(published) === published && fs.readFileSync(published).equals(bytes), '当前附件不符 ' + key);
+      const compat = name.endsWith('.json') ? legacySidecarBytes(bytes, name === 'citation.json' ? 'citation' : 'context') : bytes;
+      invariant(fs.readFileSync(path.join(root,rel.replace(/^client\//,'data/'))).equals(compat), '兼容附件不符 ' + key);
+    }
+    indexed.delete(key);
+    rendered.delete(key);
+  }
+  invariant(!indexed.size && !rendered.size, '网页或索引存在无来源附件声明');
 }
 
 function walkFiles(root) {
@@ -269,7 +310,7 @@ function walkFiles(root) {
   return output;
 }
 
-function verifyPaperToolCoverage(files, root) {
+function verifyPaperToolCoverage(files, root, rendered = new Map()) {
   let paperPages = 0;
   let sidecarPages = 0;
   let sourceTools = 0;
@@ -302,17 +343,20 @@ function verifyPaperToolCoverage(files, root) {
     const sidecarTag = Array.from(tools.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi))
       .find(match => attributeValue(match[0], 'class') === 'paper-tools__client-sidecars');
     if (sidecarTag) {
+      const key = path.relative(root, file).split(path.sep).join("/").slice(0, -"index.html".length);
+      invariant(!rendered.has(key), "重复页面附件 " + key);
       let sidecars;
       try { sidecars = JSON.parse(sidecarTag[1]); } catch (_) { throw new Error(`客户端声明不是有效 JSON：${file}`); }
       const names = ['citation.json', 'citation.bib', 'citation.ris', 'rethink-context.json'];
       invariant(sidecars && Object.keys(sidecars).sort().join(',') === [...names].sort().join(','),
         `客户端声明缺少四个已发布文件：${file}`);
+      rendered.set(key, {files: sidecars, citation: JSON.parse(sourceTag[1])});
       sidecarPages += 1;
       const first = sidecars['citation.json'];
       invariant(first && typeof first === 'object' && typeof first.url === 'string',
         `客户端声明缺少 citation.json 地址：${file}`);
       const clientRoot = first.url.replace(/citation\.json$/, '');
-      invariant(clientRoot.startsWith(SITE_PREFIX + 'client/papers/'),
+      invariant(clientRoot.startsWith(SITE_PREFIX) && /^client\/papers\/\d{4}-\d\d-\d\d\/[a-z0-9-]+\/$/.test(clientRoot.slice(SITE_PREFIX.length)),
         `客户端声明不在站点目录下：${file}`);
       for (const name of names) {
         const record = sidecars[name];
@@ -917,6 +961,23 @@ function verifyRelatedGraph(buildDir) {
   return { paperCount: keys.length, edgeCount: edges, bytes: st.size };
 }
 
+function verifyHubCounts(manifest,records,graph) {
+  const library = require('../assets/js/paper-library');
+  const core = require('../assets/js/tag-core');
+  const pages = records.filter(r=>r.pageType==='paper').map(row=>
+    library.normalizeEntry(row,SITE_ORIGIN,SITE_PREFIX,null,graph));
+  for (const hub of Object.values(manifest.hubs)) {
+    const links = [{id:null,count:hub.totalPapers},...hub.topMethods,...hub.topBenchmarksAndSettings];
+    for (const link of links) {
+      const members = new Set(hub.members.filter(([,ids])=>!link.id || ids.includes(link.id))
+        .map(([url])=>new URL(url,SITE_ORIGIN).href));
+      const eligible = library.filterEntries(pages,{members,query:'',year:'all',type:'paper'});
+      invariant(eligible.length === members.size && core.groupPapers(eligible,graph).length === link.count,
+        '专题与论文库计数不符 '+hub.slug+' '+(link.id || '全部'));
+    }
+  }
+}
+
 function verifySotaHubs(buildDir, options = {}) {
   const requireLive = options && options.requireLive === true;
   const root = path.resolve(buildDir);
@@ -932,6 +993,18 @@ function verifySotaHubs(buildDir, options = {}) {
   for (const slug of HUB_SLUGS) {
     const html = readRequired(path.join(hubsDir, slug, 'index.html'));
     invariant(html.includes(`sota-hub-${slug}`), `专题页 hubs/${slug}/index.html 缺少主容器`);
+    if (options.hubManifest) {
+      const hub = options.hubManifest.hubs[slug];
+      const file = html.match(/papers\/\?hub=([a-z0-9-]+\.[a-f0-9]{64}\.json)/)?.[1];
+      invariant(file && file.startsWith(slug+'.'), '专题主链接缺失 ' + slug);
+      const bytes = fs.readFileSync(path.join(root,'client/hubs',file));
+      invariant(createHash('sha256').update(bytes).digest('hex') === file.split('.')[1] &&
+        JSON.stringify(JSON.parse(bytes)) === JSON.stringify(hub.members), '专题导读集合错误 ' + slug);
+      for (const chip of [...hub.topMethods,...hub.topBenchmarksAndSettings]) {
+        invariant(html.replaceAll('&amp;', '&').includes('?hub='+file+'&chip='+encodeURIComponent(chip.id)),
+          '专题筛选链接缺失 '+slug+' '+chip.id);
+      }
+    }
     if (requireLive) {
       invariant(!html.includes('sota-hub-fallback') && html.includes('sota-hub-kpis'),
         `专题页 hubs/${slug}/index.html 缺少实时统计 KPI 或回退到了静态骨架`);
@@ -1058,15 +1131,49 @@ function verifyPagefindReadiness(homeHtml, buildDir) {
   return { pagefindBuilt, readyFlag };
 }
 
+function verifyFigureSizes(html, figures, root, checked) {
+  for (const [tag] of html.matchAll(/<img\b[^>]*>/gi)) {
+    const url = attributeValue(tag,'src').replace(/^\/(?:audio-research-portal|audio-paper-digest-blog)\//,'/');
+    if (!Object.hasOwn(figures,url)) continue;
+    const item = figures[url];
+    invariant(+attributeValue(tag,'width') === item.width && +attributeValue(tag,'height') === item.height,
+      '图片尺寸不符 ' + url);
+    if (checked.has(url)) continue;
+    const bytes = fs.readFileSync(path.join(root,url));
+    invariant(createHash('sha256').update(bytes).digest('hex') === item.sha256, '图片摘要不符 ' + url);
+    checked.add(url);
+  }
+}
+
+function verifyTitles(root, records, siteTitle) {
+  const normalize = text => text.replace(/\s+/g,' ').trim();
+  const plain = text => normalize(text.replace(/&(amp|lt|gt|quot|apos|nbsp|#\d+|#x[\da-f]+);/gi, (_,key) =>
+    key.startsWith('#') ? String.fromCodePoint(Number(key.slice(1).replace(/^x/,'0x'))) :
+      ({amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' '})[key]));
+  for (const item of records) {
+    if (!['paper','conference','daily'].includes(item.pageType)) continue;
+    const url = new URL(item.permalink,SITE_ORIGIN);
+    invariant(url.origin === SITE_ORIGIN && url.pathname.startsWith(SITE_PREFIX+'posts/'), '标题核验地址错误');
+    const html = readRequired(path.join(root,url.pathname.slice(SITE_PREFIX.length),'index.html'));
+    const actual = html.match(/<title>([^<]+)<\/title>/i)?.[1];
+    invariant(actual && plain(actual) === normalize(item.title+' | '+plain(siteTitle)), '完整标题不符 '+url.pathname);
+  }
+}
+
 function verifyBuild(buildDir) {
-  const root = path.resolve(buildDir);
+  invariant(fs.lstatSync(buildDir).isDirectory(), '构建输出必须为普通目录');
+  const root = fs.realpathSync(buildDir);
   const allFiles = walkFiles(root);
   const home = readRequired(path.join(root, 'index.html'));
+  const sizes = require('./select-edition-feature').figureSizes(path.join(__dirname,'..'));
+  const checkedFigures = new Set();
   for (const file of allFiles.filter(file => /\.(?:html|js)$/.test(file))) {
     const text = fs.readFileSync(file, 'utf8');
     invariant(!/(?:127\.0\.0\.1|localhost|\[::1\]):43128\b|data-companion-url|companionUrl|COMPANION_|pageExcerpt|npm run paper:rethink/.test(text),
       `构建产物残留已取消的本机助手依赖：${file}`);
     if (file.endsWith('.html')) {
+      const body = text.match(/<div\b[^>]*class=["']?post-content\b[^>]*>([\s\S]*?)<\/article>/i);
+      if (body) verifyFigureSizes(body[1], sizes.figures, root, checkedFigures);
       invariant(!/cdn\.jsdelivr\.net|window\.MathJax|id=["']?MathJax-script["']?|medium-zoom\.min\.js/i.test(text),
         `构建 HTML 残留外部 MathJax/medium-zoom/jsdelivr CDN：${file}`);
     }
@@ -1126,19 +1233,26 @@ function verifyBuild(buildDir) {
     invariant(!/cdn\.jsdelivr\.net|unpkg\.com|cdnjs\.cloudflare\.com/i.test(source), `播客脚本不得引用外部 CDN：${file}`);
   }
   const postFiles = allFiles.filter((file) => file.startsWith(`${path.join(root, 'posts')}${path.sep}`));
-  const paperTools = verifyPaperToolCoverage(postFiles, root);
+  const rendered = new Map();
+  const paperTools = verifyPaperToolCoverage(postFiles, root, rendered);
   const mathFallbacks = verifyMathFallbacks(postFiles, root);
   const pagefind = verifyPagefindReadiness(home, root);
-  // 模板整体失效时，声明会从所有页面一起消失，构建仍可能成功。用源 Markdown
-  // 中承诺了 /client/papers/ 附属资料的页面数做数量对账，把静默降级变成构建错误。
-  const declaredSidecarPages = countDeclaredClientSidecarSources();
-  invariant(paperTools.sidecarPages === declaredSidecarPages,
-    `客户端声明数量与源页面不一致：产物 ${paperTools.sidecarPages}，源页面 ${declaredSidecarPages}`);
+  const repo = path.resolve(__dirname, '..');
+  const sources = require('./export-desktop-details').loadPostFrontMatterMap(repo);
+  const currentRecords = clientIndex.shards.flatMap(shard => JSON.parse(fs.readFileSync(path.join(root,'client',shard.url),'utf8')));
+  verifySidecarBindings(sources, rendered, currentRecords, root, repo);
+  verifyTitles(root,currentRecords,home.match(/<title>([^<]+)<\/title>/i)[1]);
+  require('./lib/number-index').verifyNumbers(root,currentRecords);
 
   const desktopDetails = verifyDesktopDetails(root);
   const resourceBadges = verifyResourceBadges(root);
   const relatedGraph = verifyRelatedGraph(root);
-  const sotaHubs = verifySotaHubs(root, { requireLive: true });
+  const hubManifest = require('./build-sota-hubs').buildSotaHubs(repo).manifest;
+  const graph = require('../assets/js/tag-core').createRegistry(
+    JSON.parse(readRequired(path.join(repo,'data/tag-catalog-snapshot.json'))),
+    JSON.parse(readRequired(path.join(repo,'data/tag-catalog-versions.json'))));
+  verifyHubCounts(hubManifest,currentRecords,graph);
+  const sotaHubs = verifySotaHubs(root, { requireLive: true, hubManifest });
   // Ensure desktop catalog covers every non-chrome research page in client/index.json
   let expectedResearchRecords = 0;
   for (const shard of clientIndex.shards) {
@@ -1184,11 +1298,12 @@ if (require.main === module) {
 }
 
 module.exports = {
+  verifySidecarBindings,
   CURATED_FEED_FILES,
   MATH_FALLBACK_ZERO_SINCE,
   MAX_LEGACY_MATH_FALLBACKS,
   extractHead, verifyHead, verifyRss, verifyCuratedFeeds, verifySearchIndex,
   verifyPaperToolCoverage, verifyMathFallbacks, verifyPagefindReadiness,
-  verifyBuild, verifySearchManifest, verifyDesktopDetails,
-  verifyRelatedGraph, verifySotaHubs, verifyResourceBadges
+  verifyTitles, verifyFigureSizes, verifyBuild, verifySearchManifest, verifyDesktopDetails,
+  verifyRelatedGraph, verifyHubCounts, verifySotaHubs, verifyResourceBadges
 };

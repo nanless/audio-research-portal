@@ -258,9 +258,44 @@ function selectEditionFeature(root = process.cwd()) {
   manifest.editions[daily.date] = candidates[0];
   return manifest;
 }
-function writeEditionFeature(root = process.cwd()) {
+function figureSizes(root) {
+  const mapped = new Set(Object.values(imageMapOf(root) || {}).map(url =>
+    String(url).replace(/^\/(?:audio-research-portal|audio-paper-digest-blog)\//, '/')));
+  const figures = {};
+  const skipped = { unknown: 0, missingMappingTarget: 0 };
+  const base = path.join(root, 'static/images/papers');
+  if (fs.existsSync(base) && fs.realpathSync(base) === path.join(fs.realpathSync(root), 'static/images/papers')) {
+    for (const folder of fs.readdirSync(base, {withFileTypes:true})) {
+      if (!folder.isDirectory() || !/^\d{4}\.\d{4,5}$/.test(folder.name)) continue;
+      for (const name of fs.readdirSync(path.join(base, folder.name))) {
+        const url = '/images/papers/' + folder.name + '/' + name;
+        const image = localImage(root, url, folder.name, mapped.has(url));
+        mapped.delete(url);
+        if (!image) { skipped.unknown++; continue; }
+        let {width,height} = image;
+        if (name.endsWith('.svg')) {
+          const source = fs.readFileSync(path.join(root,'static',url),'utf8').match(/<svg\b[^>]*>/)?.[0] || '';
+          const w = source.match(/\swidth\s*=\s*["']([\d.]+)(?:px)?["']/);
+          const h = source.match(/\sheight\s*=\s*["']([\d.]+)(?:px)?["']/);
+          if (w && h) { width = Number(w[1]); height = Number(h[1]); }
+          if (!(width > 0 && height > 0)) { skipped.unknown++; continue; }
+          if (!Number.isInteger(width) || !Number.isInteger(height)) {
+            const scale = 10000 / Math.max(width,height);
+            width = Math.round(width*scale); height = Math.round(height*scale);
+          }
+        }
+        if (!width || !height || width > 50000 || height > 50000) { skipped.unknown++; continue; }
+        figures[url] = {width,height,sha256:image.imageSha256};
+      }
+    }
+  }
+  skipped.missingMappingTarget = mapped.size;
+  return {figures, skipped};
+}
+function writeEditionFeature(root = process.cwd(), includeFigures = false) {
   root = path.resolve(root);
   const manifest = selectEditionFeature(root);
+  if (includeFigures) manifest.figureSizes = figureSizes(root);
   const output = path.join(root, OUTPUT);
   fs.mkdirSync(path.dirname(output), { recursive: true });
   const temp = output + `.${process.pid}.${crypto.randomBytes(6).toString('hex')}.tmp`;
@@ -269,4 +304,4 @@ function writeEditionFeature(root = process.cwd()) {
   return manifest;
 }
 if (require.main === module) process.stdout.write(JSON.stringify(writeEditionFeature(process.argv[2]).selection) + '\n');
-module.exports = { CONTRACT, OUTPUT, selectEditionFeature, writeEditionFeature, membersOf, officialImage, imagesOf, isDiagram };
+module.exports = { figureSizes, CONTRACT, OUTPUT, selectEditionFeature, writeEditionFeature, membersOf, officialImage, imagesOf, isDiagram };

@@ -85,6 +85,7 @@ test('current pages declare four exact client originals while released apps keep
     assert.ok(!html.includes('href='+canonicalRoot+name),'canonical declaration cannot confuse old anchor-only apps');
   }
   assert.ok(html.includes(canonicalRoot+'rethink-context.json'));
+  assert.match(html,/兼容下载.*发布原件/);
   const invalid=renderFixture(body.replace(header.schemaFingerprint,'0'.repeat(64)));
   assert.doesNotMatch(invalid,/class=paper-tools__client-sidecars/);
   assert.ok(!invalid.includes('href='+sidecarRoot+'citation.json'));

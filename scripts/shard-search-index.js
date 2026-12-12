@@ -103,11 +103,16 @@ function shardIndex(buildDir) {
   const compatibility = require('./prepare-legacy-outputs').prepareLegacyOutputs(root, records);
   const legacy = planShards(compatibility.records,
     protocols.historicalHeader(CONTRACT, 'sha-bound-ordered-shards', null), '');
+  const numbers = require('./lib/number-index').numberFiles(records, Buffer.from(JSON.stringify(current.manifest)));
+  checkDirectory(root, 'client/numbers');
+  for (const [name,bytes] of numbers) checkFile(path.join(root,'client/numbers',name), bytes);
   preflight(root, current); preflight(root, legacy);
   invariant(fs.readFileSync(indexFile).equals(original), '待分片索引在准备期间发生变化');
   compatibility.materialize();
   writeShards(root, current); writeShards(root, legacy);
   invariant(fs.readFileSync(indexFile).equals(original), '待分片索引在保存期间发生变化');
+  checkDirectory(root, 'client/numbers', true);
+  for (const [name,bytes] of numbers) atomicWrite(path.join(root,'client/numbers',name),bytes);
   // Both manifests refer only to complete, independently checked shard sets.
   atomicWrite(path.join(root, 'client', 'index.json'), Buffer.from(JSON.stringify(current.manifest)));
   atomicWrite(indexFile, Buffer.from(JSON.stringify(legacy.manifest)));

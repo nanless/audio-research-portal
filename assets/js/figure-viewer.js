@@ -392,7 +392,10 @@
     }
 
     function handleLightboxKeydown(event) {
-      if (!state.open || !event || event._rwLightboxHandled) return;
+      if (!state.open || !event || event._rwLightboxHandled || event.defaultPrevented ||
+          event.isComposing || event.ctrlKey || event.metaKey || event.altKey || !isTopModal()) return;
+      const target = event.target;
+      if (target && (target.isContentEditable || /^(input|textarea|select)$/i.test(target.tagName))) return;
       if (event.key === 'Escape') {
         if (!isTopModal()) return;
         event._rwLightboxHandled = true;

@@ -44,8 +44,7 @@
     <noscript><p class="tag-note">未启用 JavaScript：可逐项展开目录，或用浏览器页面查找检索名称；论文库筛选需要 JavaScript，也可前往<a href="{{ "archives/" | relURL }}">时间归档</a>阅读。</p></noscript>
     {{- $tagAssets := partialCached "tag_display_assets.html" "global" }}
     {{- if $tagAssets.current }}
-    <script id="tag-catalog-data" type="application/json">{{ $registry | jsonify | safeJS }}</script>
-    <script id="tag-catalog-versions-data" type="application/json">{{ $tagAssets.versions | jsonify | safeJS }}</script>
+    {{ partialCached "tag_asset_links.html" "global" }}
     {{- else }}
     <script id="tag-snapshot-data" type="application/json">{{ $registry | jsonify | safeJS }}</script>
     {{- with $tagAssets.versions }}<script id="tag-versions-data" type="application/json">{{ . | jsonify | safeJS }}</script>{{ end }}

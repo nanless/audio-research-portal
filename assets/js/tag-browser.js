@@ -25,10 +25,45 @@
     children.hidden = !open;
     return open;
   }
-  function mount(document, core, location) {
+  function mount(document, core, location, loaded) {
     var root = document.getElementById('tag-browser');
     var newSnapshotNode = document.getElementById('tag-catalog-data');
     var newVersionsNode = document.getElementById('tag-catalog-versions-data');
+    if (root && core && !loaded && document.getElementById('tag-resource-pair')) {
+      const field = document.getElementById('tag-query');
+      const message = document.getElementById('tag-search-status');
+      let pending = false;
+      async function activate() {
+        if (pending) return;
+        pending = true;
+        try {
+          const index = new URL('../client/index.json', new URL(root.dataset.libraryUrl,location.href));
+          message.textContent = '正在核对方向词表…';
+          const pair = await core.loadDisplayAssets(index,fetch);
+          field.removeEventListener('focus',activate);
+          field.removeEventListener('input',activate);
+          mount(document, core, location, pair);
+        } catch (_) {
+          pending = false;
+          message.textContent = '方向搜索载入失败，请重新输入。仍可使用下方目录。';
+        }
+      }
+      // The static tree and its anchors must work before the first search.
+      root.querySelectorAll('.tag-facet-nav a').forEach(link => {
+        link.addEventListener('click', () => {
+          const facet = document.getElementById(link.hash.slice(1));
+          if (facet) facet.open = true;
+        });
+      });
+      field.addEventListener('focus',activate);
+      field.addEventListener('input',activate);
+      if (location.search || field.value) activate();
+      return;
+    }
+    if (loaded) {
+      newSnapshotNode = {textContent:JSON.stringify(loaded.snapshot)};
+      newVersionsNode = {textContent:JSON.stringify(loaded.versions)};
+    }
     var hasNewAssets = !!(newSnapshotNode || newVersionsNode);
     var oldSnapshotNode = document.getElementById('tag-snapshot-data');
     var oldVersionsNode = document.getElementById('tag-versions-data');
@@ -100,8 +135,8 @@
       var children = document.getElementById(button.getAttribute('aria-controls'));
       if (!children) return;
       button.hidden = false;
-      button.setAttribute('aria-expanded', 'false');
-      children.hidden = true;
+      button.setAttribute('aria-expanded', loaded ? 'true' : 'false');
+      children.hidden = !loaded;
       button.addEventListener('click', function () { toggleChildren(button, children); showConcept(button.dataset.expand); });
     });
     root.querySelectorAll('[data-concept-info]').forEach(function (link) {
@@ -145,6 +180,7 @@
       if (inputComposing || (event && event.isComposing)) return;
       runTagSearch();
     });
+    if (loaded) runTagSearch();
     var selected = new URLSearchParams(location ? location.search : '').get('concept');
     if (selected && graph.byId[selected]) showConcept(selected);
     root.classList.add('tag-browser--ready');

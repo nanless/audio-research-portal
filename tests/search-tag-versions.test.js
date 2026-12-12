@@ -41,3 +41,30 @@ test('renamed direct labels remain searchable without importing obsolete parent 
   const held = library.normalizeEntry({ ...raw, taxonomyPublicationStatus: 'withheld' }, 'https://example.test', '/blog/', current, graph);
   assert.ok(!held.searchText.includes('现目录名') && !held.searchText.includes('原分类名'));
 });
+
+test('页面声明的词表只读配套两件，不探测旧址且坏片不降级', async () => {
+  const fs = require('node:fs'), crypto = require('node:crypto');
+  const api = require('../assets/js/tag-core');
+  const files = new Map();
+  const pair = ['snapshot','versions'].map(name => {
+    const bytes = fs.readFileSync(require('node:path').join(__dirname,'../data/tag-catalog-'+name+'.json'));
+    const sha256 = crypto.createHash('sha256').update(bytes).digest('hex');
+    const url = '/test/client/navigation/'+name+'.'+sha256+'.json';
+    files.set(url,bytes);
+    return {url,bytes:bytes.length,sha256,contract:JSON.parse(bytes).contract};
+  });
+  const requests = [];
+  const read = (refs=pair) => api.loadDisplayAssets('https://example.test/test/client/index.json',async url=>{
+    requests.push(url.pathname);
+    const bytes = files.get(url.pathname);
+    return bytes ? new Response(bytes) : new Response(null,{status:404});
+  },refs);
+  const result = await read();
+  assert.equal(result.snapshot.registrySha256,result.versions.currentSha256);
+  assert.deepEqual(requests,pair.map(x=>x.url));
+  await assert.rejects(read(pair.slice(1)),/不完整/);
+  files.get(pair[1].url)[2] ^= 1;
+  await assert.rejects(read(),/摘要/);
+  files.delete(pair[0].url);
+  await assert.rejects(read(),/读取失败/);
+});
