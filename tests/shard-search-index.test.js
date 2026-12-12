@@ -161,3 +161,14 @@ test('an output directory symlink is rejected before writing outside the build r
   assert.deepEqual(fs.readFileSync(file), original);
   assert.deepEqual(fs.readdirSync(outside), []);
 });
+
+test('拒绝遗留的异版编号索引，不覆盖原表或新建分片', t => {
+  const { directory, file, original } = fixture(t, [{title:'新版本',permalink:'/posts/new/'}]);
+  const target = path.join(directory,'client/numbers/index.json');
+  fs.mkdirSync(path.dirname(target),{recursive:true});
+  fs.writeFileSync(target,'{"format":1,"buckets":{}}');
+  assert.throws(() => shardIndex(directory), /已被不同内容占用/);
+  assert.deepEqual(fs.readFileSync(file), original);
+  assert.equal(fs.readFileSync(target,'utf8'),'{"format":1,"buckets":{}}');
+  assert.equal(fs.existsSync(path.join(directory,'client/index.json')),false);
+});

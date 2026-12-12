@@ -824,6 +824,7 @@ test('tombstone lifecycle: site-removed, retracted with evidenceUrl, replaced, a
   const rebuildSearchShards = records => {
     fs.rmSync(path.join(fx.buildDir, 'client/index.json'), { force: true });
     fs.rmSync(path.join(fx.buildDir, 'client/search-index'), { recursive: true, force: true });
+    fs.rmSync(path.join(fx.buildDir, 'client/numbers'), { recursive: true, force: true });
     fs.rmSync(path.join(fx.buildDir, 'search-index'), { recursive: true, force: true });
     fs.writeFileSync(path.join(fx.buildDir, 'index.json'), JSON.stringify(records), 'utf8');
     shardIndex(fx.buildDir);
