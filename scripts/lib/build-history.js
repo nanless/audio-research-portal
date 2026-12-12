@@ -36,7 +36,8 @@ function prepare(args) {
   assert((mode === '--bootstrap' && args.length === 3) || (mode === '--previous-proof' && args.length === 5),
     '首次构建须明确指定 --bootstrap，后续构建须提供 --previous-proof 文件及可信摘要');
   const options = mode === '--previous-proof' ? previousOptions(proof,pin) : {};
-  return {dir:fs.mkdtempSync(path.join(parent,'.portal-stage-')),options,output};
+  const previous = mode === '--previous-proof' ? {proof:path.resolve(proof),pin} : null;
+  return {dir:fs.mkdtempSync(path.join(parent,'.portal-stage-')),options,output,previous};
 }
 function inventory(root, snapshotPath) {
   const snapshot = JSON.parse(fs.readFileSync(snapshotPath));
@@ -58,6 +59,10 @@ function compare(before,after) {
 function finish(stage) {
   if (!stage.output) return;
   const {dir,output,options} = stage;
+  // Building a large site leaves a long interval between approval and cutover.
+  // Recheck the original receipt and all referenced bytes before reading them again.
+  const checked = stage.previous ? previousOptions(stage.previous.proof, stage.previous.pin) : {};
+  assert.deepEqual(options, checked, '前版参数在构建期间变化');
   require('../verify-build').verifyBuild(dir);
   const current = JSON.parse(fs.readFileSync(path.join(dir,'client/details/manifest.json')));
   const before = options.previousBuildDir ? inventory(options.previousBuildDir,options.previousSnapshotPath)

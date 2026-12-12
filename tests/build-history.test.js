@@ -85,6 +85,18 @@ test('隔离导出三版，验证前版凭证、正文换版、撤下与恢复',
   assert.equal(a.revision(3),b.revision(3));
   assert.equal(b.snapshot.tombstoneCount,1);
   assert.equal(c.snapshot.tombstoneCount,0);
+  // A checked directory or receipt may change while Hugo runs.
+  const output=path.join(root,'new-release');
+  const args=['--output',output,'--previous-proof',a.proof,a.pin];
+  const first=prepare(args);
+  const receipt=fs.readFileSync(a.proof);
+  write(a.proof,Buffer.concat([receipt,Buffer.from(' ')]));
+  assert.throws(()=>finish(first),/凭证摘要/);
+  assert(!fs.existsSync(output));
+  write(a.proof,receipt);
+  const second=prepare(args);
   write(path.join(a.dir,a.snapshot.catalogShards[0].url),'[]');
+  assert.throws(()=>finish(second),/SHA|字节/);
+  assert(!fs.existsSync(output));
   assert.throws(()=>previousOptions(a.proof,a.pin),/SHA|字节/);
 });
