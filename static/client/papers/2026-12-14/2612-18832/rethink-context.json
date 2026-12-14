@@ -1,0 +1,158 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.18832v1",
+  "abstract": "An utterance can reproduce the intended words and speaker identity yet sound unnatural. We present VoiceJudge, a family of audio-only reward models for nine perceptual dimensions of Chinese synthesized speech. We construct 90,667 unique audio pairs by comparing candidates generated for the same text and reference voice, both within and across synthesis systems. Each model learns a dimension-specific scalar reward from pairwise preferences. On 3,256 internal naturalness comparisons, VoiceJudge agrees with listeners on 67.35\\% of pairs, with higher accuracy across systems (76.40\\%) than within a system (55.80\\%). On 158 external pairs, it predicts 94 preferences correctly (59.49\\%), compared with 91 for SpeechJudge-GRM, and selects the same utterance on every input-order reversal. In an A/B naturalness test on Qwen3-TTS, the mean listener preference for the model trained with VoiceJudge-guided group relative policy optimization was 59.2\\%, with stronger preferences on difficult phrasing and narrative material. Our model will be open-sourced.",
+  "abstractSha256": "3fc956ef9e194bc39bcdfe1a54e3ec37721d26c4f8a89de8b5d67b6993a0faa6",
+  "arxivId": "2612.18832",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.18832v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "偏好优化",
+    "primaryTask": "语音质量评估",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-quality",
+          "label": "语音质量评估"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-synthesis",
+          "label": "语音合成"
+        },
+        {
+          "facet": "method",
+          "id": "method.preference-optimization",
+          "label": "偏好优化"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "偏好优化",
+      "primaryMethodId": "method.preference-optimization",
+      "primaryTask": "语音质量评估",
+      "primaryTaskId": "task.speech-quality",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Audio, Speech and Language Processing Group"
+      ],
+      "name": "Jingbin Hu"
+    },
+    {
+      "affiliations": [
+        "Audio, Speech and Language Processing Group"
+      ],
+      "name": "Wenkang Hou"
+    },
+    {
+      "affiliations": [
+        "Audio, Speech and Language Processing Group"
+      ],
+      "name": "Jianguo Zheng"
+    },
+    {
+      "affiliations": [
+        "Audio, Speech and Language Processing Group"
+      ],
+      "name": "Haoyu Zhang"
+    },
+    {
+      "affiliations": [
+        "Audio, Speech and Language Processing Group"
+      ],
+      "name": "Qirui Zhan"
+    },
+    {
+      "affiliations": [
+        "Audio, Speech and Language Processing Group"
+      ],
+      "name": "Xiaming Ren"
+    },
+    {
+      "affiliations": [
+        "Audio, Speech and Language Processing Group"
+      ],
+      "name": "Zihang Yang"
+    },
+    {
+      "affiliations": [
+        "Audio, Speech and Language Processing Group"
+      ],
+      "name": "Shengming Ling"
+    },
+    {
+      "affiliations": [
+        "Yutu Zhineng"
+      ],
+      "name": "Bengu Wu"
+    },
+    {
+      "affiliations": [
+        "Yutu Zhineng"
+      ],
+      "name": "Guirong Chang"
+    },
+    {
+      "affiliations": [
+        "Yutu Zhineng"
+      ],
+      "name": "Yingying Sun"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Pimei Technology Co., Ltd."
+      ],
+      "name": "Yunxiang Chen"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Pimei Technology Co., Ltd."
+      ],
+      "name": "Houdun Liu"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Pimei Technology Co., Ltd."
+      ],
+      "name": "Su Feng"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing, China",
+        "School of Intelligence Science and Technology, Nanjing University, Suzhou, China"
+      ],
+      "name": "Liumeng Xue"
+    },
+    {
+      "affiliations": [
+        "Audio, Speech and Language Processing Group"
+      ],
+      "name": "Lei Xie"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对中文合成语音的九维偏好数据与独立打分奖励，跨系统判别可达 76.40%，同系统仅 55.80%，外部 158 对中以 94 对正确领先并保持顺序不变，而在线优化后听众偏好为 59.2%。",
+  "originalTitle": "VoiceJudge: Human-Aligned Reward Models for Multidimensional Speech Evaluation and Post-Training",
+  "pdfUrl": "https://arxiv.org/pdf/2612.18832v1.pdf",
+  "readerTitle": "同一句话两种念法，听众为何偏爱其一",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

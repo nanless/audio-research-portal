@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.18140v1",
+  "abstract": "Conventional microphone array processing assumes a fixed sensor configuration and improves signal acquisition primarily by optimizing beamforming coefficients. In embodied perception, the observations of a mobile array depend on its pose. Changing the pose alters the relative contributions of direct sound, reverberation, and spatial interference in the recorded signals. Array pose therefore constitutes an important yet underexplored control variable for target speech extraction (TSE) in robotic auditory scenarios. In this paper, we define the active listening task as controlling the pose of a microphone array to acquire observations that improve target speech extraction. We formulate this task as a causal sequential decision process and introduce a novel reinforcement learning framework termed Active Listening Proximal Policy Optimization (AL-PPO). At each step, the robot records a multichannel audio window at its current pose, uses a fixed beamformer to construct part of its observation, and selects a discrete action based on its observation history. At each step, the robot records an audio window at its current pose, constructs an observation using the fixed beamformer, and selects a discrete motion action based on a novel multi-window mean quality reward mechanism. AL-PPO is trained in two stages through expert-guided behavior cloning followed by PPO fine-tuning. Under the same recording budget, the learned policy consistently achieves higher target speech quality than static-array baselines. These results establish physical motion as a complementary control mechanism for target speaker extraction, providing a solid foundation for active listening in embodied acoustic systems.",
+  "abstractSha256": "ace70f9b06995bab273b95b79371a92d8d5e150531626e87353a6354c6cc9b6f",
+  "arxivId": "2612.18140",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.18140v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "强化学习",
+    "primaryTask": "目标说话人提取",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.target-speaker",
+          "label": "目标说话人提取"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.microphone-array",
+          "label": "麦克风阵列"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "强化学习",
+      "primaryMethodId": "method.reinforcement",
+      "primaryTask": "目标说话人提取",
+      "primaryTaskId": "task.target-speaker",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Wuhan University"
+      ],
+      "name": "Yuanhang Qian"
+    },
+    {
+      "affiliations": [
+        "Wuhan University"
+      ],
+      "name": "Hanchen Pei"
+    },
+    {
+      "affiliations": [
+        "Wuhan University"
+      ],
+      "name": "Hao Zhang"
+    },
+    {
+      "affiliations": [
+        "Wuhan University"
+      ],
+      "name": "Gongping Huang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "把麦克风阵列位姿当作控制量，在相同录制预算下靠移动获得更清晰的目标语音，代价是更多步数与碰撞风险约束。",
+  "originalTitle": "Active Listening: Learning to Move for Embodied Target Speech Extraction",
+  "pdfUrl": "https://arxiv.org/pdf/2612.18140v1.pdf",
+  "readerTitle": "靠移动找好位置的主动聆听目标语音抽取",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

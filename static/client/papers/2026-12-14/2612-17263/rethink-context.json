@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.17263v1",
+  "abstract": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the listener. Existing methods tackle pieces of this problem in isolation, focusing on RIR estimation, audio source separation, or dereverberation, typically under single-source assumptions. We instead pose it as a single inverse problem and present ASCEND, a diffusion-based framework that recovers all components jointly. Our key idea is that a correct decomposition, when re-rendered through the known acoustic forward model, must reproduce the input mixture. We turn this into an inference-time signal via consistency-guided sampling for both diffusion and flow matching: at every sampling step, we re-render the current estimates, measure the mismatch with the input, and use its gradient to guide sampling. We use a transformer model with attention that operates both within and across audio source streams. On large-scale simulated benchmarks, ASCEND outperforms task-specific baselines on RIR estimation and dry-source extraction, with gains that transfer zero-shot to real-world recordings.",
+  "abstractSha256": "96028aa0956b2ba27a36db3d06248345642f23e225d22b820cb5636ecc0c42af",
+  "arxivId": "2612.17263",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.17263v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "房间脉冲响应估计",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.rir-estimation",
+          "label": "房间脉冲响应估计"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-separation",
+          "label": "音频分离"
+        },
+        {
+          "facet": "task",
+          "id": "task.dereverberation",
+          "label": "去混响"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "扩散模型",
+      "primaryMethodId": "method.diffusion",
+      "primaryTask": "房间脉冲响应估计",
+      "primaryTaskId": "task.rir-estimation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Pennsylvania"
+      ],
+      "name": "Yiduo Hao"
+    },
+    {
+      "affiliations": [
+        "University of Pennsylvania"
+      ],
+      "name": "Zitong Lan"
+    },
+    {
+      "affiliations": [
+        "University of Pennsylvania"
+      ],
+      "name": "Mingmin Zhao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "逆声学把多源房间脉冲响应估计、声音分离与去混响统一为已知正向模型的逆问题，ASCEND 以条件扩散先验加一致性引导采样实现联合分解，在大规模仿真上全面优于级联基线并零样本迁移至真实房间，代价是 50 步迭代采样与线性时不变等强假设。",
+  "originalTitle": "Learning Acoustic Scene Decomposition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.17263v1.pdf",
+  "readerTitle": "单通道混响混合的联合分解：干声、房间脉冲响应与环境声的一次看清",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

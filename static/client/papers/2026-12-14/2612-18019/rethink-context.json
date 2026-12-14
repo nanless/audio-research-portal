@@ -1,0 +1,99 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.18019v1",
+  "abstract": "In noisy-reverberant conditions with multiple concurrent speakers, multi-channel target speaker extraction (MC-TSE) can be designed to enable a selective hearing experience on hearable devices by extracting, in real time, the speech of a targeted speaker the wearer wants to hear. On hearables, this is a challenging task as they are edge devices with limited computing capabilities. In addition, existing TSE systems are typically conditioned on a speaker embedding extracted from a pre-recorded enrollment utterance of the target speaker, requiring the target speaker to provide a reference utterance beforehand. On hearables, such an enrollment procedure can be inconvenient for everyday use, as the wearer, in an environment with multiple speakers, may want to hear a speaker currently active, but not enrolled beforehand. In this context, we propose a real-time, ultra-low-complexity MC-TSE system that enables online target speaker enrollment during natural conversation in noisy-reverberant, multi-speaker conditions, a paradigm we refer to as seamless speaker enrollment. Specifically, an enrollment network exploits spatial cues to enhance a target speaker located within a $\\pm30^\\circ$ range surrounding the frontal direction while suppressing interferences outside, and simultaneously computes a frequency-aware speaker embedding from the enhanced target speech in a causal, streaming manner. This embedding is then used to condition a causal, lightweight TSE network. The enrollment network has only $0.12$ M parameters and a computational cost of 1.05 GMACs/s, while the streaming TSE network requires 0.11 M parameters and 0.94 GMACs/s. Evaluation results on real-recorded noisy-reverberant multi-speaker mixtures show strong performance. Deployment on a hearable prototype further confirms the effectiveness.",
+  "abstractSha256": "78acd197c2a0a4040b2ae6b782002aefbc3ec939abcceac1021fd16fe10eee6f",
+  "arxivId": "2612.18019",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.18019v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "RNN",
+    "primaryTask": "目标说话人提取",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.target-speaker",
+          "label": "目标说话人提取"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-enhancement",
+          "label": "语音增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.rnn",
+          "label": "RNN"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "RNN",
+      "primaryMethodId": "method.rnn",
+      "primaryTask": "目标说话人提取",
+      "primaryTaskId": "task.target-speaker",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Southern University of Science and Technology, Shenzhen, China"
+      ],
+      "name": "Tongtao Ling"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Southern University of Science and Technology, Shenzhen, China",
+        "College of Computer Science, Inner Mongolia University, Hohhot, China"
+      ],
+      "name": "Pengjie Shen"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Southern University of Science and Technology, Shenzhen, China"
+      ],
+      "name": "Shulin He"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Southern University of Science and Technology, Shenzhen, China"
+      ],
+      "name": "Yuxuan Ma"
+    },
+    {
+      "affiliations": [
+        "Institute of Media Technology and Experience Design, Huawei, Shenzhen, China"
+      ],
+      "name": "Yue Qiao"
+    },
+    {
+      "affiliations": [
+        "Institute of Media Technology and Experience Design, Huawei, Shenzhen, China"
+      ],
+      "name": "Fan Fan"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Southern University of Science and Technology, Shenzhen, China"
+      ],
+      "name": "Zhong-Qiu Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以正面 ±30° 短时交互完成因果注册与频率感知嵌入，在约 1.0 GMACs／s 量级上实现可部署的多通道目标提取与目标缺席抑制。",
+  "originalTitle": "Low-Complexity Multi-Channel Target Speaker Extraction on Hearables with Seamless Speaker Enrollment",
+  "pdfUrl": "https://arxiv.org/pdf/2612.18019v1.pdf",
+  "readerTitle": "无预录语音的助听目标说话人提取与无缝注册",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

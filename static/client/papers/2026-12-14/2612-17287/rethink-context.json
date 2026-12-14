@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.17287v1",
+  "abstract": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-error. We tackle this bottleneck by introducing \\textit{A}gentic ASR \\textit{T}uning for Research \\textit{LA}bor \\textit{S}caling (\\textit{ATLAS}), an open-source agent workflow built on ESPnet3 that automates iterative experimentation. Given a natural-language objective and an initial recipe, ATLAS executes experiments and accumulates empirical knowledge to guide subsequent decisions. We evaluate ATLAS in two complementary settings: low-resource ASR tasks on seven languages for assessing the agent's capability to autonomously adapt systems, and the 100-hour subset of LibriSpeech as a controlled setting for analyzing compute and research labor efficiency. We compare against Optuna, a standard hyperparameter-optimization framework, zero-shot multilingual ASR baselines and expert human tuning in terms of ASR performance. Results suggest that autonomous agents can reduce manual trial-and-error in low-resource ASR, approaching strong non-agent performance on most languages while requiring substantially less human effort.",
+  "abstractSha256": "e963f638ef5caa19ddb119e60895baa701b01a18e236b944ddae7bb3a693ecc2",
+  "arxivId": "2612.17287",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.17287v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.tool-augmentation",
+          "label": "工具增强与约束解码"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "工具增强与约束解码",
+      "primaryMethodId": "method.tool-augmentation",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Language Technologies Institute, Carnegie Mellon University, Pittsburgh, USA"
+      ],
+      "name": "Masao Someki"
+    },
+    {
+      "affiliations": [
+        "Language Technologies Institute, Carnegie Mellon University, Pittsburgh, USA"
+      ],
+      "name": "Samuele Cornell"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, National Yang Ming Chiao Tung University, Hsinchu, Taiwan"
+      ],
+      "name": "Kuang-Da Wang"
+    },
+    {
+      "affiliations": [
+        "Language Technologies Institute, Carnegie Mellon University, Pittsburgh, USA"
+      ],
+      "name": "Shinji Watanabe"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "ATLAS 把自然语言目标转成 ESPnet3 配方试验并累积经验，在 7 种低资源语言上接近强非智能体结果，在 LibriSpeech 100 小时上揭示早停省 GPU 却增加大模型开销的权衡。",
+  "originalTitle": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+  "pdfUrl": "https://arxiv.org/pdf/2612.17287v1.pdf",
+  "readerTitle": "ATLAS：让智能体替人做低资源语音识别的反复试验",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

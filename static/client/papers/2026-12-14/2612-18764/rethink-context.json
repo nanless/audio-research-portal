@@ -1,0 +1,62 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.18764v1",
+  "abstract": "Continuous streaming keyword spotting (KWS) and full-duplex barge-in on IoT microcontrollers remain challenging despite strong offline accuracy when long-context models spill into non-cacheable external PSRAM inside sealed enclosures. To resolve cross-layer latency and echo bottlenecks without a neural processing unit (NPU), we present a tri-layer algorithm-architecture-front-end co-design evaluated across public benchmarks, three ARM Cortex-M33 BK7258 boards in two enclosures, and bit-exact Cortex-M33 QEMU emulation. We combine causal eight-frame block-max binary Kullback-Leibler distillation with negative clamping (12.5->100 Hz, 40K multiscale temporal convolution), a bitmasked ring with ARMv8-M INT8 SIMD packing state into SRAM (weights in XIP Flash), and state-gated raw-mic routing isolating standby KWS from nonlinear echo cancellation, bounded gain control, and full per-turn state reset. Experimental results show causal INT8 quantization-aware training (3.83 MMAC/s) leads 5.43-21.02x-heavier causal baselines on Google Speech Commands v2 Official 11K (94.27%) while trading 0.40 pp on balanced GSC-12 (94.72%) and 2.33 pp at 0 dB (70.94%), achieves 17.44% per-keyword false rejection at 1.0 FA/h/kw under causal MA(7) (41.10% raw / 40.03% MA(7) at 10-head 0.10 FA/h/kw), and attains 1.57 FA/h across 354 human speakers. On Cortex-M33 QEMU, INT8 SIMD cuts instructions 4.13-fold (QEMU-estimated 3.13 cycles/MAC, 0.50 ms/20 ms at CPI=1.2) in 22.74 KiB SRAM with zero KWS state-cache PSRAM traffic; live boards run overflow-free under lightweight AP (3.024 h, 23 boots, <1.00 ovf/h, RTF 0.696-0.730) and heavy WebRTC+Silero AP (1,153 steady / 1,489 cumulative 20 ms packets, RTF 0.900), and Stage B QEMU gain reset reaches 48.02 dB echo cancellation. These invariants enable reproducible voice interaction on non-NPU microcontrollers.",
+  "abstractSha256": "f5d3f7175b8047977b4225c92cf0982bde8f6ad8105d1f00927c2aed2c45526b",
+  "arxivId": "2612.18764",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.18764v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "关键词检测",
+    "rankBucket": "前25%",
+    "score": 7.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.keyword-detection",
+          "label": "关键词检测"
+        },
+        {
+          "facet": "task",
+          "id": "task.echo-cancellation",
+          "label": "回声消除"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.quantization",
+          "label": "模型量化"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "关键词检测",
+      "primaryTaskId": "task.keyword-detection",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yanbo Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对无加速器微控制器在密封腔与不可缓存外存下的唤醒与打断耦合失效，论文以因果蒸馏加位掩码环加双路径前端实现零前视与片上驻留，并在公开集加 354 人真人语音加三板实测中以 94.27% 与 1.57 FA/h 为最强收益，同时付出 0.40 个百分点与 2.33 个百分点等局部代价。",
+  "originalTitle": "Algorithm-Architecture-Front-End Co-Design for Streaming Keyword Spotting and Barge-In on Non-Cacheable-Memory IoT Microcontrollers",
+  "pdfUrl": "https://arxiv.org/pdf/2612.18764v1.pdf",
+  "readerTitle": "不可缓存内存芯片上的流式唤醒与打断三层协同设计",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

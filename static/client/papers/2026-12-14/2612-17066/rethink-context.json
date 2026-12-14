@@ -1,0 +1,96 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.17066v1",
+  "abstract": "Target-speaker automatic speech recognition (TS-ASR) requires a model to identify a designated speaker and recognize their speech within an acoustic mixture. Adapting speech foundation models (SFMs) for TS-ASR has largely focused on designing intricate conditioning modules, while overlooking a fundamental question: what makes a pretrained SFM inherently suitable for TS-ASR? To investigate this, we propose FAME (Foundation model Adaptation for Enrollment-Mixture Encoding), a straightforward and effective framework for adapting an SFM to produce target-speaker-conditioned representations for transcription by a frozen large language model decoder. Its core mechanism, Prefix-based Enrollment-Mixture Attention (PEMA), prepends enrollment frames to mixture frames and repurposes the pretrained self-attention layers for bidirectional cross-sequence interaction, leveraging pretrained speech modeling capabilities without introducing any new parameters. We systematically compare four speech foundation models across acoustically self-supervised (HuBERT, WavLM) and text-supervised (Whisper, AuT) paradigms. Notably, WavLM consistently outperforms the other backbones--including Whisper--under different conditioning methods. Probing and adaptation experiments further show that frozen representations perform poorly, highlighting the importance of adapting pretrained speech modeling capabilities to the target task. We also introduce a transcript-based speaker error rate (SER) to complement word error rate (WER) in assessing target-speaker selection. On LibriMix and LibriSpeechMix, FAME-WavLM achieves an overall WER of 4.64% and SER of 0.45%, with the lowest WER across all six test conditions among the evaluated systems. Further evaluation on AMI-SDM and NOTSOFAR-1 demonstrates competitive performance on real-world meeting transcription.",
+  "abstractSha256": "45dace378b1c3d9e1787d76c8c933dac59bbae587ee446cf49ab89f27066d88f",
+  "arxivId": "2612.17066",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.17066v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "目标说话人提取",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.target-speaker",
+          "label": "目标说话人提取"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.llm",
+          "label": "大语言模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "目标说话人提取",
+      "primaryTaskId": "task.target-speaker",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing 210093, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100190, China"
+      ],
+      "name": "Yushi Wang"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing 210093, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100190, China"
+      ],
+      "name": "Xiaobin Rong"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing 210093, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100190, China"
+      ],
+      "name": "Zeyan Song"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing 210093, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100190, China"
+      ],
+      "name": "Jun Gao"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing 210093, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100190, China"
+      ],
+      "name": "Jing Lu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "用前缀拼接复用预训练自注意力做目标说话人编码，比较四种语音基础模型，解释冻结表征不足与解冻适配的关键证据和代价。",
+  "originalTitle": "Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention",
+  "pdfUrl": "https://arxiv.org/pdf/2612.17066v1.pdf",
+  "readerTitle": "注册语音作前缀的目标说话人识别转写如何复用语音基础模型",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

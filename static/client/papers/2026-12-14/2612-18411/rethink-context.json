@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.18411v1",
+  "abstract": "As audio-language models move from classification toward open-ended clinical text generation, reliability becomes central: a system must not only produce an answer, but also judge whether that answer can be trusted. We study this in medical auscultation, where the question is not if the output is uncertain but where reliability breaks down. A fluent response may fail because the recording is unusable, because the model ignores the audio, or because the generation is genuinely uncertain. These three failure modes have distinct origins, they are not interchangeable, and, crucially, they are not equally visible to output confidence. We introduce AuscultSafe, a selective-prediction framework that estimates response-level correctness by combining input-anomaly, audio-grounding, and output-uncertainty signals through task-specific calibration, together with AuscultSafe-Bench, a reliability-focused protocol spanning coverage--accuracy trade-offs, calibration, error detection, task-wise reliability, and robustness to corrupted or out-of-distribution audio. AuscultSafe raises accepted-case accuracy from $39.56\\%$ to $53.44\\%$ as coverage decreases and yields better-calibrated, more discriminative reliability estimates than output-only baselines, with consistent gains across medical and general-purpose models. Crucially, input-level failures prove nearly invisible to output-side uncertainty. Reliability in medical audio-language generation is therefore better modeled as a multi-level property of input, grounding, and output than as output confidence alone. Code: https://github.com/mtilerisoy/AuscultSafe",
+  "abstractSha256": "1d107df0f18942eb9eb23d524c1eaf91a32bad68cedbfb1b4fd51fea8e4ac9a4",
+  "arxivId": "2612.18411",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.18411v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "不确定性估计与校准",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-question-answering",
+          "label": "音频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.uncertainty-estimation",
+          "label": "不确定性估计与校准"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "application",
+          "id": "application.medical",
+          "label": "医疗音频"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.biosignal",
+          "label": "生理信号"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "不确定性估计与校准",
+      "primaryMethodId": "method.uncertainty-estimation",
+      "primaryTask": "音频问答",
+      "primaryTaskId": "task.audio-question-answering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Eindhoven University of Technology, Eindhoven, The Netherlands"
+      ],
+      "name": "Mustafa Talha İlerisoy"
+    },
+    {
+      "affiliations": [
+        "Eindhoven University of Technology, Eindhoven, The Netherlands"
+      ],
+      "name": "Tsai-Ning Wang"
+    },
+    {
+      "affiliations": [
+        "Eindhoven University of Technology, Eindhoven, The Netherlands"
+      ],
+      "name": "Mathias Funk"
+    },
+    {
+      "affiliations": [
+        "Eindhoven University of Technology, Eindhoven, The Netherlands"
+      ],
+      "name": "Mykola Pechenizkiy"
+    },
+    {
+      "affiliations": [
+        "Eindhoven University of Technology, Eindhoven, The Netherlands"
+      ],
+      "name": "Aaqib Saeed"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "把可靠性拆为输入可用、音频使用与输出稳定三处，用任务校准融合为保留分数，覆盖率减半时接受准确率从 39.56% 升至 53.44%，而输入失效几乎无法从输出自信度看出。",
+  "originalTitle": "AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.18411v1.pdf",
+  "readerTitle": "何时不回答：听诊音频语言模型的多层可靠性估计",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

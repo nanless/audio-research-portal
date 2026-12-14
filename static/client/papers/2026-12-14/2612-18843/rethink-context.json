@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.18843v1",
+  "abstract": "Multimodal learning has achieved remarkable success by integrating complementary information from diverse modalities. However, in real-world scenarios, multimodal data are often missing due to sensor failures, data corruption, severely degrading model performance. Existing methods merely focus on synthesizing the missing modality from the available modalities, without adopting inter-modal mutual information for modality reconstruction.To tackle this limitation, we propose an innovative \\textbf{Inter-modal Information Bottleneck Reconstruction (ImIBR)} framework that leverages inter-modal information bottleneck as a principled objective to guide robust multimodal learning under modality missing scenarios. Unlike conventional reconstruction-based methods, ImIBR pairs each missing modality with each complete modality, treats each pair as a group, and generates a corresponding information vector for missing modality reconstruction. Specifically, with the dual mutual information constraint, we can obtain a latent representation which contains the essential information for reconstructing the missing modality without introducing extra redundancy, thus facilitating the reconstruction process. For each missing modality, we adopt Query Transformer for reconstruction. Extensive experiments on 5 multimodal datasets demonstrate the superior performance on ImIBR in both complete and diverse incomplete scenarios.",
+  "abstractSha256": "ee20be1cf40cbc629bfd896a73f8092236773895cec58f0922d81c4d658ed3b3",
+  "arxivId": "2612.18843",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.18843v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "多模态情感极性分析",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.multimodal-sentiment",
+          "label": "多模态情感极性分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "多模态情感极性分析",
+      "primaryTaskId": "task.multimodal-sentiment",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Sun Yat-sen University Cancer Center, Guangzhou 510060, China"
+      ],
+      "name": "Shiqin Han"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, South China Normal University, Guangzhou 510631, China"
+      ],
+      "name": "Yuxia Lin"
+    },
+    {
+      "affiliations": [
+        "School of Electronics and Information Technology, Sun Yat-sen University, Guangzhou 510006, China"
+      ],
+      "name": "Haifeng Hu"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, South China Normal University, Guangzhou 510631, China"
+      ],
+      "name": "Sijie Mai"
+    },
+    {
+      "affiliations": [
+        "Sun Yat-sen University Cancer Center, Guangzhou 510060, China"
+      ],
+      "name": "Huiyan Luo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对模态缺失提出按缺失与可用模态成对提纯信息向量并以查询变换器重建的方法，在情感、电影类型与手写数字任务的完整与多种缺失条件下取得更优精度并以消融验证双向约束与重建监督的必要性与代价。",
+  "originalTitle": "ImIBR: Inter-modal Information Bottleneck Reconstruction Framework for Robust Multimodal Learning with Incomplete Modalities",
+  "pdfUrl": "https://arxiv.org/pdf/2612.18843v1.pdf",
+  "readerTitle": "缺失模态下如何用成对信息瓶颈提纯重建线索",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

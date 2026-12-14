@@ -1,0 +1,116 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.17343v1",
+  "abstract": "Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound source localization, diarization, sound event detection, and captioning, leading to specialized models and disconnected outputs. We instead unify these into one task called dense audio-visual grounding and train a single model, SoundingBoxes, that jointly captions, timestamps, transcribes, and localizes every sound event. To train our model, we develop an annotation pipeline that cascades specialized and reasoning models to generate labels at scale. On a new benchmark that evaluates all three jointly, SoundingBoxes nearly doubles the accuracy of Gemini 3.1 Pro. It also achieves the state of the art on sound source localization and speaker attribution, while remaining competitive on timestamping and captioning.",
+  "abstractSha256": "b45bb9d2192695953cd52464514736dc88352f5dbc3bac911d7cadcd2e3d2bed",
+  "arxivId": "2612.17343",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.17343v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "联合声音事件检测定位",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.seld",
+          "label": "联合声音事件检测定位"
+        },
+        {
+          "facet": "task",
+          "id": "task.diarization",
+          "label": "说话人分离标注"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.preference-optimization",
+          "label": "偏好优化"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "联合声音事件检测定位",
+      "primaryTaskId": "task.seld",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Georgia Institute of Technology"
+      ],
+      "name": "Mengyu Yang"
+    },
+    {
+      "affiliations": [
+        "Adobe Research"
+      ],
+      "name": "Oriol Nieto"
+    },
+    {
+      "affiliations": [
+        "Adobe Research"
+      ],
+      "name": "Johannes Imort"
+    },
+    {
+      "affiliations": [
+        "Adobe Research"
+      ],
+      "name": "Anqi Yang"
+    },
+    {
+      "affiliations": [
+        "Adobe Research"
+      ],
+      "name": "Zhiwen Cao"
+    },
+    {
+      "affiliations": [
+        "Adobe Research"
+      ],
+      "name": "Naji Khosravan"
+    },
+    {
+      "affiliations": [
+        "Georgia Institute of Technology"
+      ],
+      "name": "James Hays"
+    },
+    {
+      "affiliations": [
+        "Adobe Research"
+      ],
+      "name": "Justin Salamon"
+    },
+    {
+      "affiliations": [
+        "Adobe Research"
+      ],
+      "name": "Bryan Russell"
+    },
+    {
+      "affiliations": [
+        "Adobe Research"
+      ],
+      "name": "Prem Seetharaman"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "稠密视听定位要求对同一声音同时给出内容描述、起止时间与屏内外边框，SoundingBoxes 以单次前向蒸馏六模型级联，在 300 个片段的联合评测上接近两倍于 Gemini 3.1 Pro，而视觉修正与屏内外权衡决定了增益与代价。",
+  "originalTitle": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
+  "pdfUrl": "https://arxiv.org/pdf/2612.17343v1.pdf",
+  "readerTitle": "稠密视听定位如何一次回答内容时间与位置",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

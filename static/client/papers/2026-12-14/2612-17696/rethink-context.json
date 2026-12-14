@@ -1,0 +1,88 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.17696v1",
+  "abstract": "Large Multimodal Models (LMMs) are commonly trained in several distinct stages, integrating data from diverse modalities. While privacy risks are well studied for unimodal, pre-trained Large Language Models (LLMs), there is a lack of similar analyses for the complex multistage, multimodal training pipelines of modern LMMs. To bridge this gap, we introduce Privacy Measurements for Multistage and Multimodal Models (P4Ms), a benchmark dataset with synthetic PII spanning five training stages and three modalities. We adapt a state-of-the-art membership inference attack and propose a framework for measuring privacy risk across the training pipeline. With this framework, we perform the first empirical privacy audit across training stages and modalities on 158 LMMs trained with P4Ms. We find that privacy risks vary across these dimensions, with the final multimodal adaptation and the vision and speech modalities contributing most to overall leakage. In the cross-modal setup, we find asymmetric leakage, with visual queries exposing speech training data more than the reverse. We then measure whether LMMs can recall and expose PII from training data using greedy extraction. We extract up to 42.0% of PII, with the success increasing sharply once training crosses a threshold. To mitigate these risks, we evaluate both data-level and model-level defenses on the most vulnerable models. Scrubbing can increase observed membership-inference leakage among surviving PII. Model-level defenses provide modest protection at varying utility costs.",
+  "abstractSha256": "cc2ac5cdf4c9e0f46ffdfdb3921556a423037d3db979ca1808db0c7f31617973",
+  "arxivId": "2612.17696",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.17696v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音频隐私攻击与防御",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.privacy-attack-defense",
+          "label": "音频隐私攻击与防御"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "音频隐私攻击与防御",
+      "primaryTaskId": "task.privacy-attack-defense",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "CISPA Helmholtz Center for Information Security"
+      ],
+      "name": "Bartłomiej Marek"
+    },
+    {
+      "affiliations": [
+        "CISPA Helmholtz Center for Information Security"
+      ],
+      "name": "Antoni Kowalczuk"
+    },
+    {
+      "affiliations": [
+        "OpenAI"
+      ],
+      "name": "Om Thakkar"
+    },
+    {
+      "affiliations": [
+        "CISPA Helmholtz Center for Information Security"
+      ],
+      "name": "Adam Dziedzic"
+    },
+    {
+      "affiliations": [
+        "Technical University of Munich",
+        "Fraunhofer AISEC",
+        "Munich Center for Machine Learning"
+      ],
+      "name": "Franziska Boenisch"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以合成隐私基准跟踪五阶段三模态流水线，揭示最终适配与视觉语音模态泄露最高且可跨模态跨阶段传播，抽取在监督存在时跃升而防御代价显著。",
+  "originalTitle": "P4Ms: Privacy Measurements for Multistage and Multimodal Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.17696v1.pdf",
+  "readerTitle": "多阶段多模态大模型何处泄露隐私",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

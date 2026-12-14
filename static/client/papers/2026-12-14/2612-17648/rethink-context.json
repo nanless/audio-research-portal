@@ -1,0 +1,70 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.17648v1",
+  "abstract": "Language identification (LID) models often label accented speech as the speaker's native language instead of the language spoken. We measure how common this is for facebook/mms-lid-4017 on every clip of 39 accents of English in AfriSpeech-200 (54,550 clips, 2,004 speakers), averaging each rate over an accent's speakers and then over accents. Choosing freely among its 4,017 languages, the model fails to recognize English in more than half the clips for 18 of 39 accents, yet labels English as the speaker's native language for only 4.1% of clips in the average accent, and most errors go to a few regional hub languages (Nigerian Pidgin, Shona, Swahili) and to Occitan. Forced to choose between English and the native language, a probe of its preference, the model picks the native language for 14.5% of clips in the average accent and for more than a quarter of clips in 9 of 39 accents (Pidgin 69%, Yoruba 66%). Three controls qualify this. The own language beats English more often than other accents' languages do for 13 accents, but non-African codes, led by Occitan, beat English even more often, Nigerian English without an L1 label shows a similar pull, and on native-English speech the same codes beat English for only 3%. Pidgin speakers read standard English prompts, so their result reflects accent, not creole. A second model, ECAPA-TDNN, misses English even more often and is pulled toward Swahili. The difficulty is broad, but largely regional rather than tied to each speaker's native language.",
+  "abstractSha256": "2b9f8784a62fb34f6356b6f43b67004c80a7088145edf913342121f39971ac35",
+  "arxivId": "2612.17648",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.17648v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语言识别",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.language-identification",
+          "label": "语言识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.accent-dialect",
+          "label": "口音与方言"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "语言识别",
+      "primaryTaskId": "task.language-identification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Carnegie Mellon University Africa",
+        "College of Engineering, Carnegie Mellon University"
+      ],
+      "name": "Emmilly Immaculate Namuganga"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University Africa",
+        "College of Engineering, Carnegie Mellon University"
+      ],
+      "name": "Mike Mwanje"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "问题是带口音的英语被误标成说话人母语，方法是用同一组分数做自由解码与受限二选一并按说话人平均，最强证据是自由解码多错向区域枢纽而受限探针仍显示拉力，代价是小样本不确定与离线探针不等同部署。",
+  "originalTitle": "How Widespread Is Accent-Language Confusion in MMS-LID? A Broad Sweep Across African Accents in AfriSpeech-200",
+  "pdfUrl": "https://arxiv.org/pdf/2612.17648v1.pdf",
+  "readerTitle": "口音英语为何被判成母语：对大规模语言标识的非洲口音扫描",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

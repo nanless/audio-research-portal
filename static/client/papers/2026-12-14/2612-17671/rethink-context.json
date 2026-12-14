@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.17671v1",
+  "abstract": "Virtual Analog (VA) modeling aims to digitally reproduce the behavior of analog audio devices. Among these, an interesting use case is provided by guitar pedals, in particular overdrive pedals. They represent a particularly challenging application because of the strong nonlinear dynamics and user-adjustable controls that characterize them. While neural networks have demonstrated promising results for black-box VA modeling, the growing number of proposed architectures and conditioning strategies has made fair comparison increasingly difficult due to the lack of homogeneous datasets, experimental protocols, and evaluation metrics. This article presents a comprehensive benchmark of neural architectures and Feature-wise Linear Modulation (FiLM) conditioning mechanisms for the parametric modeling of guitar overdrive pedals using the Parametric OverDrive Dataset (pOD-set), the largest publicly available dataset specifically designed for this task. We evaluate five representative neural architectures in combination with three conditioning methods over all devices in the dataset, for a total of 405 models trained and evaluated under a unified protocol, enabling a systematic comparison in terms of parametric modeling accuracy, parameter count, and estimated computational cost. Results show that time-varying FiLM improves convolutional models, achieving the best waveform-domain reconstruction when combined with a gated convolutional architecture, while a state-space model with standard FiLM yields the lowest spectral errors. The proposed benchmark establishes a reproducible reference for conditioned neural VA modeling and provides practical insights into the trade-offs between architectural design, conditioning strategy, reconstruction accuracy, and computational complexity, paving the way toward the development of increasingly effective neural VA models.",
+  "abstractSha256": "1e20f68a1f033b4fa343f402bd6c0ea0159417a8321d187d445b943a69886a6f",
+  "arxivId": "2612.17671",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.17671v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音乐后期制作",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-post-production",
+          "label": "音乐后期制作"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "method",
+          "id": "method.cnn",
+          "label": "CNN"
+        },
+        {
+          "facet": "method",
+          "id": "method.state-space",
+          "label": "状态空间模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.rnn",
+          "label": "RNN"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "音乐后期制作",
+      "primaryTaskId": "task.music-post-production",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Information Engineering and Computer Science (DISI), University of Trento, Via Sommarive 9, Trento, 38123, Italy"
+      ],
+      "name": "Francesco Ardan Dal Rí"
+    },
+    {
+      "affiliations": [
+        "Department of Electronics, Information and Bioengineering (DEIB), Politecnico di Milano, Piazza Leonardo Da Vinci 32, Milano, 20133, Italy"
+      ],
+      "name": "Oliviero Massi"
+    },
+    {
+      "affiliations": [
+        "Department of Electronics, Information and Bioengineering (DEIB), Politecnico di Milano, Piazza Leonardo Da Vinci 32, Milano, 20133, Italy"
+      ],
+      "name": "Riccardo Giampiccolo"
+    },
+    {
+      "affiliations": [
+        "Department of Electronics, Information and Bioengineering (DEIB), Politecnico di Milano, Piazza Leonardo Da Vinci 32, Milano, 20133, Italy"
+      ],
+      "name": "Alberto Bernardini"
+    },
+    {
+      "affiliations": [
+        "Department of Information Engineering and Computer Science (DISI), University of Trento, Via Sommarive 9, Trento, 38123, Italy"
+      ],
+      "name": "Nicola Conci"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在 27 块过驱动单块与 36 种增益音色组合的统一流程下比较 5 种主干与 3 种调制，共训练 405 个模型，发现时变调制利好卷积结构，状态空间结构频谱误差最低，选型需联合看波形精度、频谱精度与计算代价。",
+  "originalTitle": "Benchmarking Neural Architectures and Conditioning Strategies for Virtual Analog Modeling of Guitar Overdrive Pedals",
+  "pdfUrl": "https://arxiv.org/pdf/2612.17671v1.pdf",
+  "readerTitle": "吉他过驱动单块的参数化神经建模基准",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

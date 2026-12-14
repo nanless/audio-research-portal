@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.18572v1",
+  "abstract": "In speech and text recognition with connectionist temporal classification (CTC), a decoder may read the same frame probabilities repeatedly to search for different keywords or score words from different lexicons. We study which frames can be removed while preserving these decisions. For any set of retained frames, we prove that the edit Wasserstein-1 distance between the full and compressed transcript distributions equals the decrease in expected transcript length. This identity yields a dynamic program that retains the fewest frames under a distortion budget and a fast greedy alternative whose distortion can be computed exactly. We give conditions that certify keyword decisions and lexicon winners, and bound the change in the normalized lexicon distribution. Across speech and scene text benchmarks, greedy selection removes over half the frames in aggregate and closely matches the optimal frame counts. With selective fallback or frame restoration, all evaluated keyword and lexicon decisions agree with full-frame decoding.",
+  "abstractSha256": "bc811fb3e0831d59e0b3aa69aeae0a90f23439e6ad6408c47ee831a1d788f1c2",
+  "arxivId": "2612.18572",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.18572v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "形式化分析",
+    "primaryTask": "语音识别",
+    "rankBucket": "前25%",
+    "score": 7.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.keyword-detection",
+          "label": "关键词检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.formal-analysis",
+          "label": "形式化分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.constrained-numerical-optimization",
+          "label": "约束数值优化"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "形式化分析",
+      "primaryMethodId": "method.formal-analysis",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Xi’an Jiaotong University"
+      ],
+      "name": "Kang Liu"
+    },
+    {
+      "affiliations": [
+        "National University of Singapore"
+      ],
+      "name": "Suyan Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以期望长度减少量度量编辑分布失真，在每输入 0.05 符号预算下删除过半帧，并用边际检验证明关键词与词典胜者是否与全帧一致，不一致时回退或逐帧恢复。",
+  "originalTitle": "Certified Frame Pruning for CTC-Based Speech and Text Recognition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.18572v1.pdf",
+  "readerTitle": "可证明的 CTC 帧剪枝与下游决策一致性",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

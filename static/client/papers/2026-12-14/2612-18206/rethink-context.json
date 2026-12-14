@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.18206v1",
+  "abstract": "Reliable separation of overlapping Bengali speech remains challenging because existing pretrained systems are developed primarily on English corpora, while Bengali-specific separation resources remain scarce. To the best of our knowledge, this work introduces BanglaMix-v1, the first dedicated Bengali speech-separation dataset. It comprises 156 speakers and 49.80 hours of retained source speech, organized into speaker-disjoint partitions with a single two-speaker training configuration and four test variants defined by maximum-overlap caps of 25%, 50%, 75%, and 100%. Among the evaluated pretrained systems, MossFormer2-SS-16k achieved the strongest zero-shot performance on our dataset, with a mean SI-SDRi of 20.37 dB across the four test variants. Full-parameter fine-tuning of MossFormer2 on the BanglaMix-v1 training set generated with a 100% maximum-overlap condition increased the mean SI-SDRi to 22.03 dB, yielding an absolute gain of 1.66 dB over the zero-shot baseline. Among the four test variants, the 25% maximum-overlap variant produced the best performance, reaching 23.42 dB SI-SDRi, and showed the largest absolute gain of 1.99 dB over the zero-shot baseline. These findings demonstrate the value of Bengali-specific separation data and show that target-language adaptation improves MossFormer2 performance across the evaluated overlap conditions.",
+  "abstractSha256": "e5d22fd27e036693c996afc367f06107c87d423a8b3f02ff14bc1f8692428c88",
+  "arxivId": "2612.18206",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.18206v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "SFT",
+    "primaryTask": "语音分离",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-separation",
+          "label": "语音分离"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "method",
+          "id": "method.sft",
+          "label": "SFT"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "SFT",
+      "primaryMethodId": "method.sft",
+      "primaryTask": "语音分离",
+      "primaryTaskId": "task.speech-separation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, University of Rajshahi, Rajshahi, Bangladesh"
+      ],
+      "name": "Saim Ahmed Emon"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, University of Rajshahi, Rajshahi, Bangladesh"
+      ],
+      "name": "Md. Mahim Babu"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, University of Rajshahi, Rajshahi, Bangladesh"
+      ],
+      "name": "Md. Mehedy Abu Hasan Alvi"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, University of Rajshahi, Rajshahi, Bangladesh"
+      ],
+      "name": "Akif Islam"
+    },
+    {
+      "affiliations": [
+        "National Institute of Technology, Anan College, Tokushima, Japan"
+      ],
+      "name": "Raufun Nahar"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, University of Rajshahi, Rajshahi, Bangladesh"
+      ],
+      "name": "Md. Ekramul Hamid"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对英语预训练难以直接分离重叠孟加拉语的问题，本文构建说话人不相交的 BanglaMix-v1 并评测五个完整系统，表明最强系统经目标语言全参数微调后在四个重叠上限下一致提升，但结论限定于干净双说话人条件且缺乏人工听测与多场景验证。",
+  "originalTitle": "Evaluating Cross-Lingual Transfer of Pretrained Speech Separation Models to Bengali Using the BanglaMix-v1 Dataset",
+  "pdfUrl": "https://arxiv.org/pdf/2612.18206v1.pdf",
+  "readerTitle": "英语预训练分离模型向孟加拉语迁移的零样本与微调评测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

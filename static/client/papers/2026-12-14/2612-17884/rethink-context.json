@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.17884v1",
+  "abstract": "Objective assessment of speech quality and intelligibility is essential for many speech processing tasks. Many widely used objective metrics are intrusive, requiring a clean reference signal together with the degraded or processed speech, which restricts their applicability in real-world scenarios. Although recent deep learning-based non-intrusive approaches remove this requirement, many of them are designed for specific metrics or rely on task-dependent architectures, reducing their flexibility across different assessment targets. In this study, we propose NIQIA, a general deep learning-based framework for non-intrusive speech quality and intelligibility assessment. The proposed framework can be trained to predict a wide range of objective metrics, including STOI, ESTOI, HASPI, PESQ, VISQOL, and HASQI, without requiring metric-specific architectural redesign. By changing the target metric labels during training, NIQIA can be adapted to different speech quality and intelligibility assessment tasks within a common framework. To enhance temporal sequence modeling, we further introduce DFRPE (Derivative Feature Relative Positional Encoding), a learnable relative positional encoding method based on derivative-aware distance features. DFRPE generates relative positional biases in a data-driven manner, allowing the attention-based module to flexibly incorporate temporal order information. Comparative experiments show that the effect of positional encoding is metric-dependent, and that DFRPE achieves strong and stable performance across several target metrics.   Experimental results on multiple objective assessment targets demonstrate that NIQIA achieves competitive performance compared with existing non-intrusive assessment models. These results indicate that the proposed framework provides a flexible and effective solution for non-intrusive speech quality and intelligibility assessment.",
+  "abstractSha256": "d8b72bda12051fcd1abe274834691465ef10e8f709851f942844aba214f1b5a3",
+  "arxivId": "2612.17884",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.17884v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "语音质量评估",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-quality",
+          "label": "语音质量评估"
+        },
+        {
+          "facet": "task",
+          "id": "task.intelligibility",
+          "label": "语音可懂度评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "语音质量评估",
+      "primaryTaskId": "task.speech-quality",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Graduate School of Systems Engineering, Wakayama University, Wakayama, Japan"
+      ],
+      "name": "Wenyu Luo"
+    },
+    {
+      "affiliations": [
+        "Graduate School of Systems Engineering, Wakayama University, Wakayama, Japan"
+      ],
+      "name": "Nan Ding"
+    },
+    {
+      "affiliations": [
+        "Center for Innovative and Joint Research, Wakayama University, Wakayama, Japan"
+      ],
+      "name": "Toshio Irino"
+    },
+    {
+      "affiliations": [
+        "Prefectural University of Hiroshima, Hiroshima, Japan"
+      ],
+      "name": "Xunquan Chen"
+    },
+    {
+      "affiliations": [
+        "Graduate School of Systems Engineering, Wakayama University, Wakayama, Japan"
+      ],
+      "name": "Yuki Kameyama"
+    },
+    {
+      "affiliations": [
+        "Graduate School of Systems Engineering, Wakayama University, Wakayama, Japan"
+      ],
+      "name": "Jinhui Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "问题是非侵入式评估缺少干净参考仍要准确打分，方法是同一套声学与听力图条件结构为每个指标单独训练，证据是所展示的对照表上多项可懂度与质量指标在可见说话人与噪声条件下保持竞争力而部分质量项存在代价。",
+  "originalTitle": "NIQIA: A General Non-Intrusive Framework for Speech Quality and Intelligibility Assessment",
+  "pdfUrl": "https://arxiv.org/pdf/2612.17884v1.pdf",
+  "readerTitle": "不用干净语音也能打分：NIQIA 如何一套结构预测多种语音质量与可懂度",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
