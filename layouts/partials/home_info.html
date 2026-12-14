@@ -181,18 +181,53 @@
   </div>
   {{- with $directory.entries }}
   {{- $allConfs := . }}
-  <nav class="conference-home__links" aria-label="已收录会议快捷入口">
-    {{- range $allConfs }}
-    {{- $parent := partial "conference_parent.html" (dict "entry" . "entries" $allConfs) }}
-    {{- $anchor := . }}{{- if $parent }}{{ $anchor = $parent }}{{ end }}
-    {{- $grade := partial "conference_grade.html" $anchor }}
-    <a class="conference-home__link" href="{{ strings.TrimPrefix "/" .summaryPath | relURL }}">
-      <span class="conference-home__name">{{ .name }}</span>
-      <span class="conference-home__meta">
-        <span class="conference-home__grade" data-grade="{{ if $parent }}workshop{{ else }}{{ $grade }}{{ end }}">{{ if $parent }}WS{{ else if in (slice "A" "B" "C") $grade }}CCF {{ $grade }}{{ else }}专题{{ end }}</span>
-        <span class="conference-home__year">{{ .year }} <span aria-hidden="true">↗</span></span>
-      </span>
-    </a>
+  {{- $tierGroups := dict "A" slice "B" slice "C" slice "unlisted" slice }}
+  {{- $tierWorkshopCounts := dict "A" 0 "B" 0 "C" 0 "unlisted" 0 }}
+  {{- range $allConfs }}
+    {{- $entry := . }}
+    {{- $parent := partial "conference_parent.html" (dict "entry" $entry "entries" $allConfs) }}
+    {{- $anchor := $entry }}{{- if $parent }}{{ $anchor = $parent }}{{ end }}
+    {{- $rawGrade := partial "conference_grade.html" $anchor }}
+    {{- $tierKey := "unlisted" }}
+    {{- if in (slice "A" "B" "C") $rawGrade }}{{ $tierKey = $rawGrade }}{{ end }}
+    {{- $kindOrder := "0" }}{{- if $parent }}{{ $kindOrder = "1" }}{{ end }}
+    {{- $item := dict "entry" $entry "parent" $parent "grade" $rawGrade "sortKey" (printf "%s|%s" $kindOrder $entry.id) }}
+    {{- $tierGroups = merge $tierGroups (dict $tierKey ((index $tierGroups $tierKey) | append $item)) }}
+    {{- if $parent }}
+      {{- $tierWorkshopCounts = merge $tierWorkshopCounts (dict $tierKey (add (index $tierWorkshopCounts $tierKey) 1)) }}
+    {{- end }}
+  {{- end }}
+  {{- $tierLabels := dict "A" "CCF A" "B" "CCF B" "C" "CCF C" "unlisted" "无评级" }}
+  <nav class="conference-home__tiers" aria-label="按 CCF 档次分组的已收录会议快捷入口">
+    {{- range slice "A" "B" "C" "unlisted" }}
+    {{- $tier := . }}
+    {{- $items := index $tierGroups $tier }}
+    {{- if gt (len $items) 0 }}
+    {{- $wsCount := index $tierWorkshopCounts $tier | default 0 }}
+    {{- $mainCount := sub (len $items) $wsCount }}
+    <div class="conference-home__tier" data-conference-home-tier="{{ $tier }}">
+      <div class="conference-home__tier-header">
+        <h3 class="conference-home__tier-title">
+          <span class="conference-home__tier-badge" data-grade="{{ $tier }}">{{ index $tierLabels $tier }}</span>
+          <span class="conference-home__tier-count">{{ if gt $wsCount 0 }}{{ $mainCount }} 主会 · {{ $wsCount }} Workshop{{ else }}{{ $mainCount }} 主会{{ end }}</span>
+        </h3>
+      </div>
+      <div class="conference-home__links">
+        {{- range sort $items "sortKey" }}
+        {{- $entry := .entry }}
+        {{- $parent := .parent }}
+        {{- $grade := .grade }}
+        <a class="conference-home__link{{ if $parent }} conference-home__link--workshop{{ end }}" href="{{ strings.TrimPrefix "/" $entry.summaryPath | relURL }}" data-conference-home-id="{{ $entry.id }}"{{ if $parent }} title="{{ $parent.name }} {{ $parent.year }} Workshop"{{ end }}>
+          <span class="conference-home__name">{{ $entry.name }}</span>
+          <span class="conference-home__meta">
+            <span class="conference-home__grade" data-grade="{{ if $parent }}workshop{{ else }}{{ $grade }}{{ end }}">{{ if $parent }}WS{{ else if in (slice "A" "B" "C") $grade }}CCF {{ $grade }}{{ else }}无评级{{ end }}</span>
+            <span class="conference-home__year">{{ $entry.year }} <span aria-hidden="true">↗</span></span>
+          </span>
+        </a>
+        {{- end }}
+      </div>
+    </div>
+    {{- end }}
     {{- end }}
   </nav>
   {{- end }}

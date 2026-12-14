@@ -322,3 +322,45 @@ test('mobile filters start collapsed and one typing focus session adds one histo
   b.window.innerWidth = 1440; b.listeners.resize(); assert.equal(b.nodes['conference-filter-panel'].open, true);
   b.window.innerWidth = 390; b.listeners.resize(); assert.equal(b.nodes['conference-filter-panel'].open, false);
 });
+
+test('homepage groups conferences by CCF A / B / C / 无评级 with workshops placed in their parent main tier', () => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'conference-home-tiers-'));
+  try {
+    fs.mkdirSync(path.join(temp, 'content/posts'), { recursive: true });
+    fs.mkdirSync(path.join(temp, 'data'));
+    fs.writeFileSync(path.join(temp, 'hugo.yaml'), 'baseURL: "https://example.test/blog/"\nlanguageCode: zh-CN\ntheme: PaperMod\nbuildFuture: true\ndisableKinds: [section, taxonomy, term, RSS, sitemap, robotsTXT, "404"]\nstaticDir: []\ndataDir: ' + JSON.stringify(path.join(temp, 'data')) + '\nparams:\n  env: production\n  ShowToc: false\n  homeInfoParams:\n    Title: Test\n');
+    const entries = [
+      entry('aaai-2026', { name: 'AAAI', ranking: { ...entry().ranking, grade: 'A' } }),
+      workshop('audio-aaai-2026', 'aaai-2026'),
+      entry('emnlp-2026', { name: 'EMNLP', ranking: { ...entry().ranking, grade: 'B' } }),
+      workshop('salma-2026', 'emnlp-2026'),
+      entry('aistats-2026', { name: 'AISTATS', ranking: { ...entry().ranking, grade: 'C' } }),
+      entry('dcase-2026', { name: 'DCASE', ranking: { ...entry().ranking, grade: 'unlisted', scope: 'not-listed' } }),
+      workshop('sigul-2026', 'dcase-2026')
+    ];
+    fs.copyFileSync(path.join(root, 'data/paperdigest-protocols.json'), path.join(temp, 'data/paperdigest-protocols.json'));
+    fs.writeFileSync(path.join(temp, 'data/conference-directory.json'), JSON.stringify({ contract: api.contract, entries }));
+    for (const directory of ['layouts', 'assets', 'themes']) fs.cpSync(path.join(root, directory), path.join(temp, directory), { recursive: true });
+    execFileSync('hugo', ['--source', temp, '--config', path.join(temp, 'hugo.yaml'), '--contentDir', path.join(temp, 'content'), '--destination', path.join(temp, 'public'), '--minify'], { stdio: 'pipe' });
+    const html = fs.readFileSync(path.join(temp, 'public/index.html'), 'utf8');
+    const idxA = html.indexOf('data-conference-home-tier=A');
+    const idxB = html.indexOf('data-conference-home-tier=B');
+    const idxC = html.indexOf('data-conference-home-tier=C');
+    const idxU = html.indexOf('data-conference-home-tier=unlisted');
+    assert.ok(idxA > 0 && idxA < idxB && idxB < idxC && idxC < idxU, 'homepage tiers must be ordered CCF A < B < C < 无评级');
+    const aaai = html.indexOf('data-conference-home-id=aaai-2026');
+    const audioAaai = html.indexOf('data-conference-home-id=audio-aaai-2026');
+    assert.ok(idxA < aaai && aaai < audioAaai && audioAaai < idxB, 'AAAI workshop must appear inside CCF A after main conference');
+    const emnlp = html.indexOf('data-conference-home-id=emnlp-2026');
+    const salma = html.indexOf('data-conference-home-id=salma-2026');
+    assert.ok(idxB < emnlp && emnlp < salma && salma < idxC, 'EMNLP workshop must appear inside CCF B after main conference');
+    const aistats = html.indexOf('data-conference-home-id=aistats-2026');
+    assert.ok(idxC < aistats && aistats < idxU, 'CCF C conference must appear inside CCF C');
+    const dcase = html.indexOf('data-conference-home-id=dcase-2026');
+    const sigul = html.indexOf('data-conference-home-id=sigul-2026');
+    assert.ok(idxU < dcase && dcase < sigul, 'Unlisted conference and its workshop must appear inside 无评级');
+    assert.match(html, /无评级/);
+  } finally {
+    fs.rmSync(temp, { recursive: true, force: true });
+  }
+});
