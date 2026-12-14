@@ -70,7 +70,10 @@
     {{- end -}}
   {{- end -}}
   {{- $healed = replace $healed "∥" ` \parallel ` -}}
+  {{- $healed = replace $healed "‖" ` \| ` -}}
   {{- $healed = replace $healed "′" "'" -}}
+  {{- $healed = replace $healed "’" "'" -}}
+  {{- $healed = replace $healed "，" ", " -}}
   {{- $healed = replace $healed "µ" ` \mu ` -}}
   {{- $healed = replace $healed "∆" ` \Delta ` -}}
   {{- $healed = replace $healed "∅" ` \emptyset ` -}}
