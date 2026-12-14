@@ -1,0 +1,43 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "检索增强",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology, Hong Kong, China"
+      ],
+      "name": "Zijian Zhao"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong Polytechnic University, Hong Kong, China"
+      ],
+      "name": "Dian Jin"
+    },
+    {
+      "affiliations": [
+        "The University of Hong Kong, Hong Kong, China"
+      ],
+      "name": "Zijing Zhou"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "图像配乐映射模糊且难解释，本文用冻结视觉语言模型读写 ABC 记谱，以多模态检索与评估器提炼实现零训练生成，并用文本动机与注意力热力提供双模态解释，机器与人工评测显示质量与一致性占优但记忆度与真实感存在例外且部署代价未充分验证。",
+  "originalTitle": "Zero-Effort Image-to-Music Generation: An Interpretable RAG-based VLM Approach",
+  "paperId": "conference:icmr:2026:conference-paper-id:icmr2026-3810723",
+  "pdfUrl": "https://arxiv.org/pdf/2509.22378v2.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "零训练图像到音乐：检索增强视觉语言模型的可解释生成",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3805622.3810723",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "c16c2192e21e5c56d5699038ea2a18f4ef8f2f4d931694b4547821df921e8a28"
+}

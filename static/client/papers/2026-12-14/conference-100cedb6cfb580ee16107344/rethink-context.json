@@ -1,0 +1,43 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Japan Advanced Institute of Science and Technology, Nomi, Ishikawa, Japan"
+      ],
+      "name": "Ke Zhang"
+    },
+    {
+      "affiliations": [
+        "Japan Advanced Institute of Science and Technology, Nomi, Ishikawa, Japan"
+      ],
+      "name": "Chu-Hsuan Hsueh"
+    },
+    {
+      "affiliations": [
+        "Japan Advanced Institute of Science and Technology, Nomi, Ishikawa, Japan"
+      ],
+      "name": "Kokolo Ikeda"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对帧网格难以表达拍空间事件关系的问题，本文提出交替拍偏移与玩法事件的词元序列到序列建模，在事件级 F1↑ 上超越帧级对照，而代价是词汇与物理约束覆盖不足及音频贡献需经严格归一化才能确认。",
+  "originalTitle": "Event-Based Token Sequences for Audio-Conditioned Music-Game Level Modeling",
+  "paperId": "conference:icmr:2026:conference-paper-id:icmr2026-3810623",
+  "pdfUrl": "https://arxiv.org/pdf/2607.09095v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "事件词元如何把音乐映射为可玩关卡序列",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3805622.3810623",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4ac2435cba827421bca037529c5a68231bcfd4cfab2d3d1a83b05b9171b5c548"
+}

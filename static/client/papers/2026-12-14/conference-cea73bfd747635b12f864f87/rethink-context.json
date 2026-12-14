@@ -1,0 +1,62 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "偏好优化",
+    "primaryTask": "视频到声音生成",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "MiLM Plus, Xiaomi Inc., China"
+      ],
+      "name": "Jianxuan Yang"
+    },
+    {
+      "affiliations": [
+        "MiLM Plus, Xiaomi Inc., China",
+        "School of Electronic Information, Wuhan University, Wuhan, China"
+      ],
+      "name": "Xiaoran Yang"
+    },
+    {
+      "affiliations": [
+        "MiLM Plus, Xiaomi Inc., China"
+      ],
+      "name": "Lipan Zhang"
+    },
+    {
+      "affiliations": [
+        "MiLM Plus, Xiaomi Inc., China"
+      ],
+      "name": "Xinyue Guo"
+    },
+    {
+      "affiliations": [
+        "MiLM Plus, Xiaomi Inc., China"
+      ],
+      "name": "Zhao Wang"
+    },
+    {
+      "affiliations": [
+        "School of Electronic Information, Wuhan University, Wuhan, China"
+      ],
+      "name": "Gongping Huang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多声源密集转场视频配音的语义丢失与失同步，MultiSoundGen 以统一慢快对比预训练做奖励再做偏好迭代，在多事件子集上全面超越基线并保持单事件与跨域稳健，但增益依赖首轮迭代与小规模偏好数据。",
+  "originalTitle": "MultiSoundGen: Video-to-Audio Generation for Multi-Event Scenarios via SlowFast Contrastive Audio-Visual Pretraining and Direct Preference Optimization",
+  "paperId": "conference:icmr:2026:conference-paper-id:icmr2026-3810680",
+  "pdfUrl": "https://arxiv.org/pdf/2509.19999v2.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多事件视频配音为何需要慢快对齐与偏好打磨",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3805622.3810680",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "af597140bec7e40e9f19578897d85913c4433b4a94f80f94efb103111d57b9b5"
+}

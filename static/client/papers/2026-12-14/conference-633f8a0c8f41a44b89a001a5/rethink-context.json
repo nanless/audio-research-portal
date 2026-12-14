@@ -1,0 +1,49 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "后50%",
+    "score": 5.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Xinjiang, University, Urumqi, China"
+      ],
+      "name": "Yahui Li"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Xinjiang, University, Urumqi, China"
+      ],
+      "name": "Yinfeng Yu"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Xinjiang, University, Urumqi, China"
+      ],
+      "name": "Liejun Wang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Xinjiang, University, Urumqi, China"
+      ],
+      "name": "Shengjie Shen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以去噪 U-Net 为主干，用条带注意力补空间细节，用链式帧图补时间轨迹，用大语言模型文本与音频融合补情感语义，并以同步与表征损失牵引训练，代价是细粒度对齐与全局平滑之间的权衡。",
+  "originalTitle": "EAD-Net: Emotion-Aware Talking Head Generation with Spatial Refinement and Temporal Coherence",
+  "paperId": "conference:icmr:2026:conference-paper-id:icmr2026-3810860",
+  "pdfUrl": "https://arxiv.org/pdf/2604.23325v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "情感说话头生成如何兼顾口型、表情与时间连贯",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3805622.3810860",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ebffb6d12a8ad2ea1a5037328cd5203e8733082b7c2c1ddcf5197b86c419fb8b"
+}
