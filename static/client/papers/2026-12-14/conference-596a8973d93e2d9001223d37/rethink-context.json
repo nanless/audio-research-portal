@@ -1,0 +1,55 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "轮次切换",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Qwen Team, Alibaba"
+      ],
+      "name": "Kangxiang Xia"
+    },
+    {
+      "affiliations": [
+        "Qwen Team, Alibaba"
+      ],
+      "name": "Bingshen Mu"
+    },
+    {
+      "affiliations": [
+        "Qwen Team, Alibaba"
+      ],
+      "name": "Xian Shi"
+    },
+    {
+      "affiliations": [
+        "Qwen Team, Alibaba"
+      ],
+      "name": "Jin Xu"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Lei Xie"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以真实人人对话构建打断检测基准并提出平均惩罚时间统一衡量速度与稳健的权衡，所提语义模型将平均惩罚降至 0.711 s 但仍受数据规模与评测覆盖约束。",
+  "originalTitle": "Semantic-Aware Interruption Detection in Spoken Dialogue Systems: Benchmark, Metric, and Model",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11790681",
+  "pdfUrl": "https://arxiv.org/pdf/2603.24144v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语义感知打断检测：真实基准、时间代价与大模型判别",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11790681",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a9542e8fc4d004f6cedfc8eccecfa958d94c1c27e98ae37512f85ba8d2a12fc1"
+}

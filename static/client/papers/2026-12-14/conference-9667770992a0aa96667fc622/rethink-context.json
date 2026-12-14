@@ -1,0 +1,61 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "后50%",
+    "score": 5.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Zhuoxiong Xu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Xuanchen Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yuhao Cheng"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Fei Xu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yichao Yan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Xiaokang Yang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对歌唱需要长元音与连贯情感这一矛盾，SingingBot 用预训练视频扩散模型合成肖像动画作中间驱动，再经语义分段映射驱动 32 自由度机器人脸，在口型同步与情感动态范围上同时超越随机采样、最近邻与直接回归基线，代价是依赖外部合成质量与手工映射锚点。",
+  "originalTitle": "SingingBot: An Avatar-Driven System for Robotic Face Singing Performance",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11791715",
+  "pdfUrl": "https://arxiv.org/pdf/2601.02125v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "机器人如何唱歌：先合成会唱歌的虚拟形象再映射到电机",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11791715",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b4458feaec7a84ccff94af65656f36915b8dde77518ce1a8dddf68fb628178af"
+}

@@ -1,0 +1,55 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "声场重建",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Electronic Information and Electrical Engineering, Shanghai Jiao Tong University, Shanghai, China"
+      ],
+      "name": "Chunhao Bi"
+    },
+    {
+      "affiliations": [
+        "School of Electronic Information and Electrical Engineering, Shanghai Jiao Tong University, Shanghai, China"
+      ],
+      "name": "Houqiang Zhong"
+    },
+    {
+      "affiliations": [
+        "Institute of Cultural and Creative Industry, Shanghai Jiao Tong University, Shanghai, China"
+      ],
+      "name": "Zhixin Xu"
+    },
+    {
+      "affiliations": [
+        "School of Electronic Information and Electrical Engineering, Shanghai Jiao Tong University, Shanghai, China"
+      ],
+      "name": "Li Song"
+    },
+    {
+      "affiliations": [
+        "School of Electronic Information and Electrical Engineering, Shanghai Jiao Tong University, Shanghai, China"
+      ],
+      "name": "Zhengxue Cheng"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对稀疏观测下新视角双耳合成过平滑与相位失准问题，AudioGS 以每个时频格点对应一个音频高斯的显式声场实现无视觉渲染，在 Replay-NVAS 上将幅度误差与感知距离显著降低，但左右能量比并未全面最优且依赖逐场景优化。",
+  "originalTitle": "AudioGS: Spectrogram-Based Audio Gaussian Splatting for Sound Field Reconstruction",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11790881",
+  "pdfUrl": "https://arxiv.org/pdf/2604.08967v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "不用看图也能重建声场：AudioGS 的时频高斯与双耳渲染",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11790881",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "25f29f93842768f3b7bb7b260e12a9277f125a304b9bc30d9c2688979f624738"
+}

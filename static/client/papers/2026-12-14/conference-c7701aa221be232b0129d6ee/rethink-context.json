@@ -1,0 +1,76 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "音乐结构分析",
+    "rankBucket": "前25%",
+    "score": 7.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Audio, Speech and Language Processing Group"
+      ],
+      "name": "Chunbo Hao"
+    },
+    {
+      "affiliations": [
+        "Hong Kong University of Science and Technology",
+        "Multimodal Art Projection (M-A-P)"
+      ],
+      "name": "Ruibin Yuan"
+    },
+    {
+      "affiliations": [
+        "Audio, Speech and Language Processing Group"
+      ],
+      "name": "Jixun Yao"
+    },
+    {
+      "affiliations": [
+        "Northwestern University",
+        "Multimodal Art Projection (M-A-P)"
+      ],
+      "name": "Qixin Deng"
+    },
+    {
+      "affiliations": [
+        "Cornell University",
+        "Multimodal Art Projection (M-A-P)"
+      ],
+      "name": "Xinyi Bai"
+    },
+    {
+      "affiliations": [
+        "University of New South Wales"
+      ],
+      "name": "Yanbo Wang"
+    },
+    {
+      "affiliations": [
+        "Hong Kong University of Science and Technology"
+      ],
+      "name": "Wei Xue"
+    },
+    {
+      "affiliations": [
+        "Audio, Speech and Language Processing Group"
+      ],
+      "name": "Lei Xie"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对标注稀缺与体系不一致，SongFormer 以 30 s 与 420 s 双窗口表征融合加来源嵌入学习，在 SongFormBench 上取得严格边界与功能标签优势，并以单首 2–4 s 保持高效推理。",
+  "originalTitle": "SongFormer: Scaling Music Structure Analysis with Heterogeneous Supervision",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11791579",
+  "pdfUrl": "https://arxiv.org/pdf/2510.02797v3.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "SongFormer：以异构监督扩展音乐结构分析",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11791579",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "184b2eda399f5bac9378f8f2f2ed51292c9783cb0c40ced93876b4a04cf42d0d"
+}

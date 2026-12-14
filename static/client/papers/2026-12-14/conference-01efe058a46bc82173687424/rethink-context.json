@@ -1,0 +1,67 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "语音增强",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Audio, Speech and Language Processing Group"
+      ],
+      "name": "Xingchen Li"
+    },
+    {
+      "affiliations": [
+        "Audio, Speech and Language Processing Group"
+      ],
+      "name": "Hanke Xie"
+    },
+    {
+      "affiliations": [
+        "Audio, Speech and Language Processing Group"
+      ],
+      "name": "Ziqian Wang"
+    },
+    {
+      "affiliations": [
+        "Huawei Technologies Co., Ltd., China"
+      ],
+      "name": "Zihan Zhang"
+    },
+    {
+      "affiliations": [
+        "Huawei Technologies Co., Ltd., China"
+      ],
+      "name": "Longshuai Xiao"
+    },
+    {
+      "affiliations": [
+        "Nanjing University, China"
+      ],
+      "name": "Shuai Wang"
+    },
+    {
+      "affiliations": [
+        "Audio, Speech and Language Processing Group"
+      ],
+      "name": "Lei Xie"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对严重失真下生成增强易出现内容幻觉的问题，SenSE 以两阶段语义净化加流匹配生成实现高保真恢复，在语义相似度与说话人相似度上取得优势，其代价是更大的模型规模与多步采样开销。",
+  "originalTitle": "SenSE: Semantic-Aware High-Fidelity Universal Speech Enhancement",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11791941",
+  "pdfUrl": "https://arxiv.org/pdf/2509.24708v2.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "SenSE：用语言模型净化语义再引导流匹配的通用语音增强",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11791941",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "94efd5d96d07cc9b6717d3a77c70fabcf48269db03dc14f9622ebf0f32996055"
+}

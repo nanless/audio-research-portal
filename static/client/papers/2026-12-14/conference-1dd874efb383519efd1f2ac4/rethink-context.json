@@ -1,0 +1,75 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "文本到音频生成",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China",
+        "Shengshu AI, Beijing, China",
+        "University of Science and Technology of China, Hefei, China"
+      ],
+      "name": "Junyou Wang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China",
+        "Shengshu AI, Beijing, China"
+      ],
+      "name": "Zehua Chen"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China",
+        "Shengshu AI, Beijing, China"
+      ],
+      "name": "Binjie Yuan"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China"
+      ],
+      "name": "Kaiwen Zheng"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China",
+        "Shengshu AI, Beijing, China",
+        "University of Science and Technology of China, Hefei, China"
+      ],
+      "name": "Chang Li"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China",
+        "Shengshu AI, Beijing, China"
+      ],
+      "name": "Yuxuan Jiang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China",
+        "Shengshu AI, Beijing, China"
+      ],
+      "name": "Jun Zhu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以并行与分层两类混合引导复用条件引导与自引导的互补方向，在同等函数求值次数下系统性优于单一引导，代价是每步需多次模型前向与手工调节三个引导强度。",
+  "originalTitle": "AudioMoG: Guiding Audio Generation with Mixture-of-Guidance",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11791990",
+  "pdfUrl": "https://arxiv.org/pdf/2509.23727v2.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "混合引导如何同时改善音频生成的保真与对齐",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11791990",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d7d7cd410ecfa0b26ae8212df9f94b13ea3e67b156aa62315fafb437fd951896"
+}

@@ -1,0 +1,63 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音频编辑",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "MoE Key Lab of Artificial Intelligence, X-LANCE Lab, Shanghai Jiao Tong University",
+        "Shanghai AI Laboratory"
+      ],
+      "name": "Ye Tao"
+    },
+    {
+      "affiliations": [
+        "Shanghai AI Laboratory"
+      ],
+      "name": "Wen Wu"
+    },
+    {
+      "affiliations": [
+        "Shanghai AI Laboratory"
+      ],
+      "name": "Chao Zhang"
+    },
+    {
+      "affiliations": [
+        "MoE Key Lab of Artificial Intelligence, X-LANCE Lab, Shanghai Jiao Tong University"
+      ],
+      "name": "Mengyue Wu"
+    },
+    {
+      "affiliations": [
+        "Nanjing University"
+      ],
+      "name": "Shuai Wang"
+    },
+    {
+      "affiliations": [
+        "MoE Key Lab of Artificial Intelligence, X-LANCE Lab, Shanghai Jiao Tong University",
+        "Shanghai AI Laboratory"
+      ],
+      "name": "Xuenan Xu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对文本引导音频编辑中操作覆盖窄与文本音频脱节的问题，MMEdit 以 Qwen2-Audio 联合理解加 MMDiT 生成统一六种操作，在合成距离指标与真实录音人工评分上优于仅支持三类操作的基线，代价是多样性指标未占优且重叠事件对齐仍有限。",
+  "originalTitle": "MMEDIT: A Unified Framework for Multi-Type Audio Editing via Audio Language Model",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11791988",
+  "pdfUrl": "https://arxiv.org/pdf/2512.20339v3.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "MMEdit 以音频语言模型统一六种音频编辑",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11791988",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "7c0fbe533140dd93dceaea0d19569991ee6ca3256361cbd5d482ac6145ad0c85"
+}

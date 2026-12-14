@@ -1,0 +1,43 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "音频检索",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "KDDI Research, Inc., Saitama, Japan"
+      ],
+      "name": "Donghuo Zeng"
+    },
+    {
+      "affiliations": [
+        "KDDI Research, Inc.,Saitama, Japan"
+      ],
+      "name": "Hao Niu"
+    },
+    {
+      "affiliations": [
+        "KDDI Research, Inc., Saitama, Japan"
+      ],
+      "name": "Masato Taya"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对弱对齐多事件片段与仅有预提取特征的约束，层次化教师学生框架以全局典型几何、局部多正例邻域与样本级重建三层约束改进跨模态检索，代价是掩码率与多任务权衡及方向残余偏差。",
+  "originalTitle": "Hierarchical Semantic Correlation-Aware Masked Autoencoder for Unsupervised Audio–Visual Representation Learning",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11791867",
+  "pdfUrl": "https://arxiv.org/pdf/2604.04229v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "无标注音画检索的三层语义一致性：层次化掩码自编码器解读",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11791867",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "33608aa9f60ba0883bb32b3eaafeb5652918ea324fbeb70c408cfe20cbbdea5d"
+}

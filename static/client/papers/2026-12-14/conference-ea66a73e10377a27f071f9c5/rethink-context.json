@@ -1,0 +1,68 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "音频水印",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, China",
+        "Pengcheng Laboratory, China, 3Independent Researcher, China"
+      ],
+      "name": "Haiyun Li"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Shuhai Peng"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Zhisheng Zhang"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Jingran Xie"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Xiaofeng Xie"
+    },
+    {
+      "affiliations": [
+        "Pengcheng Laboratory, China, 3Independent Researcher, China"
+      ],
+      "name": "Hanyang Peng"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Zhiyong Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "问题是低能量水印易被重构模型当噪声抑制，方法是用冻结编解码潜空间生成伪语音并在频谱浊音区融合，最强证据是主观与神经代理均接近嵌入式基线而客观保真居中，代价是波形级保真下降与对严重裁剪压缩敏感。",
+  "originalTitle": "Feature-Aligned Speech Watermarking for Robustness to Reconstruction Distortions",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11791693",
+  "pdfUrl": "https://arxiv.org/pdf/2606.11828v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "特征对齐语音水印：在可听不出差别下抵抗重构抹除",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11791693",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a89e472a035fb6692b2ede598624118e20def318f6daaefc55011053534c7fa0"
+}

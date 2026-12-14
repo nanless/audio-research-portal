@@ -1,0 +1,55 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "混合专家模型",
+    "primaryTask": "多说话人语音识别",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "TMCC, College of Computer Science, Nankai University, Tianjin, China"
+      ],
+      "name": "Yujie Guo"
+    },
+    {
+      "affiliations": [
+        "TMCC, College of Computer Science, Nankai University, Tianjin, China"
+      ],
+      "name": "Jiaming Zhou"
+    },
+    {
+      "affiliations": [
+        "TMCC, College of Computer Science, Nankai University, Tianjin, China"
+      ],
+      "name": "Yuhang Jia"
+    },
+    {
+      "affiliations": [
+        "TMCC, College of Computer Science, Nankai University, Tianjin, China"
+      ],
+      "name": "Yang Chen"
+    },
+    {
+      "affiliations": [
+        "TMCC, College of Computer Science, Nankai University, Tianjin, China"
+      ],
+      "name": "Yong Qin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对高重叠下隐式路由与短视融合的不足，H-SAGE 以显式重叠状态监督与全局局部联合门控提升专家协作，在 LibriSpeechMix 上改善两人与零样本三人场景，代价是干净单人略有波动且需权衡辅助权重。",
+  "originalTitle": "H-SAGE: Holistic Speaker-Aware Guided Experts for MoE-based Multi-Talker ASR",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11790524",
+  "pdfUrl": "https://arxiv.org/pdf/2607.01566v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "整体说话人感知引导专家如何改进多人重叠语音识别",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11790524",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6b444104f8c07781d7801e0bd405c188da2a95ffcb98fddeec2f08d5f62b93be"
+}

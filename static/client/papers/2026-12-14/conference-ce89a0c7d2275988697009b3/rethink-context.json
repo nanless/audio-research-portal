@@ -1,0 +1,37 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "图神经网络",
+    "primaryTask": "异常声音检测",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science, The University of Texas at Dallas, Richardson, TX, USA"
+      ],
+      "name": "Arman Nik Khah"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, The University of Texas at Dallas, Richardson, TX, USA"
+      ],
+      "name": "Ravi Prakash"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "纯视觉预测在视口外突发声前失效，本文用球面等变编码加过去推未来的自监督误差算惊讶并按惊讶加权融合，在 AVTrack360 上把浪费带宽降至 21.8% 并把 SSIM 提升至 0.94，代价是依赖四通道空间音频与服务器端计算。",
+  "originalTitle": "Self-Learning Surprise Detection in Spatial Audio for Viewport-Aware 360-Video Streaming",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11790810",
+  "pdfUrl": "https://arxiv.org/pdf/2601.02629v3.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "空间音频惊讶如何提前预知 360 视频转头",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11790810",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ce5fdb171cea76f8faa4dfd0172d0c7be3a2ab57579c03eb7c52d746f86bb7bf"
+}

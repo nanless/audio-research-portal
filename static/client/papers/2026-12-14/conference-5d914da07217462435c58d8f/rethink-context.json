@@ -1,0 +1,64 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "提示学习",
+    "primaryTask": "音频深度伪造检测",
+    "rankBucket": "前25%",
+    "score": 7.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Cyber Science and Engineering, Nanjing University of Science and Technology, Nanjing, China",
+        "The State Key Laboratory of Blockchain and Data Security, Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Qingcao Li"
+    },
+    {
+      "affiliations": [
+        "The State Key Laboratory of Blockchain and Data Security, Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Yipeng Lin"
+    },
+    {
+      "affiliations": [
+        "The State Key Laboratory of Blockchain and Data Security, Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Weichen Lian"
+    },
+    {
+      "affiliations": [
+        "The State Key Laboratory of Blockchain and Data Security, Zhejiang University, Hangzhou, China",
+        "Hangzhou High-Tech Zone (Binjiang) Institute of Blockchain and Data Security, Hangzhou, China"
+      ],
+      "name": "Zhongjie Ba"
+    },
+    {
+      "affiliations": [
+        "The State Key Laboratory of Blockchain and Data Security, Zhejiang University, Hangzhou, China",
+        "Hangzhou High-Tech Zone (Binjiang) Institute of Blockchain and Data Security, Hangzhou, China"
+      ],
+      "name": "Peng Cheng"
+    },
+    {
+      "affiliations": [
+        "School of Cyber Science and Engineering, Nanjing University of Science and Technology, Nanjing, China"
+      ],
+      "name": "Zhichao Lian"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对干净语音假设下语义偏置导致背景伪造漏检的问题，构建 252,500 个样本的混合基准并以三流信号先验提示注入改进检测，在前景取得 0.95% 等错误率而背景仍保留高误差代价。",
+  "originalTitle": "MixFake: Benchmarking and Enhancing Audio Deepfake Detection in Diverse Real-world Mixed Audio",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11791914",
+  "pdfUrl": "https://arxiv.org/pdf/2605.23201v2.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "混合音频伪造检测：基准构建与多流提示调优",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11791914",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "38f54b577a3aa3075394104c126104e42de7f2c087cea3a791d6fa27c52fb87e"
+}

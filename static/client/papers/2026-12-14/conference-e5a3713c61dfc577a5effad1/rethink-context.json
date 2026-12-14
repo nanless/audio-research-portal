@@ -1,0 +1,57 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Digital Media Technology, School of Film, Xiamen University, Xiamen, China"
+      ],
+      "name": "Xuan Wei"
+    },
+    {
+      "affiliations": [
+        "Department of Digital Media Technology, School of Film, Xiamen University, Xiamen, China"
+      ],
+      "name": "Jiahui Chen"
+    },
+    {
+      "affiliations": [
+        "Department of Digital Media Technology, School of Film, Xiamen University, Xiamen, China"
+      ],
+      "name": "Kaiheng Li"
+    },
+    {
+      "affiliations": [
+        "Department of Digital Media Technology, School of Film, Xiamen University, Xiamen, China"
+      ],
+      "name": "Mingyu Shao"
+    },
+    {
+      "affiliations": [
+        "Department of Digital Media Technology, School of Film, Xiamen University, Xiamen, China",
+        "National Institute for Data Science in Health and Medicine, Xiamen University, Xiamen, China",
+        "Institute of Artificial Intelligence, Xiamen University, Xiamen, China"
+      ],
+      "name": "Qingqi Hong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "用两阶段解耦把运动预测与图像解码分开，第一阶段学深度分层偏差变形，第二阶段用曼巴全局局部音频条件扩散生成运动特征，在讲话头与手势任务上提升质量与同步并保持秒级推理耗时。",
+  "originalTitle": "Mamba-Enhanced Implicit Motion Learning for Audio-Driven Portrait Animation",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11790736",
+  "pdfUrl": "https://arxiv.org/pdf/2606.03402v2.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "曼巴增强隐式运动学习如何实现音频驱动肖像动画",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11790736",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6efa9c7f21913c9c8e389b7a373fc567db7ffd5aff9d86df23970fe08bdc1813"
+}

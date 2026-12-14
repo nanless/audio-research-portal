@@ -1,0 +1,55 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音视频语音分离",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Information Engineering, Hefei University of Technology, Hefei, Anhui 230601, China"
+      ],
+      "name": "Zhiyuan Zhang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Information Engineering, Hefei University of Technology, Hefei, Anhui 230601, China"
+      ],
+      "name": "Jingyuan Xu"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Information Engineering, Hefei University of Technology, Hefei, Anhui 230601, China"
+      ],
+      "name": "Yiming Tang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Information Engineering, Hefei University of Technology, Hefei, Anhui 230601, China"
+      ],
+      "name": "Liu Liu"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Information Engineering, Hefei University of Technology, Hefei, Anhui 230601, China"
+      ],
+      "name": "Dan Guo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对对称融合忽略速率差异与全局语义的问题，GAANet 用非对称层级与时间维为一的全局令牌实现跨尺度引导，在 LRS2 上达到 16.5 dB 提升且仅用 3.3M 参数，代价是依赖完整唇部视频且缺少流式与主观验证。",
+  "originalTitle": "GAANet: Global-guided Asymmetric Attention Network for Audio-Visual Speech Separation",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11791856",
+  "pdfUrl": "https://arxiv.org/pdf/2610.02752v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "全局引导与非对称融合如何改善音视语音分离",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11791856",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e34813eec8b0fcd8f0dc1c0fdf1131b463461060a2eb995abd2640c3def595fe"
+}

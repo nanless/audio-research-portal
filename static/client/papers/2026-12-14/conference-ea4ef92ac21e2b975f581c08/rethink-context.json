@@ -1,0 +1,57 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shenzhen Key Laboratory of Ubiquitous Data Enabling, Tsinghua Shenzhen International Graduate School, Tsinghua University",
+        "Department of Electrical, Computer & Biomedical Engineering, Toronto Metropolitan University, Toronto, Canada"
+      ],
+      "name": "Menglu Li"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical, Computer & Biomedical Engineering, Toronto Metropolitan University, Toronto, Canada"
+      ],
+      "name": "Majd Alber"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Ramtin Asgarianamiri"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical, Computer & Biomedical Engineering, Toronto Metropolitan University, Toronto, Canada"
+      ],
+      "name": "Lian Zhao"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Key Laboratory of Ubiquitous Data Enabling, Tsinghua Shenzhen International Graduate School, Tsinghua University",
+        "Department of Electrical, Computer & Biomedical Engineering, Toronto Metropolitan University, Toronto, Canada"
+      ],
+      "name": "Xiao-Ping Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "HQ-MPDS 以 350.8 小时、8 种语言与三阶段伪造流程压制拼接痕迹，跨语言与跨数据集评测显示已有模型等错误率升至 50% 以上，代价是更严苛的泛化要求。",
+  "originalTitle": "HQ-MPDS: A Multilingual Artifact-Controlled Benchmark for Partial Deepfake Speech Detection",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11791708",
+  "pdfUrl": "https://arxiv.org/pdf/2512.13012v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "去掉拼接痕迹后部分伪造语音为何更难检",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11791708",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d97c2f0c9f7048305aa71c3cf236cecbd4e6d67cd6f92c7b285814c8f102c8ac"
+}

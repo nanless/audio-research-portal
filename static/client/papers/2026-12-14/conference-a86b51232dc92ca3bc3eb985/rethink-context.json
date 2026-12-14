@@ -1,0 +1,55 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "半监督学习",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Xinjiang University, Urumqi, China",
+        "Pengcheng Laboratory Xinjiang Network Node",
+        "Xinjiang Multimodal Intelligent Processing and Information Security Engineering Technology Research Center",
+        "Joint Research Laboratory for Embodied Intelligence, Xinjiang University",
+        "Joint International Research Laboratory of Silk Road Multilingual Cognitive Computing, Xinjiang University"
+      ],
+      "name": "Ya Zhao"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Xinjiang University, Urumqi, China",
+        "Pengcheng Laboratory Xinjiang Network Node",
+        "Xinjiang Multimodal Intelligent Processing and Information Security Engineering Technology Research Center",
+        "Joint Research Laboratory for Embodied Intelligence, Xinjiang University",
+        "Joint International Research Laboratory of Silk Road Multilingual Cognitive Computing, Xinjiang University"
+      ],
+      "name": "Yinfeng Yu"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Xinjiang University, Urumqi, China",
+        "Pengcheng Laboratory Xinjiang Network Node",
+        "Xinjiang Multimodal Intelligent Processing and Information Security Engineering Technology Research Center",
+        "Joint Research Laboratory for Embodied Intelligence, Xinjiang University",
+        "Joint International Research Laboratory of Silk Road Multilingual Cognitive Computing, Xinjiang University"
+      ],
+      "name": "Liejun Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对无目标语言标注时的语义同步与静态特征瓶颈，SERE 以双路径动态特征与共振场实现渐进迁移，在 12 个方向上平均 UAR 为 47.75%，异构编码在展示的 4 组对照中均居首，代价是多编码器维护成本与未披露的延迟细节。",
+  "originalTitle": "Semantic–Emotional Resonance Embedding: A Semi-Supervised Paradigm for Cross-Lingual Speech Emotion Recognition",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11790678",
+  "pdfUrl": "https://arxiv.org/pdf/2604.07417v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "只用 5 样本标注实现跨语言情绪共振",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11790678",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "83fa1e3c4c925d2ffbbb6acae7db3fa594d43edc500749e5065aab5074625e5c"
+}

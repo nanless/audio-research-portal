@@ -1,0 +1,38 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "CNN",
+    "primaryTask": "说话人识别",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "College of Computing, University Mohammed VI Polytechnic, Benguerir, Morocco",
+        "CID Development, Rabat, Morocco"
+      ],
+      "name": "Yassin Terraf"
+    },
+    {
+      "affiliations": [
+        "College of Computing, University Mohammed VI Polytechnic, Benguerir, Morocco"
+      ],
+      "name": "Youssef Iraqi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对闭集话语归属判定中短中长时线索被混叠与等权池化的问题，TARNet 用三阶段膨胀编码加注意力统计池化实现显式多尺度建模，在 VoxCeleb1 与 LibriSpeech 上高于所列对比方法，代价是更小的参数量与更短的单条前向耗时，但结论限于闭集与已评测条件。",
+  "originalTitle": "TARNet: A Temporal-Aware Multi-Scale Architecture for Closed-Set Speaker Identification",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11791465",
+  "pdfUrl": "https://arxiv.org/pdf/2605.07735v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多尺度时间建模如何提升闭集说话人辨认",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11791465",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "bea51fdb08c21ff7490517c607578fd57fb58b23dc3037fbd4e5527251d8d5f8"
+}

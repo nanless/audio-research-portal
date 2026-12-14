@@ -1,0 +1,61 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yihuan Hunag"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Liu Jiajun"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yanzhen Ren"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Wuyang Liu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Zongkun Sun"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Jun Xue"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "问题是声学特征重声学区分而轻唇形对应导致对准歧义，方法是引入音素嵌入与跨模态对比的语音唇形编码器，最强证据是主观三项与推理效率表中的对应数值，代价是参数与显存仍高于轻量方案且噪声遮挡稳健性缺少量化验证。",
+  "originalTitle": "PASE: Phoneme-Aware Speech Encoder to Improve Lip Sync Accuracy for Talking Head Synthesis",
+  "paperId": "conference:icme:2026:conference-paper-id:icme2026-11791380",
+  "pdfUrl": "https://arxiv.org/pdf/2504.05803v3.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "音素感知语音编码如何缓解唇音对准歧义",
+  "recordUrl": "https://ieeexplore.ieee.org/document/11791380",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "46c1b3074ec6e65e41f122679eca6da43c281b8b4dd4697f1f612283becc8e14"
+}
