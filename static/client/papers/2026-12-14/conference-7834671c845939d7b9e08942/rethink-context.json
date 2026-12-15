@@ -1,0 +1,91 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自回归模型",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Xu Tan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Zhen Ye"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Aoxiong Yin"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Hongzhan Lin"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Guangyan Zhang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Peiwen Sun"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yiming Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Chimin Chan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Wei Ye"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Shikun Zhang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Wei Xue"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对说话人头部合成，Talker-T2AV 把跨模态交互收缩到共享自回归主干的高层时序规划，再用两个独立扩散头分开渲染语音与画面，以可变长度与流式输出实现更准的唇音同步与数十倍的推理加速。",
+  "originalTitle": "Talker-T2AV: Joint Talking Audio-Video Generation with Autoregressive Diffusion Modeling",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3834937",
+  "pdfUrl": "https://arxiv.org/pdf/2604.23586v2.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "说话人音视频联合生成：高层共规划与低层分开渲染",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3834937",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a6c1bc20dec21cda7071cce15835f8cc892e1a5fa80189d4ee76dc5f6da1ef23"
+}

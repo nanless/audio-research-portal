@@ -1,0 +1,55 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对抗攻击构造",
+    "primaryTask": "音频系统攻击与防御",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Sun Yat-Sen University, Guangzhou Yunshan Research, Institute of Artificial Intelligence, Security, Guangzhou, China"
+      ],
+      "name": "Yunqiang Wang"
+    },
+    {
+      "affiliations": [
+        "Sun Yat-Sen University, Guangzhou Yunshan Research, Institute of Artificial Intelligence, Security, Guangzhou, China"
+      ],
+      "name": "Hengyuan Na"
+    },
+    {
+      "affiliations": [
+        "Sun Yat-Sen University, Guangzhou Yunshan Research, Institute of Artificial Intelligence, Security, Guangzhou, China"
+      ],
+      "name": "Di Wu"
+    },
+    {
+      "affiliations": [
+        "Sun Yat-Sen University, Guangzhou Yunshan Research, Institute of Artificial Intelligence, Security, Guangzhou, China"
+      ],
+      "name": "Miao Hu"
+    },
+    {
+      "affiliations": [
+        "Sun Yat-Sen University, Guangzhou, China"
+      ],
+      "name": "Guocong Quan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "全频带扰动并非必要，梯度比选带加语义保持的通用掩码扰动在 4 个模型上平均达 88.46% 成功率并显著降低转录与回答退化，但仍高度模型专属且对平滑敏感。",
+  "originalTitle": "GRM: Utility-Aware Jailbreak Attacks on Audio LLMs via Gradient-Ratio Masking",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835479",
+  "pdfUrl": "https://arxiv.org/pdf/2604.09222v2.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "稀疏频带为何能让音频越狱更强且更隐蔽",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835479",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "80b12fe47ff31b58c71f7c6d63e85ce7c50dc2840af90f08ba075969e35b1ade"
+}

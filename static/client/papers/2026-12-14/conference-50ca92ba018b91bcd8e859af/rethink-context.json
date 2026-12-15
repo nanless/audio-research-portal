@@ -1,0 +1,37 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Southeast University, China and Ministry of Education, China"
+      ],
+      "name": "Ao Fu"
+    },
+    {
+      "affiliations": [
+        "Southeast University, China and Ministry of Education, China"
+      ],
+      "name": "Yi Zhou"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对连续音频回归导致的平均化嘴型与双唇闭合漏气问题，PD-GS 以双唇闭合敏感的 LMD ↓ 为主指标，用门控融合的帧对齐音素增强高斯头像的唇动几何精度，代价是依赖离线识别与强制对齐且仍需按人训练。",
+  "originalTitle": "PD-GS: Phoneme-Driven 3DGS for Audio-Driven Talking Heads",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835096",
+  "pdfUrl": "https://arxiv.org/pdf/2608.05218v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "音素驱动的三维高斯讲话头：为何要给连续音频加离散语言约束",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835096",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "08019b7da2362edae8e6d419ada972f0fe87934e6208aee9dae95e4e4ec86513"
+}

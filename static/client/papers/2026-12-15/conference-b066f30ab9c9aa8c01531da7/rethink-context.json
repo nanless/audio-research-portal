@@ -1,0 +1,67 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shanghai Artificial Intelligence Laboratory, Shanghai, China"
+      ],
+      "name": "Yuchen Sun"
+    },
+    {
+      "affiliations": [
+        "Meituan, Beijing, China"
+      ],
+      "name": "Qian Yang"
+    },
+    {
+      "affiliations": [
+        "Meituan, Beijing, China"
+      ],
+      "name": "Jun Wang"
+    },
+    {
+      "affiliations": [
+        "Meituan, Beijing, China"
+      ],
+      "name": "Detai Xin"
+    },
+    {
+      "affiliations": [
+        "Meituan, Beijing, China"
+      ],
+      "name": "Guoqiao Yu"
+    },
+    {
+      "affiliations": [
+        "Meituan, Beijing, China"
+      ],
+      "name": "Guanglu Wan"
+    },
+    {
+      "affiliations": [
+        "Shanghai Artificial Intelligence Laboratory, Shanghai, China"
+      ],
+      "name": "Qi Jia"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以 900 个人工核验样本沿语音音乐声音与画面内外双轴分层，用标签门控两阶段盲评揭示保真反超参照后可见绑定仍是短板。",
+  "originalTitle": "PRISM-Bench: An Audio-Centric Diagnostic Benchmark for Text-to-Audio-Video Generation",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3836100",
+  "pdfUrl": "https://arxiv.org/pdf/2609.04867v2.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "PRISM-Bench 以音频类型与声源可见性交叉诊断文本到音视频生成",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3836100",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "308375e1274d8d8de5af810a7349149575abc85682b5d742584b3fc11d1bf7c7"
+}

@@ -1,0 +1,43 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong, Hong Kong"
+      ],
+      "name": "Shicheng Ma"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong, Hong Kong"
+      ],
+      "name": "Wenqian Cui"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong, Hong Kong"
+      ],
+      "name": "Irwin King"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对文本转写丢失韵律与标签过粗的问题，SpeechSense 以语义中性载体句加角色扮演合成构建 8 类姿态数据，证明有监督后有声模型大幅拉开纯文本模型，但全合成与单引擎仍限制部署外推。",
+  "originalTitle": "SpeechSense: A Paralinguistic-Focused Dataset for Fine-Grained Speech Sentiment Analysis",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3838667",
+  "pdfUrl": "https://arxiv.org/pdf/2608.17931v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "只听语气就能分辨态度吗，语音情感分析的韵律主导证据",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3838667",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e5b5d7e9afc2d1f89cfd47f73d3277589e2b3eda393a171ead60087fe393c4db"
+}

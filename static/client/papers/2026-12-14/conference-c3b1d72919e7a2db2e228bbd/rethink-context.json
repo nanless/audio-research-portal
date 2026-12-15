@@ -1,0 +1,73 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Alibaba Group, Hangzhou, China"
+      ],
+      "name": "Junchao Liao"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group, Hangzhou, China"
+      ],
+      "name": "Zhenghao Zhang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group, Hangzhou, China"
+      ],
+      "name": "Xiangyu Meng"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group, Hangzhou, China"
+      ],
+      "name": "Litao Li"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group, Hangzhou, China"
+      ],
+      "name": "Ziying Zhang"
+    },
+    {
+      "affiliations": [
+        "Fudan University, Shanghai, China"
+      ],
+      "name": "Siyu Zhu"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group, Hangzhou, China"
+      ],
+      "name": "Long Qin"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group, Hangzhou, China"
+      ],
+      "name": "Weizhi Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "Tora3 把物体轨迹当作视频与音频共享的运动学先验，用首帧隐特征搬运、位置速度加速度的音频注入与混合流匹配，在 460k 片段的运动中心数据集上改善运动真实感与声画同步。",
+  "originalTitle": "Tora3: Trajectory-Guided Audio-Video Generation with Physical Coherence",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835041",
+  "pdfUrl": "https://arxiv.org/pdf/2604.09057v3.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "轨迹如何同时管住画面运动与声音起伏",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835041",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0184b4c152ae72df713325dfeedd6d069a1a1bfbb070a38fa81fa493890fd472"
+}

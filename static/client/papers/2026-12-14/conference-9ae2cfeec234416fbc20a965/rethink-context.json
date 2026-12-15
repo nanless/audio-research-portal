@@ -1,0 +1,43 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "音视频发声对象分割",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "College of Computer Science, Inner Mongolia University, Hohhot, China"
+      ],
+      "name": "Yuan Zhao"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science, Inner Mongolia University, Hohhot, China"
+      ],
+      "name": "Zhenqi Jia"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science, Inner Mongolia University, Hohhot, China"
+      ],
+      "name": "Yongqiang Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对参照音频视觉分割中难度与主导模态不明、推理依赖微调数据与单阶段分割无核验的问题，MAR3 以共识识别、协作推理与反思分割的免训练流程在 Ref-AVSBench 上取得 69.2% 的 \\(J\\&F\\)，代价是多数高难度样本需调用多个大模型并迭代修正。",
+  "originalTitle": "MAR3: Multi-Agent Recognition, Reasoning, and Reflection for Reference Audio-Visual Segmentation",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835032",
+  "pdfUrl": "https://arxiv.org/pdf/2603.27706v2.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "免训练多智能体如何先判难易再分割所指 sounding 物体",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835032",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "7ca3b1c2e7e6078d5b42029bea83175af8c1f4aac0435d306ba515226ac4a183"
+}

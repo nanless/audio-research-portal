@@ -1,0 +1,73 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "状态空间模型",
+    "primaryTask": "音视频发声对象分割",
+    "rankBucket": "前25%",
+    "score": 7.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Dalian University of Technology, Dalian, China"
+      ],
+      "name": "Kai Peng"
+    },
+    {
+      "affiliations": [
+        "Dalian University of Technology, Dalian, China"
+      ],
+      "name": "Yunzhe Shen"
+    },
+    {
+      "affiliations": [
+        "Dalian University of Technology, Dalian, China"
+      ],
+      "name": "Miao Zhang"
+    },
+    {
+      "affiliations": [
+        "Dalian University of Technology, Dalian, China"
+      ],
+      "name": "Leiye Liu"
+    },
+    {
+      "affiliations": [
+        "Yale University, New Haven, United States"
+      ],
+      "name": "Wei Ji"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University, Pittsburgh, United States"
+      ],
+      "name": "Jingjing Li"
+    },
+    {
+      "affiliations": [
+        "Dalian University of Technology, Dalian, China"
+      ],
+      "name": "Yongri Piao"
+    },
+    {
+      "affiliations": [
+        "Dalian University of Technology, Dalian, China"
+      ],
+      "name": "Huchuan Lu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长视频中模态状态突变与音视频分布不一致，SAMOT 以自适应步长调制稳定长时建模，以最优传输匹配显式建立实例级对应，在 AVISeg 上取得最高 FSLA 、 HOTA 与 mAP 。",
+  "originalTitle": "SAMOT: State-Aware Step Modulation and Optimal Transport Matching for Audio-Visual Instance Segmentation",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3834906",
+  "pdfUrl": "https://arxiv.org/pdf/2608.08147v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "SAMOT：用状态感知步长与最优传输匹配做视听实例分割",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3834906",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8a1b75ba540036bdf42fb815d5dccd0650c8734f42e5d2bf9f5fd5dcb6ab4cf6"
+}

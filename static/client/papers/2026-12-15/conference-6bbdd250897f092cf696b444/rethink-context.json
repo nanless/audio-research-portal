@@ -1,0 +1,55 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University College Dublin, Dublin, Ireland"
+      ],
+      "name": "Eoin Cummins"
+    },
+    {
+      "affiliations": [
+        "Guangxi Normal University, Guilin, China"
+      ],
+      "name": "Zhongyi Huang"
+    },
+    {
+      "affiliations": [
+        "Great Bay University, Dongguan, Guangdong, China"
+      ],
+      "name": "Alexandre D'Hooge"
+    },
+    {
+      "affiliations": [
+        "Shenzhen University, Shenzhen, China"
+      ],
+      "name": "Zhuoru Mo"
+    },
+    {
+      "affiliations": [
+        "Great Bay University, Dongguan, Guangdong, China"
+      ],
+      "name": "Yaolong Ju"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对合成古典数据难泛化到真实流行录音的问题，本文构建 61 小时的 SheetSage-A2S 主音谱数据并以冻结 MuQ 特征加扩容解码器与增强训练实现古典库 4.98% 与流行库 20.92% 的符号错误率，代价是用户标注差异与细化和弦及时值仍难完全解决。",
+  "originalTitle": "Audio-to-Score Transcription using Pre-trained Features, Data Augmentation, and the New SheetSage-A2S Dataset",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835653",
+  "pdfUrl": "https://arxiv.org/pdf/2608.06165v3.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "从真实流行录音直达主音谱的音频到总谱转谱",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835653",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "12da8ca4fd734fbb7dd6daa6b971accbf2ae58f1fab2ef879ae6d977843b6bd1"
+}

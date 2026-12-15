@@ -1,0 +1,79 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "音频时间定位",
+    "rankBucket": "前50%",
+    "score": 7.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Northwestern Polytechnical University, Xi’an, China"
+      ],
+      "name": "Mingchen Shao"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher, Beijing, China"
+      ],
+      "name": "Hang Su"
+    },
+    {
+      "affiliations": [
+        "Northwestern Polytechnical University, Xi’an, China"
+      ],
+      "name": "Wenjie Tian"
+    },
+    {
+      "affiliations": [
+        "Northwestern Polytechnical University, Xi’an, China"
+      ],
+      "name": "Bingshen Mu"
+    },
+    {
+      "affiliations": [
+        "Northwestern Polytechnical University, Xi’an, China"
+      ],
+      "name": "Zhennan Lin"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher, Beijing, China"
+      ],
+      "name": "Lichun Fan"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher, Beijing, China"
+      ],
+      "name": "Zhenbo Luo"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher, Beijing, China"
+      ],
+      "name": "Jian Luan"
+    },
+    {
+      "affiliations": [
+        "Northwestern Polytechnical University, Xi’an, China"
+      ],
+      "name": "Lei Xie"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "长音频时间对齐随音频时长增长而恶化，LAT-Audio 以全局时间线加带工具多轮推理缓解漂移，作者报告三项相对提升，代价为多轮开销与复杂场景剩余误差。",
+  "originalTitle": "Listening with Time: Precise Temporal Awareness for Long-Form Audio Understanding",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835634",
+  "pdfUrl": "https://arxiv.org/pdf/2604.22245v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "长时间音频的时间感知：全局时间线与带工具的多轮推理",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835634",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d848746a8fd1c573ff0e7fcc188211b3ad26ecbd34a812b6f5fc5635753b737b"
+}

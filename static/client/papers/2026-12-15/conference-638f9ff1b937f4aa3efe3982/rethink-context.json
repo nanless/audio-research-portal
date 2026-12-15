@@ -1,0 +1,67 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "音频编码",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute of Artificial Intelligence, China Telecom (TeleAI), Shanghai, China"
+      ],
+      "name": "Hao Ma"
+    },
+    {
+      "affiliations": [
+        "Institute of Artificial Intelligence, China Telecom (TeleAI), Shanghai, China"
+      ],
+      "name": "Ruihao Jing"
+    },
+    {
+      "affiliations": [
+        "Institute of Artificial Intelligence, China Telecom (TeleAI), Shanghai, China"
+      ],
+      "name": "Shansong Liu"
+    },
+    {
+      "affiliations": [
+        "Institute of Artificial Intelligence, China Telecom (TeleAI), Shanghai, China"
+      ],
+      "name": "Cheng Gong"
+    },
+    {
+      "affiliations": [
+        "Institute of Artificial Intelligence, China Telecom (TeleAI), Shanghai, China"
+      ],
+      "name": "Chi Zhang"
+    },
+    {
+      "affiliations": [
+        "Institute of Artificial Intelligence, China Telecom (TeleAI), Shanghai, China"
+      ],
+      "name": "Xiao-Lei Zhang"
+    },
+    {
+      "affiliations": [
+        "Institute of Artificial Intelligence, China Telecom (TeleAI), Shanghai, China"
+      ],
+      "name": "Xuelong Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对低于 1 kbps 时语义失真与声学细节难以兼顾，本文以大语言模型接地的语义分词加帧对齐流匹配双流生成实现 32 kHz 通用音频低至 0.275 kbps 重建，在同低码率档优于对比方案但高码率解码器仍占优，并以 1.8B 参数与多步采样换取质量。",
+  "originalTitle": "TeleSound-Codec: High-Fidelity General Audio Coding Under 1kbps via Language-Grounded Supervision and Scalable Generative Modeling",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3836568",
+  "pdfUrl": "https://arxiv.org/pdf/2602.00648v2.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语言接地与可扩展生成支撑的超低码率通用音频编码",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3836568",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4311986d27a7c78ac683ce4a7e48ef0abc2a25cf126ff02ec7747191cd6097fd"
+}

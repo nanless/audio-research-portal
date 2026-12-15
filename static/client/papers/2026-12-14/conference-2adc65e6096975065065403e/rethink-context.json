@@ -1,0 +1,43 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Qilin Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Mingyu Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Hao Tang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "输入一张参考图与一段语音，输出说话视频，VibeAvatar 用语音运动适配保证口型，用截断偏好策略提升美感，并在紧凑运动空间中实现 10 秒视频 10 秒内生成。",
+  "originalTitle": "VibeAvatar: Aligning Phonetic Kinematics and Human Aesthetics for High-Fidelity Talking Avatar Synthesis",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835899",
+  "pdfUrl": "https://arxiv.org/pdf/2609.18632v2.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "口型与美感为何难以兼得：语音头像的解耦条件与偏好采样",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835899",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b994c80dd42767c636a5a35f6fba2f9a33db4a1360db77af5c87cebabfd14ba5"
+}

@@ -1,0 +1,43 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "音频时间定位",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tongji University, Shanghai, China"
+      ],
+      "name": "Yi Xu"
+    },
+    {
+      "affiliations": [
+        "Tongji University, Shanghai, China"
+      ],
+      "name": "Cheng Chen"
+    },
+    {
+      "affiliations": [
+        "Tongji University, Shanghai, China"
+      ],
+      "name": "Wenzhuo Lei"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在开放词汇音视事件定位中把视觉教师放在决策路径、把音频教师限制在辅助表示路径并用文本原型与正交约束配合，测试平均精度达到 0.816 且未见类片段 F1 提升 0.034，代价是固定角色与短片段假设及离线教师开销未计入推理",
+  "originalTitle": "If You Hear It, Help Find It: Orthogonal Knowledge Distillation for Open-Vocabulary Audio-Visual Event Localization",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835302",
+  "pdfUrl": "https://arxiv.org/pdf/2609.23376v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "听到也要找准边界：面向开放词汇音视定位的非对称蒸馏",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835302",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "296f355da2559c82eaa06d557396d6c4dc52e487a912493ae4264ec87c6eea7b"
+}

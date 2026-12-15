@@ -1,0 +1,97 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China, Tongyi Lab, Alibaba Group, Beijing, China"
+      ],
+      "name": "Leyi Pan"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China"
+      ],
+      "name": "Zheyu Fu"
+    },
+    {
+      "affiliations": [
+        "Tongyi Lab, Alibaba Group, Beijing, China"
+      ],
+      "name": "Yunpeng Zhai"
+    },
+    {
+      "affiliations": [
+        "Tongyi Lab, Alibaba Group, Beijing, China"
+      ],
+      "name": "Shuchang Tao"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China"
+      ],
+      "name": "Sheng Guan"
+    },
+    {
+      "affiliations": [
+        "OpenRL Lab, Beijing, China"
+      ],
+      "name": "Shiyu Huang"
+    },
+    {
+      "affiliations": [
+        "Peking University, Beijing, China, Tongyi Lab, Alibaba Group, Beijing, China"
+      ],
+      "name": "Lingzhe Zhang"
+    },
+    {
+      "affiliations": [
+        "Tongyi Lab, Alibaba Group, Beijing, China"
+      ],
+      "name": "Zhaoyang Liu"
+    },
+    {
+      "affiliations": [
+        "Tongyi Lab, Alibaba Group, Beijing, China"
+      ],
+      "name": "Bolin Ding"
+    },
+    {
+      "affiliations": [
+        "OpenRL Lab, Beijing, China"
+      ],
+      "name": "Felix Henry"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China"
+      ],
+      "name": "Aiwei Liu"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University, Beijing, China"
+      ],
+      "name": "Lijie Wen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "Omni-SafetyBench 用 972 个种子平行扩展为 23,328 个实例并覆盖 24 种模态组合，提出条件安全分与跨模态一致性分，发现仅 3 个模型双维超过 0.6 且音频视觉联合输入最易击穿，而现有对齐手段受分布外困境限制。",
+  "originalTitle": "Omni-SafetyBench: A Benchmark for Safety Evaluation of Audio-Visual Large Language Models",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835347",
+  "pdfUrl": "https://arxiv.org/pdf/2508.07173v3.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "音频视觉大模型的安全短板：并行评测揭示的联合风险与不一致",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835347",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "dd0951e19a05bcf7817183880b9bc4f122dd2d10671099b7ebf9bb9c7a90b91e"
+}

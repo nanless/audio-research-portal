@@ -1,0 +1,79 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "可见活跃说话人检测",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "CCNU & Kuaishou, Wuhan, China"
+      ],
+      "name": "Junhao Xiao"
+    },
+    {
+      "affiliations": [
+        "CCNU, Wuhan, China"
+      ],
+      "name": "Shun Feng"
+    },
+    {
+      "affiliations": [
+        "FDU, Shanghai, China"
+      ],
+      "name": "Zhiyu Wu"
+    },
+    {
+      "affiliations": [
+        "HUST, Wuhan, China"
+      ],
+      "name": "Jinghan Yu"
+    },
+    {
+      "affiliations": [
+        "USTC, Hefei, China"
+      ],
+      "name": "Haibiao Yao"
+    },
+    {
+      "affiliations": [
+        "HUST, Wuhan, China"
+      ],
+      "name": "Zhiyuan Ma"
+    },
+    {
+      "affiliations": [
+        "HUST, Wuhan, China"
+      ],
+      "name": "Jianjun Li"
+    },
+    {
+      "affiliations": [
+        "Kuaishou, Beijing, China"
+      ],
+      "name": "Youjun Bao"
+    },
+    {
+      "affiliations": [
+        "CCNU, Wuhan, China"
+      ],
+      "name": "Yi Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "把单人时间平滑与多人社交对比拆到并行双流，用受控交叉注意力协作，在 0.54 GFLOPs 与 24.3M 参数量级下取得 95.6% mAP 与 81.5% 平均准确率",
+  "originalTitle": "Dual-Stream Decoupled Learning for Temporal Consistency and Speaker Interaction in AVSD",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3836573",
+  "pdfUrl": "https://arxiv.org/pdf/2512.19130v2.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "解耦时间连续与社交关系的有声说话人检测",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3836573",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "36d9c4acab88794f41fc51c86b31fe077b723feb4f99dde304c431c6f0c34cb1"
+}

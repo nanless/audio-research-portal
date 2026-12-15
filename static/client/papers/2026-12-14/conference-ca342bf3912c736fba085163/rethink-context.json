@@ -1,0 +1,79 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "动态计算与早退",
+    "primaryTask": "音频驱动视频生成",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Peking University, Beijing, China"
+      ],
+      "name": "Jiayu Chen"
+    },
+    {
+      "affiliations": [
+        "Peking University, Beijing, China"
+      ],
+      "name": "Xiaoyu Wu"
+    },
+    {
+      "affiliations": [
+        "Taiyuan University of Technology, Taiyuan, China"
+      ],
+      "name": "Rongshan Gao"
+    },
+    {
+      "affiliations": [
+        "Peking University, Beijing, China"
+      ],
+      "name": "Maoliang Li"
+    },
+    {
+      "affiliations": [
+        "Peking University, Beijing, China"
+      ],
+      "name": "Zihao Zheng"
+    },
+    {
+      "affiliations": [
+        "Peking University, Beijing, China"
+      ],
+      "name": "Xinhao Sun"
+    },
+    {
+      "affiliations": [
+        "Peking University, Beijing, China"
+      ],
+      "name": "Hailong Zou"
+    },
+    {
+      "affiliations": [
+        "Peking University, Beijing, China"
+      ],
+      "name": "Guojie Luo"
+    },
+    {
+      "affiliations": [
+        "Peking University, Beijing, China"
+      ],
+      "name": "Xiang Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音频驱动视频生成中整步复用忽视跨模态非均匀重要性的问题，EchoCache 以音频时频能量为显著性锚点实现步与隐变量协同的缓存调度与量化管理，在 EMTD 上以 2.46× 加速保持唇音同步与身份一致性，代价是早期步仍需全量计算且调度仍含启发式阈值。",
+  "originalTitle": "EchoCache: Energy-Guided Cross-Modal Caching for Efficient Audio-Driven Video Generation",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835504",
+  "pdfUrl": "https://arxiv.org/pdf/2608.02474v3.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "音频能量如何指导视频扩散模型的细粒度缓存",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835504",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8e36659cd3ca7b46581128128d9d301b91dd7cf4b59ec5554a4a4c5105639ccd"
+}

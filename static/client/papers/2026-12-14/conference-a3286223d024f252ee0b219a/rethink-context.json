@@ -1,0 +1,61 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型融合",
+    "primaryTask": "说话人识别",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Honor Device Co., Ltd, Nanjing, China"
+      ],
+      "name": "Chuxiao Zuo"
+    },
+    {
+      "affiliations": [
+        "Honor Device Co., Ltd, Shanghai, China"
+      ],
+      "name": "Yao Zhu"
+    },
+    {
+      "affiliations": [
+        "Honor Device Co., Ltd, Shanghai, China"
+      ],
+      "name": "Minqiang Xu"
+    },
+    {
+      "affiliations": [
+        "Honor Device Co., Ltd, Shanghai, China"
+      ],
+      "name": "Manhong Wang"
+    },
+    {
+      "affiliations": [
+        "Honor Device Co., Ltd, Nanjing, China"
+      ],
+      "name": "Yunke Zhang"
+    },
+    {
+      "affiliations": [
+        "Honor Device Co., Ltd, Shanghai, China"
+      ],
+      "name": "Fei Huang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对测试缺脸与英训乌测失配，系统以冻结双编码器加可训路由器加权融合对数几率，在四个协议宏平均 99.07% 上超越基线 32.73 个百分点，代价是四类样本构造与人工核验。",
+  "originalTitle": "AMR: Adaptive Modality Routing for Multimodal Polyglot Speaker Identification",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3836615",
+  "pdfUrl": "https://arxiv.org/pdf/2606.29335v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "自适应模态路由如何支撑缺失模态下的多语言说话人辨认",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3836615",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "7c6eafbf68e23ae9edf636a57bba2b35fe44d0f2e1706a2f4f277fa5c7b1c289"
+}

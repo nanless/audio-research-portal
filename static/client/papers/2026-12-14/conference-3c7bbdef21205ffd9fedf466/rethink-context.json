@@ -1,0 +1,61 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Dongjie Fu"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Fangming Feng"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Xize Cheng"
+    },
+    {
+      "affiliations": [
+        "Meituan, Shanghai, China"
+      ],
+      "name": "Linjun Li"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Zhou Zhao"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Tao Jin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "语音角色扮演评价需要同时听懂语义与副语言线索，RoleChat 提供 50 个角色与 14,032 个样本的多维推理标注，RoleJudge 以冷启动微调加标准对齐强化学习实现端到端语音评价，并在准确率与人类主观对比中取得优势，其代价是多专家训练与对标准样本质量的依赖。",
+  "originalTitle": "Character Beyond Speech: Leveraging Role-Playing Evaluation in Large Audio Language Models via Reinforcement Learning",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3836572",
+  "pdfUrl": "https://arxiv.org/pdf/2604.13804v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语音角色扮演评价：从多维打分到标准对齐强化学习",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3836572",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "aa5a7a9598d866faf4ab509144cfab179ed39b2fc349e9bb016a1e39d80754f5"
+}

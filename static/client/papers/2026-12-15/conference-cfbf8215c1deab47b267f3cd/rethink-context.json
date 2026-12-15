@@ -1,0 +1,85 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "神经编解码与离散单元",
+    "primaryTask": "语音转换",
+    "rankBucket": "前25%",
+    "score": 7.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University, Shanghai, China, Shanghai Innovation Institute, Shanghai, China"
+      ],
+      "name": "Qixi Zheng"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University, Shanghai, China, Shanghai Innovation Institute, Shanghai, China"
+      ],
+      "name": "Yuxiang Zhao"
+    },
+    {
+      "affiliations": [
+        "Tianjin University, Tianjin, China"
+      ],
+      "name": "Tianrui Wang"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University, Shanghai, China, Shanghai Innovation Institute, Shanghai, China"
+      ],
+      "name": "Wenxi Chen"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory of Complex & Critical Software Environment, Beijing, China"
+      ],
+      "name": "Kele Xu"
+    },
+    {
+      "affiliations": [
+        "Shanghai Innovation Institute, Shanghai, China"
+      ],
+      "name": "Yikang Li"
+    },
+    {
+      "affiliations": [
+        "Fudan University, Shanghai, China, Shanghai Innovation Institute, Shanghai, China"
+      ],
+      "name": "Qinyuan Cheng"
+    },
+    {
+      "affiliations": [
+        "Fudan University, Shanghai, China, Shanghai Innovation Institute, Shanghai, China"
+      ],
+      "name": "Xipeng Qiu"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University, Shanghai, China"
+      ],
+      "name": "Kai Yu"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University, Shanghai, China, Shanghai Innovation Institute, Shanghai, China"
+      ],
+      "name": "Xie Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "零样本流式音色转换需同时保内容、学音色并压延迟，X-VC 在编解码潜在空间用双条件一步转换，在 Seed-TTS-Eval 流式评测中英文 WER 为 3.14% 而中文 WER 为 2.65%，相似度为 0.62 与 0.72，离线实时系数为 0.014，代价是 539M 参数与 58.17 ms 计算耗时。",
+  "originalTitle": "X-VC: Zero-shot Streaming Voice Conversion in Codec Space",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835910",
+  "pdfUrl": "https://arxiv.org/pdf/2604.12456v4.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "编解码潜在空间一步转换如何兼顾零样本音色与流式低延迟",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835910",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0863f9fe266393479ec4e15e9d0023cb3dd2504ded3f5ffa7f16dbcf480a751e"
+}

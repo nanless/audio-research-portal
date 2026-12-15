@@ -1,0 +1,49 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "向量量化",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Inner Mongolia University, Hohhot, China"
+      ],
+      "name": "Yifan Hu"
+    },
+    {
+      "affiliations": [
+        "Inner Mongolia University, Hohhot, China"
+      ],
+      "name": "Shuwei He"
+    },
+    {
+      "affiliations": [
+        "Inner Mongolia University, Hohhot, China"
+      ],
+      "name": "Rui Liu"
+    },
+    {
+      "affiliations": [
+        "SRIBD, School of Artificial Intelligence, The Chinese University of Hong Kong, Shenzhen, China"
+      ],
+      "name": "Haizhou Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "问题是只看文本与声音难以读懂用户情绪，方法是用单符号表情编码加双偏好约束把表情送入大语言模型，最强证据是三套数据上情感与韵律指标提升，代价是 VSDD-1K 上说话人相似度三方并列且部署开销未披露。",
+  "originalTitle": "Let Me Look at You: Advanced Facial Expression Modeling for Conversational Speech Synthesis",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835759",
+  "pdfUrl": "https://arxiv.org/pdf/2607.24430v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "看脸说话：表情感知如何改变对话语音合成",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835759",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "04a849a939097cc2964667fd78518a9a4efeac4574bc84f408be51468dd90d47"
+}

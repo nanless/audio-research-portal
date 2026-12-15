@@ -1,0 +1,73 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型压缩",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Xidian University, Xi’an, China"
+      ],
+      "name": "Yuxuan Wang"
+    },
+    {
+      "affiliations": [
+        "University of Electronic Science and Technology of China, Chengdu, China"
+      ],
+      "name": "He Peize"
+    },
+    {
+      "affiliations": [
+        "Huazhong University of Science and Technology, Wuhan, China"
+      ],
+      "name": "Xiyan Gui"
+    },
+    {
+      "affiliations": [
+        "Northeastern University, Shenyang, China"
+      ],
+      "name": "Xiaoqian Liu"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University, Shanghai, China"
+      ],
+      "name": "Junhao He"
+    },
+    {
+      "affiliations": [
+        "Sichuan University, Chengdu, China"
+      ],
+      "name": "Xuyang Liu"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China"
+      ],
+      "name": "Xuming Hu"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University, Shanghai, China"
+      ],
+      "name": "Linfeng Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长语音下键值缓存随音频时长线性增长的问题，AudioKV 用离线音频关键头预算分配加推理时频谱分数平滑，在保留比 0.4 时把问答与长语音识别的崩溃式重复压住并保持接近完整缓存的精度。",
+  "originalTitle": "AudioKV: KV Cache Eviction in Efficient Large Audio Language Models",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835763",
+  "pdfUrl": "https://arxiv.org/pdf/2604.06694v2.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "长语音推理为何越压越碎，音频注意力头与频域平滑如何救场",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835763",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a081cc203622cd67db8489789e6195fe3ac6fb63cfd2a0826a253c07995fd156"
+}

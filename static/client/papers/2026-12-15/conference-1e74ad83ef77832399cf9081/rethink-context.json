@@ -1,0 +1,37 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "时频分析",
+    "primaryTask": "音频分类",
+    "rankBucket": "前50%",
+    "score": 6.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "King’s College London"
+      ],
+      "name": "David A Kelly"
+    },
+    {
+      "affiliations": [
+        "King’s College London"
+      ],
+      "name": "Hana Chockler"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "音频分类器常凭极小频带做判定，FreqReX 以黑盒因果责任拆出充分、必要与完整频点，并以改 1 个频点 58% 翻转与改 5 个频点 78% 翻转证明操控力，代价是改动多为浮点层且大窗口与整数回写时失效。",
+  "originalTitle": "I Guess That's Why They Call It The Blues: Causal Analysis for Audio Classifiers",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3832554",
+  "pdfUrl": "https://arxiv.org/pdf/2601.16675v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "因果拆解音频分类器：充分、必要与完整频点",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3832554",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b5756db55118f4ddf7dd0b36b4f1860d7c8cf10d77b3c74a67eb1005943796c2"
+}

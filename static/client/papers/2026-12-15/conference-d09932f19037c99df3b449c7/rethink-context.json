@@ -1,0 +1,43 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "音频水印",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "CITI, Academia Sinica, Taiwan, ROC"
+      ],
+      "name": "Kuan-Lin Chu"
+    },
+    {
+      "affiliations": [
+        "CITI, Academia Sinica, Taiwan, ROC"
+      ],
+      "name": "Jun-Cheng Chen"
+    },
+    {
+      "affiliations": [
+        "IIS, Academia Sinica, Taiwan, ROC"
+      ],
+      "name": "Chun-Shien Lu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "信号级水印在失真下易失效，SSTMark 以转写改写再合成绑定语义，最强证据是固定误报率下平均检出率领先，代价是重合成开销与短语音依赖。",
+  "originalTitle": "SSTMark: Robust Training-Free Semantic-Level Speech Watermarking",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835732",
+  "pdfUrl": "https://arxiv.org/pdf/2607.17592v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语义改写加语音重合成如何实现稳健语音水印",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835732",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b4891c9a6e1f1cf75071722cc1b172de5a93e46f01131f90a988eb47748a312a"
+}

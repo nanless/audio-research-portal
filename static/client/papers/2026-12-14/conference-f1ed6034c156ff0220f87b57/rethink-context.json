@@ -1,0 +1,56 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "X-LANCE Lab, Shanghai Jiao Tong University",
+        "State Key Laboratory of General Artificial Intelligence, BIGAI"
+      ],
+      "name": "Bo Chen"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, Shanghai Jiao Tong University"
+      ],
+      "name": "Tao Liu"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, Shanghai Jiao Tong University"
+      ],
+      "name": "Qi Chen"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, Shanghai Jiao Tong University"
+      ],
+      "name": "Xie Chen"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory of General Artificial Intelligence, BIGAI"
+      ],
+      "name": "Zilong Zheng"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对显式光流局部形变在大姿态与跨身份重演中的拉伸撕裂与身份漂移，IMTalker 以交叉注意力隐式迁移与身份自适应解耦实现 512 × 512 分辨率下视频驱动 40 FPS 与音频驱动 42 FPS 的高保真合成，代价是更丰富的头动会拉低对姿态敏感的身份相似度指标。",
+  "originalTitle": "IMTalker: Efficient Audio-driven Talking Face Generation with Implicit Motion Transfer",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835839",
+  "pdfUrl": "https://arxiv.org/pdf/2511.22167v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "IMTalker：以隐式运动迁移替代光流形变的实时说话人脸生成",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835839",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d9c93cd16b463020ec005252494fc11781e4bf7777d8d82d0999e74332f46660"
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自回归模型",
+    "primaryTask": "语音离散词元化",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yazheng Yang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "现有压缩编码器在分布与粒度上不适配自回归训练，ARDDS 以自回归正则与异构降采样在四个下游任务上取得展示表内最优，代价是重训编码器与约 400,000 小时的大规模继续训练，且帧率存在 6.25 Hz 实用下界。",
+  "originalTitle": "Rethinking Speech Codecs: From Compression to Autoregressive Generative Modeling",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835963",
+  "pdfUrl": "https://arxiv.org/pdf/2609.04237v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "压缩编码器如何变得适合自回归语音建模",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835963",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e56d1c2a6deee23217425474fd39dc86af7e833bb153fefd4a45b73c216f1774"
+}

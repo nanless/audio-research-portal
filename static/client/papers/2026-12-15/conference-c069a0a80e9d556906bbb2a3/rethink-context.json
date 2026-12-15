@@ -1,0 +1,79 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音频推理",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Wenxu Jia"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Dongjie Fu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Xize Cheng"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Fangming Feng"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Linjun Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Wenshi Chen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Yingming Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Zhou Zhao"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Tao Jin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长音频注意力稀释与缓存线性增长，VoxZip 以转写文本为锚压缩音频并以时间衰减淘汰词元，在 20 倍压缩下保持 90% 以上性能并显著降低显存与延迟。",
+  "originalTitle": "VoxZip: Semantic-Anchored Temporal KV Cache Compression for Long-Context Audio Inference",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835719",
+  "pdfUrl": "https://arxiv.org/pdf/2608.08569v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "语义锚定如何压缩长音频键值缓存",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835719",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4e62b5962479e6de385509b656623f6e6fab36a680304096eb77f5e9b62a4fcb"
+}

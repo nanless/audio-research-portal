@@ -1,0 +1,43 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "说话人识别",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "College of Computing, University, Mohammed VI Polytechnic, Ben Guerir, Morocco"
+      ],
+      "name": "Ayoub Elkhouzari"
+    },
+    {
+      "affiliations": [
+        "College of Computing, University, Mohammed VI Polytechnic, Ben Guerir, Morocco"
+      ],
+      "name": "Youssef Iraqi"
+    },
+    {
+      "affiliations": [
+        "College of Computing, University, Mohammed VI Polytechnic, Ben Guerir, Morocco"
+      ],
+      "name": "Loubna Mekouar"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在仅英语训练与测试时人脸缺失的条件下，屏蔽融合双头训练与稠密级联播种把纯音频准确率推近满分，但满分依赖全批量直推与手工修正。",
+  "originalTitle": "MaskedFOP: Polyglot Speaker Identification under Missing Visual Modality via Cascaded Graph Label Propagation",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3836613",
+  "pdfUrl": "https://arxiv.org/pdf/2606.14321v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "缺失人脸与跨语种下的说话人辨认：屏蔽融合与级联图传播",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3836613",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "eac187ccd546b7cadda6cb0e2f727837fe89c247b93c9629e40e9543dd988fee"
+}

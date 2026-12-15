@@ -1,0 +1,43 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音视频语音识别",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Software College of Northeastern, University, Shenyang, Liaoning, China"
+      ],
+      "name": "Ziwei Cheng"
+    },
+    {
+      "affiliations": [
+        "Software College of Northeastern, University, Shenyang, Liaoning, China"
+      ],
+      "name": "Zhenhua Tan"
+    },
+    {
+      "affiliations": [
+        "Software College of Northeastern, University, Shenyang, Liaoning, China"
+      ],
+      "name": "Zhuomin Zhu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对单步融合只加权不修复的问题，DoubleHelix 以三轮交互加损伤门控修复在相同编码器与解码器下把干净词错误率做到 0.68%，在已评测的人声噪声 -5 dB 下做到 11.6%，代价是增加约 37.25M 可训练参数与约 34.79G 浮点运算且只验证了人声噪声。",
+  "originalTitle": "DoubleHelix: Structured Cross-Modal Fusion for Audio-Visual Speech Recognition with LLMs",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3836602",
+  "pdfUrl": "https://arxiv.org/pdf/2607.29112v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "双螺旋如何让唇形在多轮交互中修复带噪语音",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3836602",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8a891c59a1d361ff096e2ec4400ebb3c29615c072df842f1ab4863ca00d7ae4b"
+}

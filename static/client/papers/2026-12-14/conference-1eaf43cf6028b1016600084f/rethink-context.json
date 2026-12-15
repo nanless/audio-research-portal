@@ -1,0 +1,55 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型融合",
+    "primaryTask": "伪造片段定位",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, UNSW Sydney, Sydney, Australia"
+      ],
+      "name": "Bokang Zeng"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, UNSW Sydney, Sydney, Australia"
+      ],
+      "name": "Zheng Gao"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, UNSW Sydney, Sydney, Australia"
+      ],
+      "name": "Xiaoyu Li"
+    },
+    {
+      "affiliations": [
+        "School of Information and Communication Technology, Griffith University, Brisbane, Australia"
+      ],
+      "name": "Xiaoyan Feng"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, UNSW Sydney, Sydney, Australia"
+      ],
+      "name": "Jiaojiao Jiang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对同步可靠性假设在压缩与失步下失效的问题，LAVA 以先对齐再门控再融合再校准的分层流程组织双水印证据，在 LAV-DF 上达到 AP = 0.999 与 JPEG 下 IoU = 0.955，代价是依赖 Oracle 偏移选择上限与时间稀疏篡改假设。",
+  "originalTitle": "LAVA: Layered Audio-Visual Anti-tampering Watermarking for Robust Deepfake Detection and Localization",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3836262",
+  "pdfUrl": "https://arxiv.org/pdf/2604.23957v2.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "分层音视频水印如何实现鲁棒篡改检测与定位",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3836262",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "eae681d4e1090d1377d0197d00e66cfd82ed57427b9dd4f740a2e97d931b55b5"
+}

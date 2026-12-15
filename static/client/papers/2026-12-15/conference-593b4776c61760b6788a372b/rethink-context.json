@@ -1,0 +1,57 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "参数高效微调",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tongji University, Shanghai, China",
+        "The Chinese University of Hong Kong, Shenzhen（Shenzhen, China）"
+      ],
+      "name": "Tian Jin"
+    },
+    {
+      "affiliations": [
+        "Tongji University, Shanghai, China",
+        "Peking University, Beijing, China"
+      ],
+      "name": "Ruikang Zhang"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen（Shenzhen, China）"
+      ],
+      "name": "Zefeng Zhao"
+    },
+    {
+      "affiliations": [
+        "Tongji University, Shanghai, China"
+      ],
+      "name": "Ding Luo"
+    },
+    {
+      "affiliations": [
+        "Tongji University, Shanghai, China"
+      ],
+      "name": "Jin Zeng"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "HyPASE 以庞加莱球半径刻画粒度层级，用层自适应权重调制与三分支前缀融合在冻结 Qwen2-Audio 上做情绪适配，论文报告全部可训练参数约 6.78M 约占 8.4B 骨干的 0.12%，按 6.78M 除以 8,400M 复算约 0.0807% 与报告值不符且原文未解释，此处保留报告值并注明复算差异。",
+  "originalTitle": "HyPASE: Hyperbolic Geometry for Parameter-Efficient Speech Emotion Fine-Tuning Framework for Large Audio-Language Models",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3836601",
+  "pdfUrl": "https://arxiv.org/pdf/2608.04351v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "双曲半径如何为大音频语言模型的情绪微调提供粒度标尺",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3836601",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "c493c1be6937d635490486548928a5b78bba0339bf9e385a0234090b145ed82c"
+}

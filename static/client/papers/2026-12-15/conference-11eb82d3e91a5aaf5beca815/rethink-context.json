@@ -1,0 +1,49 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "混合专家模型",
+    "primaryTask": "音频深度伪造检测",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "OPPO, AI Center, Beijing, China"
+      ],
+      "name": "Yifan Gao"
+    },
+    {
+      "affiliations": [
+        "OPPO, AI Center, Beijing, China"
+      ],
+      "name": "Yao Tian"
+    },
+    {
+      "affiliations": [
+        "OPPO, AI Center, Beijing, China"
+      ],
+      "name": "Hongbin Suo"
+    },
+    {
+      "affiliations": [
+        "OPPO, AI Center, Shenzhen, China"
+      ],
+      "name": "Haonan Lu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "推理时类型隐藏使分数语义随域变化，系统先用 6 秒 BEATs 路由恢复类型再做分支内判定，在终评以等权宏平均居首而语音域仍为瓶颈。",
+  "originalTitle": "Hidden-Domain Routing for All-Type Audio Deepfake Detection",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3836630",
+  "pdfUrl": "https://arxiv.org/pdf/2608.00493v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "隐藏音频域路由的全类型伪造检测解读",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3836630",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "aa6132accc46b7fda7610ec620dcbbd8ee928b21bbbd57444ef7ec7f229d875c"
+}

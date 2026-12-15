@@ -1,0 +1,49 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对抗攻击构造",
+    "primaryTask": "音频深度伪造检测",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shenzhen Campus of Sun Yat-sen University, Peng Cheng Laboratory, Shenzhen, China"
+      ],
+      "name": "Jiawei Liang"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Campus of Sun Yat-sen University, Shenzhen, China"
+      ],
+      "name": "Xinle Wang"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Campus of Sun Yat-sen University, Shenzhen, China"
+      ],
+      "name": "Xianghao Jiao"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Campus of Sun Yat-sen University, Peng Cheng Laboratory, Shenzhen, China"
+      ],
+      "name": "Xiaochun Cao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文指出音视频伪造检测依赖的居中且集中对齐统计可被直接优化，联合音视频有界扰动大幅压低 5 个检测器的 AP 与 AUC ，但单音频伪造与白盒对照仍显代价与例外。",
+  "originalTitle": "Exploiting Cross-Modal Coherence Shortcuts: Adversarial Attacks on Audio-Visual Deepfake Detection",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3836519",
+  "pdfUrl": "https://arxiv.org/pdf/2612.01865v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "跨模态一致性捷径的对抗攻击解读",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3836519",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2aecda6eb98954ebaa10f8c1282112ee28125baaad726f754155f444a3220f5b"
+}

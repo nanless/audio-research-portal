@@ -1,0 +1,37 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "数据增强",
+    "primaryTask": "视频伪造检测与溯源",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Ocean University of China, Qingdao, Shandong, China"
+      ],
+      "name": "Zihe Wei"
+    },
+    {
+      "affiliations": [
+        "Ocean University of China, Qingdao, Shandong, China"
+      ],
+      "name": "Yuezun Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "问题是跨数据集泛化不足，方法是用真实样本自生成跨模态与模态内伪造，最强证据是在扩散伪造集上大幅拉开差距，代价是依赖特定骨干且不做定位。",
+  "originalTitle": "Generalizing Video DeepFake Detection by Self-generated Audio-visual Pseudo-fakes",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835941",
+  "pdfUrl": "https://arxiv.org/pdf/2604.09110v2.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "只用真实视频生成伪造训练样本的跨模态检测泛化方法",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835941",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "501fa99fec3c4903bcf1a9799f80db9486cee1151e9be660215a670530841cbd"
+}

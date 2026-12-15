@@ -1,0 +1,50 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "视频到声音生成",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "HKUST(GZ)",
+        "Tencent"
+      ],
+      "name": "Jinting Wang"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Chenxing Li"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Dong Yu"
+    },
+    {
+      "affiliations": [
+        "HKUST(GZ)"
+      ],
+      "name": "Li Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对稀疏舞蹈线索与稠密音乐语义之间的落差，CMA-OT 用冻结音乐专家的三层表示监督扩散变换器的浅中深层，并以由粗到细的课程与尺度感知最优传输实现稳定对齐，在两套数据集上取得节奏、美学与分布距离的全面收益。",
+  "originalTitle": "CMA-OT: Hierarchical Expert Supervision for Dance-to-Music Generation",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835937",
+  "pdfUrl": "https://arxiv.org/pdf/2609.13118v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "稀疏舞蹈如何借助分层音乐专家写出连贯音乐",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835937",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d86cb273f00abb49b5a689b2bc1b7b385ea5bed8dffe5a62b5176fd8cab1c69a"
+}

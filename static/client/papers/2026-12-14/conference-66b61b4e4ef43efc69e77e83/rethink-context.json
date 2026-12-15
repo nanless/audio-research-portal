@@ -1,0 +1,90 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "动态计算与早退",
+    "primaryTask": "音频理解",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "EPIC Lab, Shanghai Jiao Tong University",
+        "DAIL Tech"
+      ],
+      "name": "He Peize"
+    },
+    {
+      "affiliations": [
+        "EPIC Lab, Shanghai Jiao Tong University",
+        "DAIL Tech"
+      ],
+      "name": "Yaodi Luo"
+    },
+    {
+      "affiliations": [
+        "EPIC Lab, Shanghai Jiao Tong University",
+        "Northeastern University"
+      ],
+      "name": "Xiaoqian Liu"
+    },
+    {
+      "affiliations": [
+        "EPIC Lab, Shanghai Jiao Tong University",
+        "Sichuan University"
+      ],
+      "name": "Xuyang Liu"
+    },
+    {
+      "affiliations": [
+        "EPIC Lab, Shanghai Jiao Tong University"
+      ],
+      "name": "Jiahang Deng"
+    },
+    {
+      "affiliations": [
+        "DAIL Tech"
+      ],
+      "name": "Yaosong Du"
+    },
+    {
+      "affiliations": [
+        "DAIL Tech"
+      ],
+      "name": "Li Bangyu"
+    },
+    {
+      "affiliations": [
+        "EPIC Lab, Shanghai Jiao Tong University",
+        "Huazhong University of Science and Technology"
+      ],
+      "name": "Xiyan Gui"
+    },
+    {
+      "affiliations": [
+        "EPIC Lab, Shanghai Jiao Tong University"
+      ],
+      "name": "Yuxuan Chen"
+    },
+    {
+      "affiliations": [
+        "EPIC Lab, Shanghai Jiao Tong University"
+      ],
+      "name": "Linfeng Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "语义与声学任务依赖不同注意力头，HeadRouter 以选择性分散度高斯软混合三套轮廓实现免训练剪枝，在保留 70% 时反超未剪枝平均并降低延迟与显存。",
+  "originalTitle": "HeadRouter: Dynamic Head-Weight Routing for Task-Adaptive Audio Token Pruning in Large Audio Language Models",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3835452",
+  "pdfUrl": "https://arxiv.org/pdf/2604.23717v1.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "注意力头权重为何要随任务自适应剪枝音频 token",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3835452",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "1294b3bf93958fb6e15826392dc0d246ef8db3558e77fdc27f6b0feaea5da289"
+}

@@ -1,0 +1,67 @@
+{
+  "abstract": null,
+  "abstractSha256": null,
+  "abstractStatus": "unavailable",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "掩码生成建模",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前25%",
+    "score": 7.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "State Key Lab of AI Safety, Institute of Computing Technology, Chinese, Academy of Sciences (CAS), University of Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Qi Wang"
+    },
+    {
+      "affiliations": [
+        "Lyra Lab, Tencent Music, Entertainment, Shenzhen, China"
+      ],
+      "name": "Zhexu Shen"
+    },
+    {
+      "affiliations": [
+        "Lyra Lab, Tencent Music, Entertainment, Shenzhen, China"
+      ],
+      "name": "Meng Chen"
+    },
+    {
+      "affiliations": [
+        "Pengcheng Laboratory, Shenzhen, China"
+      ],
+      "name": "Guoxin Yu"
+    },
+    {
+      "affiliations": [
+        "State Key Lab of AI Safety, Institute of Computing Technology, Chinese, Academy of Sciences (CAS), University of Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Chaoxu Pang"
+    },
+    {
+      "affiliations": [
+        "Lyra Lab, Tencent Music, Entertainment, Shenzhen, China"
+      ],
+      "name": "Weifeng Zhao"
+    },
+    {
+      "affiliations": [
+        "Lyra Lab, Tencent Music, Entertainment, Shenzhen, China"
+      ],
+      "name": "Wenjiang Zhou"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "干声配乐需兼顾音质连贯与配器，LaDA-Band 以离散掩码扩散加双轨前缀与替换检测实现整曲生成，主观与消融显示占优但仍受上游分离与自由风格制约。",
+  "originalTitle": "LaDA-Band: Language Diffusion Models for Vocal-to-Accompaniment Generation",
+  "paperId": "conference:acmmm:2026:conference-paper-id:acmmm2026-3836200",
+  "pdfUrl": "https://arxiv.org/pdf/2604.11052v2.pdf",
+  "publicUrlAvailability": "available",
+  "readerTitle": "人声如何长出整曲伴奏：离散掩码扩散的零样本配乐解读",
+  "recordUrl": "https://dl.acm.org/doi/10.1145/3767308.3836200",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ccc5b83f259878e47c556f0ed6c0511ef4334c985f8b1d82c86d87a070fbb668"
+}
