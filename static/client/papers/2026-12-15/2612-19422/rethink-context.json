@@ -1,0 +1,110 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.19422v1",
+  "abstract": "Air traffic control (ATC) advisories can reveal intended maneuvers before they appear in surveillance data, but automatic speech recognition (ASR) errors can obscure both the instruction and its recipient. We develop a probabilistic generative model that predicts an aircraft's next 60 seconds of trajectory from 30 seconds of Automatic Dependent Surveillance-Broadcast (ADS-B) history and an imperfect ATC transcript. A semantic belief model estimates a distribution over structured instruction representations describing the intended recipient and lateral, vertical, and speed advisories. A conditional trajectory predictor trained with flow matching generates future trajectories for sampled representations. Together, these models account for uncertainty in transcript interpretation and variability in aircraft response. Training uses recorded ADS-B trajectories paired with synthetic ATC transcripts and simulated transcription errors. We evaluate predictive distributions using energy scores, for which lower values indicate better agreement with observed trajectories. On synthetic transcripts, the framework outperforms a model that bypasses the semantic representation. Retaining alternative interpretations helps most when the most probable interpretation is incorrect. On recorded ATC communications matched with ADS-B data, the framework reduces horizontal energy score by 22% relative to an equivalent ADS-B-only model. These gains vary across instruction categories and do not extend to vertical prediction, where performance degrades. Further uncertainty calibration is needed before practical aviation use.",
+  "abstractSha256": "2901a902630b9086e4f92e374cf5d781b7c529c4ea5061272a85a0f3219be458",
+  "arxivId": "2612.19422",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.19422v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "口语意图与槽位识别",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.intent-slot",
+          "label": "口语意图与槽位识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "口语意图与槽位识别",
+      "primaryTaskId": "task.intent-slot",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Alex Zongo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Mathurin Petit"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Louis Brusset"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Jordan Kam"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Emir Torun"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Nathan McNaughton"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Alexandre Bayen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Mahyar Ghazanfari"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Peng Wei"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "用过去 30 s 监视历史与一条可能有错的管制转录预测未来 60 s 航迹分布，语义采样合成在管制员语音上把水平能量分数降低 22 %，但垂直与校准仍有短板且推理以流积分为主要代价。",
+  "originalTitle": "Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription",
+  "pdfUrl": "https://arxiv.org/pdf/2612.19422v1.pdf",
+  "readerTitle": "管制转录如何改进生成式航迹预测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

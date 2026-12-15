@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.20174v1",
+  "abstract": "In multi-turn video editing, each edited clip becomes the input to the next edit. Even when individual edits succeed, brightness loss, visual artifacts, and audio distortion can accumulate until the clip is unsuitable for delivery. We use separate controls to probe how repeated variational autoencoder (VAE) reconstruction, unintended changes introduced by diffusion transformers, and lossy media transcoding contribute to this degradation. Even with direct latent handover, video and audio still drift when the model is instructed to leave the clip unchanged. Single-turn evaluations fail to capture this cumulative drift. We therefore introduce MTVEdit-Bench, which tracks editing success and audio-visual quality across 350 five- and ten-turn chains comprising 2,375 annotated edits, with still-image references on selected turns. To mitigate model-induced drift, we further propose MTVEdit, which trains video editing models on their own multi-turn rollouts. On-Policy Masked Distillation guides changes within the estimated edit region, while frequency-split supervision and an audio loss encourage preservation of the surrounding scene and soundtrack. We evaluate MTVEdit against MiniMax-H3 and H3-Pika on 20 five-second local visual editing chains from MTVEdit-Bench and all 200 chains from its companion set, MTVEdit-Bench-H3. Across both test sets and chain lengths, MTVEdit achieves the highest mean final scores for technical video quality, frame quality, and audio production quality. Compared with H3-Pika, it better preserves all three from the first edit to the last, with a trade-off in average editing success. The quality advantage persists even on chains where both models pass every turn.",
+  "abstractSha256": "53f06c948ac5af0b13cfa96dc70d475ce6097055a412682181576e971a72b59a",
+  "arxivId": "2612.20174",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.20174v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "视频生成",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-generation",
+          "label": "视频生成"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-editing",
+          "label": "音频编辑"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "视频生成",
+      "primaryTaskId": "task.video-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Lovart Research"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Haofan Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Song Wu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Tianyu Lao"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yichen Gong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "多轮编辑把上一轮输出作下一轮输入并累积视听漂移 ， MTVEdit-Bench 以 350 条链共 2,375 轮跟踪成功与质量 ， MTVEdit 以自身展开训练保质量而让出部分成功率 ， 解码器微调与高精度转码各有前提与代价 。",
+  "originalTitle": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing",
+  "pdfUrl": "https://arxiv.org/pdf/2612.20174v1.pdf",
+  "readerTitle": "多轮视频编辑为何越改越坏与质量保持的代价",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

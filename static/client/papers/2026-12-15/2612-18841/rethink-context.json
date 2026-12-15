@@ -1,0 +1,94 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.18841v1",
+  "abstract": "A multimodal benchmark score mixes questions that need the image or audio with questions that can be answered without it. Benchmarks that screen out text-answerable questions treat this as a yes-or-no check; they do not tell how much of the image or audio a question needs. We measure this for each question by giving text-only language models more and more description of the media: none, the words it contains (OCR or speech transcripts), a short caption, and a detailed caption. A question's level is the lowest of these by which at least three of five models have answered correctly, or level 4 if fewer than three ever do. Across ten image and audio benchmarks, 19.4% of questions need no description at all, including about a third of MMMU-Pro and a fifth of MMStar, two benchmarks that were already screened. The level also predicts how much multimodal models gain from the real media. Pooled across nine benchmarks, five models gained 36.6-68.9 points on questions at levels 1 and 2, but only 4.9-21.8 points at levels 0 and 4. Benchmarks should therefore report accuracy by level; we release per-question levels and per-model results.",
+  "abstractSha256": "3562db4a35cfdd2ecad5c2a705f3c01b907167eb2f58d3d7ba3d0c976db3bb9d",
+  "arxivId": "2612.18841",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.18841v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "通用多模态问答",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.generic-multimodal-qa",
+          "label": "通用多模态问答"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-question-answering",
+          "label": "音频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "通用多模态问答",
+      "primaryTaskId": "task.generic-multimodal-qa",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Georgia Institute of Technology"
+      ],
+      "name": "Xiaosha Li"
+    },
+    {
+      "affiliations": [
+        "Smule Labs"
+      ],
+      "name": "Qihui Yang"
+    },
+    {
+      "affiliations": [
+        "Smule Labs"
+      ],
+      "name": "Christodoulos Benetatos"
+    },
+    {
+      "affiliations": [
+        "Smule Labs"
+      ],
+      "name": "Junfei Liu"
+    },
+    {
+      "affiliations": [
+        "Georgia Institute of Technology",
+        "Co-advising"
+      ],
+      "name": "Pan Li"
+    },
+    {
+      "affiliations": [
+        "Smule Labs",
+        "Co-advising"
+      ],
+      "name": "Yongyi Zang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "多模态总分混入无需感知的正确，原文用四档累积文本与五模型中位数定级，发现中间级别的媒体增益远大于两端，但单题标签复制仅 81.0% 故应按级别报告而非删除。",
+  "originalTitle": "How Much Perceptual Information Does a Question Need? A Cumulative Textual-Information Audit of Multimodal Benchmarks",
+  "pdfUrl": "https://arxiv.org/pdf/2612.18841v1.pdf",
+  "readerTitle": "问题需要多少感知信息，多模态基准的累积文本审计",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

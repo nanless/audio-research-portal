@@ -1,0 +1,104 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.19604v1",
+  "abstract": "A listener's head rotation or translation changes the perceived direction or distance of a sound source even when the source itself stays fixed. Both listener motion and source motion therefore change what is heard. Existing spatial audio benchmarks primarily assess source localization and tracking, with limited coverage of the acoustic consequences of listener motion. We introduce MovingListenerBench to evaluate the spatial perception and reasoning of large audio-language models (LALMs) under listener and source motion. Its 6 task families and 22 subtypes include tracking a moving source, predicting the effects of successive listener movements, and selecting all motions consistent with a recording. We render each scene with and without room reflections in both binaural and first-order Ambisonic (FOA) formats. Pairing the same 2,150 questions with all four versions yields 8,600 question--audio pairs. Evaluating 19 models shows that strong localization does not ensure accurate reasoning about listener motion. On head rotation, no configuration other than Qwen3.8-Omni-Flash with reasoning exceeds its random baseline, and within the translation family one configuration judged distance with 91.43\\% accuracy while identifying the direction of the listener's step with 1.76\\%. A text-only diagnostic shows that the two groups fail at different stages: accurate spatial hearing and reliable motion reasoning are both required.",
+  "abstractSha256": "d4689acd96570b33ce3c39eebf981ef4f8d4cb52bcb674bfb3bcc35eb4c19f2c",
+  "arxivId": "2612.19604",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.19604v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音频推理",
+    "rankBucket": "前25%",
+    "score": 7.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-reasoning",
+          "label": "音频推理"
+        },
+        {
+          "facet": "task",
+          "id": "task.localization",
+          "label": "声源定位"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "音频推理",
+      "primaryTaskId": "task.audio-reasoning",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore"
+      ],
+      "name": "Zhengding Luo"
+    },
+    {
+      "affiliations": [
+        "School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore"
+      ],
+      "name": "Haowen Li"
+    },
+    {
+      "affiliations": [
+        "Tencent Hy Frontier Lab, Singapore"
+      ],
+      "name": "Haozhe Ma"
+    },
+    {
+      "affiliations": [
+        "National University of Singapore, Singapore"
+      ],
+      "name": "Yanghao Zhou"
+    },
+    {
+      "affiliations": [
+        "School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore"
+      ],
+      "name": "Boxiang Wang"
+    },
+    {
+      "affiliations": [
+        "The University of Melbourne, Australia"
+      ],
+      "name": "Yang Xiao"
+    },
+    {
+      "affiliations": [
+        "University of Surrey, UK"
+      ],
+      "name": "Wenwu Wang"
+    },
+    {
+      "affiliations": [
+        "School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore"
+      ],
+      "name": "Woon-Seng Gan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "强定位不保证运动推理，推理开关与文本诊断定位卡点，空间通道有效但格式与混响重塑差距",
+  "originalTitle": "MovingListenerBench: Spatial Audio Reasoning When the Source, the Listener, or Both Move",
+  "pdfUrl": "https://arxiv.org/pdf/2612.19604v1.pdf",
+  "readerTitle": "听者动起来后模型还能听准方向并推出动作吗",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

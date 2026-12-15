@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.19677v1",
+  "abstract": "Video-based emotion recognition (ER) is inherently multimodal, as subtle affective states are expressed through subject-specific combinations of facial, vocal, and language cues. Test-time adaptation (TTA) methods have been successfully employed to personalize vision--language models (VLMs) during inference for facial ER. However, state-of-the-art VLMs mainly rely on visual--textual alignment and often overlook complementary information from other modalities. To address this limitation, we propose Align- TAILOR-FT, an efficient multimodal approach that augments visual semantics based on action units (AUs) with an acoustic cluster dictionary. Audio is incorporated as an additional modality, providing complementary acoustic cues for ER. Specifically, source-domain acoustic representations are clustered into an audio dictionary, and a Similarity-to-Probability Dictionary (SPD) module maps cluster similarities directly to class probabilities without requiring a trainable audio classifier. These probabilities are fused with AU-guided visual predictions during source pretraining. A generic model is often insufficient for target subjects because expressive behavior and modality reliability vary across individuals. To address this, we introduce Align-TAILOR-TTA, a test-time personalization method that selects the visual window whose prediction is both confident and consistent with the audio probabilities. The synchronized audio segment is then employed with the selected visual window to adapt AU prompts and a lightweight subject-specific correction parameter. Experiments on StressID and BAH datasets show that Align-TAILOR achieves state-of-the-art performance CLIP-based and TTA methods for ER. Results further show stronger subject-wise personalization across target subjects.",
+  "abstractSha256": "ec44c50e28a4c830f2927e0b98f75a15d1a8e4117301dbab70069fd438b27417",
+  "arxivId": "2612.19677",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.19677v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "测试时自适应",
+    "primaryTask": "多模态情感极性分析",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.multimodal-sentiment",
+          "label": "多模态情感极性分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.test-time-adaptation",
+          "label": "测试时自适应"
+        },
+        {
+          "facet": "method",
+          "id": "method.prompt-learning",
+          "label": "提示学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "测试时自适应",
+      "primaryMethodId": "method.test-time-adaptation",
+      "primaryTask": "多模态情感极性分析",
+      "primaryTaskId": "task.multimodal-sentiment",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "LIVIA, ILLS, Dept. of Systems Engineering, ETS Montreal, Canada"
+      ],
+      "name": "Muhammad Osama Zeeshan"
+    },
+    {
+      "affiliations": [
+        "LIVIA, ILLS, Dept. of Systems Engineering, ETS Montreal, Canada"
+      ],
+      "name": "Masoumeh Sharafi"
+    },
+    {
+      "affiliations": [
+        "LIVIA, Dept. of Software and IT Engineering, ETS Montreal, Canada"
+      ],
+      "name": "Alessandro Lameiras Koerich"
+    },
+    {
+      "affiliations": [
+        "Inria, Université Côte d’Azur, Sophia Antipolis, France"
+      ],
+      "name": "Francois Bremond"
+    },
+    {
+      "affiliations": [
+        "LIVIA, ILLS, Dept. of Systems Engineering, ETS Montreal, Canada"
+      ],
+      "name": "Marco Pedersoli"
+    },
+    {
+      "affiliations": [
+        "LIVIA, ILLS, Dept. of Systems Engineering, ETS Montreal, Canada"
+      ],
+      "name": "Eric Granger"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "细粒度视频情绪因被试差异难以仅靠视觉文本对齐解决，本文用固定声学簇字典与视听一致性窗口选择辅助 AU 提示个性化，在 StressID 数据集与 BAH 数据集上提升 WAR 与 F1，但依赖源域字典覆盖与完整音频上下文且未验证流式开销。",
+  "originalTitle": "Align-TAILOR: Aligning VLMs through Audio-Guided Test-Time Personalization for Fine-Grained Emotion Recognition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.19677v1.pdf",
+  "readerTitle": "声学簇字典如何引导视觉语言模型的测试时情绪个性化",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

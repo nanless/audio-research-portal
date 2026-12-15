@@ -1,0 +1,94 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.20019v1",
+  "abstract": "This paper presents the findings of the SIMBig 2026 Shared Task. Task 1 asked for ASR of Puno Quechua, trained on Mozilla Common Voice data and evaluated on a new, separately recorded test set of scripted and spontaneous speech. Task 2 invited ASR for any Indigenous language of South America without one, and Task 3 asked for educational and literacy resources. Thirty-five teams from 14 countries registered. Ten teams submitted 12 Task 1 systems, one team a Task 2 system for Mapuzugun, and eight teams a Task 3 resource. The best Task 1 systems adapt a large multilingual model already trained on Puno Quechua and select among many candidate transcriptions (word error rate 11.9\\%). The best Task 3 resource, Wasi-y-kuna-pi, is a morphology reader that aligns each Puno Quechua word to Common Voice recordings, so that learners can hear every word and suffix.",
+  "abstractSha256": "7345bb144fa39b99847cdc09c80439534a563ca4bdda65bf05183bc7b9ce7fe8",
+  "arxivId": "2612.20019",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.20019v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.low-resource",
+          "label": "低资源"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Centre for Human-Inspired Artificial Intelligence, University of Cambridge, UK",
+        "Language Technology Lab, University of Cambridge, UK"
+      ],
+      "name": "Elwin Huaman"
+    },
+    {
+      "affiliations": [
+        "Language Technology Lab, University of Cambridge, UK"
+      ],
+      "name": "Johanna Cordova"
+    },
+    {
+      "affiliations": [
+        "ERTIM, Inalco, Paris, France"
+      ],
+      "name": "Juan Antonio Lossio-Ventura"
+    },
+    {
+      "affiliations": [
+        "National Institute of Mental Health, National Institutes of Health, Bethesda, MD, USA"
+      ],
+      "name": "Hugo Alatrista-Salas"
+    },
+    {
+      "affiliations": [
+        "Language Technology Lab, University of Cambridge, UK"
+      ],
+      "name": "Damien Nouvel"
+    },
+    {
+      "affiliations": [
+        "Centre for Human-Inspired Artificial Intelligence, University of Cambridge, UK",
+        "Language Technology Lab, University of Cambridge, UK"
+      ],
+      "name": "Anna Korhonen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在固定隐藏测试上比较 12 套普诺克丘亚语识别，已见过该语言的大模型加多候选挑选达到 7.25 分，而自发增益有限与未见词形仍是主要代价。",
+  "originalTitle": "Findings of the SIMBig 2026 Shared Task on Automatic Speech Recognition and Language Resources for Indigenous Languages of South America",
+  "pdfUrl": "https://arxiv.org/pdf/2612.20019v1.pdf",
+  "readerTitle": "南美原住民语识别竞赛解读：普诺克丘亚语隐藏测试、候选挑选与未见词形瓶颈",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

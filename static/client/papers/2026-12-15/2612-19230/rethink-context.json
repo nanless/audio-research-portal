@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.19230v1",
+  "abstract": "We introduce cohere-transcribe-2.0, a family of two open automatic speech recognition models with 2B and 0.5B parameters, supporting   14 languages and released under the Apache 2.0 license. The 2B model ranks first among open models (third overall) on the Open ASR   Leaderboard and also leads on the Far-field ASR Leaderboard. Both models produce high-precision, robust word-level timestamps from the   same forward pass as the transcription by upsampling the encoder's frame output from an 80 ms resolution to a 10 ms resolution. Our   timestamp prediction method also enables the encoder to operate as a standalone forced aligner. The model family tops the ranked   FA-Bench leaderboard in both timestamping its own transcriptions and forced alignment. Both models additionally support automatic   language identification and controllable verbatim and clean transcription. Through a redesigned architecture, both models lie on the   accuracy-throughput Pareto frontier for open ASR models. When serving with word timestamps in vLLM, the 2B and 0.5B models deliver   4.3x and 6.6x the throughput of the fastest competing open model.",
+  "abstractSha256": "2141d32176dd7536d5c004ff646f6057d8e21826da3f9a3614051ecffef9a306",
+  "arxivId": "2612.19230",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.19230v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "CTC",
+    "primaryTask": "语音识别",
+    "rankBucket": "前25%",
+    "score": 7.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.forced-alignment",
+          "label": "强制对齐"
+        },
+        {
+          "facet": "method",
+          "id": "method.ctc",
+          "label": "CTC"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "CTC",
+      "primaryMethodId": "method.ctc",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Cohere"
+      ],
+      "name": "Julian Mack"
+    },
+    {
+      "affiliations": [
+        "Cohere"
+      ],
+      "name": "Ekagra Ranjan"
+    },
+    {
+      "affiliations": [
+        "Cohere"
+      ],
+      "name": "Shaun Cassini"
+    },
+    {
+      "affiliations": [
+        "Cohere"
+      ],
+      "name": "Bharat Venkitesh"
+    },
+    {
+      "affiliations": [
+        "Cohere"
+      ],
+      "name": "Dhruti Joshi"
+    },
+    {
+      "affiliations": [
+        "Cohere"
+      ],
+      "name": "Pierre Richemond"
+    },
+    {
+      "affiliations": [
+        "Cohere"
+      ],
+      "name": "Acyr Locatelli"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "2B 与 0.5B 模型以共享编码前向实现转写与两档计时，在多语言准确率、噪声混响稳健性与在线吞吐上同时领先开放模型，但短片段自动语言与真实房间录音仍有边界。",
+  "originalTitle": "cohere-transcribe-2.0: Robust speech recognition with timestamps",
+  "pdfUrl": "https://arxiv.org/pdf/2612.19230v1.pdf",
+  "readerTitle": "同次前向给出文本与词时间的鲁棒识别",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

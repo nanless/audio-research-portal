@@ -1,0 +1,67 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.20044v1",
+  "abstract": "Cochlear implants stimulate the auditory nerve with biphasic pulse trains, and the response to the same coding strategy varies strongly with pulse rate and level because of refractoriness, facilitation, accommodation, spike-rate adaptation, and fiber-to-fiber differences. We model the local population of auditory-nerve fibers under a single electrode: each fiber is a stochastic exponential integrate-and-fire neuron with a four-component dynamic threshold, and 1000 heterogeneous fibers produce spike trains, the population rate, and the electrically evoked compound action potential (ECAP). Calibrated only on cat single-fiber statistics (six targets matched within 4%), the model reproduces without refitting a single-fiber dynamic range of about 1 dB versus 9.9 dB for the population, loss of phase locking at high rates, and subthreshold masking, and agrees with human ECAP pulse-train data (adaptation-index errors at most 0.09; maximum alternation depths 0.21/0.22/0.29 versus 0.19/0.22/0.24 in humans). Ablation shows that ECAP alternation arises mainly from fiber-to-fiber threshold heterogeneity rather than refractoriness, and a validity map shows that neither homogeneous nor static models can replace the heterogeneous model at clinical rates of 900-3500 pps. Under identical protocols, the model outperforms the S-BLIF, van Gendt, and Bruce models by 5:4, 7:2, and 7:3 on items that neither model of a pair was calibrated on, with the smallest errors on human ECAP adaptation and alternation depth. Finally, we derive a deterministic, differentiable reduced model (median held-out error 7.2%, about 1/400 of the cost) and use it to close the loop from virtual patients through ECAP-based identification to personalized encoder training. Scored on the mechanistic model, the personalized encoder lowers the error relative to a normal-hearing target from 0.70 for continuous interleaved sampling to 0.22.",
+  "abstractSha256": "7d0fc1dca5df45705ad68c4aa38b4d430887a7893505a0084c458b183d4bf876",
+  "arxivId": "2612.20044",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.20044v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "声学响应预测",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.acoustic-response-prediction",
+          "label": "声学响应预测"
+        },
+        {
+          "facet": "task",
+          "id": "task.acoustic-parameter-estimation",
+          "label": "声学系统参数估计"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.biosignal",
+          "label": "生理信号"
+        },
+        {
+          "facet": "application",
+          "id": "application.medical",
+          "label": "医疗音频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "声学响应预测",
+      "primaryTaskId": "task.acoustic-response-prediction",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute of Artificial Intelligence and Robotics, Xi’an Jiaotong University, Xi’an 710049, China"
+      ],
+      "name": "Binwen Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "单电极脉冲串响应由恢复、易化适应与纤维各异共同塑造，异质随机指数积分群体在猫标定下复现人类适应与交替，简化模型在临床速率难以适用，可微降阶以约 1/400 开销实现个性化编码且限定于单电极虚拟验证。",
+  "originalTitle": "Modeling the Dynamic Response of a Local Auditory-Nerve Population to Cochlear-Implant Pulse Trains: From a Heterogeneous Stochastic Model to Differentiable Personalized Encoding",
+  "pdfUrl": "https://arxiv.org/pdf/2612.20044v1.pdf",
+  "readerTitle": "异质随机群体如何复现人类电诱发复合动作电位并支撑个性化编码",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

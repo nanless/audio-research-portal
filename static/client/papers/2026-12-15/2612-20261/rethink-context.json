@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.20261v1",
+  "abstract": "Learned direction-of-arrival (DOA) estimators are accurate in reverberant rooms, but most are trained for a single microphone array and must be retrained whenever the array changes. Yet the array geometry is known at inference time and gives the propagation delays in closed form. We ask: can known propagation physics make one learned localizer work on arrays it has never seen? We formulate multi-source DOA estimation as operator learning from the recording and the microphone coordinates to a direction field on the azimuth circle. The proposed Geometry-Kernel Neural Operator (GKNO) places the physics in a parameter-free steering kernel that phase-aligns every microphone pair to a query direction, and learns only how to aggregate the aligned features over pairs, time frames, and directions. The model accepts any number of microphones, is equivariant to array rotation, and can output directions at any angular resolution. We compare it with eight learned and six classical baselines on simulated reverberant scenes with one or two talkers, with the number of sources given. Evaluated on a 1° grid of directions, GKNO (0.91M parameters) achieves state-of-the-art performance, with a mean absolute error of 2.78° and a median error of 1.03°. It generalizes well to array geometries not seen in training and, without fine-tuning, to real recordings with one talker and with mixtures of two recorded talkers. Code: https://github.com/ShuoZHANG-BOT/GKNO",
+  "abstractSha256": "6186de92fd20dd1b444449d4c6b1ba554c5204c07a18c4f7adf4275717b2b733",
+  "arxivId": "2612.20261",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.20261v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "神经算子",
+    "primaryTask": "声源定位",
+    "rankBucket": "前25%",
+    "score": 7.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.localization",
+          "label": "声源定位"
+        },
+        {
+          "facet": "method",
+          "id": "method.neural-operator",
+          "label": "神经算子"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.microphone-array",
+          "label": "麦克风阵列"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "神经算子",
+      "primaryMethodId": "method.neural-operator",
+      "primaryTask": "声源定位",
+      "primaryTaskId": "task.localization",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "College of Intelligent Equipment, Shandong University of Science and Technology, Taian, 271000, Shandong, China"
+      ],
+      "name": "Mingchen Wang"
+    },
+    {
+      "affiliations": [
+        "College of Electrical Engineering, Henan University of Technology, Zhengzhou, 450001, China"
+      ],
+      "name": "Bo Zhang"
+    },
+    {
+      "affiliations": [
+        "College of Resources and Environment, University of Chinese Academy of Sciences, Beijing, 100049, China"
+      ],
+      "name": "Zhiyuan Fu"
+    },
+    {
+      "affiliations": [
+        "Department of Mathematics and Statistics, Texas Tech University, Lubbock, TX, 79409, USA"
+      ],
+      "name": "Shuo Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "固定阵列模型跨设备需重训，几何核神经算子把远场延迟放进无参数转向核而只学习聚合，在 1 ° 网格上报告 2.78 ° 并泛化到未见阵列与真实录音，代价是对漫射噪声、低信噪比与三传声器更敏感且逐对计算更重。",
+  "originalTitle": "Embedding Propagation Physics in Neural Operators for Multi-Source Sound Localization Across Microphone Arrays",
+  "pdfUrl": "https://arxiv.org/pdf/2612.20261v1.pdf",
+  "readerTitle": "传播物理如何让一个学习型定位器跨阵列工作",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

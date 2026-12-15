@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.20173v1",
+  "abstract": "We present Orpheus-Tajik-TTS, a Tajik text-to-speech model obtained by fully fine-tuning Orpheus-3B, an open speech model that combines a Llama-3 language model with the SNAC audio codec. The model is trained on 5.79 hours of read speech from one Tajik narrator, following the new-language recipe of the Orpheus authors. We describe a sweep of 28 training runs covering repeated single-epoch continuation, a second voice, and joint training on several voices. Intelligibility is measured by synthesising text and transcribing it with a Tajik Whisper model. On training sentences of the narrator, the released checkpoint reaches 15.91% word error rate (WER) and 6.99% character error rate; on held-out sentences of the FLEURS Tajik test set it reaches 62.53% WER, against 11.10% for the real recordings. In a small test of joint training on several voices, starting from the single-voice model gave a lower error rate in the first run than starting from the base model, and a check of the training data found clips whose speaking rate indicates that the transcript does not match the audio. The model is released under the Apache-2.0 licence with gated access.",
+  "abstractSha256": "3e36c60e9f7dad3328bcb6f83718fedd192a28fca8dc73c26add11ac3939e6f0",
+  "arxivId": "2612.20173",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.20173v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "SFT",
+    "primaryTask": "文本到语音",
+    "rankBucket": "后50%",
+    "score": 5.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.sft",
+          "label": "SFT"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.low-resource",
+          "label": "低资源"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "SFT",
+      "primaryMethodId": "method.sft",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Saidzoda AI Lab, Saidzoda Engineering Company, Dushanbe, Tajikistan"
+      ],
+      "name": "Tohir Saidzoda"
+    },
+    {
+      "affiliations": [
+        "Saidzoda AI Lab, Saidzoda Engineering Company, Dushanbe, Tajikistan"
+      ],
+      "name": "Madina Abdusalomzoda"
+    },
+    {
+      "affiliations": [
+        "Saidzoda AI Lab, Saidzoda Engineering Company, Dushanbe, Tajikistan"
+      ],
+      "name": "Akhrorkhon Ikromov"
+    },
+    {
+      "affiliations": [
+        "Saidzoda AI Lab, Saidzoda Engineering Company, Dushanbe, Tajikistan"
+      ],
+      "name": "Abubakr Abdullozoda"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "用 5.79 小时单人朗读全量微调 Orpheus-3B 得到 Orpheus-Tajik-TTS，训练句 WER 15.91% 而 319 句 FLEURS 新句 WER 62.53% 远高于真人录音 11.10%，已适配起点首轮优于基座起点而 12.1% 片段语速异常提示数据代价。",
+  "originalTitle": "Fine-Tuning Orpheus-3B for Tajik Speech Synthesis",
+  "pdfUrl": "https://arxiv.org/pdf/2612.20173v1.pdf",
+  "readerTitle": "塔吉克语低资源合成的微调链条与可懂度代价",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

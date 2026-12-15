@@ -1,0 +1,81 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.19935v1",
+  "abstract": "Audio-visual segmentation (AVS) requires precise pixel-level localization of sounding objects. The emerging vision-centric paradigm improves boundary delineation but remains dependent on static visual saliency, causing salient yet silent objects to be segmented without dynamic verification. Direct optical-flow integration can instead introduce background and camera dynamics. To address both failures, we introduce Kinematic Evidence Verification for Audio-Visual Segmentation (KEVA), which verifies visual motion against audio before initializing object queries. At its core lies Spectral-Kinematic Alignment (SKA), a cross-modal filter that uses pooled audio features to probe the optical-flow field. Audio-motion affinity highlights dynamics compatible with the sounding event while suppressing static distractors and unrelated motion. Object queries are then initialized from verified regions, while a zero-initialized residual branch preserves visual appearance under weak motion and a lightweight boundary head sharpens segmentation contours. Across AVSBench, consistent improvements over a matched Vision-Centric Transformer (VCT) reference are obtained, including a 5.90-point Jaccard gain on the multi-source subset. Matched ablations, correspondence interventions, and hard-case evaluations confirm that audio-conditioned verification excels under deceptive saliency.",
+  "abstractSha256": "6dc76afaa642e52280d17f42a6fef579c6105ac2f68ba1652028ee1abfbea355",
+  "arxivId": "2612.19935",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.19935v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音视频发声对象分割",
+    "rankBucket": "前25%",
+    "score": 7.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-sounding-object-segmentation",
+          "label": "音视频发声对象分割"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "音视频发声对象分割",
+      "primaryTaskId": "task.av-sounding-object-segmentation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Tongji University, Shanghai, China"
+      ],
+      "name": "Haojie Hu"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Tongji University, Shanghai, China"
+      ],
+      "name": "Senda Chen"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Tongji University, Shanghai, China"
+      ],
+      "name": "Ying Shen"
+    },
+    {
+      "affiliations": [
+        "IEIT SYSTEMS (Beijing) Co., Ltd.",
+        "School of Computer Science and Technology, Tongji University, Shanghai, China"
+      ],
+      "name": "Lin Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "音视频分割需排除静默显著物，KEVA 用音频探针过滤光流后再放置查询，在多声源与定制干扰上取得最大增益并以额外参数与耗时为代价。",
+  "originalTitle": "Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.19935v1.pdf",
+  "readerTitle": "听运动验声源：音频条件运动验证的分割解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
