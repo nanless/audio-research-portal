@@ -36,6 +36,14 @@
 {{- if $res.Err -}}
   {{- /* Display-time healing runs only when strict rendering fails; valid formulas are untouched. */ -}}
   {{- $healed := $inner -}}
+  {{- /* Restore standalone symbols and a complete numeric exponent with only its closing brace missing. */ -}}
+  {{- if eq $healed `%%score` }}{{ $healed = `\texttt{\%\%score}` }}{{ end -}}
+  {{- if eq $healed `□` }}{{ $healed = `\square` }}{{ end -}}
+  {{- if findRE `^â_[a-z]\s*=\s*I\(p_[a-z]\s*≥\s*τ\)$` $healed 1 }}{{ $healed = replaceRE `^â` `\hat{a}` $healed }}{{ end -}}
+  {{- if findRE `^ρ¯(?:\s*≈\s*[−-]?[0-9]+(?:\.[0-9]+)?|\s*=\s*ρ\([a-z]+,\s*[a-z]+\))?$` $healed 1 }}{{ $healed = replaceRE `^ρ¯` `\bar{\rho}` $healed }}{{ end -}}
+  {{- if findRE `^[0-9]+(?:\.[0-9]+)?\s*\\times\s*10\^\{[+-]?[0-9]+$` $healed 1 -}}
+    {{- $healed = printf "%s}" $healed -}}
+  {{- end -}}
   {{- $healed = replaceRE "[\u200B\u200C\u200D\uFEFF]" "" $healed -}}
   {{- $healed = replaceRE `⧵([^\s])` `\${1}` $healed -}}
   {{- $healed = replaceRE `\\(?:v|h)skip\s*[+-]?(?:\d+(?:\.\d*)?|\.\d+)\s*(?:pt|em|ex|mm|cm|in|bp|pc|dd|cc|sp|mu)\s*` " " $healed -}}

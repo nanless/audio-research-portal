@@ -191,6 +191,15 @@ test('render_katex_formula.html heals legacy LaTeX/LaTeXML patterns at display t
   fs.writeFileSync(path.join(tmp, 'hugo.yaml'), 'baseURL: https://example.test/\ndisableKinds: [section, taxonomy, term, RSS, sitemap, robotsTXT, "404"]\n');
 
   const healCases = [
+    { name: 'abc-layout', type: 'inline', tex: '%%score', expected: '\\texttt{\\%\\%score}' },
+    { name: 'slot-placeholder', type: 'inline', tex: '□', expected: '\\square' },
+    { name: 'action-hat', type: 'inline', tex: 'â_k = I(p_k ≥ τ)', expected: '\\hat{a}_k = I(p_k ≥ τ)' },
+    { name: 'mean-rho', type: 'inline', tex: 'ρ¯', expected: '\\bar{\\rho}' },
+    { name: 'mean-rho-equal', type: 'inline', tex: 'ρ¯ = ρ(manc,mcmp)', expected: '\\bar{\\rho} = ρ(manc,mcmp)' },
+    { name: 'mean-rho-negative', type: 'inline', tex: 'ρ¯ ≈ −0.3', expected: '\\bar{\\rho} ≈ −0.3' },
+    { name: 'tone-vowel', type: 'inline', tex: 'B(/¯a/)', expected: 'B(/\\bar{a}/)' },
+    { name: 'numeric-exponent', type: 'inline', tex: '2\\times10^{-5', expected: '2\\times10^{-5}' },
+    { name: 'valid-exponent', type: 'inline', tex: '2\\times10^{-5}', expected: '2\\times10^{-5}' },
     { name: 'latexml-scaled-superscript', type: 'block', tex: 'Z^{\\lx@scalerel@obj{(m)}}' },
     { name: 'color-rgb', type: 'block', tex: '{\\color[rgb]{0.5,0.5,0.5}\\mathrm{I}}({\\color[rgb]{0,1,1}\\mathbf{P}})' },
     { name: 'vskip', type: 'block', tex: 'k^{*}=\\arg\\min_{k\\in\\{1,\\ldots,5\\}}\\left\\|\\mathbf{p}-\\hat{\\mathbf{c}}_{t,k}\\right\\|_{2}.\\vskip-5.0pt' },
@@ -220,6 +229,13 @@ test('render_katex_formula.html heals legacy LaTeX/LaTeXML patterns at display t
     { name: 'mbox-boldmath', type: 'block', tex: '\\begin{aligned} \\displaystyle{\\mbox{\\boldmath\\(V\\)}}=\\mathsf{AudioEnc}(\\bm{X}) \\end{aligned}' }
   ];
   const fallbackCases = [
+    { name: 'accent-in-prose', type: 'inline', tex: 'â_k = 3' },
+    { name: 'bar-ambiguous', type: 'inline', tex: 'ρ¯ + z' },
+    { name: 'unrecognized-directive', type: 'inline', tex: '%%scoreOther' },
+    { name: 'incomplete-exponent', type: 'inline', tex: '2\\times10^{-' },
+    { name: 'non-numeric-exponent', type: 'inline', tex: '2\\times10^{-5x' },
+    { name: 'unclosed-expression', type: 'inline', tex: 'x + 2\\times10^{-5' },
+    { name: 'unknown-macro-after-mean', type: 'inline', tex: 'ρ¯ = \\nonexistentcmd{x}' },
     { name: 'unknown-macro', type: 'inline', tex: '\\nonexistentcmd{z}' },
     { name: 'broken-chinese-prose', type: 'inline', tex: '，标准生成过程为：' },
     { name: 'u29f5-set-difference', type: 'inline', tex: 'A ⧵ B' },
@@ -240,6 +256,11 @@ test('render_katex_formula.html heals legacy LaTeX/LaTeXML patterns at display t
     assert.ok(out, `missing output for ${c.name}`);
     assert.doesNotMatch(out.html, /math-fallback|<merror\b/i, `${c.name} should heal cleanly without math-fallback`);
     assert.match(out.html, /class="katex"/, `${c.name} should render KaTeX`);
+    if (c.expected) {
+      assert.ok(out.html.includes(`<annotation encoding="application/x-tex">${c.expected}</annotation>`), c.name);
+      assert.equal((out.html.match(/<annotation encoding="application\/x-tex">/g) || []).length, 1);
+      assert.equal((out.html.match(/<annotation\b/g) || []).length, 1);
+    }
     const mathBlocks = out.html.match(/<math\b[^>]*>[\s\S]*?<\/math>/g) || [];
     assert.ok(mathBlocks.length >= 1, `${c.name} should emit <math>`);
     for (const mb of mathBlocks) {
@@ -258,6 +279,7 @@ test('render_katex_formula.html heals legacy LaTeX/LaTeXML patterns at display t
   for (const c of fallbackCases) {
     const out = outputs.find(x => x.name === c.name);
     assert.match(out.html, /<code class="math-fallback">/, `${c.name} must remain honest math-fallback`);
+    assert.doesNotMatch(out.html, /<annotation\b/);
     assert.doesNotMatch(out.html, /<merror\b/i);
   }
 
