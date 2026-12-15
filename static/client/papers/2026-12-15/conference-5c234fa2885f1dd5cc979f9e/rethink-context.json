@@ -1,0 +1,55 @@
+{
+  "abstract": "AI-generated music is increasingly used at the stem level, with producers integrating synthetic drums, basslines, or vocals alongside human-performed instruments. However, current AI music detection systems are binary, treating tracks as either fully AI or fully human. In this paper, we reformulate AI music detection as a regression problem on a continuous AI energy ratio, alpha in [0, 1]. We propose a methodology that leverages a multi-track music dataset to assemble mixtures of human-performed and AI-reconstructed stems (obtained using a neural audio codec) with known proportions of each content type. Using this approach, we first show that a CNN-based model trained on fully AI-generated or human-performed tracks, which achieves >99% accuracy as a binary detector, when faced with mixed content, yields an output that rises with the AI stems' energy contribution, acting as a noisy and miscalibrated estimator. Our analysis of the influence of different stems shows that detection sensitivity depends on the instrument and reflects its frequency content: drums and guitar carry strong codec-artifact signatures, while vocals and bass are less detectable. Based on these insights, we train a similar CNN-based model for regression of alpha, achieving MAE = 0.076 and R^2 = 0.85 on held-out mixtures from the same pipeline. These results suggest that the regression formulation is an initial promising step towards AI-music detection in realistic music production workflows.",
+  "abstractSha256": "0ed11fae6b1544ba67c7711e50921c77bc71fd982531017bd12cc69bdd74d2d0",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "CNN",
+    "primaryTask": "音频深度伪造检测",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Fernando Garcia de la Cruz"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "David López-Ayala"
+    },
+    {
+      "affiliations": [
+        "BMAT Licensing S.L., Barcelona, Spain"
+      ],
+      "name": "Pablo Zinemanas"
+    },
+    {
+      "affiliations": [
+        "BMAT Licensing S.L., Barcelona, Spain"
+      ],
+      "name": "Emilio Molina"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Martín Rocamora"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "二元检测无法描述混合制作，编解码重建加组合混合把任务转为能量占比回归，回归校准优于二元隐式估计但受乐器频段与受控条件限制",
+  "originalTitle": "How Much AI Is in This Track? Quantifying the Proportion of AI-Generated Stems in Hybrid Music Mixtures",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-518",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1LBgpif_Evu-5qL7Z_i-vXxJNP8x4kFl2&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "混合音乐中有多少合成成分与分轨能量占比估计",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_518.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0a4ad6b8042f542ab8a1e59694baf86526bc1e286db80d15373ff66979c2d54e"
+}

@@ -1,0 +1,31 @@
+{
+  "abstract": "This paper presents OudTabs, a microtonal oud tablature representation, a cross-tradition symbolic corpus, and an interactive software platform for makam-family and related modal repertoires. Its underlying representation aims to diversify music research beyond Western staff notation by grounding itself in the oud’s fingerboard, preserving each tradition’s native pitch system, modal vocabulary, and rhythmic categories. Every note is encoded as string, position, and duration on the instrument, with pitch expressed as exact frequency-derived fractional positions in cents. The same cent-level values drive both the visual display and the audio, so learners and researchers hear each microtone at its target pitch while simultaneously seeing it as a concrete location on the oud. This cent-level resolution lets the OudTabs representation capture microtonal intonation more finely than the notations commonly used in oud teaching. Built on this foundation, we release the OudTabs Corpus, a cross-tradition tablature corpus of 3,672 pieces and 1,957,167 note events unified from heterogeneous public symbolic corpora, made playable, searchable, and audible through an interactive playback and browsing system. Together, these contributions provide new infrastructure for pedagogy, computational musicology, and future MIR research on microtonal oud music.",
+  "abstractSha256": "049138c9adeb065fdd2a00b6ac50a6e31995c2cfc12aa377d4444e0a37d84eb7",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Independent Researcher, Geneva, Switzerland"
+      ],
+      "name": "Anıl Tuncel"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对五线谱难以记录玛卡姆行腔与微分音准的问题，原文以弦、位置与时值三元组加音分坐标统一 3,672 件作品与 1,957,167 个音符事件并配同步播放器，指板分布呈现四种体制差异，但映射是确定性规则而非实测指法，教学效果仍是未经验证的设计假设。",
+  "originalTitle": "OudTabs: An Interactive Microtonal Tablature Platform for Cross-Tradition Oud Repertoires",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-198",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1at7VUay-S_D2BptTIqHT_86PdEV42ItY&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "乌德琴指板上的微分音：统一表示、跨传统语料与可听可见播放器",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_198.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "691ea4840caa29dd8e2d9852d4e8bfb611b7c99eb2516d2105f2da31b28c58e5"
+}

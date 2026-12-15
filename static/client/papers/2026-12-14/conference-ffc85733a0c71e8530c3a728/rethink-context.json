@@ -1,0 +1,55 @@
+{
+  "abstract": "Understanding music requires understanding localized relationships across data modalities, e.g., how time in performance audio maps onto position in a score image. Yet supervision for such local correspondences is difficult to obtain—in practice, we often only have access to coarser global supervision like paired segments of audio and images. To address this gap, we propose FuSiLi (Fused Sinkhorn-Localized Similarity), a similarity score for multimodal contrastive learning operating directly on local image patch and audio frame features via Sinkhorn-based soft alignment. We show that FuSiLi (i) effectively learns local relationships, (ii) requires only global supervision, and (iii) retains the global alignment capabilities of conventional contrastive approaches. We fine-tune pretrained CLIP and CLAP encoders on pairs of raw sheet music images and audio using a hybrid contrastive objective combining FuSiLi with conventional global similarity. We evaluate on cross-modal retrieval and frame-level alignment tasks against a range of global and local baselines, showing that our approach outperforms them on local alignment while remaining competitive on retrieval.",
+  "abstractSha256": "1d8177d0e1fc3737bc88e16a24b76a3cc1e4c6b0ff1dcd4c97df4aa41a567fcb",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "乐谱对齐",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Carnegie Mellon University"
+      ],
+      "name": "Irmak Bukey"
+    },
+    {
+      "affiliations": [
+        "University of California San Diego"
+      ],
+      "name": "Zachary Novack"
+    },
+    {
+      "affiliations": [
+        "Neutune"
+      ],
+      "name": "Jongmin Jung"
+    },
+    {
+      "affiliations": [
+        "Sogang University"
+      ],
+      "name": "Dasaem Jeong"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University"
+      ],
+      "name": "Chris Donahue"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "只有段级配对时标准对比学习难获帧级对应，融合辛克霍恩软对齐的先融合再汇聚相似度让局部对应从全局监督中涌现并保持检索能力，代价是训练耗时明显增加。",
+  "originalTitle": "Local Multimodal Music Alignment from Global Supervision",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-444",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1th0R-3wdGgUZAZaeihUP4w16xhkgbniM&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "仅用整段配对学会谱面位置与演奏时刻的帧级对应",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_444.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "25dbd811e6c52564389452a04e40dc6c53f1110302a6dca6e47332a1ea23ff08"
+}

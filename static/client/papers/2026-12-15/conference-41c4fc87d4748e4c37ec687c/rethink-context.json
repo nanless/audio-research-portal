@@ -1,0 +1,69 @@
+{
+  "abstract": "Cover song generation (CSG) should preserve the melodic and linguistic content of a reference song while recreating the remaining musical components. The state-of-the-art model SongEcho utilizes F0 sequences and voiced/unvoiced (V/UV) tags for conditioning; however, implicit linguistic information from V/UV tags cannot guarantee lyric accuracy, leading to a high phoneme error rate (PER). Inspired by singing voice synthesis (SVS), we propose MPEcho, which integrates a phoneme encoder and a length regulator (LR) into the SongEcho framework. By providing explicit phoneme-level conditioning and precise temporal boundaries, MPEcho significantly reduces PER. To enable this, we developed Phonsa, a Whisper-based automatic transcription model that provides high-precision phoneme-level annotations for singing voices, overcoming the scarcity of high-quality audio-phoneme pairs. Experimental results validate the effectiveness of Phonsa for alignment and MPEcho for end-to-end CSG. The audio samples, code and weights can be accessed from https://lonian6.github.io/MPEcho.github.io/.",
+  "abstractSha256": "6021e2dc48cdd85e6b76f5c9c2068193fff2f5ed7964de51cad26dea4e12ed25",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "歌唱生成",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "GICE, National Taiwan University",
+        "AI-CoRE, National Taiwan University",
+        "Taiwan AI Labs"
+      ],
+      "name": "Wei-Jaw Lee"
+    },
+    {
+      "affiliations": [
+        "GICE, National Taiwan University",
+        "Taiwan AI Labs"
+      ],
+      "name": "Hsuan-Yu Yeh"
+    },
+    {
+      "affiliations": [
+        "GICE, National Taiwan University",
+        "AI-CoRE, National Taiwan University"
+      ],
+      "name": "Ting-Yi Hu"
+    },
+    {
+      "affiliations": [
+        "GICE, National Taiwan University",
+        "AI-CoRE, National Taiwan University"
+      ],
+      "name": "Chih-Pin Tan"
+    },
+    {
+      "affiliations": [
+        "GICE, National Taiwan University",
+        "Taiwan AI Labs"
+      ],
+      "name": "Fang-Duo Tsai"
+    },
+    {
+      "affiliations": [
+        "GICE, National Taiwan University",
+        "AI-CoRE, National Taiwan University",
+        "Taiwan AI Labs"
+      ],
+      "name": "Yi-Hsuan Yang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "翻唱需同时保住旋律与歌词，MPEcho 以音素分支补足旋律控制，Phonsa 供给边界使音素错误率降至 0.1865 ，代价是适配器敏感与单人中文局限。",
+  "originalTitle": "MPEcho: A Melody and Phoneme-Aware Generative Framework for Controllable Cover Song Generation",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-269",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=15wNLwtWm5Dsx9ymQRRIivVXP3w43Kcln&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "音素与旋律如何共同支撑可控翻唱生成",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_269.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "3a252d41f25c8c4d85d3f9e0e5cfe5cb412bd3a8aaf75af3df52a664e1534d2e"
+}

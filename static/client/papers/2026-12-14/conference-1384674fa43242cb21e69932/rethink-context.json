@@ -1,0 +1,51 @@
+{
+  "abstract": "Arabic maqams are melodic modes built from characteristic intervals that vary across regional traditions and do not conform to equal temperament or a fixed tuning reference frequency, making their computational analysis and identification from audio challenging. We present a musicologically informed deep learning framework that integrates Arabic maqam theory into both the preprocessing pipeline and the interpretation of learned representations. Using maqam, tuning, and interval templates from a Digital Arabic Maqam Archive (Allami et al, 2026), we first show that tonic estimation is the dominant bottleneck in maqam identification where standard classifiers approach an accuracy ceiling. We thus introduce MaqamNet, a circular-convolution residual network that bypasses explicit tonic estimation by encoding the tonic as a latent shift variable in the cross-correlation between pitch histograms and theory-derived templates. Evaluated on a unified corpus of 619 recordings from three Arabic datasets (Oud taqasim, Quranic recitation (Shahriar et al., 2021), and Cairo Congress 1932 (Bozkurt, 2025)), MaqamNet achieves high accuracy from pitch alone. Ablations show that the circular-convolution architecture, rather than the theory-derived template initialization, drives this performance. However, the templates provide musicological interpretability, with Grad-CAM revealing theory-aligned pitch and temporal patterns.",
+  "abstractSha256": "70ebe1387ce7b74ad39d73aa9400419c164a746c0e12b823c0c7567b0a1c05da",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "CNN",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Mechanical Engineering, American University of Beirut, Lebanon",
+        "Center for Advanced Mathematical Sciences, American University of Beirut, Lebanon"
+      ],
+      "name": "Joseph Bakarji"
+    },
+    {
+      "affiliations": [
+        "Department of Mechanical Engineering, American University of Beirut, Lebanon",
+        "Center for Advanced Mathematical Sciences, American University of Beirut, Lebanon"
+      ],
+      "name": "Khyam Allami"
+    },
+    {
+      "affiliations": [
+        "Department of Mechanical Engineering, American University of Beirut, Lebanon"
+      ],
+      "name": "Mohammad El Asal"
+    },
+    {
+      "affiliations": [
+        "Department of Mechanical Engineering, American University of Beirut, Lebanon"
+      ],
+      "name": "Dany Abou Jaoude"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "主音估计是主瓶颈，MaqamNet 以潜在移位绕开显式估计并达到 89.0% 总体精度，架构而非模板初始化驱动增益，可解释性为中心贡献，代价是单一律制与小语料下的泛化局限。",
+  "originalTitle": "Musicologically Interpretable Deep Learning Framework for Arabic Maqam Identification and Analysis",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-472",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1e6n0PdlZ_E25t5ebElsSJkoOUIV0bSPR&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "主音未知时如何以循环互相关实现可解释的阿拉伯麦卡姆识别",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_472.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "31d768a65cd9214228085d39723a3fa8192563caf6b84f41f1b7f6dcf503518d"
+}

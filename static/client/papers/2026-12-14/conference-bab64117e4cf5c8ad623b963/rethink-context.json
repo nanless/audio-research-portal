@@ -1,0 +1,44 @@
+{
+  "abstract": "Beat and downbeat tracking have seen multiple improvements through recent deep learning approaches, but most target an offline setting, precluding their use in real-time scenarios. We adapt a recent offline beat tracking model, Beat This! [1], for online, low-latency operation and propose Beat This! Live, a causal variant designed for real-time beat and downbeat tracking. We present the architectural modifications required to obtain a causal system suitable for streaming inference and measure their impact on accuracy. By training our model with temporally shifted labels, it produces predictions slightly ahead of the current frame, which not only reduces latency, but enables much more effective peak-picking. Evaluation on the GTZAN dataset shows the F1-score improves from 80.6 to 86.7 for beats and 56.5 to 74.1 for downbeats compared to BeatNet+ [2], the current state of the art in online beat tracking.",
+  "abstractSha256": "b53e0c5bfc98472591a3aa3e0815ab01a9a521d1bf81998a52c55f54d95d0702",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Transformer",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute of Computational Perception, Johannes Kepler University Linz, Austria"
+      ],
+      "name": "Bánk Juhász"
+    },
+    {
+      "affiliations": [
+        "Institute of Computational Perception, Johannes Kepler University Linz, Austria",
+        "LIT AI Lab, Linz Institute of Technology, Austria"
+      ],
+      "name": "Gerhard Widmer"
+    },
+    {
+      "affiliations": [
+        "Institute of Computational Perception, Johannes Kepler University Linz, Austria"
+      ],
+      "name": "Jan Schlüter"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "把离线基线改造为因果流式结构并用标签前移换取判决时间，在 GTZAN 数据集上超越在线最优，代价是注意力上下文丢失与提前预测难度上升。",
+  "originalTitle": "Beat This! Live - Online Beat and Downbeat Tracking by Predicting the Future",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-187",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1QYXjRNCLvZsJm4DodpZAivsVIgiGnEbQ&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "预测未来以实现低延迟在线节拍与下拍跟踪",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_187.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "71740681fc12208c6a645a0b7c37e5c93c466c9ea4abf7f0d2f590ef89508d5b"
+}

@@ -1,0 +1,49 @@
+{
+  "abstract": "Automatic recognition of maqam, the modal framework underlying much of Arabic music, remains a challenging problem for computational music analysis. While prior work on Turkish makam recognition has demonstrated promising results using pitch-class distribution (PCD) features and tonic-aware classifiers, these methods do not fully capture the nuances of performances in the Arabic maqam repertoire. This paper presents the Open Corpus for Arabic Maqam Recognition (OCMR) dataset, a curated collection of 1525 annotated recordings spanning 33 maqamat. We evaluate feature representations and classifiers for the maqam recognition task, adapting the Turkish-Ottoman Makam Music Analysis Toolbox (tomato) library from the UPF Barcelona CompMusic project for Arabic maqam. Re-implementation of tomato reproduces its original makam recognition accuracy on the OTMM benchmark. The adapted toolbox for Arabic maqam achieved an accuracy of 66.20\\% on the OCMR data. The low absolute percentages across all tasks suggest future work is needed to better understand maqam analysis. A panel discussion of Turkish \\& Arabic makam/maqam specialists was conducted and an outline of future technical research is proposed.",
+  "abstractSha256": "37338d4cc7cf53720fad01ac9741b3b1241d3ed5ebecab1e88f1a73e631fd192",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音频分类",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "New York University, USA"
+      ],
+      "name": "Peter Traver"
+    },
+    {
+      "affiliations": [
+        "NYU Abu Dhabi, UAE"
+      ],
+      "name": "Layth Sidiq"
+    },
+    {
+      "affiliations": [
+        "New York University, USA"
+      ],
+      "name": "Robert Rowe"
+    },
+    {
+      "affiliations": [
+        "NYU Abu Dhabi, UAE"
+      ],
+      "name": "Andrew J. Eisenberg"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "阿拉伯玛卡姆识别难在进行与微分音实践，峰对齐分布加随机森林在七类子集取得六成余准确率，但长尾上宏平均塌陷，表明需时序金斯建模。",
+  "originalTitle": "An Open Corpus for Arabic Maqam Recognition",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-414",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1vz9NYlm83OuFs9rrGTCmWoL1AFqH8CBw&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "阿拉伯玛卡姆识别开放语料与峰对齐基线",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_414.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "dafa2d3d8a05cba7c0a00f83b35c19a00b5eef13abb4a3ca0c37f8383ae150fe"
+}

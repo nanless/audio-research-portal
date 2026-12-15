@@ -1,0 +1,49 @@
+{
+  "abstract": "Text-to-song generation models can be prompted to imitate specific artists or regurgitate entire songs from their training data. Although these phenomena have been documented behaviorally on small datasets, little is known about the internal representations that may give rise to them. Prior interpretability work on generative audio has focused on locating semantic concepts such as genre or time signature within model activations. In this work, we show that a trained model can be probed for linearly decodable representations of artist identity from song lyrics alone, without any additional identifiers. Through a controlled case study of ACE-Step 1.5 spanning 2,000 songs across 100 artists, we demonstrate that the artist associated with a given set of lyrics can be identified within the model’s internal activations, and that this conditioning signal propagates from the lyric encoder to the diffusion backbone during inference. These findings indicate that lyrics constitute an artist-level conditioning channel not addressed by prompt-side replication safeguards. More broadly, our work highlights how latent-space analysis can be used to audit what generative music models have implicitly learned from their training data.",
+  "abstractSha256": "5d59b1e627cd24ed561186c9f5458d606e69bf9143ad6c3f7ad3679076eb4fc8",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "歌唱生成",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra"
+      ],
+      "name": "Arhan Vohra"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra"
+      ],
+      "name": "Choenden Kyirong"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra"
+      ],
+      "name": "Laura Ibañez"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra"
+      ],
+      "name": "Martín Rocamora"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "问题是歌词是否构成隐性歌手条件通道，方法是用线性探针追踪 ACE-Step 1.5 全流程，最强证据是歌词编码器输出 0.344 的歌手判别准确率与早层跨注意力注入，代价是线性可解码不等于因果控制且训练成员与听感验证缺失。",
+  "originalTitle": "Ghost In The Encoder: Decodable Artist Identity Representations In Lyrics-To-Song Generation",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-345",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1MirOdeTmA_iyhXXxFFE4LEZLEF-u5ief&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "编码器中的幽灵：仅凭歌词即可解码的歌手身份表征",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_345.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e3d85eac11c1bdb718f8e059813c300b9f36104996d282dedadf7817f72660bf"
+}

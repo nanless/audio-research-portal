@@ -1,0 +1,50 @@
+{
+  "abstract": "Automatic music mixing, the task of automatically combining individual audio tracks into a cohesive mixture, is typically addressed by parallelized architectures that process all input tracks in a single pass. In this work, inspired by how human mix engineers process stems one at a time, we propose a paradigm shift and ask whether automatic music mixing can be reformulated as a sequential stem blending task, where each stem is blended into a growing submix. Specifically, we train a latent flow matching model conditioned on the submix context, enabling sequential processing of an arbitrary number of input tracks. To train the model, we introduce a degradation-based data synthesis strategy that simulates realistic stem blending scenarios from existing multitrack and source separation datasets. Experimental results on both stem blending and automatic music mixing benchmarks demonstrate the effectiveness of the proposed approach. We provide audio examples on the accompanying demo page.",
+  "abstractSha256": "9bc0d4eb39f9b6f180be180434309b2770a453217658cb800d7f3207f8617c46",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "音乐混音",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "GICE, National Taiwan University"
+      ],
+      "name": "Yen-Tung Yeh"
+    },
+    {
+      "affiliations": [
+        "GICE, National Taiwan University"
+      ],
+      "name": "Chung-Jui Chan"
+    },
+    {
+      "affiliations": [
+        "Moises"
+      ],
+      "name": "Yun-Ning Hung"
+    },
+    {
+      "affiliations": [
+        "GICE, National Taiwan University",
+        "AI-CoRE, National Taiwan University"
+      ],
+      "name": "Yi-Hsuan Yang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "单遍并行难以复刻调音师逐轨决策，潜空间流匹配逐轨融入在分轨任务大幅领先，整曲在感知质量占优但在音色与风格距离上付出代价。",
+  "originalTitle": "Rethinking Automatic Music Mixing as Sequential Stem Blending",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-126",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1s4VZHsiYVUK9N6KvhaEWReHNx18YHxrg&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "把自动混音改写为逐轨融入的序列决策",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_126.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0b354e0376472fc1576fec7b5c859930e4e7caac9d7ecd6920ab5bba7968652d"
+}

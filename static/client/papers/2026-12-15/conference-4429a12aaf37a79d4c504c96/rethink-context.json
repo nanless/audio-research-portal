@@ -1,0 +1,86 @@
+{
+  "abstract": "Generalizable Audio-to-Score (A2S) transcription is fundamentally constrained by the severe scarcity of high-quality, real-world paired data. Relying solely on existing human-annotated datasets often restricts the generalization of A2S models, limiting their efficacy primarily to single-instrumentation domains. To break this dependency on scarce real-world data, we introduce TUTTI (Transformer for Unified audio-To-score Transcription trained on Synthetic multi-Instrumentation Data), a pre-training paradigm driven by a purely synthetic, large-scale dataset. Rather than using human-composed scores, we leverage a symbolic music generation model to generate a massive, highly scalable multi-instrumentation corpus and create audio-score pairs with expressive acoustic characteristics. Capitalizing on the generated data, we employ a standard Transformer encoder-decoder architecture. We empirically demonstrate that pre-training a unified attention-based model on generated, multi-instrumentation data yields a consistently stronger foundational representation than single-instrumentation training. When fine-tuned with downstream real-world datasets, TUTTI outperforms previous approaches, establishing new overall state-of-the-art results across various A2S baselines. Notably, TUTTI shows remarkable cross-instrument transferability, effectively adapting to unseen instruments with highly competitive performance. The source code and the TuttiCorpus dataset will be made publicly available at https://github.com/a-musiclover/TUTTI.",
+  "abstractSha256": "e2c8944d35476a8a5f3f51f2d90b6a9383ea1c85fa56ab8e3d7c0c44882a39f6",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Transformer",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Central Conservatory of Music"
+      ],
+      "name": "Jianhuai Hu"
+    },
+    {
+      "affiliations": [
+        "Central Conservatory of Music"
+      ],
+      "name": "Yashan Wang"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Shangda Wu"
+    },
+    {
+      "affiliations": [
+        "Central Conservatory of Music"
+      ],
+      "name": "Zhancheng Guo"
+    },
+    {
+      "affiliations": [
+        "Central Conservatory of Music"
+      ],
+      "name": "Shijie Liang"
+    },
+    {
+      "affiliations": [
+        "Wuhan Conservatory of Music"
+      ],
+      "name": "Wuna Meng"
+    },
+    {
+      "affiliations": [
+        "Shanghai Conservatory of Music"
+      ],
+      "name": "Chuanqi Yang"
+    },
+    {
+      "affiliations": [
+        "Central Conservatory of Music"
+      ],
+      "name": "Xiaobing Li"
+    },
+    {
+      "affiliations": [
+        "Central Conservatory of Music"
+      ],
+      "name": "Feng Yu"
+    },
+    {
+      "affiliations": [
+        "Central Conservatory of Music",
+        "Tsinghua University"
+      ],
+      "name": "Maosong Sun"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "TUTTI 以全合成多编制语料预训练标准 Transformer 实现通用音频到乐谱转录，在钢琴与四重奏上超越专用基线并迁移至未见萨克斯，代价是长曲与人工感知尚未验证。",
+  "originalTitle": "TUTTI: Toward generalizable audio-to-score transcription via fully synthesized data",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-12",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1rya50zmFzodu7K1RsAAgIoBtxiHVtDLf&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "全合成数据驱动的通用音频到乐谱转录",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_12.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "040db390494e84a54506b95a3088d1bbf4587047c09a88df4a63d21f9b419767"
+}

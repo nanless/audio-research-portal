@@ -1,0 +1,61 @@
+{
+  "abstract": "The ability to accurately account for musical similarity is essential to a wide range of tasks in MIR and cognition. Compression distance provides a promising and underexplored model for similarity: two pieces are similar to the extent that a compact description of one helps describe the other. This paper investigates two competing compression strategies, focusing on surface and structural regularities, respectively. The first estimates how predictable one sequence is under a probabilistic model trained on another using the Prediction by Partial Matching algorithm. The second approach measures how much a piece's derivation tree can be simplified with the learned abstractions from another, using a library-learning algorithm (Stitch). Given a collection of derivation trees, it treats each instance as a program and compresses the collection by learning a library of reusable program abstractions that capture recurring substructures and rewriting the programs in terms of these abstractions. We apply both models to a corpus of jazz harmony analyses and measure their compression performance, comparing interaction between the two. We further present qualitative analyses to demonstrate where the models diverge and agree.",
+  "abstractSha256": "90063ba855ebf7fdc17adb30b441c38b5a08d3873830069b2c72ab0b2579c3cc",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "生成模型",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Digital and Cognitive Musicology Lab, École Polytechnique Fédérale de Lausanne"
+      ],
+      "name": "Xinyi Guan"
+    },
+    {
+      "affiliations": [
+        "Digital and Cognitive Musicology Lab, École Polytechnique Fédérale de Lausanne"
+      ],
+      "name": "Edward T. R. Hall"
+    },
+    {
+      "affiliations": [
+        "Digital and Cognitive Musicology Lab, École Polytechnique Fédérale de Lausanne"
+      ],
+      "name": "Zeng Ren"
+    },
+    {
+      "affiliations": [
+        "Digital and Cognitive Musicology Lab, École Polytechnique Fédérale de Lausanne"
+      ],
+      "name": "Marina Borsodi-Benson"
+    },
+    {
+      "affiliations": [
+        "Max Planck-NYU Center for Language, Music and Emotion"
+      ],
+      "name": "Claire Pelofi"
+    },
+    {
+      "affiliations": [
+        "Digital and Cognitive Musicology Lab, École Polytechnique Fédérale de Lausanne"
+      ],
+      "name": "Martin Rohrmeier"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以爵士和声树库为载体，对照基于预测的压缩与基于程序库学习的压缩在独立与语料库上下文下的相似判断，揭示表面可预测性与层次可复用性的分歧及其评价代价。",
+  "originalTitle": "Comparing Compression-Based Models of Similarity in Jazz Harmonic Progressions",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-397",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=14Q9w1orBKB9Ld_wKwSQby9sqPz7g6jSk&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "压缩如何定义爵士和声相似：表面预测与结构复用的对照",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_397.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "062250f5f057feec562d2e34a45742d0ff69c5dea731d857c12e18163532cf4b"
+}

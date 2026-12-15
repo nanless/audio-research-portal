@@ -1,0 +1,43 @@
+{
+  "abstract": "We present BARS (Beat-Adaptive Rap Synthesis), a non-autoregressive rapping voice generation model based on Flow Matching, conditioned on a beat track (instrumental backing), lyrics, and a short reference voice for zero-shot timbre control. Unlike prior autoregressive rap synthesis, where rap pace and output duration are strictly determined by the beat, BARS enables independent control over the rap tempo, allowing flexible-length generation without explicit duration prediction or phoneme-level alignment. We encode lyrics using a pretrained ByT5 encoder with a lightweight Transformer adapter trained jointly with the model, without relying on speech-pretrained text encoders, enabling natural handling of non-standard orthography (e.g., slang, abbreviations) and numerals common in rap lyrics. To address alignment instabilities, such as token skipping or repetition, under strong beat conditioning, we propose Asymmetric Scaled RoPE for cross-attention, which introduces a positional structure to facilitate sequential lyric-audio alignment learning. Furthermore, the model supports partial re-generation via span masking, enabling lyric-level editing while preserving the surrounding vocal style. Experiments demonstrate that the proposed model achieves high lyric fidelity, natural rap flow that is rhythmically coherent with the beat, and robust tempo control across a wide range of rapping styles and speeds.",
+  "abstractSha256": "d1f1970a7b7ed1c603b7987c5fa699c06c866f9ced121bbc9b732e62cc1b4bdb",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "歌唱生成",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "BandLab Technologies, Singapore"
+      ],
+      "name": "Taemin Cho"
+    },
+    {
+      "affiliations": [
+        "BandLab Technologies, Singapore"
+      ],
+      "name": "Hector Martel"
+    },
+    {
+      "affiliations": [
+        "BandLab Technologies, Singapore"
+      ],
+      "name": "Enyan Koh"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对说唱中节奏契约与语义保真的双重约束，BARS 以伴奏为帧级骨架结合字节级歌词与短参考音色做非自回归流匹配生成，用轻量适配器与非对称缩放旋转位置编码维持歌词覆盖，在匹配条件下达到与真值相当的词错误率并在错配变速下保持听感律动，代价是仅验证英语与 60 秒内长度且训练数据与权重未公开。",
+  "originalTitle": "BARS: Beat-Adaptive Rap Synthesis via Flow Matching",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-267",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1l5aysJp6ORrQd8rnDnniElGe5PDS4TvT&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "节拍自适应的说唱合成如何兼顾歌词与律动",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_267.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "c964c62e32bebf69deaf6f1263c1a6617e126f53f30fa217fd1af22923532a09"
+}

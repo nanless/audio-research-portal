@@ -1,0 +1,37 @@
+{
+  "abstract": "Large Language Models (LLMs) are increasingly employed as zero-shot tools for symbolic music style transfer. As they become embedded in iterative composition workflows, their behavior under repeated application, rather than single-shot quality, becomes an important but unstudied question. Liberman observed that modern neural text translation systems can converge to a fixed point under round-trip cycling rather than degrading, hinting that similar dynamics may govern other translation tasks. We fed MIDI as compact text into two LLMs and ran a suite of three probing experiments spanning close-pair, three-style, and cross-cultural cycles across Western Classical, Western Pop/Folk, Chinese Pop, British Folk, and Chinese Classical corpora, first verifying that a single application of the operator performs instruction-driven transfer. We find that iterative LLM style transfer converges to a stable attractor in CLaMP2-based style geometry. The attractor's location depends on the cycle's starting style, and in cross-cultural cycles this produces a clear asymmetry: the final endpoint shifts are consistent with model-family-specific style priors. We support these findings with Fréchet Music Distance, a structured 42-listener study, and a format-matched round-trip baseline that separates model behavior from information loss in the text encoding. This extends the cyclic-attractor perspective from language to music, offering a diagnostic route for identifying culturally asymmetric generation in LLM-based creative tools.",
+  "abstractSha256": "16ea8a685339d048143fe52efeac99b898e0e41b67d8aefddef98d6913923e55",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Edinburgh"
+      ],
+      "name": "Jiarui Li"
+    },
+    {
+      "affiliations": [
+        "University of Pennsylvania"
+      ],
+      "name": "Mark Liberman"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "把迭代风格转换看作离散动力系统，以几何距离与 42 位听众听测共同显示轨道有界、起点决定漂移与模型族镜像偏移，但几何方向与知觉方向可相反，代价是编码与渲染假设限定适用边界。",
+  "originalTitle": "Cyclic Attractors in Iterated LLM-Based Symbolic Music Style Transfer",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-422",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1LMHvmmFDxExaeo4E_kTKUX_85Z8T23o8&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "反复风格转换为何收敛，循环吸引子、路径依赖与听感分歧",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_422.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "990bd114ac72856298b15ca03204d372df74f3ccded02202640121cb36bd855e"
+}

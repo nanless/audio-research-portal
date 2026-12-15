@@ -1,0 +1,46 @@
+{
+  "abstract": "Jointly solving boundary detection and functional labeling in Music Structure Analysis (MSA) remains challenging because the two tasks draw on fundamentally different acoustic cues: boundaries manifest through abrupt local changes, while functional labels reflect the sustained semantic character of entire sections. Existing models address both tasks with a single shared representation, ignoring this asymmetry. To address this issue, we propose a Multi-gate Mixture-of-Experts (MMoE) framework that assigns each task its own gating network to dynamically weight a pool of multiple stem-specialized expert encoders. Each expert extends a dual-attention MSA architecture by incorporating a stem encoder into the cross-attention fusion to model multifaceted similarity in music. Experiments using Beatles, SALAMI, and RWC-Pop datasets demonstrate that the proposed MMoE framework outperforms all baselines on both boundary detection and functional labeling metrics, confirming that task-specific dynamic gating over stem-specialized experts provides a more effective joint MSA representation than a single shared model.",
+  "abstractSha256": "c458824f9624ea6e4ee93d95256a273b52f0d2341816fb1063628153112500ba",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "混合专家模型",
+    "primaryTask": "音乐结构分析",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Social Networks and Human-Centered Computing, Taiwan International Graduate Program, Institute of Information Science, Academia Sinica, Taiwan",
+        "Institute of Information Systems and Applications, National Tsing Hua University, Taiwan"
+      ],
+      "name": "Aneeka Azmat"
+    },
+    {
+      "affiliations": [
+        "Social Networks and Human-Centered Computing, Taiwan International Graduate Program, Institute of Information Science, Academia Sinica, Taiwan",
+        "Institute of Information Systems and Applications, National Tsing Hua University, Taiwan"
+      ],
+      "name": "Li Su"
+    },
+    {
+      "affiliations": [
+        "Institute of Information Systems and Applications, National Tsing Hua University, Taiwan",
+        "Department of Computer Science, National Tsing Hua University, Taiwan"
+      ],
+      "name": "ChengHsin Hsu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对边界检测与功能标注依赖不同声学线索的不对称性，本文以四个音干专家加双任务门控实现逐帧动态加权，在 Beatles 与 SALAMI 与 RWC-Pop 联合评测上同时提升两类指标，但功能标注对门控形式相对不敏感且异构专家会带来冲突。",
+  "originalTitle": "Stem-Specialized Multi-Gate Mixture-of-Experts for Joint Music Structure Analysis",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-321",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1NqU6wJEezQNrMWDE5UZ7dSyPcNEwTFLx&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "面向联合音乐结构分析的音干专家多门控混合专家框架",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_321.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "31f4a4aca4e172291fc7f1b47fa3007f394ee360d77619d714146c2944ff8ce7"
+}

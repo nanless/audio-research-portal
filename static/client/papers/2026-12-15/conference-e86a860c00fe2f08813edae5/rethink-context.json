@@ -1,0 +1,55 @@
+{
+  "abstract": "Drum beats are often conceptualized and produced as arrangements of repeated single-drum sound events or one-shots. Drum Analysis-by-Synthesis (AbS) models combine this structural assumption with reconstruction-based training to perform MIR tasks such as drum transcription, drum source separation, and one-shot extraction, offering a flexible alternative to more traditional task-specific supervision. However, leading AbS approaches struggle to generalize to a broad range of drum timbres (e.g., electronic drum kits), rely on high-quality paired audio-transcription training data, and do not model intra-class timbral variation within a single arrangement (e.g., multiple kick sounds). To overcome these limitations, we propose D-Composer, an autoregressive language modeling framework that decomposes drum recordings into labeled sound events and their onset times. In drum transcription and one-shot extraction tasks, D-Composer performs comparably to or better than a state-of-the-art AbS system and task-specific baselines while generalizing to a broader range of drum timbres. Our results demonstrate that when equipped with abundant synthetic data and compact acoustic token representations, language modeling provides a simple recipe for unifying transcription and sound event decomposition.",
+  "abstractSha256": "7a2fc8f7320f5a06c3f142f33e4626a6127a029d7b7ae8e0ed45175a96da81be",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自回归模型",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Northwestern University, Evanston, USA"
+      ],
+      "name": "Patrick O'Reilly"
+    },
+    {
+      "affiliations": [
+        "Northwestern University, Evanston, USA"
+      ],
+      "name": "Saumya Pailwan"
+    },
+    {
+      "affiliations": [
+        "Northwestern University, Evanston, USA"
+      ],
+      "name": "Annie Chu"
+    },
+    {
+      "affiliations": [
+        "Northwestern University, Evanston, USA"
+      ],
+      "name": "Jason Smith"
+    },
+    {
+      "affiliations": [
+        "Northwestern University, Evanston, USA"
+      ],
+      "name": "Bryan Pardo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "D-Composer 以交错符号声学语言建模统一转录与分解，合成数据与紧凑编解码支撑更宽音色，压缩换保真且暂缺人工听测与权重发布",
+  "originalTitle": "D-Composer: Language Modeling for Simultaneous Drum Transcription and Sound Event Decomposition",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-468",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1oVPfrX8hR5T_xqdNIZK9WJEi9jOwuxlQ&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "鼓点如何拼写为可编辑的声音事件序列",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_468.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ca8a22b96dcd70c1ed22e5c13688458c56ab11f766c7c0a24b64f37e8bb6048e"
+}

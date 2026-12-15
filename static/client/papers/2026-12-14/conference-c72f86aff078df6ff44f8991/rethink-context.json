@@ -1,0 +1,43 @@
+{
+  "abstract": "This work evaluates whether Western-trained music foundation models transfer effectively to the specialized domain of Iranian Classical Music, and compares four adaptation regimes: probing, full fine-tuning, parameter-efficient transfer learning, and continued pre-training. Using a 620-hour corpus of domain-specific audio, we systematically study how much adaptation is required for transfer and when domain-specific pre-training yields meaningful gains. These approaches are benchmarked across five downstream tasks. Our results show that while parameter- and data-efficient methods achieve strong performance on supervised tasks, they exhibit reduced transferability to unseen tasks within the same domain compared to more computationally intensive strategies. Furthermore, we find that continued pre-training is not strictly necessary for competitive downstream performance, although it can improve cross-task transferability without introducing additional inference overhead.",
+  "abstractSha256": "fea3c999a1a0cfde8d22bafb68f22925460b46162e8d1cd5193f7254e8063144",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "参数高效微调",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "CIRMMT, McGill University"
+      ],
+      "name": "Pouya Mohseni"
+    },
+    {
+      "affiliations": [
+        "University of Tehran"
+      ],
+      "name": "Bagher BabaAli"
+    },
+    {
+      "affiliations": [
+        "CIRMMT, McGill University"
+      ],
+      "name": "Ichiro Fujinaga"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在约 620 小时伊朗古典音乐语料上比较冻结探测、全量微调、轻量适配与持续预训练，Adapter 以最小数据代价取得最高平均相对增益，但跨任务通用仍需全量微调或持续预训练来保持。",
+  "originalTitle": "Adapting Music Foundation Models to Iranian Classical Music",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-448",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1KRViX4ZWqrGRb1Ae4Qq2AhbltKa5C6Rk&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "西方预训练音乐模型向伊朗古典音乐的适配代价与迁移",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_448.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f87a8cb14d7ff0df7138e5896e9703e07202a3218916fb8140fc8f720ea75f83"
+}

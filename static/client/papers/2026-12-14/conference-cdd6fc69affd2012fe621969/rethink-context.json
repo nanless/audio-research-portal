@@ -1,0 +1,49 @@
+{
+  "abstract": "Many music datasets contain MIDI notes but lack reliable velocities, defaulting to a constant value. This absence is especially problematic outside the piano domain, as velocity is a core component for expressive rendering, music generation, and performance analysis. This paper studies cross-instrument MIDI velocity estimation in this label-scarce setting. Starting from a piano-trained velocity estimator, we recast target-instrument adaptation as predicting renderer-conditioned velocities whose rendering matches the dynamics of the performance audio. This adaptation can be driven by either differentiable synthesizers (Diff-Synth) or our proposed differentiable SoundFont proxies (Diff-SFProxy). We highlight the Diff-SFProxy: it supervises velocity through note-wise, loudness-related acoustic parameters rather than waveform reconstruction, focusing gradients on velocity-dependent behavior. Experiments on piano and guitar show that Diff-SFProxy is effective for cross-instrument MIDI velocity estimation, while waveform-domain Diff-Synth degrades performance.",
+  "abstractSha256": "49c0195ee62b62d0cc382b2ea3c0b0b149f5eb588d7b305562914987027d0d25",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "领域适应",
+    "primaryTask": "MIDI力度估计",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Western Australia, Perth, Australia"
+      ],
+      "name": "Zhanhong He"
+    },
+    {
+      "affiliations": [
+        "University of New South Wales, Sydney, Australia"
+      ],
+      "name": "Hanyu Meng"
+    },
+    {
+      "affiliations": [
+        "University of Western Australia, Perth, Australia"
+      ],
+      "name": "David Huang"
+    },
+    {
+      "affiliations": [
+        "University of Western Australia, Perth, Australia"
+      ],
+      "name": "Roberto Togneri"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "从钢琴预训练估计器出发，以冻结 SoundFont 代理的逐音符响度参数监督适配吉他力度，诊断恢复约三分之二误差而波形监督退化，代价是力度定义为渲染器条件且依赖人工选琴。",
+  "originalTitle": "Beyond Piano: Cross-Instrument MIDI Velocity Estimation via Differentiable SoundFont Proxies",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-433",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1GcyYURUfIQgbhmB0X2Suq20Yrh_C6hhd&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "超越钢琴的跨乐器 MIDI 力度估计",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_433.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2511bbd63e815368befae45983c08c94a3c78cfa82c99a24c47e4d3dac272947"
+}

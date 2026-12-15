@@ -1,0 +1,43 @@
+{
+  "abstract": "Large audio language models (LALMs) leverage multimodal representations to generate open-ended answers to natural language queries about audio. In this paper, we (1) provide empirical evidence that assessment of LALMs using the popular MusicQA dataset fails to measure whether a model's responses about music are factually correct, and (2) develop a new protocol for assessing the music comprehension capabilities of LALMs. Specifically, we propose an evaluation protocol that prompts a LALM for factually verifiable information, and parses its open-ended response into a structured format that can be objectively assessed using Precision, Recall, and F1 scores. Using this protocol, we define a benchmark consisting of six factual information retrieval tasks defined on three diverse datasets: MusicNet, the Free Music Archive, and OverClocked ReMix. We benchmark nine recent LALMs, including frontier models like Gemini and the latest open models like Music Flamingo, and release the suite of evaluation scripts at https://github.com/DCL2004/LALM-Eval to facilitate benchmarking of new LALMs.",
+  "abstractSha256": "ccf39128ca5f258daa9c74bc374e49924959572aecbaf60d1452b7e599bd0c84",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Cornell University"
+      ],
+      "name": "Daniel Chenyu Lin"
+    },
+    {
+      "affiliations": [
+        "Cornell University"
+      ],
+      "name": "Michael Freeman"
+    },
+    {
+      "affiliations": [
+        "Cornell University"
+      ],
+      "name": "John Thickstun"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "自由问答的文本相似度无法区分正确音频与随机音频，事实问答经严格解析与集合评分恢复区分度，评测脚本对应作者资源当前可用/已公开，但拍号恒猜与众数基线仍暴露局限与代价。",
+  "originalTitle": "Assessing Factual Music Comprehension in Large Audio Language Models",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-409",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=18aeFfv09HYtLIqfiMh0BeGNHwPwVGU10&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "事实音乐理解：自由问答失效与可核验集合评分",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_409.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "34da69f8fc2c8cb019b3382226bc40955bd53a9e0368d464aed8e1f90e3d8a09"
+}

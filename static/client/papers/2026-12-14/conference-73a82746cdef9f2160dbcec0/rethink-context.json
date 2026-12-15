@@ -1,0 +1,31 @@
+{
+  "abstract": "Musical timing is often shaped by systematic non-isochronous duration patterns. Computational and music-theoretical models recognize such timing as fundamental to many musical styles and typically represent it either as deviations from an isochronous reference structure or through statistical description. These approaches are effective for describing observed timing, but they provide limited explicit structure and parametrization for modeling local variation. Non-Isochronous (NI) Grids offer an alternative by modeling timing as patterns of two beat durations, Long and Short, that capture local organization and cycle-to-cycle change through a compact set of parameters. In this paper, we test whether NI Grids can account for timing observed in Aksak rhythms from Balkan songs. Using a fitting process constrained by the music-theoretical organization of Aksak rhythms, we model previously reported inter-beat interval sequences from two songs with RMS residual errors approximately 10 ms. Most cycles in each song are modelled by one Long/Short configuration, with variation captured through changes in the duration ratio. A few cycles require different but closely related configurations for comparable residual errors. Because several such configurations can fit each cycle, distinguishing among them would require additional ethnomusicological and theoretical constraints, and onset information from between-beat events.",
+  "abstractSha256": "800d709bdc5af75382a049c1165f1178a54f9bc2b1610cc8564b4a77221013db",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "音乐分析",
+    "rankBucket": "后50%",
+    "score": 5.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Music and Performing Arts Vienna"
+      ],
+      "name": "George Sioros"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以长短两类时值加连续比例参数拟合阿克萨克三拍循环，两首歌曲各由一个主分解主导并取得约 10 ms 残差，但多组相近配置同样成立且依赖阿克萨克约束与分组阈值。",
+  "originalTitle": "Long, Short, and In Between: Non-Isochronous Models of Timing in Balkan Song Performances",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-237",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1Y61qfpew9DxWAmx-B37gDcc6IfhaLUJ1&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "长拍短拍之间：巴尔干歌曲非等时网格如何建模逐循环 timing",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_237.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8f0842fe87c16c013c1ed42b4bf0126893440f22e5281063f2ffa4c73d0264ad"
+}

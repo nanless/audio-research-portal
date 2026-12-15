@@ -1,0 +1,68 @@
+{
+  "abstract": "Current real-time AI improvisation systems lack the communication awareness human musicians rely on: rather than treating communication as a foundational algorithm design concern, most systems layer interaction strategies post-hoc onto generative algorithms through explicit controls and predefined modes. This gap persists in part because no formalized, machine-readable communication model with musicians exists. To address this, we study how expert musicians communicate in free (non-idiomatic) improvisation, unconstrained by prior discussion or agreement. Through a collaborative co-design process with expert improvisers, we derive a communication model that (1) captures how free improvisers negotiate musical ideas and enter stable musical spaces, and (2) is formalized as a machine-readable annotation scheme. We further present the H2H (Human-to-Human) Music Improvisation dataset: six hours of audio-visual expert duo improvisations with clean per-player stems and per-player annotations of both their own intentions and their perception of their partner's intentions. To our knowledge, this is the first such dataset for free improvisation. Together, the communication model and the dataset offer a new lens and resource for studying musician communication and may in future inform the design of AI musical partners that communicate by design.",
+  "abstractSha256": "70e4ee0e2cc1eb39066a920f239a317e0ff4113efbb4a0081e238ad6291001ec",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音乐结构分析",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Human-AI Resonance Lab, Massachusetts Institute of Technology, USA",
+        "Music Informatics Group, Georgia Institute of Technology, USA"
+      ],
+      "name": "Aleksandra Teng Ma"
+    },
+    {
+      "affiliations": [
+        "Creative Music Technology Lab, Georgia Institute of Technology, USA"
+      ],
+      "name": "Anthony Cammarota"
+    },
+    {
+      "affiliations": [
+        "Music Informatics Group, Georgia Institute of Technology, USA"
+      ],
+      "name": "Jiayi Wang"
+    },
+    {
+      "affiliations": [
+        "Creative Music Technology Lab, Georgia Institute of Technology, USA"
+      ],
+      "name": "Alexandria Smith"
+    },
+    {
+      "affiliations": [
+        "Human-AI Resonance Lab, Massachusetts Institute of Technology, USA"
+      ],
+      "name": "Cheng-Zhi Anna Huang"
+    },
+    {
+      "affiliations": [
+        "Creative Music Technology Lab, Georgia Institute of Technology, USA"
+      ],
+      "name": "Jeffrey Albert"
+    },
+    {
+      "affiliations": [
+        "Music Informatics Group, Georgia Institute of Technology, USA"
+      ],
+      "name": "Alexander Lerch"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对事后叠加互动模式无法表达时序协商的问题，本文提出发起与回应组成三状态的机器可读模型并采集多小时双侧标注分轨数据集，稳定高一致而协商与提案低一致的分布验证了感知不对称，代价是离散模型未覆盖渐进融合且人群与场景代表性有限。",
+  "originalTitle": "H2H Music Improv: A Communication Model and Audio-Visual Dataset for Music Improvisation",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-78",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1jWv16V5keBqfd9dHSGja1uO4rbDuJKN0&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "自由即兴中的交流如何被建模与记录",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_78.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "37c9a6d277192f03ca9cc66fae919545c03a649b3a0cac19a262c884391dda90"
+}

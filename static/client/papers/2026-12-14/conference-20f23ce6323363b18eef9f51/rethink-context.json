@@ -1,0 +1,86 @@
+{
+  "abstract": "Generating symphonic music requires simultaneously managing high-level structural form and dense, multi-track orchestration, yet existing symbolic models often struggle with a \"complexity-control imbalance\" between scalability and steerability. We present SymphonyGen, a 3D hierarchical framework for contemporary orchestral generation, whose cascading decoders decompose the bar, track, and event axes, keeping decoding memory far below flat token streams and enabling conditioning at every structural level. A beat-quantized multi-pitch harmony skeleton, which may be user-written, analyzed, or model-generated, provides \"short-score\" conditioning, enabling outline control while producing orchestral textures. The model is refined with reinforcement learning against a cross-modal acoustic reward from CLaMP 3 audio embeddings, and a dissonance-averse sampling algorithm suppresses unintended tonal clashes during inference. Objective evaluations show that both post-training mechanisms reduce dissonance while maintaining independent melodic metrics, and in subjective tests SymphonyGen is rated above baseline systems in quality and preference, significantly so among general listeners.",
+  "abstractSha256": "d60006d4d8a2aca486c0d45a49dfdf66e32d926e07edd8634106db4cc7caf157",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Transformer",
+    "primaryTask": "符号音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of AI Music and Music Information Technology, Central Conservatory of Music"
+      ],
+      "name": "Xuzheng He"
+    },
+    {
+      "affiliations": [
+        "Frontier Institute of Science and Technology, and Interdisciplinary Research Center"
+      ],
+      "name": "Nan Nan"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China"
+      ],
+      "name": "Zhilin Wang"
+    },
+    {
+      "affiliations": [
+        "Frontier Institute of Science and Technology, and Interdisciplinary Research Center"
+      ],
+      "name": "Ziyue Kang"
+    },
+    {
+      "affiliations": [
+        "Shenzhen University"
+      ],
+      "name": "Zhuoru Mo"
+    },
+    {
+      "affiliations": [
+        "Frontier Institute of Science and Technology, and Interdisciplinary Research Center"
+      ],
+      "name": "Ao Li"
+    },
+    {
+      "affiliations": [
+        "Department of AI Music and Music Information Technology, Central Conservatory of Music"
+      ],
+      "name": "Yu Pan"
+    },
+    {
+      "affiliations": [
+        "Department of AI Music and Music Information Technology, Central Conservatory of Music"
+      ],
+      "name": "Xiaobing Li"
+    },
+    {
+      "affiliations": [
+        "Department of AI Music and Music Information Technology, Central Conservatory of Music"
+      ],
+      "name": "Feng Yu"
+    },
+    {
+      "affiliations": [
+        "Department of AI Music and Music Information Technology, Central Conservatory of Music",
+        "Frontier Institute of Science and Technology, and Interdisciplinary Research Center"
+      ],
+      "name": "Xiaohong Guan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以小节、声部、事件三轴分层解码降低显存，以可演奏的和声骨架做提纲控制，再用跨模态声学奖励与推理期避不协和采样提升清晰度，代价是训练打包复杂度与音轨密度波动。",
+  "originalTitle": "SymphonyGen: 3D Hierarchical Orchestral Generation with Controllable Harmony Skeleton",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-258",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1lia1pb7G8MeS_BgmpGSYcwUwHMNK2Ud2&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "交响生成如何用和声骨架兼顾规模与可控",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_258.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "3e7b8d37726eb69242ee2cca3db323c0f87489c2410264cc3c5a2950fe8b6ffc"
+}

@@ -1,0 +1,63 @@
+{
+  "abstract": "In recent years, neural audio synthesis has advanced significantly, enabling high-quality real-time waveform generation on standard CPUs. However, defining personalized controls for live musical performance remains challenging, as existing methods typically require large labeled datasets and rely on heavy architectures that are generally impractical for real-time use. In this paper, we propose CoALa, a lightweight plugin model for Controlling Audio Latents in real-time, which enables users to add time-varying musical controls on pretrained neural audio synthesis models using only a limited set of labeled examples. Our method leverages a variational autoencoder with a contrastive learning regularization to disentangle control-relevant features from the pretrained latent space in designated dimensions. We rely on labeled frames as an augmentation strategy to generate multiple views of similar control variations for each unlabeled latent sequence, and apply the contrastive objective on these variation embeddings. By augmenting the pretrained latent space with temporal latent tokens, our method supports an arbitrary number of control variables, generalizes to highly compact latent representations, and can simultaneously disentangle multiple time-varying controls evolving at different temporal scales. Our model defines a bidirectional mapping between latent and control trajectories and achieves high control accuracy while preserving synthesis quality for feature extraction, editing, and conditional synthesis tasks, using as little as 10% labeled data. Its lightweight streamable architecture further enables fast CPU inference, making it well suited for real-time applications in Max/MSP environments. Our code is available at https://github.com/nabsara/coala.",
+  "abstractSha256": "af143c916be740b72f989c40bd716503b059a14db34efc1cc009df4662e5c819",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "变分自编码器",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "UMR 9912 STMS-IRCAM, Sorbonne Université, CNRS, Paris, France",
+        "The University of Tokyo, Japan"
+      ],
+      "name": "Sarah Nabi"
+    },
+    {
+      "affiliations": [
+        "The University of Tokyo, Japan"
+      ],
+      "name": "Nabarun Goswami"
+    },
+    {
+      "affiliations": [
+        "UMR 9912 STMS-IRCAM, Sorbonne Université, CNRS, Paris, France"
+      ],
+      "name": "Philippe Esling"
+    },
+    {
+      "affiliations": [
+        "LTCI, Télécom-Paris, Institut Polytechnique de Paris, France"
+      ],
+      "name": "Geoffroy Peeters"
+    },
+    {
+      "affiliations": [
+        "UMR 9912 STMS-IRCAM, Sorbonne Université, CNRS, Paris, France"
+      ],
+      "name": "Frédéric Bevilacqua"
+    },
+    {
+      "affiliations": [
+        "The University of Tokyo, Japan",
+        "RIKEN, Japan"
+      ],
+      "name": "Tatsuya Harada"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对纠缠隐空间难以直接用作实时演奏控制的问题，CoALa 以额外隐记号加对比变化空间在冻结编解码器上实现仅需 10% 标注的多路时变解耦，并在保持合成质量的同时以 0.68M 轻量结构支撑 CPU 流式部署，但仍限于一维控制且缺乏人工听测。",
+  "originalTitle": "CoALa: A Plugin Model for Controlling Audio Latents",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-315",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1_KBBXB-BCRMCEB3absgv9NbYWWrPtItT&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "冻结编解码器上可演奏的时变控制插件",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_315.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "7bb492724b2d45dd72d736f24544646770e31263853f22357fed584c244f38a3"
+}

@@ -1,0 +1,43 @@
+{
+  "abstract": "Transformer models trained on symbolic music have become remarkably capable. However, it is yet unclear how they represent music structure, and whether understanding their internal representations can be used to unlock methods from model control. We examine this through a case study of harmonic analysis: when a music transformer navigates a cadence, what does it internally ``know'' about its harmonic context, and can that knowledge be used to affect the generation? Using Aria, a LLaMA-based symbolic music transformer evaluated on Bach chorales, we find that harmonic decisions are causally localized progressively from middle layers onward. Linear probes show that mode becomes decodable in the same layer range where patching identifies growing causal effect, while key identity emerges later. We then confirm these representations are actionable for music generation control: steering via latent directions corresponding to harmonic changes reliably produces a deceptive resolution, while preserving structural coherence and generation quality. This demonstrates that, at inference time, the model's internal harmonic knowledge can be directly manipulated to control the harmonic output.",
+  "abstractSha256": "3acf3ec9c0c671d550e8887f6b63eea15a31d82fb5fbc3fb99290ba5155ce5fe",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "激活因果干预",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Weizmann Institute of Science"
+      ],
+      "name": "Adi Silberschein"
+    },
+    {
+      "affiliations": [
+        "Brown University"
+      ],
+      "name": "Megan Wei"
+    },
+    {
+      "affiliations": [
+        "MIT CSAIL"
+      ],
+      "name": "Tamar Rott Shaham"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对终止式处和声知识何在的问题，以单音反事实配对结合逐层交换干预与线性探针定位调式先于调身份的层级浮现，并以探针方向引导可靠诱发欺骗性解决，最强证据为平行小调引导将解决集中转向小调主和弦且结构错误率保持在 3% 以下。",
+  "originalTitle": "Harmonic Representations in Symbolic Music Transformers are Localized and Controllable",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-384",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=19tYHKUWEQkIu0d8iXV4-twWugwjwhzuZ&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "符号音乐变换器中的和声表示如何定位与操控",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_384.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "7fb4772745728fad8955223bdb71681ca4cd9b9ff15792a3d1c0981738b955ab"
+}

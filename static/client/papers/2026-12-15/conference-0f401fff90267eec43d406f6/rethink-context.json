@@ -1,0 +1,37 @@
+{
+  "abstract": "Hierarchical autoregressive music models suffer from \"structural collapse\" during long-horizon generation, caused by exposure bias compounding across the two-dimensional residual vector quantization (RVQ) grid. Standard scheduled sampling exacerbates this by creating unrealistic \"chimeric\" frames. To address this, we propose Structure-Aware Scheduled Sampling (SASS), which performs joint token replacement across codebooks using temperature-scaled Top-K sampling and confidence gating. Experiments on MusicGen demonstrate that SASS reduces Kullback-Leibler divergence by 5.6–10.0%, flattens late-stage ΔFAD degradation, and improves beat regularity by up to 14.2%. Listening studies confirm that listeners prefer SASS for coherence and rhythmic stability in 20–30s segments.",
+  "abstractSha256": "265df3bd4590c0fa60b5d88a9a54a296a531a392140c87035c2c8ef43ddd18c2",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自回归模型",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Academia Sinica"
+      ],
+      "name": "Chen Feng Tsai"
+    },
+    {
+      "affiliations": [
+        "Academia Sinica"
+      ],
+      "name": "Mi-Yen Yeh"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对二维残差网格上的曝光偏差累积，结构感知采样以帧级联合替换缓解长时漂移，在保持文本对齐与似然的条件下改善节拍规律与听感偏好。",
+  "originalTitle": "Mitigating Structural Collapse in Multi-Codebook Autoregressive Music Generation via Structure-Aware Scheduled Sampling",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-338",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1IVwubZ5jdNxpMPDdjoEML1p0U8kl9Yae&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "多码本自回归音乐生成的结构塌缩与结构感知采样",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_338.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "3e3aa017f0f85e498ed792d9f7350bf2975d67f6ce391a1c3448891bd3a6542c"
+}

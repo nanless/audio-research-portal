@@ -1,0 +1,37 @@
+{
+  "abstract": "Humans recognize a musical passage even when it is shifted in time or transposed in pitch, indicating a notion of equivariance in the representation space. Our analysis, however, shows that standard music transformers map such time-shifted or pitch-transposed inputs onto uncorrelated representations: these models become progressively less equivariant as they scale in size or train longer. This suggests that in standard music transformers, additional model capacity is allocated to memorizing absolute patterns rather than capturing shared musical structures. In this paper, we propose the Equivariant Music Transformer (EMT), which enforces equivariance through self-distillation by jointly optimizing a next-token-prediction and an auxiliary equivariance regularization loss. We find that the additional equivariance loss acts as a beneficial regularizer, simultaneously improving next-token prediction and producing equivariant latent representations. Through both objective and subjective evaluations, EMT demonstrates superior equivariance and generative capability compared to data augmentation, feature engineering, and state-of-the-art (SOTA) baselines. More broadly, our findings reveal that standard language modeling methods alone do not capture music’s translational symmetries, and dedicated inductive biases are required to produce better music representations. The code, weights and demos are available online.",
+  "abstractSha256": "1ec8bf54fac5ed571e5a878e6b8764843869033ecbdbe2eccb1961a982309ff8",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "正则化",
+    "primaryTask": "符号音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Centre for Digital Music, Queen Mary University of London, United Kingdom"
+      ],
+      "name": "Zixun Guo"
+    },
+    {
+      "affiliations": [
+        "Centre for Digital Music, Queen Mary University of London, United Kingdom"
+      ],
+      "name": "Simon Dixon"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "标准符号音乐变换器越大越久越不具等变性，等变音乐变换器以双分支自蒸馏同时降低预测损失并保持移位稳健，代价是约翻倍的训练前向与小权重调参。",
+  "originalTitle": "Equivariant Music Transformer",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-202",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1t1ANCRvMQ4H7e2sKI7VD0R55jY_iciW6&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "等变音乐变换器：以自蒸馏约束学移调移时的共享结构",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_202.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "eab539f2f3209ddb4875e4aa7a28c2e237a00de0b42e9baeef84dc5afb10cad0"
+}

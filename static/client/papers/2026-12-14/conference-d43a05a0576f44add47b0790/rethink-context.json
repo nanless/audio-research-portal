@@ -1,0 +1,44 @@
+{
+  "abstract": "Achieving high-precision beat and downbeat tracking while maintaining model compactness remains a significant challenge in music information retrieval. Although recent state-of-the-art models deliver impressive results, they often rely on massive architectures, leading to substantial computational redundancy. In this paper, we propose FMANet, an efficient end-to-end framework for joint beat and downbeat tracking. Our design is centered on the Fourier Modulation Attention (FMA), which is motivated by the inherent periodicity of musical rhythm. By invoking the spectrum convolution theorem, FMA enables the model to capture long-range rhythmic dependencies through differentiable frequency-domain modulations, achieving a global receptive field with linear-logarithmic complexity. To complement this global modeling, we introduce a Multi-scale Feed-Forward Network (MSFFN) to refine local harmonic features and ensure precise beat localization. Experimental results on seven public datasets demonstrate that FMANet achieves performance comparable to state-of-the-art architectures while utilizing only 1.6M parameters. This significant reduction in complexity, achieved without sacrificing tracking accuracy, underscores FMANet’s potential as a specialized and lightweight solution for rhythmic structure analysis.",
+  "abstractSha256": "544f44231796b2a96944dc4484eebf9b95964a453bd7d6b85d1558d31fedbd1f",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "节拍跟踪",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "College of Computer Science and Artiﬁcial Intelligence, Fudan University"
+      ],
+      "name": "Ganghui Ru"
+    },
+    {
+      "affiliations": [
+        "Graduate School of Advanced Science and Engineering, Hiroshima University"
+      ],
+      "name": "Yi Yu"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science and Artiﬁcial Intelligence, Fudan University",
+        "Shanghai Key Laboratory of Intelligent Information Processing, Fudan University"
+      ],
+      "name": "Wei Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对节拍与小节首拍联合跟踪的二次复杂度与大模型冗余，FMANet 以频域调制求全局周期、以多尺度分支保局部定位，在 1.6M 参数下达到可比精度，但对非平稳古典音乐仍有下滑。",
+  "originalTitle": "FMANet: Efficient and Lightweight Beat Tracking via Fourier Modulation Attention",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-105",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1tFW0X6XxM0uyDPiFMyJSat71bD3lO3HJ&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "以傅里叶调制求全局节律的轻量节拍跟踪",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_105.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b4b8187335c76590cc99a488b77b8624ef67284b70e639d799575a36c6e1eac8"
+}

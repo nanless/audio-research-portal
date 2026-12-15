@@ -1,0 +1,45 @@
+{
+  "abstract": "Piano transcription models have achieved very high performance in recent state-of-the-art systems, but their performance tends to degrade in ensemble settings where the piano is played alongside other instruments. While some approaches attempt to address this issue by incorporating multi-instrumental datasets, the problem remains challenging. In particular, when other instruments produce high-energy sustained tones while relatively low-energy piano notes occur simultaneously, the magnitude components of their frequency representations overlap, making it difficult to accurately distinguish piano notes. To address this issue, we propose an improved piano transcription model that jointly leverages magnitude and phase information, enabling more robust piano transcription performance in ensemble settings. We evaluate the proposed model on two piano ensemble datasets with precise MIDI note annotations, which we obtained by revisiting and extending existing datasets. Notably, we constructed a new piano concerto dataset, PCD-K, by playing a piano part on a Disklavier and recording the audio and MIDI pairs with pre-recorded orchestral tracks. Experimental results demonstrate that phase information is highly effective in improving performance, outperforming magnitude-based approaches in ensemble settings.",
+  "abstractSha256": "30765ab32b4a4be5dd21b86a3df905d7742c1824d902fa3f4f84f1f31dbf7caf",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "时频分析",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Electronics and Telecommunications Research Institute (ETRI), Daejeon, South Korea",
+        "Kim Jaechul AI Graduate School, KAIST, South Korea"
+      ],
+      "name": "Hyemi Kim"
+    },
+    {
+      "affiliations": [
+        "Graduate School of Culture Technology, KAIST, South Korea"
+      ],
+      "name": "Jiyun Park"
+    },
+    {
+      "affiliations": [
+        "Kim Jaechul AI Graduate School, KAIST, South Korea",
+        "Graduate School of Culture Technology, KAIST, South Korea"
+      ],
+      "name": "Juhan Nam"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "合奏中强持续音在幅度上掩蔽弱钢琴起音，本文以相位差显著性增强区间打分，在三重奏与协奏曲上提升召回与 F1，代价是新增显著性分支与力度估计仍不稳定。",
+  "originalTitle": "Phase-Based Onset Enhancement for Piano Transcription in Ensemble Settings",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-225",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1q6m5cB7E7MDnHnBZX1_LhNlSFO1Oy4nd&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "相位突变如何帮助合奏中的钢琴转录",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_225.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "fea4551ff86c11c4e8fdd97fbc55a9856f01bb09e57d2e599278a513ecd8acda"
+}

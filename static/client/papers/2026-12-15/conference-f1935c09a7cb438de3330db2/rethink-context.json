@@ -1,0 +1,43 @@
+{
+  "abstract": "Jazz pianists develop distinctive traits that experienced listeners can often identify within seconds, yet the features underlying this recognition resist formal description. We study jazz pianist style through the lens of a pretrained symbolic music transformer, showing that its learned representations already encode pianist identity well enough for highly accurate classification across two benchmarks. We then augment the transformer with cross-attention over learned pianist identity embeddings, enabling it to generate music conditioned on a specific artist's style. Two evaluation protocols confirm that the generator captures meaningful stylistic structure: a sliding-window classifier consistently attributes conditioned continuations to the correct artist, far above unconditioned baselines; and a classifier trained entirely on synthetic generations---never seeing real performances---identifies real pianists with 87% chunk-level and 96% song-level accuracy. Finally, we repurpose the classifier to locate the most characteristic moments within a performance, surfacing the specific musical gestures that distinguish each pianist's voice.",
+  "abstractSha256": "a382f73624962541ea1244a74034344b86e365e8a8a77476dec0d2041e195b84",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "符号音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Centre for Digital Music, Queen Mary University of London"
+      ],
+      "name": "Drew Edwards"
+    },
+    {
+      "affiliations": [
+        "Yamaha Corporation, Hamamatsu, Japan"
+      ],
+      "name": "Akira Maezawa"
+    },
+    {
+      "affiliations": [
+        "Centre for Digital Music, Queen Mary University of London"
+      ],
+      "name": "Simon Dixon"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "预训练符号音乐变换器已编码钢琴家身份，门控交叉注意力以 12% 参数增量实现持久风格条件，纯合成训练仍达 95.0% 整曲准确率，但词元似然几乎无法反映风格且不同钢琴家难易高度分化。",
+  "originalTitle": "Learning Jazz Pianist Style with Cross-Attention Conditioning",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-205",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1aV6YoESEQ6AsD3sk2Ue1ylJK607Xz2QQ&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "门控交叉注意力如何学会爵士钢琴家风格",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_205.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "1dd1d716088001683149af6e845b565451d5726528e9bb3088592029467c46b4"
+}

@@ -1,0 +1,56 @@
+{
+  "abstract": "Music foundation models are commonly used as frozen audio feature extractors, yet selecting which layer to extract from remains largely heuristic. Current practice defaults to fixed depths or multi-layer fusion, with limited understanding of why certain layers transfer better across downstream tasks or how representation quality varies with depth and pre-training paradigm. We conduct a systematic layer-wise analysis of 12 music foundation models spanning three pre-training paradigms (masked modeling, autoregressive modeling, and contrastive learning), characterizing their hidden representations through intrinsic geometric and transformation-based properties. Correlating label-free representation-quality metrics with layer-wise performance across 15 downstream tasks, we find that several metrics track layer quality for genre classification, emotion recognition, automatic tagging, and beat tracking, albeit with varying strength across tasks and pre-training paradigms. However, all metrics fail on tonal tasks such as key estimation and chord recognition, indicating that no single property serves as a general proxy for representation quality across music information retrieval tasks. To address this gap, we introduce a pitch-transposition equivariance measure that captures properties missed by these standard metrics, providing a consistent indicator of tonal quality across model families. Finally, we show that intrinsic metrics can serve as effective proxies for layer selection, matching or outperforming trainable multi-layer fusion methods, particularly in limited-data settings.",
+  "abstractSha256": "3bc0376a57638bab466d0acdff31f2a4b521f3e48342c8a8b0a9d540de5dd9e2",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Angelos-Nikolaos Kanatas"
+    },
+    {
+      "affiliations": [
+        "Deezer Research, Paris, France",
+        "Nantes Université, École Centrale Nantes, CNRS, LS2N, UMR 6004, F-44000 Nantes, France"
+      ],
+      "name": "Yuexuan Kong"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Pablo Alonso-Jiménez"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Xavier Serra"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Dmitry Bogdanov"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文冻结 12 个音乐基础模型逐层提取表示，用免标注几何与变换指标关联 15 个下游任务的层表现，发现内禀维度与曲率能指示非音调任务的好层而音调任务需用移调等变指标，前三候选选层即可逼近最优单层并在小数据下胜过可训练融合。",
+  "originalTitle": "What Makes a Good Layer? Assessing the Layer-Wise Intrinsic Properties of Music Foundation Models",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-270",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1uXWQ_cTwBt6YWs9HlkxPO8Si47vJ5woo&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "好层在哪里：音乐基础模型逐层内禀几何与选层代价",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_270.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "feccb1f15f9e91fb73418d2e76b998e557965c39c79caab561fbb714848ed15f"
+}

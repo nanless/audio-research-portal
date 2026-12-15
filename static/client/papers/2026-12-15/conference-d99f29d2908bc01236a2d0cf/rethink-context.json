@@ -1,0 +1,55 @@
+{
+  "abstract": "Computational analysis of music often relies on discrete representations, yet many musical traditions are organized around continuous pitch movement that resists segmentation into note-like units. For such traditions, the discrete units that analysis would build on are not given in advance. We address this gap by learning a vocabulary of local pitch-contour patterns directly from unlabeled audio, using a VQ-VAE that quantizes fixed-length contour segments into a finite codebook. To make the learned tokens stable across segmentation positions and small variations in timing and pitch range, we train the model with a reconstruction objective evaluated under the best alignment among a set of candidate temporal and pitch-domain transformations. Applied to Korean traditional music, the learned tokens recover information about expert-defined sigimsae categories without supervision, and in pansori individual tokens align with the two principal modes, Gyemyeonjo and Ujo, supporting their use as units for corpus-level analysis of contour-centric traditions.",
+  "abstractSha256": "ffca1aed7340aae29045e05841c661c661a26afd06439cc23b3dfeb985eb35a1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "向量量化",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Music & Arts Learning (MALer) Lab, Sogang University, South Korea"
+      ],
+      "name": "Seonguk Ju"
+    },
+    {
+      "affiliations": [
+        "Music & Arts Learning (MALer) Lab, Sogang University, South Korea"
+      ],
+      "name": "Seola Cho"
+    },
+    {
+      "affiliations": [
+        "Music & Arts Learning (MALer) Lab, Sogang University, South Korea"
+      ],
+      "name": "Suin Chung"
+    },
+    {
+      "affiliations": [
+        "Graduate School of Culture Technology, KAIST, South Korea"
+      ],
+      "name": "Danbinaerin Han"
+    },
+    {
+      "affiliations": [
+        "Music & Arts Learning (MALer) Lab, Sogang University, South Korea"
+      ],
+      "name": "Dasaem Jeong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "从无标注盘索里学出 256 个局部轮廓词元，时间对齐最稳而全变换探针最优，密轮廓假设限制端到端部署",
+  "originalTitle": "Pitch Contour Tokenization using VQ-VAE and Its Application on Korean Traditional Music Analysis",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-490",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1Cw1SZVgB23kycIusPboirFgujSJ93HqI&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "连续音高轮廓的离散词汇学习与韩国传统音乐分析",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_490.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b701db23166de7e3a0b65e31e924938d6e33f34cbbc0374fe4e1f6472a892917"
+}

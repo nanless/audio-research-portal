@@ -1,0 +1,43 @@
+{
+  "abstract": "Objective evaluation of expressive MIDI piano performances typically relies on attribute statistics such as timing, velocity, and duration of individual notes. However, these methods often disregard dependencies between notes, which poses a potential limitation in assessing the similarity between two sets of performances. In generative applications, the wide variety of expressive attributes makes it difficult to aggregate them into a single scalar metric for model selection. In this work, we reexamine attribute-scoped metrics and explore the perceptual properties of contextual embeddings from self-supervised symbolic music models, Aria and CLaMP3. Results from our listening study indicate that these models can be used as perceptual proxies, showing agreement with per-sample human ratings on par with traditional metrics. To measure conditional distributional similarity, we adapt Kernel Audio Distance to the symbolic music domain. Unlike Pearson correlation and reconstruction error, kernel-based methods on contextual embeddings do not require note alignment and are sensitive to contextual perturbations. To facilitate reproducibility, we release Pereval, an open-source library that integrates performance evaluation utilities, including both attribute-scoped and deep feature metrics.",
+  "abstractSha256": "0b8d9ea32d0a9a24b70a6cef578793aef5e6f92a5879b0e6b46cff4634eeb37d",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Skolkovo Institute of Science and Technology, Russia"
+      ],
+      "name": "Dmitrii Gavrilev"
+    },
+    {
+      "affiliations": [
+        "Skolkovo Institute of Science and Technology, Russia"
+      ],
+      "name": "Ilya Borovik"
+    },
+    {
+      "affiliations": [
+        "Peachnote GmbH, Germany"
+      ],
+      "name": "Vladimir Viro"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "单音符统计忽略音符间依赖而难以选型，上下文嵌入的核分布距离与逐样本伪评分在保持对齐自由的同时逼近人工排序，但多样性与感知权重仍需权衡。",
+  "originalTitle": "Integrating Contextual Embeddings into Evaluation of Expressive MIDI Piano Performances",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-184",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1Qjkv2lAIwrdrDH3Bu7bJ7K5i2O8H7lV5&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "表情丰富的 MIDI 钢琴演奏该如何评价",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_184.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2c8381f3a40ba3ccbbed31c336647b30b25e67542e8c26bbc254b786c31ae3cf"
+}

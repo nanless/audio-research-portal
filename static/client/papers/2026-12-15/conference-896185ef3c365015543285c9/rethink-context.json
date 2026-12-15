@@ -1,0 +1,43 @@
+{
+  "abstract": "Audio-to-Score (A2S) transcription, a recent paradigm within Automatic Music Transcription (AMT), converts acoustic music recordings into score-level representations in a single step. These approaches primarily rely on end-to-end deep neural architectures, which avoid error propagation in multi-stage score-oriented AMT systems. However, they require large collections of music recordings paired with annotated scores, which are severely limited due to the substantial manual effort and expert knowledge required for their creation. Drawing inspiration from related domains, this work investigates the use of pre-trained audio encoders to mitigate this limitation and improve transcription accuracy. Specifically, we evaluate six encoders from different domains—including music, speech, and general audio processing—and assess their capabilities for music transcription. Experiments with a state-of-the-art A2S framework under different adaptation strategies on polyphonic music show that pre-training improves performance, achieving recognition error rates of below 3%. These findings suggest that pre-trained audio models are a promising direction for advancing A2S transcription and reducing dependence on large annotated datasets.",
+  "abstractSha256": "cdf80e705f01f3c236b7e495ffb705b64fd11e4259c8b9ba8a9ffb063f35c760",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Pattern Recognition and Artiﬁcial Intelligence Group, University of Alicante, Alicante, Spain"
+      ],
+      "name": "Antonio Hidalgo-Centeno"
+    },
+    {
+      "affiliations": [
+        "Pattern Recognition and Artiﬁcial Intelligence Group, University of Alicante, Alicante, Spain"
+      ],
+      "name": "Carlos Penarrubia"
+    },
+    {
+      "affiliations": [
+        "Pattern Recognition and Artiﬁcial Intelligence Group, University of Alicante, Alicante, Spain"
+      ],
+      "name": "Jose J. Valero-Mas"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "音频到总谱标注稀缺难训，本文用六种预训练编码器加三种适配在统一框架下转录复调弦乐，全量微调的音乐编码器把符号错误率从 9.6% 降到 2.7% ，低秩适配省两个数量级参数而小幅损失，但合成数据与尺寸混杂限制外推。",
+  "originalTitle": "On the use of Pre-trained Audio Encoders for Audio-to-Score Music Transcription",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-164",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1Y-VtcP8uQn5g0FEdI1ZmGqT-J_V_tnyn&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "预训练音频编码器如何改进音频到总谱转录",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_164.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "c443d907a2ad8e86bc986290e8b94121a525d2d98731a5f051055d126ed3ba9d"
+}

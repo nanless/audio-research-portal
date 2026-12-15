@@ -1,0 +1,73 @@
+{
+  "abstract": "Automatic Music Transcription (AMT) for guitar remains limited by three challenges: existing systems often fail to capture expressive techniques such as slides, bends, and percussive hits; they often assign notes to incorrect string-fret combinations; and they are typically trained on clean recordings, limiting generalization to noisy real-world audio. To address these challenges, we propose TART, a modular four-stage audio-to-tablature pipeline consisting of (1) an audio-to-MIDI transcription model, (2) an expressive technique classifier, (3) an audio-conditioned T5 encoder-decoder for string-fret assignment, and (4) an automated tablature generator. We evaluate TART in a zero-shot setting on GuitarSet, EGDB, and two augmented benchmarks, Noisy GuitarSet and Noisy EGDB. Averaged across these four benchmarks, TART achieves 81.35% audio-to-MIDI F50 (+6.67 points over the best prior baseline), 71.8% string-fret Tab F1 (+8.5 points over the best prior baseline), and an overall 54.08% end-to-end Tab F1. To our knowledge, TART is the first framework to generate guitar tablature with both fingering and expressive technique annotations directly from guitar audio.",
+  "abstractSha256": "04ec19e00fc59cf97672543b9eb6323e9cfa738a00eff4753be67285361d7cc3",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Transformer",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of California, Berkeley"
+      ],
+      "name": "Akshaj Gupta"
+    },
+    {
+      "affiliations": [
+        "University of California, Berkeley"
+      ],
+      "name": "Hwi Joo Park"
+    },
+    {
+      "affiliations": [
+        "University of California, Berkeley"
+      ],
+      "name": "Andrea Guzman"
+    },
+    {
+      "affiliations": [
+        "University of California, Berkeley"
+      ],
+      "name": "Shamak Gowda"
+    },
+    {
+      "affiliations": [
+        "University of California, Berkeley"
+      ],
+      "name": "Samhita Konduri"
+    },
+    {
+      "affiliations": [
+        "University of California, Berkeley"
+      ],
+      "name": "Jiachen Lian"
+    },
+    {
+      "affiliations": [
+        "University of California, Berkeley"
+      ],
+      "name": "Robin Netzorg"
+    },
+    {
+      "affiliations": [
+        "University of California, Berkeley"
+      ],
+      "name": "Gopala Anumanchipalli"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对表现技法缺失与弦品多解性及真实噪声泛化不足，塔特以四阶段流程实现音频到指板谱转写，在四个零样本评测上取得平均 81.35% 音频到 MIDI F50 与 71.8% 弦品 Tab F1，端到端 Tab F1 为 54.08%，代价是第一阶段误差向后传播约 17.75 个百分点。",
+  "originalTitle": "TART: A Modular Tool For Technique-Aware Audio-To-Tablature Guitar Transcription",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-128",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1jQlfI7laRqhn9cb7dKXJPoqsUNWzrys5&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "表现技法感知的吉他音频转指板谱工具解读",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_128.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "5628d8c91ef707f2fc0584af88ad7af0d8c54b79b5226666f7a9aa1a87f02c31"
+}

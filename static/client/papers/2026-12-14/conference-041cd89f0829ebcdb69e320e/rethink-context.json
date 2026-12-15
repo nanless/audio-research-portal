@@ -1,0 +1,31 @@
+{
+  "abstract": "Pitch estimation based on self-repetition measures is a classical yet theoretically well-grounded approach, offering the potential to address specific challenges overlooked by current supervised and self-supervised pitch detection methodologies. In this work, we employ Self-Supervised Learning (SSL) to directly learn the time-domain similarity of signals for joint estimation of pitch and pitch confidence scores. We frame this task as a problem of training phase comparators, and introduce magnitude-phase swapping as a novel data augmentation technique for training. Experiments on pitch estimation and vocal melody extraction demonstrate that the proposed representation achieves performance comparable to that of state-of-the-art SSL-based models. Finally, we explore the special characteristics of such representations in isolating individual note segments.",
+  "abstractSha256": "f766cd3e02546a1837065952ac2f89dc03ba3d1ab714cff241214702e2b706d2",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "音高与旋律提取",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute of Information Science, Academia Sinica, Taipei, Taiwan"
+      ],
+      "name": "Li Su"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以幅值相位交换构造相位敏感表征，再用改进型 YIN 输出音高与置信度，在干净集接近自监督最优，在跨数据集旋律提取中以有声检出的均衡换取整体准确率，同时付出逐样本推理的高算力代价。",
+  "originalTitle": "Pitch Estimation and Vocal Melody Extraction with Self-supervised Phase Comparators",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-28",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1SNkUhlgaQAzugsCQpU1hrcYcn6WTM-UQ&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "自重复相位比较器如何学出音高与置信度",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_28.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4e651e1f03ae35f2ed8ffe35528b7bc63e56bf411f2221771c820f4a961e78da"
+}

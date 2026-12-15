@@ -1,0 +1,55 @@
+{
+  "abstract": "Pixel-level annotation of music score images is essential for training reliable Optical Music Recognition and document analysis systems, but it remains a time-consuming task that requires expert intervention. This paper presents PixelSmart, an open-source AI-assisted annotation tool for music score layout analysis. Instead of annotating from scratch, users start from model-generated proposals and focus on correcting and validating them. The tool also integrates reliability indicators and supports human-in-the-loop fine-tuning from corrected annotations. We evaluate the proposed workflow with five annotators on three music score datasets, comparing it against a general-purpose editor and a specialized manual annotation tool. Results show that AI-assisted annotation improves both efficiency and final label quality. PixelSmart reaches 90.2% F1 with out-of-domain initialization and 92.0% with in-domain initialization, computed against the original ground truth, outperforming the manual baselines, which obtain 88.2% and 87.9%. In the best setting, annotation time is reduced to 3:02 min. per patch, corresponding to reductions of 71% and 63% with respect to the manual baselines. Moreover, after only five corrected samples, fine-tuning reduces the out-of-domain annotation time from 7:09 to 3:41 min. per patch. These results show that AI-first annotation can make music score corpus creation more accurate, efficient, and scalable.",
+  "abstractSha256": "6e571bc73fe67f3459c9cfbbc805644579db509745fe8290e22f720b4c850690",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "数据标注",
+    "primaryTask": "光学乐谱识别",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University Institute for Computing Research, University of Alicante, Spain"
+      ],
+      "name": "Alejandro Galan-Cuenca"
+    },
+    {
+      "affiliations": [
+        "University Institute for Computing Research, University of Alicante, Spain"
+      ],
+      "name": "Juan P. Martinez-Esteso"
+    },
+    {
+      "affiliations": [
+        "University Institute for Computing Research, University of Alicante, Spain"
+      ],
+      "name": "Carlos Pérez-Sancho"
+    },
+    {
+      "affiliations": [
+        "University Institute for Computing Research, University of Alicante, Spain"
+      ],
+      "name": "Francisco J. Castellanos"
+    },
+    {
+      "affiliations": [
+        "University Institute for Computing Research, University of Alicante, Spain"
+      ],
+      "name": "Antonio Javier Gallego"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对像素级乐谱版面标注耗时且跨馆藏难通用的问题，PIXELSMART 以模型提议加人工修正与人在回路微调把平均耗时压到 03:02 分钟每补块并把宏平均质量做到 92.0%，代价是域外提议仍需大量修正与多轮微调投入。",
+  "originalTitle": "When AI Annotates First: Measuring Its Impact on Music Score Labeling",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-256",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1U-p0W0mmQNpWvl72Ow3CVxpe2G9fgNBS&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "先由模型提议再由人工修正的乐谱像素标注",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_256.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ba7824082f8956baba7e3af84239b1c673900488d70d761bea3f88c0b8392d59"
+}

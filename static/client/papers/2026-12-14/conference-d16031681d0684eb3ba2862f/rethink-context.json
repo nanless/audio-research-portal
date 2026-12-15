@@ -1,0 +1,50 @@
+{
+  "abstract": "Roman Numeral Analysis (RNA) is often cast as a classification task, yet it is inherently interpretive: multiple analyses may be musically plausible, and their value often depends not only on the labels themselves but also on the reasoning and analytical perspective that support them. While existing RNA systems achieve strong performance as classification models, they are primarily optimized for label prediction rather than for serving as a foundation for rationale-bearing harmonic analysis. In this work, we present RNGen, a large language model approach to Roman Numeral Analysis in symbolic music, as a first step toward such systems. RNGen bridges a symbolic music encoder and a large language model through a lightweight projector, adapting a vision-language-style architecture to harmonic analysis. To make this bridge effective, we introduce a series of music-specific adaptations spanning representation design, musically informed data processing, and staged multi-task fine-tuning. Experiments show that this encoder-to-LLM approach can model RNA competitively, and ablations confirm the importance of these adaptations. We position RNGen not as a completed solution to explainable RNA, since it does not yet produce validated explanations, but as the first LLM-based foundation for it: a framework that demonstrates the feasibility of LLM-based Roman Numeral Analysis from symbolic music and provides a foundation for future systems that can support analytical conclusions with musically meaningful justifications. The code and data for this work are available at https://github.com/Hurwitzzz/RNGen.",
+  "abstractSha256": "f902736ca1993c7b39f022026fd68a1751c343a667f1cbb228833d3ec5abc6fc",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computation, Information and Technology, TU Munich, Germany",
+        "Department of Applied Mathematics and Computer Science, TU Denmark, Denmark"
+      ],
+      "name": "Hewei Gao"
+    },
+    {
+      "affiliations": [
+        "School of Computation, Information and Technology, TU Munich, Germany"
+      ],
+      "name": "Tim Beyer"
+    },
+    {
+      "affiliations": [
+        "College of Humanities, École Polytechnique Fédérale de Lausanne, Switzerland"
+      ],
+      "name": "Xiaoxuan Wang"
+    },
+    {
+      "affiliations": [
+        "College of Humanities, École Polytechnique Fédérale de Lausanne, Switzerland"
+      ],
+      "name": "Martin Rohrmeier"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对和声分析可解释性不足的问题，RNGen 用符号音乐编码器加轻量投影器桥接大语言模型，以拼写音高与分阶段微调实现可竞争的生成式罗马数字分析，但解释能力尚未验证且仍落后于专用分类器。",
+  "originalTitle": "RNGen: A Large Language Model Approach to Roman Numeral Analysis Toward Explainable Harmonic Analysis",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-405",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1RloqKU2G2Plk4PM5OB4-ZR2h0KG7yCKv&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "RNGen 把罗马数字分析改写为生成任务的第一步",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_405.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6f781a0deeb745c8043416e482ac88f5399c1f2e80146b3984dd875dbaa16805"
+}

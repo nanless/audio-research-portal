@@ -1,0 +1,37 @@
+{
+  "abstract": "Guitar tablature transcription requires not only accurate pitch detection but also assigning each note to a specific string-fret position, as the same pitch can be played at multiple fretboard positions. Existing approaches treat this as a standard classification problem, ignoring the musical and physical constraints that govern playable fingering sequences. We propose Noise2Fret, a diffusion model for audio-to-tablature transcription that generates tablature through a continuous latent representation of discrete fret and string targets, conditioned on spectral and audio features. To bridge the gap between pitch accuracy and physical playability, we introduce five auxiliary losses encoding Pitch-Class Distance, Positional Distance, Circle-of-Fifths Distance, String Similarity, and Hand-Span Feasibility directly into the training objective. Experiments on GuitarSet and GOAT datasets demonstrate that the model outperforms baselines while remaining computationally more efficient, and that the auxiliary losses yield consistent gains over the standard training objective.",
+  "abstractSha256": "eac59377b6c3c0ce66f14583e08ad31b79b8f90252f4cc2ba523fde48538998d",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Univ. Bordeaux, CNRS, Bordeaux INP, LaBRI, UMR 5800, F-33400 Talence, France"
+      ],
+      "name": "Riccardo Simionato"
+    },
+    {
+      "affiliations": [
+        "Univ. Bordeaux, CNRS, Bordeaux INP, LaBRI, UMR 5800, F-33400 Talence, France"
+      ],
+      "name": "Louis Bigo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "同一音高对应多处弦品，Noise2Fret 以扩散去噪统一估计音高与指法并用五项物理和声损失约束手型，在 GOAT 精简对照中全面领先基线而单次前向计算量更低。",
+  "originalTitle": "Playability-Aware Audio-to-Tablature Guitar Transcription via Diffusion Models",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-196",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=119qRfudnJkaieMP9MQ50oLvvv7qjTh4y&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "可弹奏指法约束的吉他音频转谱扩散模型",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_196.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "42d1b401f4883d3090d656bbb3ff2cb9a5c5c118c21d304156d29a1689be49d6"
+}

@@ -1,0 +1,37 @@
+{
+  "abstract": "Music is often used as a medium for communicating emotion, with performers shaping perceived affect through interpretation. This study addresses the challenge of identifying and predicting subtle changes in perceived emotion that are exclusively due to differences in performance. We focus on classical solo piano music, using a set of 6 commercial recordings of Bach’s Well-Tempered Clavier Book I, annotated in terms of valence and arousal. By encoding the recordings through performance-specific features only, we isolate performance information from aspects of the composition itself, which tend to dominate the overall perceived emotional category. A preliminary analysis validates that these features vary meaningfully across performers. We then propose a relative regression framework, Delta-VA, to predict deviations in valence-arousal relative to an “average” performance, thereby focusing on the changes in emotion brought about by a specific way of playing a piece. In addition to the standard R2 regression score, we introduce geometric evaluation metrics to assess the preservation of pairwise differences between performances. Results indicate high directional consistency with the ground truth, but also a compression in prediction magnitude, indicating that the model tends to underestimate expressive performance effects.",
+  "abstractSha256": "8488d5e36819aaab706da0750d030635cdf29b0b2fab015075ddafdd83cbafa3",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "声音感知情感估计",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute of Computational Perception, Johannes Kepler University Linz, Austria"
+      ],
+      "name": "Joann Ching"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Gerhard Widmer"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "问题是分离作曲与演奏对情感的贡献，方法是用演奏编码预测相对平均状态的偏移，最强证据是成对视角下约 8.37° 的方向一致性，代价是幅度压缩约一半且依赖平均参照。",
+  "originalTitle": "Learning to Predict Performance-induced Emotion Differences in Classical Piano Music",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-413",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1lxhvMJWO0UqDdGxj7v2RpfBI7VStMDII&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "同一首巴赫为何听感不同，只用演奏信息预测情感偏移",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_413.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a99fd5b40f0bba9430489c34e35bd4bdc6165040265f16c90dbd62faf5f64a54"
+}

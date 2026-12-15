@@ -1,0 +1,55 @@
+{
+  "abstract": "In the deep-learning era, automatic chord recognition (ACR) from audio predominantly relies on end-to-end strategies. By contrast, most early work on audio ACR followed a two-stage paradigm: first extracting a pitch-based representation from audio, and then predicting chord labels from the representation. In this paper, we revisit the two-stage paradigm in the deep-learning era by explicitly decomposing audio ACR into multi-pitch estimation (MPE) from audio followed by chord recognition based on the multi-pitch representation. We leverage existing large-scale transcription datasets to pretrain the MPE module and chord-annotated symbolic music datasets to pretrain the chord recognition module, thereby addressing the scarcity of annotated audio data. This allows the MPE module to handle diverse instrumentation and acoustic conditions, and the chord recognition module to capture harmonic diversity. Experiments show that two-stage models consistently outperform end-to-end baselines on Western classical music and that fine-tuning on popular music outperforms end-to-end models trained directly on pop music, demonstrating cross-genre transferability. Our work establishes the two-stage approach as a robust and effective framework for deep-learning-based audio ACR.",
+  "abstractSha256": "4321102eb7a2f1cf34592bc28f16e959f267f63eed34a2e693753849c699c3df",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "和弦识别",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Center for Artiﬁcial Intelligence and Data Science, University of Würzburg, Germany"
+      ],
+      "name": "Yiwei Ding"
+    },
+    {
+      "affiliations": [
+        "Center for Artiﬁcial Intelligence and Data Science, University of Würzburg, Germany"
+      ],
+      "name": "Yannik Venohr"
+    },
+    {
+      "affiliations": [
+        "International Audio Laboratories Erlangen, Germany"
+      ],
+      "name": "Sebastian Strahl"
+    },
+    {
+      "affiliations": [
+        "International Audio Laboratories Erlangen, Germany"
+      ],
+      "name": "Meinard Müller"
+    },
+    {
+      "affiliations": [
+        "Center for Artiﬁcial Intelligence and Data Science, University of Würzburg, Germany"
+      ],
+      "name": "Christof Weiß"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "把音频和弦识别拆为多音高估计与符号预训练的和弦识别，用转录数据解决乐器多样性、用符号和弦数据解决和声多样性，在古典上超过端到端并可微调迁移到流行，代价是联合微调计算量大而收益小。",
+  "originalTitle": "Revisiting Two-Stage Audio Chord Recognition in the Deep-Learning Era: Leveraging Multi-Pitch Estimation and Symbolic Pretraining",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-266",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1ROT53YqkYdCGWM8uKe_rMFWe0RadHj--&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "两阶段音频和弦识别：先估计多音高再做和声建模",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_266.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f9353440abba98c6b6014d2da7d29af9287bee2b4581263682177f493a2ce258"
+}

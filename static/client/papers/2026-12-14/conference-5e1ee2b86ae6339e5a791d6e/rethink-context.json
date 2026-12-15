@@ -1,0 +1,74 @@
+{
+  "abstract": "We present Gugak-VocalSet, the first publicly available audio dataset for Korean traditional singing with dense annotations of sigimsae, a structured pitch contour system of vocal expressions. Gugak-VocalSet contains 24.5 hours of unaccompanied solo vocal recordings across 305 tracks of representative repertoire curated by the National Gugak Center, performed by 20 professional singers in a controlled studio environment with fixed key and tempo. In addition to genre, lyrics, and mood/timbre tags, the dataset provides a unified sigimsae ontology and approximately 68,000 segments (71,700 instances including multi-label) of audio-grounded sigimsae annotations; the ontology adopts a functional-position-based hierarchy designed for consistent application across genres, and 14 expert annotators specializing in Korean traditional music performed segment-level labeling accordingly. Baseline experiments on sigimsae classification and event detection show that domain-informed F0 representations remain competitive with, and on classification surpass, frozen probing of a general-purpose music foundation model, while pitch and spectral cues play complementary roles in event-level detection.",
+  "abstractSha256": "4de5e508b2a765a5f2390885d2b9419a6ca32e2bbda99daf542e3163a454a3a9",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音频事件检测",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "KAIST, Daejeon"
+      ],
+      "name": "Danbinaerin Han"
+    },
+    {
+      "affiliations": [
+        "KAIST, Daejeon",
+        "Neutune, Seoul"
+      ],
+      "name": "Wonil Kim"
+    },
+    {
+      "affiliations": [
+        "National Gugak Center, Seoul"
+      ],
+      "name": "Seah Hong"
+    },
+    {
+      "affiliations": [
+        "Neutune, Seoul"
+      ],
+      "name": "Dongjoo Moon"
+    },
+    {
+      "affiliations": [
+        "National Gugak Center, Seoul"
+      ],
+      "name": "Jaeok Lee"
+    },
+    {
+      "affiliations": [
+        "Neutune, Seoul"
+      ],
+      "name": "Jongpil Lee"
+    },
+    {
+      "affiliations": [
+        "National Gugak Center, Seoul"
+      ],
+      "name": "Chaewon Kim"
+    },
+    {
+      "affiliations": [
+        "KAIST, Daejeon"
+      ],
+      "name": "Juhan Nam"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以 305 首 24.5 小时录音室独唱与约 68,000 个音频对齐饰音标注解决跨流派可比性问题，领域音高表示在分类上超越冻结通用音乐模型，而检测中音高定类别、频谱定边界且轻量模型保持可比，代价是固定调式节拍与粗粒度折中。",
+  "originalTitle": "Gugak-VocalSet: A Multi-Genre Studio-Quality Dataset of Korean Traditional Singing with Sigimsae Annotations",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-247",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1ptAIJRW4C-yKZuXRAcBO8-IhKBERmj9W&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "国乐声乐饰音的数据集、标注体系与音高基线",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_247.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "26749b6455f2d97263d7d9e80aee0b42c99c1e1a1d4efa742170411b3a9993f4"
+}

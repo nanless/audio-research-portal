@@ -1,0 +1,43 @@
+{
+  "abstract": "Automatic music mixing aims to combine multitrack audio into a balanced and coherent musical piece. Because the content of different songs and the subjective preferences of mixing engineers jointly shape the final outcome, a practical system should deliver well-balanced mixes while allowing for controllable stylistic variation. However, most existing methods treat automatic mixing and mixing style control as separate tasks, making it difficult for a single system to produce high-quality mixes while remaining editable and style-aware. To address this limitation, this paper presents Diff2Mix, a generative automatic mixing system based on diffusion models and a differentiable mixing console. This system offers two levels of optional user control: a reference song enables overall production style control, and the differentiable mixing console provides explicit audio effects parameters for interpretability and fine-grained optimization. We demonstrate our system’s competitive performance through both objective and subjective evaluations in terms of mixing quality and control ability.",
+  "abstractSha256": "0d93e2387585edca4b9f522fb118435b0884feecc51bd2fde8c09a0412b455b9",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "音乐混音",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Centre for Digital Music, Queen Mary University of London, UK"
+      ],
+      "name": "Yisu Zong"
+    },
+    {
+      "affiliations": [
+        "Centre for Digital Music, Queen Mary University of London, UK"
+      ],
+      "name": "Jinjie Shi"
+    },
+    {
+      "affiliations": [
+        "Centre for Digital Music, Queen Mary University of London, UK"
+      ],
+      "name": "Joshua Reiss"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "同一多轨多解引出可控需求，Diff2Mix 用参考条件扩散加可微调音台实现两级控制，主观达人工水平但固定链与全局嵌入带来代价。",
+  "originalTitle": "Diff2Mix: Controllable Music Mixing via Diffusion Models and Differentiable Audio Effects",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-421",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1a-mNtGcUxr7K_BxI52Y6I8WpmM_SSDO_&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "参考引导的扩散混音与可微调音台，两级控制的质量与代价",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_421.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "027fe8fe4ad110736250be914cfa737e982db237e5fb64c0a8b00fee1591b0ba"
+}

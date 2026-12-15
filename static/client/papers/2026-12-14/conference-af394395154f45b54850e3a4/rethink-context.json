@@ -1,0 +1,61 @@
+{
+  "abstract": "Music restoration seeks to recover a clean signal from an observed recording degraded by an unknown effect, distortion, or corruption. Existing systems often rely on paired training data and distortion-specific supervision, which limits their use when the forward process is not known in advance. We propose LOUDAR (Latent-space Optimization of Unknown Distortion for Audio Restoration) a general-purpose restoration method that operates in the latent space of a pretrained audio autoencoder and models the unknown distortion as a learnable latent operator. At inference time, LOUDAR alternates between estimating the clean latent variable and updating the latent operator parameters. An unconditional latent diffusion model provides a prior over clean audio and regularizes this inference by steering the latent estimate toward the manifold of clean recordings. Because the degradation model is adapted per input, the approach is broadly applicable across diverse restoration problems. We evaluate LOUDAR on singing voice effect removal and restoration, as well as guitar distortion removal, and show that it consistently improves over degraded inputs and is competitive with supervised and unsupervised baselines in waveform and latent domains.",
+  "abstractSha256": "22088f8a31a2219ef829044c329d6dbb2708f7a9af3e90cb28ce37d531f0ab35",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "音频修复",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Dept. of Telecommunications, Brno University of Technology, Czech Republic"
+      ],
+      "name": "Michal Švento"
+    },
+    {
+      "affiliations": [
+        "Acoustic Lab, Dept. of Information and Communications Engineering, Aalto University, Finland"
+      ],
+      "name": "Eloi Moliner"
+    },
+    {
+      "affiliations": [
+        "Acoustic Lab, Dept. of Information and Communications Engineering, Aalto University, Finland"
+      ],
+      "name": "Valtteri Kallinen"
+    },
+    {
+      "affiliations": [
+        "Acoustic Lab, Dept. of Information and Communications Engineering, Aalto University, Finland"
+      ],
+      "name": "Lauri Juvela"
+    },
+    {
+      "affiliations": [
+        "Acoustic Lab, Dept. of Information and Communications Engineering, Aalto University, Finland"
+      ],
+      "name": "Vesa Välimäki"
+    },
+    {
+      "affiliations": [
+        "Dept. of Telecommunications, Brno University of Technology, Czech Republic"
+      ],
+      "name": "Pavel Rajmic"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把音乐复原建模为潜在空间盲逆问题，用按每条输入单独拟合的低秩卷积算子加无条件扩散先验交替求解，在歌声与吉他上达到可比监督方法的听感，但受自编码器上限、先验失配与高昂迭代代价约束。",
+  "originalTitle": "Music Restoration via Latent Operator Optimization and Diffusion Model Priors",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-525",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1rN2ikkGviA6yZFu_V-PdCFjGxYfkii9U&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "潜在空间中边估计失真边复原的音乐修复",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_525.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f5631aacd5f53fab96eedc5fec754d617526949fb490e31b23f52df4089fa451"
+}

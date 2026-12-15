@@ -1,0 +1,103 @@
+{
+  "abstract": "Music information retrieval research on piano performance increasingly involves diverse modalities of data and annotations beyond audio and MIDI. We present SKY-Piano, a multimodal piano performance dataset that includes 11 hours of performance recordings of motion, multi-view video, audio, MIDI from 7 professional and 12 amateur pianists along with MusicXML scores. The performance pieces were selected considering playing technique, difficulty, and performer expertise on a shared core repertoire. The motion data include both hand and body motion, released in both flagged form, where samples lost to marker occlusion are marked as unreliable, and imputed form, where those gaps are reconstructed, together with Visual3D body-segment kinematics and other time-synchronized modalities. To easily browse different modalities of data at a glance, we provide an interactive web browser. In addition, we developed a fingering annotation model and tool for deriving pseudo fingering annotations from the MIDI and motion data. Lastly, we present MIDI-to-motion generation through a fine-tuning experiment as a use case of the dataset.",
+  "abstractSha256": "7aab762ffd9f3c65b7b113e3c0b7fc36cfe3c1f731320632af2a1d1d6341bdc0",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音乐驱动演奏动作生成",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "KAIST"
+      ],
+      "name": "Joonhyung Bae"
+    },
+    {
+      "affiliations": [
+        "Seoul National University"
+      ],
+      "name": "Dawon Park"
+    },
+    {
+      "affiliations": [
+        "KAIST"
+      ],
+      "name": "Taegyun Kwon"
+    },
+    {
+      "affiliations": [
+        "Seoul National University"
+      ],
+      "name": "Yoon-Seok Choi"
+    },
+    {
+      "affiliations": [
+        "Seoul National University"
+      ],
+      "name": "Hyeon Hur"
+    },
+    {
+      "affiliations": [
+        "Yamaha Corporation"
+      ],
+      "name": "Satoshi Obata"
+    },
+    {
+      "affiliations": [
+        "Yamaha Corporation"
+      ],
+      "name": "Shigeru Kai"
+    },
+    {
+      "affiliations": [
+        "Yamaha Corporation"
+      ],
+      "name": "Yohei Wada"
+    },
+    {
+      "affiliations": [
+        "Yamaha Corporation"
+      ],
+      "name": "Yu Takahashi"
+    },
+    {
+      "affiliations": [
+        "Yamaha Corporation"
+      ],
+      "name": "Akira Maezawa"
+    },
+    {
+      "affiliations": [
+        "Seoul National University"
+      ],
+      "name": "Jaebum Park"
+    },
+    {
+      "affiliations": [
+        "Seoul National University"
+      ],
+      "name": "Jonghwa Park"
+    },
+    {
+      "affiliations": [
+        "KAIST"
+      ],
+      "name": "Juhan Nam"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "仅靠音频与 MIDI 无法分辨触键细节，SKY-Piano 以 11 小时帧同步实测动作与共享曲目实现技术、难度与水平的对照，并以三层指法标注与 Tipiano 微调验证可用性，代价是小规模曲库、伪标签歧义与指尖定义错位导致的指标摆动。",
+  "originalTitle": "SKY-Piano: A Multimodal Piano Performance Dataset",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-298",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1X-W8HufHeCEt1eDL94Q0R654-laNeVPz&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "SKY-Piano：以实测手部与身体动作支撑可控比较的钢琴演奏数据集",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_298.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8f73bf7d64f228093a88ab8abf4120f6ec696d6d0753dcbf627fd23a4e5a0c77"
+}

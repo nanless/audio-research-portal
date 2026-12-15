@@ -1,0 +1,49 @@
+{
+  "abstract": "Recognized as the first East Asian system to jointly encode pitch and rhythm, Jeongganbo notation represents a landmark in musicology and has been used in the Korean musical tradition since the 15th century. As a result, a vast amount of music content exists only in physical sheet form and is currently threatened by deterioration. Digitisation efforts have successfully archived these scores as digital images, but the lack of machine-readable transcriptions restricts their use by computational tools. Although Optical Music Recognition (OMR) offers a solution to automate this transcription, existing research on Jeongganbo has relied exclusively on software-rendered scores, which fail to capture the complexities of real documents. To address this limitation, this work presents two main contributions: (i) a new dataset comprising five handwritten Jeongganbo score books and 403 pages, along with their corresponding annotations for OMR tasks; and (ii) a two-step Deep Learning pipeline for full-page recognition of these scores. The results of a rigorous cross-domain evaluation of the methodology studied show competitive performance, while also providing useful insights into the design choices of Jeongganbo OMR systems. This approach marks a significant step towards bridging the gap between historical physical archives and modern digital accessibility.",
+  "abstractSha256": "0a0bc378bbaf84ae8befe3f24154baea7f1edb04a2c1baaca47f08231f6c6c98",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "RNN",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前25%",
+    "score": 7.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Pattern Recognition and Artiﬁcial Intelligence Group, University of Alicante, Spain"
+      ],
+      "name": "Carlos Penarrubia"
+    },
+    {
+      "affiliations": [
+        "Graduate School of Culture Technology, KAIST, Republic of Korea"
+      ],
+      "name": "Danbinaerin Han"
+    },
+    {
+      "affiliations": [
+        "Music & Arts Learning (MALer) Lab, Sogang University, Republic of Korea"
+      ],
+      "name": "Dasaem Jeong"
+    },
+    {
+      "affiliations": [
+        "Pattern Recognition and Artiﬁcial Intelligence Group, University of Alicante, Spain"
+      ],
+      "name": "Jose J Valero-Mas"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对手写井间谱格子时值与三路纵列的识别难题，工作给出五册 403 页数据集与先检测后转写的两阶段流程，解耦切分与卷积循环网络在留一册跨域下取得 5.4% 解耦符号错误率，代价是定位误差传播与未见类别幻觉仍需人工过滤。",
+  "originalTitle": "Full-page Recognition of Handwritten Jeongganbo music scores: Dataset and Approach",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-199",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1ba_wcpNLLImDCc8OUuAK2fsQD4IwM_Mz&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "手写井间谱整页识别：俗乐源谱数据集与两阶段转写",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_199.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "cf07911a8907b6e76cce48c04e3ad54acaa8a03a00fcc5e85d1c2506dc888735"
+}

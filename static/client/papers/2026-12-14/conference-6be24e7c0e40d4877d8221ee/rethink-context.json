@@ -1,0 +1,37 @@
+{
+  "abstract": "Recent audio-text multimodal systems have achieved improved performance in music genre classification over single-modal systems. However, a crucial limitation is that multimodal systems require music data with multiple modalities for training and inference, which is not always available. In this work, we propose using a multilingual lyrics transcription model to transcribe lyrics from input music audio, and utilize these automatically generated transcriptions along with the original audio for music genre classification. Experiment results show that the proposed method consistently improves the performance of multiple datasets over its single-modal counterpart by up to 4.4% PR-AUC score, without the need for additional lyrical annotation as input. Further analysis reveals that the proposed method is particularly effective when the input audio contains a full song instead of a short excerpt. To our knowledge, this is the first study to utilize automatically transcribed lyrics to enhance music classification performance, opening up a new possibility for future music genre classification research.",
+  "abstractSha256": "45cde714afb0f70d8f693b09bd29454e91c0fb5c793594765d3039d0d1aeee1f",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音频分类",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "National Taiwan Normal University, Taiwan"
+      ],
+      "name": "Jun-You Wang"
+    },
+    {
+      "affiliations": [
+        "National Taiwan Normal University, Taiwan"
+      ],
+      "name": "Hsuan Yu Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "只用音频输入，先转写多语歌词再与音频融合分类，在四套数据上一致优于仅用音频的基线，完整歌曲与有人声流派增益最大，代价是依赖分离与转写质量且对纯器乐无效。",
+  "originalTitle": "Music Genre Classification Using Audio and Automatically Transcribed Lyrics",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-261",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1uerHuVYbjEmme8uyUQiu3_QQa46PiRwa&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "用自动转写的歌词帮助音乐流派分类",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_261.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "5694ed11ea304cbbe3641e6b70f6e4f9b23f4354fe767fafaf32d41d2a4db5ea"
+}

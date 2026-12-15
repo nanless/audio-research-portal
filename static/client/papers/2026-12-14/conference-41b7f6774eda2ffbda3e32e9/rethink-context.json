@@ -1,0 +1,61 @@
+{
+  "abstract": "We present MAJEPPA, a self-supervised framework to learn piano performance representations that span the full skill spectrum, from beginner practice sessions to virtuoso concert recordings. We curate the MAJEPPA dataset, comprising ~4,000 annotated recordings across six expertise levels and six recording contexts. We adapt a single pre-trained MIDI autoregressive model with a joint objective: next-token prediction learns score-conditioned performance generation at various skill levels, while InfoNCE and supervised contrastive losses align abstract score and performance representations in a joint embedding space. The proposed model both generates and understands performances in a unified framework. By introducing the EVPMR benchmark, a suite of downstream tasks spanning quality assessment, competition ranking, mistake and technique classification, we evaluate the learnt representations, demonstrating progress towards a real-world model for the piano performance space.",
+  "abstractSha256": "96d5b97f4f973b430a58a3a2688c78582a1e855b9d6d94fccd8470eb3eb782c7",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Queen Mary University of London, UK"
+      ],
+      "name": "Jinwen Zhou"
+    },
+    {
+      "affiliations": [
+        "Queen Mary University of London, UK"
+      ],
+      "name": "Huan Zhang"
+    },
+    {
+      "affiliations": [
+        "Quanzhou Normal University, China"
+      ],
+      "name": "Weixi Zhai"
+    },
+    {
+      "affiliations": [
+        "Queen Mary University of London, UK"
+      ],
+      "name": "Jinhua Liang"
+    },
+    {
+      "affiliations": [
+        "Queen Mary University of London, UK"
+      ],
+      "name": "Aidan O. T. Hogg"
+    },
+    {
+      "affiliations": [
+        "Queen Mary University of London, UK"
+      ],
+      "name": "Simon Dixon"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以乐谱为上下文视图、以演奏为目标视图，用生成加三项对比学习统一钢琴演奏表征，并在冻结表征加线性探针的多任务基准上检验收益与代价。",
+  "originalTitle": "MAJEPPA: Morphing and Assessing in a Unified Piano Performance Space",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-317",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1vBzUAqd0hSXSk4rxxw7-VLOEf8gwKOG7&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "同一乐谱的多种弹法如何进入同一个表征空间",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_317.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "cee969bc9e566727d221832c09b6f5101a018f796898bbd8a2e04db324b0d1a3"
+}

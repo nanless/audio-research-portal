@@ -1,0 +1,43 @@
+{
+  "abstract": "In this paper, we present a data-driven approach to pitch shifting based on a semantic transformation in a shared audio--symbolic latent space, rather than direct frequency scaling. We learn a multi-view representation that embeds audio together with complementary quasi-symbolic views such as pitch contours, piano rolls, and phonetic features, capturing both acoustic detail and structured musical information. Within this space, pitch-shift transformations are learned from symbolic training pairs obtained by transposing pitch-related quasi-symbolic views, avoiding the need for paired audio recordings at different pitch levels. The transformation is applied to embeddings derived from audio and decoded to generate pitch-shifted signals, with a subsequent fine-tuning stage improving reconstruction quality. Experiments on vocal--instrumental music demonstrate improved timbre preservation compared to a conventional signal-processing baseline, particularly for large pitch shifts, as well as substantially higher audio quality than a data-driven analysis--resynthesis approach. More broadly, the results suggest that semantic transformations in a shared audio--symbolic latent space provide a promising framework for controllable audio editing. Qualitative samples are available on our project page: https://latentpitchshift.github.io/latent-pitch-shift",
+  "abstractSha256": "444de06d02cc1cdb90b23126ec066f056566efa013ea866d7c4e8b1b42d1bcfd",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音频编辑",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "International Audio Laboratories, Erlangen, Germany"
+      ],
+      "name": "Ben Maman"
+    },
+    {
+      "affiliations": [
+        "Fraunhofer IIS, Erlangen, Germany"
+      ],
+      "name": "Andreas Brendel"
+    },
+    {
+      "affiliations": [
+        "International Audio Laboratories, Erlangen, Germany"
+      ],
+      "name": "Meinard Müller"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "均匀频谱搬移在大跨度下损伤音色，共享隐变换以符号转调对学习移调而保留音色，大负偏移质量反超但小偏移仍落后且微调是质量关键。",
+  "originalTitle": "Pitch Shifting via Semantic Transformations in a Shared Audio-Symbolic Latent Space",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-34",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1ZVrB9Y0L12zhLaoEyhUmNC0uvoscPMdP&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "共享隐空间中的语义变调：符号转调监督音频移调",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_34.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4199d7e27c19bc8bca95ea1d6c91be5560ff3f780e35acc2892f9f4487b75707"
+}

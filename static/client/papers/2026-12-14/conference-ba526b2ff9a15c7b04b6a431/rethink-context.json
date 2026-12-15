@@ -1,0 +1,43 @@
+{
+  "abstract": "We propose a physics-based parametric framework for percussive instruments that acts as a digital twin, enabling sound synthesis through direct control of physical parameters such as membrane tension, strike position, and geometry. The model generates sound from first principles using eigenmodes of a non-uniform membrane, yielding a physically interpretable representation. We introduce Physics-Guided Spectral Decomposition (PGSD), an inverse method that aligns the model with observed audio via closed-form ridge regression, enabling estimation of modal amplitudes and underlying physical parameters. Experiments on synthetic data demonstrate physically consistent behavior under parameter variation, while evaluation on real Chenda recordings shows accurate reconstruction (coefficient of determination, R2 up to 0.8152) and consistent excitation trends. The proposed framework provides a unified, bidirectional approach for controllable synthesis and interpretable parameter inference without requiring training data.",
+  "abstractSha256": "d16db8300e4c8032a08fc06048fc862a95e56ef831ba64cdd2777ecfb7c7ced3",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "声学系统参数估计",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Rajeev Rajan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Kevin Benty"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Athul Joe Joseph Palliparambil"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以非均匀振膜本征模态统一正向合成与反向参数估计，在合成数据上验证张力与位置恢复，在 50 个真实钦达敲击上达到平均决定系数约 0.70 与最高 0.8152，代价是对称几何存在跳模失效且依赖低通滤波与谱峰初始化。",
+  "originalTitle": "Interpretable Inverse Acoustic Modeling of Percussion via Physics-Guided Spectral Decomposition",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-208",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1hrRyvl0yR7-pccJkqUwzTpAT-mSYwaRT&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "不用训练数据的鼓声数字孪生：正向合成与反向分解如何共用一套振膜模态",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_208.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b8fcef9512075065e81190cc3f36bd528d85422098ab92c194f50f7e707f9a9e"
+}

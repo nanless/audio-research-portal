@@ -1,0 +1,43 @@
+{
+  "abstract": "The inconsistency of metadata across sources is a persistent problem for large-scale music research. The variety of approaches to documenting even basic elements such as artists’ names and work titles makes it difficult to aggregate data across different sources. This paper presents a comparative analysis of approaches to this problem, combining the OpenRefine Reconciliation pipeline with LLM-based strategies for entity matching. We also explore one potential application of this pipeline in sheet music difficulty classification. By gathering difficulty labels from established music exam board syllabi and matching them to corresponding IMSLP entries, we link expert difficulty annotations to sheet music available through IMSLP for automatic sheet music difficulty classification. The resulting piano dataset consists of 7,737 repertoire-list entries, of which 2,389 are automatically matched to 1,210 distinct IMSLP work identifiers. Our method produces data that combine high-quality expert annotations with the scale more typically associated with crowdsourced corpora, and can be extended to additional instruments. We release the matching pipeline, dataset, and code at https://meganelisabethfinch.github.io/metamatch to support further work on cross-corpus music analysis, both for this use case and for the many others which depend on robust metadata alignment at scale.",
+  "abstractSha256": "0a6185d494cf4e33eeb28ed274ceb05a9a46c2f426f6432ff0831e6d4f682f55",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "实体链接与消歧",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Durham University, UK"
+      ],
+      "name": "Megan E. Finch"
+    },
+    {
+      "affiliations": [
+        "Durham University, UK"
+      ],
+      "name": "Chris G. Willcocks"
+    },
+    {
+      "affiliations": [
+        "King’s College London, UK"
+      ],
+      "name": "Mark R. H. Gotham"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "考级难度标签与免费谱库因著录分歧难直连，本文用多骨干路由加少样本大语言模型四分类实现配对，挑战集上检出与分类趋势明确但依赖作曲家过滤与前 30 检索且改编版本未验证。",
+  "originalTitle": "MetaMatch: Reconciling Metadata for Aggregating Music Difficulty Annotations",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-530",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1eKUWn6AwCYsbuJgX5o4kE6um_-6cXqsV&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "考级专家标签与免费谱库的跨库对齐",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_530.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b594541397a04421075adc6e6afd1e2f2ff777d5a8c6306538cf784f7d6d7582"
+}

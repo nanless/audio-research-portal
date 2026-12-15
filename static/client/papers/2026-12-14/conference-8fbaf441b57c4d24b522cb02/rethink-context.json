@@ -1,0 +1,49 @@
+{
+  "abstract": "The historical narrative of popular music privileges front-stage stars, and music information retrieval (MIR) has largely reproduced this bias. Backstage laborers—arrangers, session musicians, engineers—remain absent from the field's datasets and research questions. Responding to Born's (2020) call for a critical MIR, we argue that encoding historically marginalized music workers into computational databases constitutes an ontological intervention that grants them digital existence in an era where absence from metadata means erasure from history. We introduce the Private Archive of Scanned Music Artifacts (PASMA), a dataset reconstructed by an LLM pipeline from 1,122 Taiwanese vinyl liner notes spanning 1957–1991, and combine Social Network Analysis with MERT embeddings on vocal-separated stems. The collaboration network transformed sharply around 1978, when multitrack recording shifted it from a fragmented, high-modularity ecology to a centralized giant component bridged by elite intermediaries. MERT embeddings indicate that the arrangement traditions defined by these network communities occupy distinct regions in acoustic space. These findings demonstrate that MIR's computational tools, redirected toward the backstage, can decode historical power structures and restore the visibility of the laborers who built the soundscapes of postwar Taiwan.",
+  "abstractSha256": "9fa9e39c54b9c7d5281ce015af67ac4f72bfef56c5475cb9ee7b50d3553dd902",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute of Information Science, Academia Sinica, Taipei, Taiwan"
+      ],
+      "name": "Ming Cheng"
+    },
+    {
+      "affiliations": [
+        "Institute of Information Science, Academia Sinica, Taipei, Taiwan"
+      ],
+      "name": "Yung-Chuan Chang"
+    },
+    {
+      "affiliations": [
+        "Graduate Institute of Musicology, National Taiwan University, Taipei, Taiwan"
+      ],
+      "name": "Chien-Chang Yang"
+    },
+    {
+      "affiliations": [
+        "Institute of Information Science, Academia Sinica, Taipei, Taiwan"
+      ],
+      "name": "Li Su"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对前台偏向遮蔽幕后劳动的问题，本文以 1,122 张衬纸重建署名网络并以去人声嵌入验证 1978 年前后结构转折，代价是不均匀校验、无人工听测与多因素纠缠下的因果局限。",
+  "originalTitle": "Digital Existence as Ontological Intervention: Backstage Networks in Postwar Taiwanese Popular Music",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-459",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=13alsZefVGq5051bsrsKSAczfazGVCUqB&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "幕后网络如何获得数字存在",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_459.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "07e57f6b22bbe646f04c51fea040c180e333b745dd2ea05050667331583ddf19"
+}

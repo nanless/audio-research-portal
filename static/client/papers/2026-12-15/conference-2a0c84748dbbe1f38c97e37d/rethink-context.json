@@ -1,0 +1,56 @@
+{
+  "abstract": "This study analyzes the intermediate representations of music foundation models (MFMs) and reports the geometric structures used to represent pitch information. By inputting isolated musical notes into trained MFMs and analyzing their principal components, we reveal that the representations form a helical structure reflecting the octave periodicity of pitch. Furthermore, we show that the clarity and geometry of this helical structure vary not only across models but also with the acoustic properties of the input signals. Our analysis provides a novel approach for clarifying the internal mechanisms of MFMs.",
+  "abstractSha256": "aa96e952a8fa9994c3eaf8bf17f2a6b6b9e80f7347783dbc20bd4c0269bc6ef4",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "音高与旋律提取",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Keio University, Japan"
+      ],
+      "name": "Hayato Yagi"
+    },
+    {
+      "affiliations": [
+        "Keio University, Japan",
+        "The University of Tokyo, Japan"
+      ],
+      "name": "Shinnosuke Takamichi"
+    },
+    {
+      "affiliations": [
+        "Waseda University, Japan"
+      ],
+      "name": "Rin Sato"
+    },
+    {
+      "affiliations": [
+        "Waseda University, Japan"
+      ],
+      "name": "Keitaro Tanaka"
+    },
+    {
+      "affiliations": [
+        "Waseda University, Japan"
+      ],
+      "name": "Shigeo Morishima"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以孤立单音与人工谐波控制检验两种生成式音乐基础模型中间表征的螺旋几何，最强证据是八度等价谐波增强螺旋而纯音与非八度谐波抑制螺旋代价是结论限于孤立音符拟合优度且未证下游增益。",
+  "originalTitle": "Do Music Foundation Models Embed Pitch in Helical Structure?",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-251",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1X3Dg64NFrevRajW7CvWzVTGzzyzAtfsi&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "音乐基础模型是否以螺旋结构嵌入音高",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_251.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "12ac7c0e21a367f1b2d5b1313aa51accb6277bc1cf1ab3a5413a560dcef004fc"
+}

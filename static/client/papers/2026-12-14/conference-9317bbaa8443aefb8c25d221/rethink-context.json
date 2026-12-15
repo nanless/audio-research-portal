@@ -1,0 +1,49 @@
+{
+  "abstract": "Optical music recognition (OMR) transcribes music scores into digital formats. While the field has advanced significantly on monophonic and piano-form scores, multi-part score transcription remains underexplored, largely due to the absence of a suitable dataset. We introduce OpenScore String Quartet for Optical Music Recognition (OSSQ-OMR), the first dataset dedicated to multi-part OMR. Built on the OpenScore String Quartet corpus, OSSQ-OMR pairs digitally encoded scores with their original scanned editions from IMSLP, with all images visually aligned to their transcriptions. The dataset is released with score images at system and staff levels, and paired transcriptions in three encoding formats: Extended Linearized MusicXML (LMXE), **kern, and ABC. In total, OSSQ-OMR contains 24,544 system images and 98,172 staff images drawn from 116 string quartet scores. We accompany the dataset with a benchmark protocol and baseline results from two representative OMR models, evaluated across four random score-level splits with mutually exclusive test sets. Baselines reach OMR-NED as low as 3.6% on synthetic and 5.9% on scanned inputs; results reveal substantial effects of encoding and segmentation choices, with the LSTM-based baseline degrading on scanned inputs roughly 2.6× less than the Transformer-based baseline.",
+  "abstractSha256": "2c574398d194041c24b43fb88f2adb461c0e123eb2d8ea955fda2bc809c7b3ca",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "光学乐谱识别",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Music & Arts Learning (MALer) Lab, Sogang University, Seoul, South Korea"
+      ],
+      "name": "Dongmin Kim"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Brian Liu"
+    },
+    {
+      "affiliations": [
+        "Pattern Recognition and Artiﬁcial Intelligence Group, University of Alicante, Alicante, Spain"
+      ],
+      "name": "Jose J. Valero-Mas"
+    },
+    {
+      "affiliations": [
+        "Music & Arts Learning (MALer) Lab, Sogang University, Seoul, South Korea"
+      ],
+      "name": "Dasaem Jeong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多声部总谱长期缺乏配对数据的问题，工作构建合成与扫描视觉对齐的弦乐四重奏数据集并比较九种编码与双切分，最强证据是声部级 LMXE 以 Zeus 取得合成 3.6% 与扫描 5.9% 的 OMR-NED，代价是 ABC 约 21% 的转换损失与合成到扫描平均数个百分点的退化。",
+  "originalTitle": "A Dataset and Benchmark for Optical Music Recognition of String Quartet Scores",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-60",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1jWFOpYFfa_KI1iddZsYwYxd5DltDv82Y&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "弦乐四重奏多声部乐谱识别的数据集与基准",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_60.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4e593c3b3a1b5be94ec99ab862d733940d7a7aeaf2ef63994b1e0691a3440ece"
+}

@@ -1,0 +1,37 @@
+{
+  "abstract": "Symbolic polyphonic motif discovery is a nested partitioning problem that aims to find thematically important note sequences that repeat within a musical piece. A previous method attempts to learn motif characteristics at the note level and then performs pattern discovery as an independent point-set search with a fixed similarity rule. As such, the learned note filter and the fixed search are optimized separately, and the geometric search tends to produce more motif groups and occurrences than necessary. To solve this problem, we propose end-to-end differentiable training that uses a note-pair graph to learn affinities between neighboring notes and form motif occurrences. Annotated occurrences provide soft-membership seeds that propagate through the same affinities used at test time, and differentiable losses at the note-pair, occurrence, and motif-type levels train the affinities jointly. On the BPS-motif dataset (first movements of Beethoven's 32 piano sonatas), our method improved establishment F1 from 0.676 to 0.732 and three-layer F1 from 0.273 to 0.286, and cut occurrences per piece from 1181.1 to 105.1 (ground truth 154.5). Adding occurrence completion gave the highest occurrence precision and the lowest cluster impurity, and yielded 133.4 occurrences per piece.",
+  "abstractSha256": "417ac0e3b6d69fb9dc4daf701e5d4017f2fa254004c27538d7891606a729ffae",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "图神经网络",
+    "primaryTask": "音乐结构分析",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Graduate School of Engineering, Kyoto University, Japan"
+      ],
+      "name": "Raynaldi Lalang"
+    },
+    {
+      "affiliations": [
+        "Graduate School of Engineering, Kyoto University, Japan"
+      ],
+      "name": "Kazuyoshi Yoshii"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对符号多声部动机发现的嵌套划分难题，本文以可学习的音符对亲和矩阵统一训练与推理，将建立层 F1 从 0.676 提升至 0.732、三层 F1 从 0.273 提升至 0.286，并把每首出现数从 1181.1 压至 105.1，代价是召回与音符级精度略降且结论限于贝多芬风格内。",
+  "originalTitle": "End-to-End Motif Discovery for Symbolic Polyphonic Music via Differentiable Label Propagation on Note-Pair Graphs",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-246",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1Da1sRYCYyp_lRLbtZbUuU_JF3nkHIWoR&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "可微标签传播如何端到端压缩动机发现的过度生成",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_246.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "359ec8b8d4514da1cceb1d60cc5f2c44e33982e04857865295535cee7cc57b0c"
+}

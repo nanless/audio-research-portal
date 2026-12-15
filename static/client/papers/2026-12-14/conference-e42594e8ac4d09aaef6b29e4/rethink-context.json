@@ -1,0 +1,43 @@
+{
+  "abstract": "Several tonal pitch spaces and computational models have been proposed to analyze tonal structure in Western tonal music, many of them grounded in principles from music theory and used to support tonal analysis with important implications for tonal tension. In parallel, data-driven methods such as skip-gram have been used to learn chord embeddings from symbolic corpora, but their ability to recover tonal structure and its relation to tonal tension remains underexplored. In this work, we investigate how skip-gram chord embeddings reflect tonal structure and whether they provide a useful basis for analyzing structural aspects of tonal tension. Using chord sequences with and without transposition-based augmentation, we evaluate the learned spaces from geometric, functional, and tension-related perspectives. We show that augmented embeddings exhibit strong transposition equivariance, recover a clear circle-of-fifths structure, and support interpretable shifts between key-related regions of the learned space. We then derive embedding-based measures from chord-to-key distance and contextual chord-distance relations, and show that they capture meaningful aspects of tonal tension structure through correspondence with matched tonal measures and moderate alignment with human tension profiles. Across analyses, transposition-based augmentation generally improves the stability, tonal coherence, and interpretability of the learned space.",
+  "abstractSha256": "e7596751eafb59ffe087a8bcfe0d80d74206e73d1f705c84899c3b9baec31cc1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Otto von Guericke University Magdeburg, Artiﬁcial Intelligence Lab, Magdeburg, Germany"
+      ],
+      "name": "Maral Ebrahimzadeh"
+    },
+    {
+      "affiliations": [
+        "INESC TEC, Faculty of Engineering, University of Porto, Portugal"
+      ],
+      "name": "Gilberto Bernardes"
+    },
+    {
+      "affiliations": [
+        "Otto von Guericke University Magdeburg, Artiﬁcial Intelligence Lab, Magdeburg, Germany"
+      ],
+      "name": "Sebastian Stober"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "用最小跳元模型检验和弦共现能否涌现五度圈、转调等价与调中心结构，并以转调稳定性、匹配量对应与人类评分三重证据说明张力解释的成立前提与代价。",
+  "originalTitle": "Emergent Tonal Structure in Learned Chord Embeddings and Its Relation to Tonal Tension",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-373",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1sk3pfXgkwEVUHIa87SBWoVLv2IMekIRL&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "和弦共现里长出的五度圈与调性张力",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_373.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "cffa337abbe93cbc0921e72d73579ef09e5e72a91d4829d922c8f00b821b889a"
+}

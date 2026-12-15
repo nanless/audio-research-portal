@@ -1,0 +1,49 @@
+{
+  "abstract": "Recent open text-audio contrastive models (CLAPs) are typically trained with LLM-generated captions derived from tag datasets or web search results, which tend to be accurate but expressively narrow. As a complementary source, we explore human-written album reviews, specifically expert reviews from AllMusic: they exist at scale and carry narrative cues, evaluative adjectives, and scene framing that other sources lack. Since raw reviews are too noisy for direct use as captions, we first build a caption corpus with 245,346 samples via an LLM preprocessing pipeline that identifies descriptive musical quotes and rewrites them into training-ready captions. We find that album review supervision yields the largest retrieval gains on a human-written caption benchmark (Song Describer), particularly for complex queries that other existing caption datasets leave uncovered. In addition, we revisit the training recipe and show that SigReg regularization, which encourages an isotropic Gaussian distribution in the embedding space, improves MLP probing across classification tasks, as well as text-to-music retrieval. The resulting model outperforms open CLAP-style baselines on text-to-music retrieval, zero-shot classification, and most MLP probing tasks. We release the review-derived caption dataset and model weights to support future research.",
+  "abstractSha256": "57a536321f93ac5a045b3f379296fea57daa515b188cfd412bcb86d0717bf42c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "音乐文本检索",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona"
+      ],
+      "name": "Pablo Alonso-Jiménez"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona"
+      ],
+      "name": "Xavier Lizarraga-Seijas"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona"
+      ],
+      "name": "Xavier Serra"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona"
+      ],
+      "name": "Dmitry Bogdanov"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以专家乐评蒸馏为补充监督，结合全层加权与几何正则，检索在高复杂度查询上提升最大，代价是单独使用仍窄且配器细节未胜出。",
+  "originalTitle": "AllMusicCaps: Album Reviews as Complementary Supervision for Music CLAP",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-386",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1ZB4X3AlvvbzOUVmLfMlhjVgqg9qgONki&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "乐评如何补上标签描述够不着的复杂音乐查询",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_386.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b5fdd5012370b1bdbf42f7727002924ea29a89f8df1d4434ed2e65026c521dc0"
+}

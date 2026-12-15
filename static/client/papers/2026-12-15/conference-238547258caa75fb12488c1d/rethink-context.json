@@ -1,0 +1,43 @@
+{
+  "abstract": "Perceiving diverse emotions in music, driven by multiple acoustic cues, plays a central role in human life. However, for Deaf and Hard-of-Hearing populations, including cochlear implant (CI) users, degraded acoustic cues can limit access to musical emotion. Motivated by recent advances in generative AI, we investigate whether such systems can support more accessible music experiences. We conducted a behavioral experiment in which CI and normal-hearing (NH) groups rated emotions of human-composed and AI-generated music using emotion-category ratings and a valence–arousal (VA) scale. We further analyzed foundation model representations to examine how musical emotions are encoded and how these representations align with human responses. Behaviorally, emotion categories were less distinguishable in the CI group than in the NH group for human-composed music, and this effect was more pronounced for AI-generated music. Model analyses showed a similar but model-dependent pattern: several representations exhibited reduced emotion separability under CI-simulation, while VA prediction suggested that CI-simulated embeddings better captured CI users' valence ratings than original-audio embeddings. Together, these findings show that musical emotion is reorganized under CI-related listening conditions and that this reduction in perceptual differentiation is pronounced for AI-generated music, underscoring the need for accessibility-aware evaluation of music AI across diverse auditory populations.",
+  "abstractSha256": "32c359b51a5dce620d4e2a69ed4c66b934a2f1a6d3582967e547c5dacc5bca75",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "声音感知情感估计",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology (KAIST)"
+      ],
+      "name": "Taein Song"
+    },
+    {
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology (KAIST)"
+      ],
+      "name": "Hyunjae Kim"
+    },
+    {
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology (KAIST)"
+      ],
+      "name": "Kyung Myun Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "人工耳蜗聆听压缩音乐情感区分且对 AI 生成更明显，电子耳蜗模拟嵌入回声该趋势并更好拟合人工耳蜗效价，但结论受最小提示与小样本限制。",
+  "originalTitle": "Musical Emotion under Cochlear Implant Listening: Human Perception and Foundation Model Representations of Human-Composed and AI-Generated Music",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-271",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1zv7l0sx-KYK4Yn4-Edi_Syz8tlcAzJd8&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "人工耳蜗聆听下的音乐情感：人类感知与基础模型表征的人作曲与 AI 生成对照",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_271.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "924957947ab1af0a05f5cd1ff971cfa70547c010faa19f578bf168bf6136066d"
+}

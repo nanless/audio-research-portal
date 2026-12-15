@@ -1,0 +1,56 @@
+{
+  "abstract": "Existing methods for automatic music transcription are often limited to single-instrument recordings or fail on complex, real music mixes. Although previous work utilizes synthetic training data, the resulting models generalize poorly, leading to largely unusable transcription output in realistic, multi-instrument settings. In this work, we analyze the effectiveness of synthetic data for pre-training while combining it with fine-tuning on real music audio and post-training using reinforcement learning. We further introduce conditioning on instrument presence to customize transcriptions. Finally, we release MuScriptor, an open-weight multi-instrument music transcription model that works on real-world music recordings from across a diverse range of musical genres.",
+  "abstractSha256": "2198a0e2b225d2b366f8fada9c9fd93f08bd5d0b1f573c494ea9d24f743e063d",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Kyutai",
+        "UMR STMS, IRCAM-CNRS Sorbonne Univ."
+      ],
+      "name": "Simon Rouard"
+    },
+    {
+      "affiliations": [
+        "Mirelo AI"
+      ],
+      "name": "Michael Krause"
+    },
+    {
+      "affiliations": [
+        "UMR STMS, IRCAM-CNRS Sorbonne Univ."
+      ],
+      "name": "Axel Roebel"
+    },
+    {
+      "affiliations": [
+        "Mirelo AI"
+      ],
+      "name": "Carl-Johann Simon-Gabriel"
+    },
+    {
+      "affiliations": [
+        "Kyutai"
+      ],
+      "name": "Alexandre Défossez"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "多乐器真实混音难以直接转录为音符，MuScriptor 以仅含解码器的变换器结合合成预训练、真实微调与强化学习对齐，在测试集多项分数大幅领先对照，代价是依赖大规模对齐数据与五秒切分及标记表达边界。",
+  "originalTitle": "MuScriptor: An Open Model for Multi-Instrument Music Transcription",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-33",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1IsvYGrhW30oEfAK1mLQSM7PoqsVkSuRQ&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "合成预训练加真实微调的多乐器转录开放模型",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_33.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "bfe966bbf6b5eb9d2293092ce9b9feb2c23e5398b6d4e71d0bbed34d904b64f5"
+}

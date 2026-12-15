@@ -1,0 +1,37 @@
+{
+  "abstract": "Listener preferences are influenced by multiple factors including sound (timbre, rhythm, harmony), text (lyrics and their emotional and social implications), and social context (popularity, genre identity, the image of the artist). We investigate these facets using corpus analysis methodology on the Music4All-Onion dataset, treating Attentional Factorization Machines (AFMs) as an analytic instrument: the attention weights learned in the course of fitting listening behavior are extracted and aggregated to quantify, for each user, how much each modality contributes to their listening choices. We find that lyric content receives higher mean attention than audio (0.34 vs. 0.28) across users and is the dominant content axis for 79% of users. We also show that per-user attention varies systematically with users' dominant listening genre: among users who mostly listen to Hip-hop, Pop, and RnB, lyric attention is highest, while users preferring electronic music are the group for whom audio attention exceeds lyric. This expected result shows that AFMs provide a viable analytic instrument for individual preference analysis. We also demonstrate how the quality of the underlying representation can limit the analytical strength.",
+  "abstractSha256": "813520035799781a4caf9bbe7f90e7e0a02fb0372177b61df962b82b4b8fd326",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音乐推荐",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Tartu, Institute of Computer Science"
+      ],
+      "name": "Yan-Martin Tamm"
+    },
+    {
+      "affiliations": [
+        "University of Music and Performing Arts Graz, Institute of Electronic Music and Acoustics"
+      ],
+      "name": "Anna Aljanaki"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把注意力因子分解机当作分析量尺，在 53,504 个用户的播放行为上量化歌词、声音与流行度的相对贡献，发现歌词平均注意力高于声音并在多数用户中占主导，电子乐是例外，而表征质量直接限制结论强度。",
+  "originalTitle": "Exploring Musical Taste : Analyzing User Content Preferences through Attention Mechanisms",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-402",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1-VlcHgbIDInE-rYyvTdUIknP6rfLyvKu&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "用注意力权重丈量音乐口味：歌词、声音与流行度谁在解释播放选择",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_402.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "1437869ea70055ade803a1e5a71e05b28257f0487cdc5fdc7d0bea7ee0ecab73"
+}

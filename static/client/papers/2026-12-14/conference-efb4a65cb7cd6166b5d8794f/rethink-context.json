@@ -1,0 +1,55 @@
+{
+  "abstract": "Symbolic music representations encode musical content at varying levels of completeness, from performance-oriented formats such as MIDI to fully notated scores such as MusicXML. Yet the impact of this representational richness on deep learning models remains poorly understood. While tokenisation has been extensively studied for MIDI, score-based formats have received considerably less attention, and MusicXML in particular remains largely unexplored despite being the de-facto standard for score interchange. In this paper, we introduce the first general-purpose tokenisation framework for MusicXML, and conduct a systematic empirical study to determine whether notational richness confers a measurable advantage for deep learning on symbolic music. We train 26 autoregressive and masked language models, comparing MusicXML tokenisation against MIDI and ABC-based representations, probing the effect of different tokenisation strategies within MusicXML, and testing whether music-grammar-aware tokenisation outperforms treating scores as plain text. We evaluate music understanding tasks using linear probing across composer classification, difficulty estimation, and accompaniment suggestion, and generative tasks using objective statistical metrics and a human pairwise preference study. Our results show that MusicXML-tokenised models outperform MIDI and text-based counterparts on understanding and generative tasks.",
+  "abstractSha256": "ed95e21194b0a0b74b5df3428c41d1016166a92c56503e0579c7ba428acc5cdd",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Transformer",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Andrea Poltronieri"
+    },
+    {
+      "affiliations": [
+        "University of Padova, Padova, Italy"
+      ],
+      "name": "Matteo Spanio"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Simone Chieppa"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Xavier Serra"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Martín Rocamora"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以 26 个自回归与掩码模型控制分词变量，检验 MusicXML 记谱信息在理解探测与生成偏好上相对 MIDI 与 ABC 纯文本的收益与序列更长的代价。",
+  "originalTitle": "Does Notation Matter? MusicXML Tokenisation for Symbolic Music Generation and Understanding",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-371",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1tKUWsfPuIHRZmSdXOZEM_F3E8pFVuV29&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "记谱丰富度是否有用：MusicXML 分词 MxlTok 的理解与生成对照",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_371.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0e1eb650b16f3b40a3c2af6758cab2208c8efc137b5d038a1fa1d4738f88f429"
+}

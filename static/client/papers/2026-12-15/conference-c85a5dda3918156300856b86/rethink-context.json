@@ -1,0 +1,43 @@
+{
+  "abstract": "Current neural networks for beat tracking generate invalid outputs, such as consecutive downbeats and erratic tempo changes, even when these are not present in the training data. Heavy post-processing techniques can alleviate these problems, but the original cause of this inconsistent behaviour remains unknown. We hypothesise that it stems from inadequate modelling of multiple plausible output beat grids, resulting in an invalid mixture of competing interpretations. We propose a masked diffusion approach that properly models multiple outputs and enables the model to build coherent predictions through iterative inference. We devise three modifications to standard masked diffusion that enable its application to beat tracking: independent masking of beats and downbeats during training and inference, a balanced masking scheduler for inference, and peak-picking across inference steps. Our approach reduces erratic behaviours and improves beat-tracking performance.",
+  "abstractSha256": "9e181baa65dd8860765ee97d65fdb23476d51559a785cd44f72ed14fb8ddca2f",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "掩码生成建模",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Francesco Foscarin"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Filip Korzeniowski"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Richard Vogl"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "单次前向混合多重节拍解释导致错乱，掩蔽扩散以少次迭代重建连贯网格，在 GTZAN 上大幅提升连续性指标，代价为加倍训练轮数与数倍推理耗时。",
+  "originalTitle": "Masked Diffusion Enables Coherent Beat Tracking",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-98",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1dkV6ffBc6mX6wvpGqlhv1xe-YjKSoRaK&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "掩蔽扩散如何实现连贯的拍与下拍跟踪",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_98.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "10f70bc0f453cccdafe2c686043fb7f472a1ef93ca9d9c4884bafc15c4559397"
+}

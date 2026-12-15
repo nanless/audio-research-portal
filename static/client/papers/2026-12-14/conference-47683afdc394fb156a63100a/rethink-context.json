@@ -1,0 +1,68 @@
+{
+  "abstract": "Real-time human--AI musical collaboration presents a persistent design challenge: AI contributions tend to be either too conservative to be interesting or too unpredictable to play along with. We posit that looping (along with related practices of vamping and grooving) offers a framework that sidesteps this trade-off. These recurring structures bound variation within forms the musician already understands, and let development accrue over musical rather than sample-level timescales---a balance upon which improvisers have long relied when playing with each other. We present SmartLooper, a system for real-time human–AI piano improvisation built on this premise. The performer first assembles a personal corpus of their own loop-based recordings, giving them complete control over the stylistic space the system inhabits. SmartLooper segments this corpus into short loops and embeds them using pretrained MIDI models. In performance, the system improvises by retrieving loops from the corpus via a stochastic walk in embedding space: successive loops are chosen for proximity so that transitions feel continuous. To broaden the corpus without diluting its character, we augment the data with synthetic loops in the style of the corpus generated using MIDI-GPT. These are filtered down to only high-quality samples using a discriminator trained to distinguish degraded MIDI from samples in the personal corpus. The resulting dataset extension provides broader support for fluid transitions while preserving the performer's voice. SmartLooper has been used by professional musicians in over ten hours of live performance for audiences totalling roughly a thousand listeners so far; we provide example recordings.",
+  "abstractSha256": "218aac44b7f01e40518873d7bf5801328f0b52ee217d743c0d25885cb80eeb5b",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "检索增强",
+    "primaryTask": "符号音乐生成",
+    "rankBucket": "后50%",
+    "score": 5.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Faculty of Computer Science, Dalhousie University, Canada"
+      ],
+      "name": "Finlay Miller"
+    },
+    {
+      "affiliations": [
+        "Faculty of Computer Science, Dalhousie University, Canada",
+        "Vector Institute, Canada"
+      ],
+      "name": "Sageev Oore"
+    },
+    {
+      "affiliations": [
+        "Faculty of Computer Science, Dalhousie University, Canada"
+      ],
+      "name": "Chandramouli Sastry"
+    },
+    {
+      "affiliations": [
+        "Faculty of Computer Science, Dalhousie University, Canada"
+      ],
+      "name": "Marvin da Silva"
+    },
+    {
+      "affiliations": [
+        "Faculty of Computer Science, Dalhousie University, Canada"
+      ],
+      "name": "Sri Harsha Dumpala"
+    },
+    {
+      "affiliations": [
+        "Independent researcher"
+      ],
+      "name": "Dani Oore"
+    },
+    {
+      "affiliations": [
+        "Vector Institute, Canada"
+      ],
+      "name": "Scott Lowe"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以可循环片段的嵌入检索与随机游走维持可跟奏的律动 ， 以降质判别过滤的合成扩展致密化个人语料 ， 代价是绝大多数生成被舍弃且大跳变仍需保守控制 。",
+  "originalTitle": "SmartLooper: a Framework for Personalized Human-AI Musical Improvisation",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-458",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1sCQ7do9RH9eVW4KrvUSmCCUzpilpljon&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "以循环约束变化：面向个人语料的人机钢琴即兴框架",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_458.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "fd4164619b48f0aff26b8c78333cd556c4b8c531d655a5ab210dcc75410b662c"
+}

@@ -1,0 +1,43 @@
+{
+  "abstract": "Recent audio restoration increasingly relies on large-scale conditional latent generative modeling, including diffusion, Schrodinger Bridges, and Flow Matching variants, to invert degradations such as bandwidth limitation or noise. We present an analysis of the performance of various state-of-the-art methods compared to simple arithmetic transformations in the latent spaces of multiple neural codecs for musical bandwidth extension. We show that estimating a single transport vector between the clean and degraded latent centroids on a reference set, and adding it to degraded latents, can yield restoration performance competitive with large diffusion models. This suggests, first, that some neural codec latent spaces exhibit structure aligned with audio bandwidth; and second, that in such cases complex conditional models may offer only limited gains over a simple vector addition. We argue that these findings reveal an interesting avenue for future research whereby models could take advantage of the latent space structure in order to offer greater training and parameter efficiency, and overall better performance. Additionally, we propose to consider this simple arithmetic transformation as a baseline for music bandwidth extension research, as it allows an assessment of the contribution of learnable parameters towards restoration performance.",
+  "abstractSha256": "cbd7f4a7524694680f03210857410c0f729016199faae61885c97c3e47d43f8d",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "带宽扩展",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Hendrik Vincent Koops"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Hao Hao Tan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Elio Quinton"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "音乐带宽缺失需生成高频，冻结编解码器加单个均值平移向量在部分条件下接近数亿参数生成器的频谱与感知指标，但频谱一致性与跨任务上仍有代价与差距。",
+  "originalTitle": "On the Geometry of Music Bandwidth Extension in Latent Spaces of Audio Codecs",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-114",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1ozFN2-VKe8A-2F51ROwf2RNjDvrl7L-H&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "音乐带宽扩展在神经编解码器潜在空间中的几何结构",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_114.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f05d74b79af2b813aa26cf94f244ff4a6ed6884af65383fd1b27ed12b3c6a251"
+}

@@ -1,0 +1,73 @@
+{
+  "abstract": "Symbolic music understanding requires ordered, score-grounded procedures combining harmonic, melodic, rhythmic, and formal evidence beyond recognising musical terminology. We introduce SymSkill, a skill-augmented framework that distils such procedures from music-theory curricula into a graph-structured reasoning resource for symbolic-music question answering. Unlike prompt-based methods using unstructured chain-of-thought or tool-augmented agents relying on hand-authored MIR functions, SymSkill represents each music-analysis skill as a typed operator over musicological objects, with a micro-protocol, invariant checks, ambiguity conditions, and expected output. A musicological ontology provides a coordinate system for curriculum-based distillation, graph construction, and test-time retrieval. To construct the skill graph, an LLM-driven analyst--critic self-examination process over the Open Music Theory curriculum generates questions exposing reasoning failures under restricted evidence, which are converted into reusable skills and typed relations. At inference, an ontology-aware retriever renders relevant skills as compact protocols for a tool-free LLM reasoner to apply to symbolic score representations. Across symbolic-music benchmarks, SymSkill gains most when retrieved skills are executed as explicit procedures rather than appended as unstructured context, especially on complex tasks.",
+  "abstractSha256": "12419cf209c641c21da9dbba11f1378a191f6c3aef44759a064715e1eab97566",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "检索增强",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of California, San Diego"
+      ],
+      "name": "Junda Wu"
+    },
+    {
+      "affiliations": [
+        "University of California, San Diego"
+      ],
+      "name": "Boyang Wang"
+    },
+    {
+      "affiliations": [
+        "New York University"
+      ],
+      "name": "Xunyi Jiang"
+    },
+    {
+      "affiliations": [
+        "University of California, San Diego"
+      ],
+      "name": "Aditya Yadavalli"
+    },
+    {
+      "affiliations": [
+        "New York University"
+      ],
+      "name": "Ziyu Wang"
+    },
+    {
+      "affiliations": [
+        "University of California, Santa Barbara"
+      ],
+      "name": "Qianqi Yan"
+    },
+    {
+      "affiliations": [
+        "New York University"
+      ],
+      "name": "Hongyi Wen"
+    },
+    {
+      "affiliations": [
+        "University of California, San Diego"
+      ],
+      "name": "Julian McAuley"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "符号音乐理解缺的是有序查账步骤，SYMSKILL 把教材提炼为类型化技能图并按本体检索执行，在作曲式推理上提升但在需原文细节的调性和声题上不如直接贴段落，且技能过多会引入干扰。",
+  "originalTitle": "SymSkill: Skill Graph for Symbolic Music Understanding",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-477",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=17_8-UCK32w4sk_swW6XOXg6wTKXQSxDJ&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "技能图谱如何把乐理教材变成可执行的乐谱分析步骤",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_477.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "a849c7e8f5818451e1815eabed4a79da09d72a9dc0f13c89078cfe811b90ae0f"
+}

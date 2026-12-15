@@ -1,0 +1,37 @@
+{
+  "abstract": "Musicological corpus analysis from audio, among other scenarios, requires Automatic Music Transcription (AMT) methods that generalize across instrumentations and acoustic conditions. While AMT has advanced substantially, existing methods lack robustness: a model may transcribe high-quality recordings well but fail on noisy historical ones, or have problems with challenging instrumentations such as choir. To study such behavior, we focus on Western classical music as an application domain and compile a large, heterogeneous data scenario from existing datasets. We perform cross-dataset evaluation on seven held-out test sets, including a recently introduced robustness benchmark. As our main contribution, we introduce ClassicPitch (CP), a CNN model for instrument-agnostic music transcription on the frame and note levels. Rather than introducing a single novel component, CP combines and modernizes established techniques into a coherent and scalable framework: a convolutional frame-level backbone with efficient ConvNeXt blocks, and onsets derived from a shared frame representation. In a variant with under 50K parameters, our model is already superior to substantially larger models on various datasets and evaluation metrics, demonstrating that competitive and robust instrument-agnostic AMT is achievable with a lightweight fully convolutional model. More importantly, CP remains stable on noisy real-world recordings. We publish CP as an open-source, open-weight tool for musical corpus analysis and beyond.",
+  "abstractSha256": "6d7718d8bb62138d2873a1a75d25d3161edde41fa9b379b07d851044da80128c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "CNN",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 7.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Center for Artiﬁcial Intelligence and Data Science, University of Würzburg, Germany"
+      ],
+      "name": "Yannik Venohr"
+    },
+    {
+      "affiliations": [
+        "Center for Artiﬁcial Intelligence and Data Science, University of Würzburg, Germany"
+      ],
+      "name": "Christof Weiß"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音乐学语料需要跨乐器与录音条件稳定转录的问题，ClassicPitch 用全卷积帧主干加共享表示的起音检测实现乐器无关转录，在 7 个留出集上平均超越更大基线并在噪声真实录音与跨版本一致性上更稳定，代价是单钢琴峰值与大 Transformer 容量仍有差距。",
+  "originalTitle": "Robust Instrument-Agnostic Music Transcription for Western Classical Music",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-280",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1sHdnJjxnakV5Rg86Dhby4wA4MKSg9Aec&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "不估计乐器的西方古典音乐转录如何做到轻量而稳定",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_280.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8e7af5ea57e401bedc8939ae02e03ec00636a0c0a8da1c5536d8fd908053d98f"
+}

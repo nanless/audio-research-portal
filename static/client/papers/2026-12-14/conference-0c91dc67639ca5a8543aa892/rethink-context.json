@@ -1,0 +1,37 @@
+{
+  "abstract": "We investigate whether affective annotations of 18th-century opera aria texts can be predicted from symbolic musical features beyond chance-level. Leveraging the Metastasian repertoire, in which single libretti were set by dozens of composers, we analyse 1,668 distinct musical settings across 85 aria texts. Evaluating 19 conditions, we contrast human expert annotations against zero-shot LLM labelling (Gemma 3, Phi-4) over three label space types: human-defined, historically motivated (Descartes' taxonomy of passions), and LLM-proposed. Classification skill is assessed using symbolic music features under aria-grouped cross-validation, normalised against a stratified dummy baseline. While human schemes yield statistically significant but modest predictive signal (skill=0.024-0.045), Gemma 3 re-annotation more than doubles this performance. Notably, the best-performing conditions across historically motivated and LLM-proposed taxonomies achieve skill comparable to human schemes, suggesting that composers' choices reflect textual affect under multiple taxonomy designs with capable annotation. Negative silhouette coefficients across all conditions indicate that affective categories do not form geometrically coherent clusters, suggesting that Baroque composers realised the same affect through musically heterogeneous strategies. However, the significant recovery of text-derived labels indicates that affective distinctions encoded in Metastasio's aria texts remain detectable across diverse musical settings despite compositional variance.",
+  "abstractSha256": "b32e07e7a0150d739058d674745f7e5cf47313510bc41d43cfd75837d0cc0984",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Instituto Complutense de Ciencias Musicales"
+      ],
+      "name": "Carlos Vaquero Patricio"
+    },
+    {
+      "affiliations": [
+        "Instituto Complutense de Ciencias Musicales, Universidad Complutense de Madrid"
+      ],
+      "name": "Álvaro Torrente"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以 1,668 首同一批唱段文本的不同谱曲检验文本情感标注能否从符号音乐特征中超越频率对照被预测，人类方案取得 0.024 至 0.045 的小幅显著技能分而 Gemma 3 重标注同词表翻倍至 0.112，代价是全条件轮廓系数为负且绝对性能仍不足以支持可靠检索。",
+  "originalTitle": "Recovering Affective Signals in Baroque Opera: A Comparative Evaluation of Human and LLM Annotation",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-206",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1COOezAATKmlHG1tg-rc9Dm_hcoKwv6QY&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "同一唱段多版本谱曲能否恢复文本情感：人类与大语言模型标注的比较",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_206.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d7468386ac689b49859f98bf5544faaacda131626b5f2629eaa322aa2d247dd9"
+}

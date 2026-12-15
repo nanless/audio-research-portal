@@ -1,0 +1,61 @@
+{
+  "abstract": "We introduce the Internet Archive Music Dataset (IAMD), a large-scale collection of captioned music segments derived from the Internet Archive. To the best of our knowledge, IAMD constitutes the largest publicly available music–caption dataset to date with over 34,000 hours of audio, providing a valuable benchmark for training and evaluating music understanding and generative models. The dataset is built from content declared to be distributed under Creative Commons licenses, and cross-referencing with MusicBrainz is done to improve license information reliability. To annotate IAMD, we present an automatic captioning pipeline that augments base captions produced by an audio-language model (ALM) with textual metadata sourced from the Internet Archive and imputed metadata obtained using audio classification models. Caption quality is assessed objectively and subjectively, and results indicate that the annotation pipeline is reliable and does not degrade caption quality with scaling.",
+  "abstractSha256": "fc32ca329b7808bf585a800324f896630bad0d240ad13c1a084c391804d1226b",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音频字幕生成",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Paraskevas Stamatiadis"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Bernardo V. Miranda"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Clémentine Berger"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Gaël Richard"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Mathieu Fontaine"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从会议 PDF 纯文本可靠映射"
+      ],
+      "name": "Slim Essid"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "面向可公开分发的音乐理解与生成需求，本文以约 34,800 小时与 4,100,000 片段构建迄今最大音乐标注数据集，两阶段标注维持质量，代价是许可噪声与长曲式覆盖不足。",
+  "originalTitle": "The Internet Archive Music Dataset",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-195",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=13OF5-_EzSrtqsnHpSSRH3UmTIsX3WpjU&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "互联网档案馆音乐数据集的大规模开放标注流程",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_195.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d5c1eabb8ca72ab968f32136aaa45049287be5338a791bb323a3bf7bbebfe8ae"
+}

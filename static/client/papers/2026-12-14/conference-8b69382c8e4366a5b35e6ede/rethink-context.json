@@ -1,0 +1,43 @@
+{
+  "abstract": "Recent works have explored ways to handle uncertainty in dynamic time warping (DTW) alignment paths through the use of differentiable variants of DTW like Soft-DTW. In this paper, we approach the issue of uncertainty in DTW alignment paths in a different way. Given a DTW alignment path, we propose a metric that indicates how reliable a local segment of the alignment path is. The intuition for our metric is based on the idea of circumstantial evidence. If DTW has found a very prominent path, then if we re-run the alignment with relaxed boundary conditions, it will still pick the same path. If, on the other hand, DTW has found a “weak” path, then re-running the alignment with relaxed boundary conditions will likely yield a different path. Accordingly, our reliability metric is computed by picking a local section of the DTW alignment path, re-estimating the alignment with FlexDTW (which allows flexibility in the boundary conditions), and then measuring how well the DTW and FlexDTW paths agree. We assess the proposed reliability metric on DTW alignment paths containing both matching and non-matching regions across a range of scenarios on an audio-audio alignment task. We find that the reliability metric correctly identifies reliable regions of the alignment path with an aggregate AUROC of 0.97. This approach provides an unsupervised method for estimating the reliability of a DTW alignment path.",
+  "abstractSha256": "163fba8ff845ace7b0207dbfab05aa258910d2ebf7be0d73638f902622acf0ed",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Harvey Mudd College"
+      ],
+      "name": "Aanya Pratapneni"
+    },
+    {
+      "affiliations": [
+        "Harvey Mudd College"
+      ],
+      "name": "Alice Yuan"
+    },
+    {
+      "affiliations": [
+        "Harvey Mudd College"
+      ],
+      "name": "TJ Tsai"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文针对动态时间规整只给最优路径却不给可信度的问题，提出在局部块上用放宽边界的 FlexDTW 重算并以一致比例作为可靠分数，在含匹配与非匹配区域的 19 组音频对齐基准上达到总体 AUROC 为 0.970，代价是对短片段与重复结构的时间分辨率不足且重算增加计算量。",
+  "originalTitle": "Estimating the Reliability of Dynamic Time Warping Alignments Using Circumstantial Evidence",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-125",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1pd0hbYq1Q6uEXuaDE8Tfz7NvYup6Uz6g&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "动态时间规整哪一段可信：放宽边界重算的一致性检验",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_125.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "2285ffbb339314104dcd13a95f8c561bc8608ccc0d72d6a0e3f613ae53a8b018"
+}

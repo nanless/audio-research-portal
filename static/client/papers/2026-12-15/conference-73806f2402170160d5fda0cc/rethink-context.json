@@ -1,0 +1,43 @@
+{
+  "abstract": "Real-time score following from sheet images remains challenging because the model must process streaming audio while resolving highly repetitive visual patterns under strict latency constraints. Recent image-based methods have attempted to use multi-resolution prediction by simultaneously predicting the positions of the active system, bar, and note. However, their predictions across these different levels of notation are independent, which makes the predictions unstable and introduces unnecessary extra search space for bar- and note-level predictions. Most existing methods also lack mechanisms to recover from score discontinuities, such as repeats, da capo (D.C.), or coda jumps. This paper proposes CODA, to the best of our knowledge, the first real-time score following system that addresses both gaps. CODA explicitly exploits the cascaded structure of music scores: it first selects the active system, then the active bar within it, and finally the active note within the selected bar. This enforces prediction consistency across resolutions. A silence-driven break mode enables recovery from arbitrary score discontinuities without requiring knowledge of the repeat structure. Evaluated on the Multimodal Sheet Music Dataset (MSMD) piano benchmarks, CODA achieves state-of-the-art tracking accuracy and discontinuity-recovery performance under real-time throughput. Code is available at https://anonymous.4open.science/r/CODA80.",
+  "abstractSha256": "fec5a8dedf3bb51988438e66ee49d75426daf29b7b73c5da1eb974d1ae6f51b9",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "乐谱对齐",
+    "rankBucket": "前50%",
+    "score": 7.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Don Wright Faculty of Music, Western University, Canada"
+      ],
+      "name": "Yining Yang"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, University of Alberta, Canada"
+      ],
+      "name": "Ruogu Chen"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, University of Alberta, Canada"
+      ],
+      "name": "Jie Han"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "CODA 把图像跟随重构为系统到小节到音符的级联选择并以静音中断恢复任意跳跃，在 MSMD 合成与真实录音上达到实时最优，但仅限钢琴独奏与已知版式且依赖静音可观测。",
+  "originalTitle": "CODA: Cascaded Online Discontinuity-Aware Alignment for Real-Time Image-Based Score Following",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-80",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=13vHjQqIogPeJtpR6eCLV23pbJFPZye79&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "级联选择与静音中断如何实现实时图像乐谱跟随",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_80.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8803a37a825b9a729b3d92e3a657288ea2dca46471c077ff846f21456cc0d014"
+}

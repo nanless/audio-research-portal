@@ -1,0 +1,45 @@
+{
+  "abstract": "Music captioning is inherently ambiguous as there is no single correct description for a given music. This makes it difficult to define and evaluate what should be considered a good caption. Existing audio captioning metrics often fail to capture semantic equivalence across diverse captions and may not always provide accurate scores for semantically inconsistent descriptions. In addition, human evaluation is costly and subjective. To address these limitations, we propose CapCyCin, a Cycle-Consistency-based framework that improves music Captioning through music–text alignment. For a given music, we generate a caption and reconstruct the music via a text-to-music model. We then measure the similarity between the original and reconstructed audio. Using this cycle consistency score, our approach: (1) constructs a large-scale preference dataset of over 410K pairs by ranking candidate outputs, (2) trains a reward model for evaluating captioning quality and modeling human preference, and (3) enables Direct Preference Optimization (DPO) to improve captioning models without human annotation. Our approach improves music–text alignment, leading to more fine-grained music captions, and suggests that these improvements can further benefit both text-conditioned music generation and music captioning. We publicly release our dataset, model, and code at https://github.com/CapCyCin/CapCyCin/.",
+  "abstractSha256": "47ea18a389248741ef64c305a82796b8d501a6e2f8c49ace3605e41f789cc274",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "偏好优化",
+    "primaryTask": "音频字幕生成",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Seoul National University, Seoul, Korea"
+      ],
+      "name": "Saeyeon Hwang"
+    },
+    {
+      "affiliations": [
+        "Seoul National University, Seoul, Korea"
+      ],
+      "name": "Kyungsu Kim"
+    },
+    {
+      "affiliations": [
+        "Seoul National University, Seoul, Korea",
+        "Interdisciplinary Program in Artiﬁcial Intelligence, Seoul National University",
+        "Artiﬁcial Intelligence Institute, Seoul National University"
+      ],
+      "name": "Kyogu Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音乐描述没有唯一正确答案且人工偏好昂贵的问题，CapCyCin 用音乐到文本到音乐的重建相似度自动构建超过 410,000 对偏好并训练奖励模型与偏好优化，在 MusicEval 人类偏好一致性上取得 67.25% 与 72.36% 的胜率，代价是依赖生成与嵌入模型质量且仍需过滤低置信样本。",
+  "originalTitle": "CapCyCin: Improving Music Captioning through Cycle-Consistent Music–Text Alignment",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-303",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1EzAXYmCbqmwf40dQ129uKM1Kmy-nieiM&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "循环重建如何为音乐描述提供可扩展监督",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_303.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "9290af9dc851cc8263340fef60fdf63ac830acd9e3f91b5381aab9fca23eb083"
+}

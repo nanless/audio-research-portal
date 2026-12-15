@@ -1,0 +1,37 @@
+{
+  "abstract": "We present a section boundary detection system for symbolic music (MIDI) that achieves an F1 of 0.821 on the SLMS benchmark, improving over the previous state of the art by 4.2 percentage points under its evaluation protocol; a control experiment further quantifies how far transcription conventions in the corpus inflate absolute scores. Rather than learning boundary patterns from low-level representations, we encode specific musical observations about how section boundaries manifest. These observations (the texture reconfigures, the bar before a boundary thins out, the drummer announces the transition, melodic shapes break…) are translated into a set of 71 features organized in families, each corresponding to a distinct musical phenomenon. A 1D convolutional neural network ensemble whose kernel sizes align with the power-of-two phrase structure of Western music (2, 4, 8, and 16 bars) learns to combine these signals. The design of these features was itself the main source of improvement: the gains we measured during development consistently traced back to musical insights, like instrument identification heuristics and aligning kernel sizes with phrase structure. The most striking finding is that 26 explicit harmonic features, designed to encode chord identity and harmonic function, added no statistically significant contribution beyond raw pitch-class distributions and bass-line features, and were removed. We argue that in the symbolic domain, where pitch, rhythm, and instrumentation are directly observable, the most effective driver of improvement on this task was not model complexity but musical knowledge encoded as features",
+  "abstractSha256": "508ee00f37f1d583c5768d64950e4b896977ab931945e05dda889a0d11223e45",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "CNN",
+    "primaryTask": "音乐结构分析",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Centre Culturel BUQI, Le Mans, France"
+      ],
+      "name": "ELVIO CIPOLLONE"
+    },
+    {
+      "affiliations": [
+        "Centre Culturel BUQI, Le Mans, France"
+      ],
+      "name": "FRANCESCO CIPOLLONE"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以 71 个音乐观察特征加短语对齐卷积在 SLMS 上做到 F1 为 0.821，鼓组与配器最关键，显式和声无增益，约 60% 子集差距来自记谱惯例。",
+  "originalTitle": "Prima la Musica! Musically-Informed Symbolic Features for Section Boundary Detection in MIDI",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-56",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1pWzHUK9EpyrqdaPi3L2J7if8Ju0p6u0f&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "音乐知识如何帮 MIDI 找乐段边界",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_56.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "cffb67a686d48fe86489380ed5bf2388e83af9a412ec94f3c7129dbd81b04454"
+}

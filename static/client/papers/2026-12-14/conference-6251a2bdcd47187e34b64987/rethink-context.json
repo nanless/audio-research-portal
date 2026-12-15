@@ -1,0 +1,50 @@
+{
+  "abstract": "Controllable music retrieval lets users find music that is, for example, more ambient, less distorted, or without guitar while preserving the rest of an original seed query. Sparse autoencoders (SAEs) are a promising interface for this kind of concept-level control, but a key problem remains: given a free-form text concept, which sparse features should be edited? In shared multimodal embedding spaces, standard attribution methods often select neurons that match the concept’s wording but not the audio examples that express it. This leads to weak or unstable edits: relevant features are missed when concepts are distributed across neurons, while others are selected due to text alignment rather than audio-side structure. We address this with a lightweight, training-free method that recovers a sparse set of audio features whose decoded representation reconstructs the target concept while remaining consistent with audio-space geometry. This reframes concept attribution as a sparse inversion problem rather than a text-side neuron-ranking heuristic. The method requires neither paired audio--text supervision nor SAE retraining.We evaluate this approach in steerable music retrieval and show that the recovered supports align more closely with concept-bearing audio examples and achieve a stronger trade-off between edit strength and preservation than alignment baselines, enabling more precise concept amplification and suppression with reduced drift on preservation metrics.",
+  "abstractSha256": "778613f4e774d9b3f7132e224287554651eb299288b71b999b05cac326964f94",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "稀疏逆问题求解",
+    "primaryTask": "音乐检索",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Music & Audio Machine Learning Lab, Universal Music Group, London, U.K.",
+        "Centre for Digital Music, Queen Mary University of London, U.K."
+      ],
+      "name": "Julien Guinot"
+    },
+    {
+      "affiliations": [
+        "Music & Audio Machine Learning Lab, Universal Music Group, London, U.K."
+      ],
+      "name": "Alain Riou"
+    },
+    {
+      "affiliations": [
+        "Music & Audio Machine Learning Lab, Universal Music Group, London, U.K."
+      ],
+      "name": "Elio Quinton"
+    },
+    {
+      "affiliations": [
+        "Centre for Digital Music, Queen Mary University of London, U.K."
+      ],
+      "name": "György Fazekas"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文把自由文本概念到稀疏特征的映射重构为音频侧稀疏逆问题，以更贴近含概念音频样本的支撑实现更强编辑与更小保持代价之间的权衡。",
+  "originalTitle": "Steering Dense Music Retrieval With Open-Vocabulary Concept Discovery",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-120",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1g1QCple2kWwoxPKHRe6aRItcc5EbuhUa&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "用稀疏逆解实现可控音乐检索的概念放大与抑制",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_120.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0702f0b7f308f411d21efd58f9d9b6aa5490b4bc21aec3f4991e68b2b510a3c0"
+}

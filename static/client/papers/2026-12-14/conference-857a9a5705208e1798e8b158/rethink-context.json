@@ -1,0 +1,37 @@
+{
+  "abstract": "Polyphony in symbolic music is often measured by vertical note density or other basic objective metrics. Such metrics, however, fail to account for voice independence and counterpoint textures that are central to musicology. We introduce a compact, musically informed benchmark dataset for evaluating multi-part polyphony: Polyphony-Ranked Excerpt Dataset (PolyRED), alongside a proposed metric: the Polyphonic Voice Independence Index (PVII). PolyRED comprises rankings of 15 four-part excerpts from three domains: Bach chorales, classical and modern string quartets, annotated by 25 score-literate musicians. Agreement was moderate across the evaluation trials (mean Kendall’s W=0.58, rising to 0.64 in sensitivity analysis). These rankings were then used to derive pairwise win-rate reference scores, serving as human-derived benchmark targets for evaluating new metrics. PVII quantifies independence through similarity between melodic, rhythmic, and onset-based part representations. On this compact benchmark, PVII produced rankings that were more closely aligned with aggregated score-literate participant rankings than density- and overlap-based baselines. These results provide initial evidence that voice-independence features capture aspects of perceived polyphony in short, four-part, predominantly monophonic symbolic textures.",
+  "abstractSha256": "d52e3a25a26661849b0bdb42d38c7bf41000d582d79c6bcb477216615f714246",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Queen Mary University of London, Centre for Digital Music"
+      ],
+      "name": "Eleanor Row"
+    },
+    {
+      "affiliations": [
+        "Queen Mary University of London, Centre for Digital Music"
+      ],
+      "name": "György Fazekas"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对纵向密度无法区分同为四声部但独立性不同的织体，本文用 25 位识谱者对 15 个短片段的三选一排序建立 PolyRED 基准，并提出以声部间不相似度为核心的 PVII 指标，在本基准上排序对齐优于密度类基线，但样本小且仅覆盖短四声部。",
+  "originalTitle": "A First Benchmark and Metric for Evaluating Polyphony in Symbolic Music using Voice Independence",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-351",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1_oVefG_MiXo_Gh75T8n1Gf_t5J8dp2Ui&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "从音符叠加到声部独立：复调感知基准与评价指标初探",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_351.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e4e07745b390315f4f2976828e3e01a4d98ac332eb93a77db68016ab8596203d"
+}

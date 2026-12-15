@@ -1,0 +1,43 @@
+{
+  "abstract": "Current music generative models can produce high-quality music, but does this ability imply that they “understand” the musical qualities of their outputs, and is that understanding aligned with human evaluation? Previous attempts to use the likelihood of a generative model to evaluate music, an approach commonly used in text, have proven unsuccessful, leading researchers to rely on standalone supervised music evaluation models. In this paper, we answer this question affirmatively: we show that a models intrinsic signals—derived from its hidden representations and predictions— are strongly correlated with human ratings. In particular, we study MusicGen and consider three types of features: (1) prediction loss, (2) prediction entropy, and (3) concepts extracted from the model using sparse autoencoders (SAE). Using these features, we train a lightweight prediction model to estimate subjective ratings. We evaluate these features both individually and in combination. We hypothesize that these signals parallel the listening process: the temporal and frequency-domain structure of loss and entropy reflect listeners’ expectation and surprise, while gradient directions in SAE latent space predict perceived quality. Experiments on five human-evaluation benchmarks spanning continuous ratings and pairwise preferences confirm this hypothesis, with SAE latents carrying most of the predictive signal.",
+  "abstractSha256": "a49050a5032ce8d6ab121bdaaa63d8ec281c405638fd420fa3c78b65f7b4ac84",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "稀疏自编码器",
+    "primaryTask": "音频质量评估",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Georgia Institute of Technology"
+      ],
+      "name": "Xiaosha Li"
+    },
+    {
+      "affiliations": [
+        "ByteDance Inc."
+      ],
+      "name": "Chun Liu"
+    },
+    {
+      "affiliations": [
+        "New York University · MBZUAI"
+      ],
+      "name": "Ziyu Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "冻结 MusicGen 的损失、熵与稀疏自编码器隐变量对齐五套人类评价，稀疏概念贡献最大而过度自信错误对应低分，组合并非总是更好。",
+  "originalTitle": "Do Music Generative Models Understand Musical Qualities? Automatic Music Evaluation with Model-Intrinsic Signals",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-218",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1sAjYLotI8DdAgmFEXX2kTO6vQPa8iO2T&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "生成模型能否用自身内部信号评价音乐质量",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_218.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f4f8fcfe95dc1d11f910d76244cae2d57ff130cb8b3bf1d5d26457413faa9cec"
+}

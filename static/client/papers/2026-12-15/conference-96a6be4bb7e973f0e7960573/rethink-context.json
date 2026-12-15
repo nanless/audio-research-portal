@@ -1,0 +1,31 @@
+{
+  "abstract": "Recent work on synthesizer inversion shows that generative models outperform deterministic approaches by explicitly modeling the ambiguity in mapping audio to parameters. Training such models, however, requires audio-parameter pairs, which are typically obtained by rendering sampled or preset parameters through the synthesizer itself. This creates a train-test mismatch that can degrade performance on off-manifold real-world recordings, for which ground-truth parameter annotations do not exist. To circumvent this obstacle, we propose to model the joint distribution of audio and parameters with a multi-modal continuous normalizing flow using independent noise schedules for each modality. This formulation allows us to train joint and conditional densities with paired synthesizer data, while unpaired real recordings can train the audio marginal alone, exposing the model to off-manifold signals without requiring parameter labels. Further, because the model learns to map from audio to parameters at all noise levels, we find that partially noising the audio reference at inference improves real-audio reconstruction, consistent with reducing sensitivity to distribution-specific detail while preserving coarse structure. Evaluating on Surge XT and Dexed, we find that modelling the joint distribution substantially improves both inversion of real-world and in-domain audio.",
+  "abstractSha256": "af5361d2e35bac0cea3611d3f69d10f55ff23493d8e546ad624774b91efcd72e",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "声音合成器反演",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Sony Computer Science Laboratories Paris"
+      ],
+      "name": "Ben Hayes"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "合成器只能用自渲染配对训练而真实声落在流形外，联合流用双时间建模兼容无标注真实声并以部分加噪条件改善重建，但精细频谱与听测仍缺验证。",
+  "originalTitle": "Off-Manifold Robustness in Synthesizer Inversion with Joint Distribution Flow Matching",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-3",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1iYlovqiPXqwZKlBfYJmrIMXKNu8KNbuY&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "联合分布流匹配如何改善合成器外真实声音的重建",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_3.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4a7071d54e2c2a53376e80724857595a1f128c39c6b5302733d20eb32af5b23f"
+}

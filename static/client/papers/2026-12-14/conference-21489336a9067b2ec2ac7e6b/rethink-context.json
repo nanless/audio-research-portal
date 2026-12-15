@@ -1,0 +1,37 @@
+{
+  "abstract": "This paper introduces PEACE, the first joint embedding of audio effect code and output audio. Building on SLAP's multimodal objective, we pair an AFx-Rep audio encoder with two code encoders for Faust, a functional language for audio signal processing. First, we evaluate a fine-tuned T5 transformer over Faust source code. Second, we evaluate a message passing graph neural network over an intermediate representation of the Faust compiler, capturing both topology and UI parameters. We evaluate on audio-to-code retrieval, where masking UI parameters at inference yields embeddings that encode effect chain topology alone. When parameters are visible, the two code encoders tie on retrieval of mixed-length chains but have tradeoffs on single-effect galleries. With parameters fully masked, PEACE recovers ordered chain topology far above chance without the limitations of supervised methods. PEACE outperforms pretrained models on an out-of-distribution reverb retrieval benchmark and can improve frozen audio-only representations. Its dual understanding of topology and parameters lays groundwork for music information retrieval systems that search, generate, and condition on DSP code.",
+  "abstractSha256": "3815f5315d141158af52a15e5afa161d194d2f587f6dd900ea6ee56beede0048",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音频检索",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Princeton University"
+      ],
+      "name": "David Braun"
+    },
+    {
+      "affiliations": [
+        "Princeton University"
+      ],
+      "name": "Adam Finkelstein"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对湿音频难以找回产生它的效果器代码问题，PEACE 以 SLAP 双分支目标联合训练 AFx-Rep 音频编码器与 T5 或 BoxGraph 代码编码器，在混合链、单效果、跨域混响与全参数掩蔽拓扑检索上验证权衡与代价。",
+  "originalTitle": "PEACE: Joint Embeddings of DSP Effects Code and Audio",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-141",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1lnL-vP8gJB1sTZPb-OG42f-AZZiZHRDw&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "效果器代码与湿音频的联合嵌入：拓扑与参数如何被一起检索",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_141.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "664d4edb418db89bc421c90f588ad21eed3f7faeb8e51b6c1f854715b9b76bf1"
+}

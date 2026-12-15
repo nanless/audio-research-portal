@@ -1,0 +1,61 @@
+{
+  "abstract": "Audio mixing style encompasses the artistic and technical decisions a mix engineer makes, including level balancing, spatialization, and the choice, ordering, and parameterization of audio effects (FX) on each stem. FX chains are a key determinant of this style, yet existing approaches to modeling them remain limited. Some operate on stereo mixtures without explicit per-stem FX chain modeling, others fix the number or type of effects per track, and many require differentiable effect implementations or scarce multitrack datasets. We present StemFX, a framework that learns mixing style representations by autoregressively predicting variable-length FX chains on source-separated stems. A Transformer decoder predicts tokenized FX chains autoregressively, while a band-split multi-band CNN encoder with FiLM conditioning captures per-stem spectral structure. To enable large-scale paired training, we extract pseudo-stems from about 105K songs via source separation and augment them using MultiAFx, a toolkit unifying 85 audio effects from 7 Python libraries. Evaluated on mixing style retrieval, StemFX outperforms all baseline models across all tested chain lengths. On paired mixing style transfer, StemFX achieves the best spectral fidelity and the highest listener preference, over 4000 times faster than iterative optimization.",
+  "abstractSha256": "6294e45e190adcf3cc44bfad0fd0c4d8513e6c50dfeacaca661aa35b395178e7",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自回归模型",
+    "primaryTask": "音乐混音",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Yuan-Chiao Cheng"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Jui-Te Wu"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Brian Chen"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University, Taiwan"
+      ],
+      "name": "Yen-Tung Yeh"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University, Taiwan"
+      ],
+      "name": "Yu-Hua Chen"
+    },
+    {
+      "affiliations": [
+        "AI-CoRE, National Taiwan University, Taiwan"
+      ],
+      "name": "Yi-Hsuan Yang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "混音风格需要开放词汇与可变长建模，STEMFX 用分离伪分轨与自回归链预测联合训练编码器与解码器，在检索与成对迁移上领先基线，代价是效果集合封闭与分离误差未量化，但自由生成比迭代优化快超过 4,000 倍。",
+  "originalTitle": "StemFX: Learning Mixing Style Representations via Autoregressive FX Chain Prediction on Source-Separated Stems",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-84",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=165xirBnOaIyMPlxEiRugrLvrpWxCng6-&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "自回归效果链预测如何学习混音风格表征",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_84.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f12440393d05adeda5d3ef44dae5743d54984f0efc2be0fb7004fc3ec7109cf1"
+}

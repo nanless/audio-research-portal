@@ -1,0 +1,61 @@
+{
+  "abstract": "We propose the Musical Expectation (MEX) benchmark suite for perceptually validating computational models of musical expectation, i.e., models that estimate music information dynamics (MID) measures of perceived musical expectations, such as surprisal or uncertainty from symbolic music or musical audio. MEX collects and extends tasks for evaluating such models previously proposed in music information retrieval and cognitive sciences using standard datasets, and evaluates whether: (1) proposed MID measures decrease with repetition due to in-context learning of the computational model, (2) peaks in such measures align with boundaries of music segments, (3) pitch surprisal and uncertainty estimated from audio are consistent with those modeled in event-based symbolic music, (4) proposed MID measures can predict electrophysiological responses to music. We stress that this benchmark suite does not provide an exhaustive computational characterization of music expectation. Rather, we envision this as an active, interdisciplinary initiative, with benchmarks evolving as our understanding of the underlying perceptual processes deepens. We provide open-access code to estimate surprisal and uncertainty from audio using baseline models, run the tasks on standard datasets, and include utilities for running the tasks with users' own data.",
+  "abstractSha256": "8962556e6932405da2c085026f4220ce8b144f16dd726d0c199bd114a18489c7",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Johannes Kepler University, Linz, Austria"
+      ],
+      "name": "Mathias Rose Bjare"
+    },
+    {
+      "affiliations": [
+        "Max Planck Institute for Empirical Aesthetics, Frankfurt am Main, Germany"
+      ],
+      "name": "Augustin Bouquillard"
+    },
+    {
+      "affiliations": [
+        "STMS , CNRS, IRCAM, Sorbonne Université, Paris, France"
+      ],
+      "name": "Giorgia Cantisani"
+    },
+    {
+      "affiliations": [
+        "Max Planck Institute for Empirical Aesthetics, Frankfurt am Main, Germany"
+      ],
+      "name": "Seung-Goo Kim"
+    },
+    {
+      "affiliations": [
+        "Sony Computer Science Laboratories (CSL), Paris, France"
+      ],
+      "name": "Stefan Lattner"
+    },
+    {
+      "affiliations": [
+        "Johannes Kepler University, Linz, Austria"
+      ],
+      "name": "Gerhard Widmer"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "MEX 把音频期待验证统一为等帧率时间序列加元数据的零样本任务，用重复衰减、边界对齐、符号一致与脑电编码四项检验比较 GIVT 与 DIF，代价是 DIF 高噪声在神经预测上更强但在边界对齐上更弱且计算更重。",
+  "originalTitle": "MEX: The Musical Expectation Benchmark Suite",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-293",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1k7mXbycPGiQ8zM9jZ78hlpoTHwybF4za&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "音乐期待的可感知验证：MEX 基准如何检验音频模型的意外与不确定性",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_293.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "7eb2d3cf3fa8f5d8e08a681d9cad192302398e0726f997d85de406b432676fe2"
+}

@@ -1,0 +1,74 @@
+{
+  "abstract": "Music generation models can produce high-fidelity coherent accompaniment given complete audio input, but are limited to editing and loop-based workflows. We study real-time audio-to-audio accompaniment: as a model hears an input audio stream (e.g., vocals), it has to also simultaneously generate in real-time a coherent accompanying stream (e.g., guitar). In this work, we propose a model design considering inevitable system delays in practical deployment with two design variables: future visibility t_f, the temporal offset between the start of each prediction and the latest available input, and output chunk duration k, the number of frames emitted per call. We train Transformer decoders across a grid of (t_f,k) and show two consistent trade-offs: increasing effective t_f improves coherence by reducing the recency gap, but requires faster inference to stay within the latency budget; increasing k improves throughput but results in degraded accompaniment due to a reduced update rate. Finally, we observe that naive maximum-likelihood streaming training is insufficient for coherent accompaniment where future context is not available, motivating advanced anticipatory and agentic objectives for live jamming.",
+  "abstractSha256": "01fd996094f8546caeeafadfd3ccfb09786e10c8afd0a6ebb5a4d23a2561990f",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Transformer",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Mila, Quebec Artiﬁcial Intelligence Institute, Université de Montréal"
+      ],
+      "name": "Yusong Wu"
+    },
+    {
+      "affiliations": [
+        "MIT – Massachusetts Institute of Technology"
+      ],
+      "name": "Mason Wang"
+    },
+    {
+      "affiliations": [
+        "MIT – Massachusetts Institute of Technology"
+      ],
+      "name": "Heidi Lei"
+    },
+    {
+      "affiliations": [
+        "MIT – Massachusetts Institute of Technology"
+      ],
+      "name": "Stephen Brade"
+    },
+    {
+      "affiliations": [
+        "MIT – Massachusetts Institute of Technology"
+      ],
+      "name": "Lancelot Blanchard"
+    },
+    {
+      "affiliations": [
+        "MIT – Massachusetts Institute of Technology"
+      ],
+      "name": "Shih-Lun Wu"
+    },
+    {
+      "affiliations": [
+        "Mila, Quebec Artiﬁcial Intelligence Institute, Université de Montréal",
+        "Canada CIFAR AI Chair"
+      ],
+      "name": "Aaron Courville"
+    },
+    {
+      "affiliations": [
+        "MIT – Massachusetts Institute of Technology"
+      ],
+      "name": "Anna Huang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "现场伴奏须边听边弹，本文用未来可见度与块长量化延迟与响应性的权衡，证明跨过零点带来陡增而超前补偿塌陷，大块有利有弊，朴素似然训练不足以支撑预判与协作。",
+  "originalTitle": "Streaming Generation for Music Accompaniment",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-13",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1WLSKu0rVy-Y3t_LuGBd8uqJsaR726fs2&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "实时音乐伴奏的流式生成与延迟权衡",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_13.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "be159c9e5040937a30be7dab34d73f15be7ffb4322bc4c1dbb89ae7124aeae74"
+}

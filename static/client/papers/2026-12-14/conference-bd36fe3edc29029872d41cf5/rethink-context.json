@@ -1,0 +1,61 @@
+{
+  "abstract": "Automatic mixing transforms multitrack recordings into perceptually coherent, balanced, and aesthetically consistent mixes. However, in real-world production, this task is challenging due to large track counts, diverse instrumentation, and strong inter-track dependencies. Two-stage systems address this complexity by separating intra-group processing from inter-group mixing, yet it remains unclear whether their gains arise from stronger component models or from explicit task decomposition. We present a subtask-oriented analysis of automatic mixing through three controlled listening experiments. We investigate whether full-mix models transfer to intra-group mixing, whether downstream models compensate for grouping and loudness errors, and whether two-stage decomposition improves full-mix quality. Across three dense pop and rock excerpts, transfer differs between the evaluated models; inappropriate grouping causes clear downstream degradation, while altered loudness relationships have weaker and model-dependent effects. Both two-stage variants significantly outperform their corresponding single-stage baselines. These findings support explicit separation of local balance and global mix coordination as a useful design principle for automatic mixing. Code and audio examples are available online.",
+  "abstractSha256": "121930d075231798e1fbc4f6731128acd1fbd13e0183889d99d950e20f6696dd",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "主观评测",
+    "primaryTask": "音乐混音",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Queen Mary University of London, United Kingdom"
+      ],
+      "name": "Jinjie Shi"
+    },
+    {
+      "affiliations": [
+        "Guangxi Arts University, China"
+      ],
+      "name": "Wei Hua"
+    },
+    {
+      "affiliations": [
+        "Wuhan University of Communications, China"
+      ],
+      "name": "Kunzhu Xie"
+    },
+    {
+      "affiliations": [
+        "Xinghai Conservatory of Music, China"
+      ],
+      "name": "Make Li"
+    },
+    {
+      "affiliations": [
+        "University College London, United Kingdom"
+      ],
+      "name": "Yuchen Liu"
+    },
+    {
+      "affiliations": [
+        "Queen Mary University of London, United Kingdom"
+      ],
+      "name": "Joshua Reiss"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "全混模型向组内迁移表现不一，不当分组造成清晰的下游退化而响度扰动较弱，两个两阶段变体均显著优于对应的单阶段做法。",
+  "originalTitle": "Understanding Automatic Mixing: A Subtask-Oriented Analysis of Two-Stage Mixing System",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-523",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=14R_5YNuAk5YJxdDGkwS9pluC1yldUGKR&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "自动混音的两阶段分解为何有效",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_523.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "813bdabc9e466ca7b055805ac26513bbabd7b843827590ead24e3037ed65047d"
+}

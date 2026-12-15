@@ -1,0 +1,61 @@
+{
+  "abstract": "Popular music circulates globally while being locally reinterpreted, yet this process of cross-cultural style diffusion has rarely been quantified. We propose an era-classification framework for measuring temporal alignment between chart cultures. CNN classifiers trained from scratch on Billboard Hot 100 audio are applied to Korean Melon chart songs. Korean chart songs from the 1960s through the 1980s are consistently inferred as belonging to earlier Billboard eras, by a median of about four to five years, while the same models remain unbiased on held-out Billboard audio. The offset then halves at the 1990s, to roughly two to three years, and holds there through the 2000s. Reverse inference shows a complementary narrowing, and the pattern holds across architectures and seeds. We interpret these results as reflecting how globally circulating pop styles were locally adopted and progressively synchronized. The framework can be applied to other pairs of chart cultures beyond the US–Korea case examined here.",
+  "abstractSha256": "6e1e76ba182ca54b2847acac16b4060f537444c6b343cbc00ac8830fbec3c595",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "CNN",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Music & Arts Learning (MALer) Lab, Sogang University, South Korea"
+      ],
+      "name": "Dasol Lee"
+    },
+    {
+      "affiliations": [
+        "Music & Arts Learning (MALer) Lab, Sogang University, South Korea"
+      ],
+      "name": "Minhee Lee"
+    },
+    {
+      "affiliations": [
+        "Music & Arts Learning (MALer) Lab, Sogang University, South Korea"
+      ],
+      "name": "Seonguk Ju"
+    },
+    {
+      "affiliations": [
+        "Music & Arts Learning (MALer) Lab, Sogang University, South Korea"
+      ],
+      "name": "Daewoong Kim"
+    },
+    {
+      "affiliations": [
+        "University of Cambridge"
+      ],
+      "name": "Harin Lee"
+    },
+    {
+      "affiliations": [
+        "Music & Arts Learning (MALer) Lab, Sogang University, South Korea"
+      ],
+      "name": "Dasaem Jeong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "只在 Billboard 音频上训练年代分类器并推断 Melon 歌曲的偏早年数，发现 1960 年代至 1980 年代偏早约四至五年而 1990 年代后减半，但制作混杂与单首噪声限制单曲断代。",
+  "originalTitle": "Measuring Cross-Cultural Style Diffusion Through Era Classification: US and Korean Popular Music",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-511",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1NDSGG13IK0hUVW6s7-mg6B-8Lv3yQ3Ni&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "以年代分类度量美韩流行风格的时间差",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_511.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e46606ceba2d9020035c135e1d3e69464e8cad933e2273c466081a6a96004072"
+}

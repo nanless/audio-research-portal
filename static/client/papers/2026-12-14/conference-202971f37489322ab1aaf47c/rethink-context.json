@@ -1,0 +1,67 @@
+{
+  "abstract": "Music editing plays a vital role in modern music production, with applications in film, broadcasting, and game development. Recent advances in music editing systems have enabled diverse editing tasks such as timbre transfer, instrument substitution, and genre transformation. However, many existing works overlook evaluating their ability to preserve musical facets that should remain unchanged during editing, which we define as Music Context Preservation (MuseCP). While some studies do consider MuseCP, their evaluation protocols and metrics are not comprehensive. To address this, we introduce the first MuseCP evaluation framework, MuseCPEval, that covers four categories of music facets with fine-grained and well-tailored metrics to capture nuanced changes in music attributes. Objective validation and a human study demonstrate the effectiveness of these metrics. Moreover, the case studies on diverse music editing systems illustrate the practical utility of these metrics as a testbed and diagnostic tool, providing insights into the strengths and limitations of existing systems. We hope our metrics and findings can offer practical guidance for developing more effective and reliable music editing strategies with strong MuseCP capability.",
+  "abstractSha256": "d0ad1c7c048a178e14944f77bb31e136ecf98a61b71dbfc6eff8ebad3abb41f0",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音频编辑",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of California, San Diego"
+      ],
+      "name": "Yash Vishe"
+    },
+    {
+      "affiliations": [
+        "University of California, San Diego"
+      ],
+      "name": "Eric Xue"
+    },
+    {
+      "affiliations": [
+        "University of California, San Diego"
+      ],
+      "name": "Xunyi Jiang"
+    },
+    {
+      "affiliations": [
+        "University of California, San Diego"
+      ],
+      "name": "Zachary Novack"
+    },
+    {
+      "affiliations": [
+        "University of California, San Diego"
+      ],
+      "name": "Junda Wu"
+    },
+    {
+      "affiliations": [
+        "University of California, San Diego"
+      ],
+      "name": "Julian McAuley"
+    },
+    {
+      "affiliations": [
+        "University of California, San Diego"
+      ],
+      "name": "Xin Xu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对目标外音乐属性是否被保留的问题，MuseCPEval 用和声、节奏拍点、结构、旋律动机四组共 10 个细粒度度量比较原音频 \\(x\\) 与编辑后音频 \\(x'\\)，客观扰动与 11 份人听测验证其敏感性与感知相关性，四系统案例揭示粗粒度保持强而细时间对齐弱的代价。",
+  "originalTitle": "Evaluating Music Context Preservation: A Multi-Facet Framework for Music Editing Systems",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-357",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1yJLLFoLBqIT3n95OQYZvBAjqmjbz4Os5&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "音乐编辑留住了什么：多面语境保持测评 MuseCPEval 解读",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_357.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "de44f44909a0ecda984647499312bd0aa9e08fe5da2eff437f45dce8aaa58080"
+}

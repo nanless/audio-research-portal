@@ -1,0 +1,55 @@
+{
+  "abstract": "We present LiveBand, a real-time system that generates high-fidelity music accompaniments to live audio input, respecting strict causal constraints. Our method trains a causal transformer generator in the continuous latent space of a pre-trained causal audio autoencoder, using adversarial sequence-level supervision from a discriminator. At each timestep, the generator receives only the causally available mix context and Gaussian noise, and predicts accompaniment latents without access to future mix frames or ground-truth target latents. Training is performed in a single parallel forward pass under causal masking, while streaming inference proceeds autoregressively with a rolling attention state. The model’s training and inference computations are matched by design, eliminating teacher forcing and the associated exposure bias. On a multi-instrument music accompaniment benchmark, LiveBand improves over prior work on objective measures of audio quality, beat alignment, and mix adherence, while enabling real-time streaming generation without lookahead into the future on consumer hardware.",
+  "abstractSha256": "ee7b4689c56bf9887e3d1cd3c1efa1d5738928245cf3f2119babf4f9fba5519a",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "生成对抗网络",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Queen Mary University of London, UK"
+      ],
+      "name": "Marco Pasini"
+    },
+    {
+      "affiliations": [
+        "Sony Computer Science Laboratories, Paris, France"
+      ],
+      "name": "Javier Nistal"
+    },
+    {
+      "affiliations": [
+        "Johannes Kepler University, Linz, Austria"
+      ],
+      "name": "Mathias R. Bjare"
+    },
+    {
+      "affiliations": [
+        "Sony Computer Science Laboratories, Paris, France"
+      ],
+      "name": "Stefan Lattner"
+    },
+    {
+      "affiliations": [
+        "Queen Mary University of London, UK"
+      ],
+      "name": "György Fazekas"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对严格因果的现场混音伴奏问题，LiveBand 用冻结因果自编码器加因果变换器生成器与整序列鉴别器消除训练与流式推理的分布错位，在保持可实时运行的同时改善音质、节拍对齐与混音贴合，但绝对音质仍与真值有差距。",
+  "originalTitle": "LiveBand: Live Accompaniment Generation in the Audio Domain",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-192",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=15Edlv8VRM48d-A4JiFFi6jqMa5NHQbhd&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "实时伴奏为何不能偷看未来：无教师强制的序列级对抗做法",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_192.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "43cbf9cca24fa2e81c18fb88d98c01c18c1499289d9fff9473c4b1ecba12e01f"
+}

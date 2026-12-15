@@ -1,0 +1,43 @@
+{
+  "abstract": "Automatic drum transcription is a key task in Music Information Retrieval for extracting and analysing the rhythm of a music track. When solved with machine learning techniques, its performance is known to be limited by the size of the training data. A solution to increase the amount of data is to generate synthetic tracks from music scores rendered with virtual instruments. While this approach produces an arbitrarily large quantity of data, evidence shows that models trained on synthetic datasets do not transfer well to real-world tracks. To address this issue, we investigate the synthetic-to-real transfer gap and identify three strategies to make synthetic data more effective, namely, increasing the quality of the MIDI annotations, the presence of other instruments beyond drums, and the number of synthesizer configurations. For each one of these strategies, we measure how the performance of a model scales with varying amounts of data, and we apply scaling laws to determine at which point this performance stagnates. Ultimately, we conjecture that for training purposes synthetic data might be almost as effective as real-world audio.",
+  "abstractSha256": "e0d863b49e1f3a5959f1aa44b84c00d9f50ca261bba679db35e8402a4f363766",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Umeå University"
+      ],
+      "name": "Mickaël Zehren"
+    },
+    {
+      "affiliations": [
+        "Universidad EAFIT"
+      ],
+      "name": "Marco Alunno"
+    },
+    {
+      "affiliations": [
+        "Umeå University"
+      ],
+      "name": "Paolo Bientinesi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以自动鼓转录为对象，用分布对比与缩放定律量化合成到真实迁移落差，证明人类演奏、伴奏声部与预设多样性可缩小落差但受多样性上限约束。",
+  "originalTitle": "Analyzing and Reducing the Synthetic-to-Real Transfer Gap in Music Information Retrieval: The Task of Automatic Drum Transcription",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-112",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1EnTxF4JTB_vi--y2vXAPIcMW2aGl0Koc&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "合成鼓数据为何难用到真实录音与三处改进的效果",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_112.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "f26e4ac4b4927252e358a0edd42907874f1e7ee6c44fc9575769cd18820db480"
+}

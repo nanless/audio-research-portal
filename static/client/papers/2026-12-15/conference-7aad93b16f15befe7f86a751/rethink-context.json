@@ -1,0 +1,37 @@
+{
+  "abstract": "Latent polyphony is a central feature of Western tonal music, where non-adjacent notes can be understood as belonging to a single voice. Even in a monophonic texture, separate voices can seem to emerge from the musical surface, creating implied harmonies. Modeling latent polyphony not only involves inferring these harmonies, but also capturing the voice leading connections. Existing computational models of music often rely on explicit voices and simultaneously sounding-harmonies to be studied. We propose a rule-based method of identifying the implied polyphony of monophonic music and demonstrate how these implied lines can be used to produce a harmonic reduction of the piece. Using a graph-based approach, implied voice lines are actualized, allowing voice leading patterns and dissonances to be identified. Using these, a reduction and alignment process is applied that results in a final harmonic reduction. Results show that the proposed method achieves performance comparable to existing models of harmonic analysis. Importantly, this approach also requires no training data and runs efficiently, enabling fast analysis and easy reconfiguration. We also present step-by-step qualitative examples that visualize intermediate states and clarify how voice-leading inference and reduction decisions shape the final output.",
+  "abstractSha256": "de1639e039cfd92443dd10fb3c4743c654f99d1b36bd620464cd94dfe2a41517",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "École Polytechnique Fédérale de Lausanne"
+      ],
+      "name": "Marina Borsodi-Benson"
+    },
+    {
+      "affiliations": [
+        "École Polytechnique Fédérale de Lausanne"
+      ],
+      "name": "Martin Rohrmeier"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以贪心图推断隐含声部线并经不协和交集与纵向对齐得到和弦约简，在和弦音识别上可比有监督基线且高效可解释，但固定窗口与白名单限制风格泛化。",
+  "originalTitle": "Inferring Implied Harmonies through Voice Leading in Monophonic Instrumental Music Using Graph-Based Methods",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-493",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=14OLj0yLTXu5zWORrJ0tnsewpLQy-s3xv&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "单音中的潜伏复调：基于图的声部进行与和声约简",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_493.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ab612a17b8765092f9bd55b071f05025a504e2c3c38656091e41993140873dc9"
+}

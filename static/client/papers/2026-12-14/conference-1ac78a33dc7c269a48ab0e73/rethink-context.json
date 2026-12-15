@@ -1,0 +1,67 @@
+{
+  "abstract": "Existing beat-tracking benchmarks draw from a narrow range of musical cultures, predominantly Western, and are difficult to scale due to reliance on expert annotation. We address both limits with GlobalTap, a benchmark of 200 popular-music excerpts spanning 59 countries, annotated by 746 participants recruited across ten countries. The benchmark is created using a scalable online tapping pipeline that records taps via audio for high temporal precision, aggregates pooled tap times into consensus beat annotations, and computes intrinsic confidence measures that flag perceptually difficult excerpts without requiring a reference. In a separate study on a different 240-excerpt validation set, tapped by an additional 752 participants, an independent group of 130 listeners rated how well the resulting beat tracks lined up with the music, and we detected no overall difference between our annotations and existing reference annotations. Crowd-derived annotations occasionally diverged from the references in phase and metrical interpretation, yet listeners did not consistently prefer the reference versions, suggesting that crowd-derived and existing reference annotations can reflect different perceptual or structural interpretations. The disagreements were often systematic rather than random, and metrical-level choices differed across the ten recruitment countries. We release GlobalTap together with open-source pipeline code as a listener-derived resource for evaluating beat-tracking systems on culturally diverse music.",
+  "abstractSha256": "9015cfbdec70f866fed8086eed14cf45f34c4d915ac62b87a0b9de629853447c",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "节拍跟踪",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Cornell University, USA"
+      ],
+      "name": "William T. Botticelli-Wells"
+    },
+    {
+      "affiliations": [
+        "Goldsmiths, University of London, UK"
+      ],
+      "name": "Manuel Anglada-Tort"
+    },
+    {
+      "affiliations": [
+        "Max Planck Institute for Empirical Aesthetics, Germany"
+      ],
+      "name": "Elif Celen"
+    },
+    {
+      "affiliations": [
+        "University of Toronto, Canada"
+      ],
+      "name": "Rena Far"
+    },
+    {
+      "affiliations": [
+        "University of Cambridge, UK"
+      ],
+      "name": "Harin Lee"
+    },
+    {
+      "affiliations": [
+        "University of Cambridge, UK"
+      ],
+      "name": "Peter M. C. Harrison"
+    },
+    {
+      "affiliations": [
+        "Cornell University, USA"
+      ],
+      "name": "Nori Jacoby"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对西方偏向与专家标注难扩展问题，众包敲击加核密度聚合建成 200 段 59 国基准，听感评分与参考总体相当，代价是近等时假设与有限规模。",
+  "originalTitle": "GlobalTap: Globally Diverse Beat Tracking Benchmark via Crowdsourced Tapping",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-452",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1MbieqyQqaaersxACVLAv-boTgOV517uJ&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "众包敲击如何建成全球节拍基准 GlobalTap",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_452.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "726b2b785aa38fe78adf79196f0fa950822ce08e2a0cd360e3d3d5965edd0028"
+}

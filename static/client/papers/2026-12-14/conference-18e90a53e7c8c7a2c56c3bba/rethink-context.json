@@ -1,0 +1,56 @@
+{
+  "abstract": "Isolating a target singing voice from a music video remains challenging, particularly in the presence of multiple vocalists and dense instrumental accompaniment. We propose MambaVoice, a lightweight audiovisual framework that leverages a hybrid Mamba–Transformer architecture for targeted singing voice separation. The model jointly encodes audio and visual streams using an attention-based band-split audio encoder and a spatio-temporal graph convolutional network (ST-GCN) for facial motion features. These modalities are fused through a multiplicative gating mechanism, enabling visual cues to selectively modulate audio representations. The fused features are processed by a hybrid backbone that combines Transformer self-attention with Selective State Space Models (SSMs), achieving efficient long-range temporal modeling with linear complexity. We evaluated MambaVoice on the Acappella and URSing datasets under challenging conditions, including mixtures with interfering singers. At 16.2 million parameters, the model demonstrates comparable performance, achieving 14.18 dB SDR on Acappella and strong cross-dataset performance on URSing, comparable to larger models at a fraction of the parameter count. These findings highlight the effectiveness of hybrid SSM–attention architectures for scalable, efficient audiovisual source separation, suggesting they are well-suited as lightweight components within larger pipelines. We conduct a perceptual study that further supports our improvements in objective metrics. We provide our implementation online.",
+  "abstractSha256": "f8ff87e94e32a63622d145ff13edc9668ce5cc97c447b021aea41d175cfb6505",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "状态空间模型",
+    "primaryTask": "音视频声源分离",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Adithi Shankar"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Gopika Krishnan"
+    },
+    {
+      "affiliations": [
+        "Intelligent Multimodal Vision Analysis Group, Universitat Pompeu Fabra, Barcelona, Spain",
+        "Serra Húnter Fellow Programme, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Gloria Haro"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Xavier Serra"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Martín Rocamora"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多人歌声与伴奏交叠下的目标锁定难题，MambaVoice 以带划分音频编码、面部运动门控与先时序后频谱的混合主干实现轻量分离，在标准与压力干扰、跨数据集与听感评测中给出收益与代价。",
+  "originalTitle": "MambaVoice: Lightweight Audiovisual Singing Voice Separation via a Hybrid Mamba-Transformer Model",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-379",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1Rg_ZcPCVn-ja8dcMHvMV8OL6slxggSgW&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "MambaVoice 轻量视听歌声分离的混合建模路径",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_379.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ef771e892a357006bad0191f13485bb35b2686ca6d2ad92f8f5000bdf21ef7d5"
+}

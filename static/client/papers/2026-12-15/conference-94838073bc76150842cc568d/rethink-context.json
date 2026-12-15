@@ -1,0 +1,37 @@
+{
+  "abstract": "Text-to-music (TTM) generation systems allow users to create music through natural language prompts, yet it is unclear whether the descriptive language used to prompt aligns with descriptive language used to summarize or describe heard music. We pair 200 real-world Udio prompts with their generated audio and free-form descriptions collected from English- n = 70 and Korean-speaking n = 78 listeners, and contribute a human-derived taxonomy of musical prompting vocabulary grounded in real user data. Using this framework, alongside word- and vector-level analyses, we find a consistent structural asymmetry: prompts are dominated by Genre and Story/Narrative language. Genre terms propagate most reliably from prompt to perception, while narrative-heavy prompts are the strongest predictor of semantic misalignment. A preliminary cross-cultural comparison further suggests that description profiles vary across listener populations along narrative, functional, and affective dimensions, raising questions about whether current TTM systems, trained on aggregated English-centric corpora, can accommodate the full diversity of how people naturally express musical ideas.",
+  "abstractSha256": "975b721e2e495d8b1767374b1a40fc52ffd7f62370c579c40a4ffde5f9afc7cc",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "人类参与评测",
+    "primaryTask": "音频字幕生成",
+    "rankBucket": "后50%",
+    "score": 5.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Georgia Institute of Technology, School of Music"
+      ],
+      "name": "Sangheon Park"
+    },
+    {
+      "affiliations": [
+        "Georgia Institute of Technology, School of Music"
+      ],
+      "name": "Claire Arthur"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "用 200 条真实提示与 2,624 条英韩描述揭示提示重体裁叙事而描述重感知情感的结构不对称，体裁最易传递而叙事密集最易错位，跨文化再分配初现但受单一系统与招募混杂限制。",
+  "originalTitle": "From Prompting to Describing: A Cross-Cultural Study of Language for AI-Generated Music",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-223",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1dBIZPHuhxEkQRC92HTkx7gZk9Es-jRax&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "从下指令到听后讲：提示与描述的语言分野与跨文化差异",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_223.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6f121ac4c1620cc0c590d0e5e7448013ad375bb2f9be9ea017f42d65365ecb0d"
+}

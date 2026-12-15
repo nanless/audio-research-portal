@@ -1,0 +1,55 @@
+{
+  "abstract": "Existing datasets for musical version identification (VI) are primarily derived from curated metadata sources such as SecondHandSongs and Discogs, and are therefore dominated by professionally recorded tracks. This leads to a domain mismatch with real-world scenarios, where amateur and user-generated content is prevalent. To address this limitation, we introduce DiVers, a large-scale VI dataset comprising over 1.1 million musical versions, with train–validation–test splits compatible with established datasets such as Discogs-VI-YT, SHS100K, and Da-TACOS. In addition to standard version-level annotations, DiVers provides automatically assigned tags (e.g., instrumental, live) and segment-level predictions indicating the presence or absence of music. We evaluate the proposed dataset by training state-of-the-art VI systems. Our results show that models trained on DiVers achieve substantially improved robustness to acoustically diverse and noisy inputs, while maintaining a stable performance on cleaner, studio-quality benchmarks. We release the dataset metadata, code for its construction, and all experimental pipelines to support reproducibility.",
+  "abstractSha256": "86117af5dd67e51c23e2b5bcb46ebd9adf5cd974a6a72f55d2775ed277dd1599",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "翻唱与曲目识别",
+    "rankBucket": "前50%",
+    "score": 7.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Berlin School of Library and Information Science, Humboldt-Universität zu Berlin, Germany"
+      ],
+      "name": "Simon Hachmeier"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "R. Oguz Araz"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Dmitry Bogdanov"
+    },
+    {
+      "affiliations": [
+        "Berlin School of Library and Information Science, Humboldt-Universität zu Berlin, Germany"
+      ],
+      "name": "Robert Jäschke"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Xavier Serra"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对馆藏与野外失配，DiVers 数据集以百万级弱标注扩展训练，微调在含噪条件下提升检索而在干净集上存在权衡",
+  "originalTitle": "Towards Robust Version Identification in the Wild: A Dataset, Benchmark, and Fine-Tuning Study",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-49",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1WP2n5PuaWIv6cgc5eB-CAEDH7x0msLGt&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "野外版本识别的鲁棒性： DiVers 数据集、基准与微调研究解读",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_49.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "20ef601f0521b915df58f1989689816e034188a6990d374a790c0263e1a6c02a"
+}

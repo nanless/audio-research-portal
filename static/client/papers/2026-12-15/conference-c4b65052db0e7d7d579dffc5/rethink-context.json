@@ -1,0 +1,37 @@
+{
+  "abstract": "Pianist performance is a full-body activity, with torso sway, shoulder lift, and head tilt conveying expression alongside the notes. Yet computational models of pianist body motion have so far addressed only hands or 2D upper bodies. We present Pianoid, the first 3D 26-joint pianist body motion system from MIDI. Pianoid is a four-stage hybrid pipeline whose body partition and diffusion placement are derived from a coupling analysis of the MOSA performance corpus. MPJPE (Mean Per Joint Position Error) rewards the near-static collapse of mean-regressed baselines. To surface this failure mode we report per-axis expressiveness ratios aggregated as Δ1, validated by a dual perceptual study (non-expert N=28, expert N=9). Non-expert viewers prefer Pianoid over every baseline and ablation, while still preferring the ground truth. Experts attribute the residual gap to fine timing and articulation rather than under-expression. Pianoid establishes note-level pianist body motion as a tractable MIR task via data-derived hierarchical modeling with selective diffusion.",
+  "abstractSha256": "15817c554c635fcc7f7b06825df35ca3a553a2ad009872b10a64e8f90c43ae47",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "音乐驱动演奏动作生成",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "KAIST"
+      ],
+      "name": "Joonhyung Bae"
+    },
+    {
+      "affiliations": [
+        "KAIST"
+      ],
+      "name": "Juhan Nam"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以符号乐谱生成 26 个关节点全身动作为目标，Pianoid 以四阶段混合流程仅在躯干保留扩散，表达比率与双路感知研究证实以更高位置误差换得更强表现力",
+  "originalTitle": "Pianoid: 3D Pianist Body Motion Generation from MIDI",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-287",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1RLEeJJApmO36S3OP0YqDnytozjbXEeiW&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "从 MIDI 生成三维钢琴家全身动作：数据定划分与选择性扩散",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_287.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "aab1358c2ee4cd21674626f72e3c65e6844b44ad0489e4f29c71579fcef11a54"
+}

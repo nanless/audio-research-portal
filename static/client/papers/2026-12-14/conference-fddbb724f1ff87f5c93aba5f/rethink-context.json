@@ -1,0 +1,56 @@
+{
+  "abstract": "Given a music database, track identification (TI) retrieves the exact track matching an audio excerpt, whereas version identification (VI) retrieves its musical versions. Traditionally, the two tasks have been addressed separately. However, as every track is its own closest version, we investigate whether VI can subsume TI. This requires VI systems to be robust to both signal manipulation and audio degradation. We therefore propose a unified benchmark that evaluates accuracy and robustness on each task. Comparing seven existing models on this benchmark, we show that none of them are both accurate and robust on both tasks. We then train a baseline model targeting both tasks and show that a unified system is possible with 10 s TI queries. Lastly, we characterize the two retrieval constraints that limit our model’s TI performance. We envision extending this unification to other music identification tasks.",
+  "abstractSha256": "8fb035ac98bf0eb8da066411d6014d970d50691d35dd61389a3271b56449a6c5",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "翻唱与曲目识别",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona"
+      ],
+      "name": "R. Oguz Araz"
+    },
+    {
+      "affiliations": [
+        "Sony AI"
+      ],
+      "name": "Joan Serrà"
+    },
+    {
+      "affiliations": [
+        "Sony AI",
+        "Sony Group Corporation"
+      ],
+      "name": "Yuki Mitsufuji"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona"
+      ],
+      "name": "Xavier Serra"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona"
+      ],
+      "name": "Dmitry Bogdanov"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以三库三查询统一测准确率与两类鲁棒性，证明已有七个模型无法兼顾，Fish 在 10 s 查询下可行但受切分约束限制。",
+  "originalTitle": "Unified Music Identification for Tracks and Versions",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-250",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1ZSWkAX6COqPwY7-Sq3z6ufjFPWeoSWGj&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "版本识别能否包含音轨识别：统一基准与 Fish 基线",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_250.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d37b5d9b1dccfb20da4e655d205b523c5dc5bf5ed3921e6e11611ac253edda65"
+}

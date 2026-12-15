@@ -1,0 +1,51 @@
+{
+  "abstract": "Ethiopian secular music is commonly described by a four-kiñit (i.e. mode) framework—Ambassel, Anchihoye, Bati, and Tizita, along with their variations—based on fixed pentatonic scales. However, this framework remains controversial due to inconsistencies in scalar definitions, limited alignment with performance practice, and the presence of microtonal behavior. These challenges motivate a data-driven investigation of the tonal and melodic structure of the kiñit system and the validity of the four-mode theory in real-world performances. We propose an explainable self-supervised learning (SSL) framework that integrates Grad-CAM with skip-gram based melodic pattern mining for music analysis. We also introduce EMIR-extended, a curated dataset of 1,429 recordings (approx. 93.6 hrs) with expert-validated annotations and enriched metadata. Our framework identifies the melodic pitch sequences most strongly associated with specific kiñit categories. Our results reveal a nuanced interaction between fixed modal structures and possibly shifting tonal centers. Interval patterns that appear out of scale become in-scale under pitch shifting, indicating tonic mobility within performances. Furthermore, cent deviation analysis reveals occasional microtonal behavior with high variance and a gradual decrease in microtonal variation over time.",
+  "abstractSha256": "a464382f9f7ea746096583dcaad38c4d287ed3aaf2d0b8216beb0ff795fd1404",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.3
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Social Networks and Human-Centered Computing, Taiwan International Graduate Program Institute of Information Science, Academia Sinica, Taiwan",
+        "Institute of Information Systems and Applications, National Tsing Hua University, Taiwan",
+        "Mekelle University, Ethiopia"
+      ],
+      "name": "Berihu Yohannes Tesfay"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, National Tsing Hua University, Taiwan"
+      ],
+      "name": "Cheng-Hsin Hsu"
+    },
+    {
+      "affiliations": [
+        "Mekelle University, Ethiopia"
+      ],
+      "name": "Samuel Redie Fishatsion"
+    },
+    {
+      "affiliations": [
+        "Social Networks and Human-Centered Computing, Taiwan International Graduate Program Institute of Information Science, Academia Sinica, Taiwan"
+      ],
+      "name": "Li Su"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对四基尼特理论与演唱现实的争议，本文以自监督音高表征结合显著性定位与跳序挖掘检验调式身份，揭示固定音阶与移动主音共存以及微分音偶发减弱的形态与代价。",
+  "originalTitle": "Investigating Ethiopian Kiñit in Secular Music: A Self-Supervised Learning and Computational Analysis",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-39",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1XKfS8UskDO2nJA1tVIqAyJFKWkTaSjK3&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "埃塞俄比亚基尼特调式是否符合演唱现实",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_39.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "44c5ec57eb639a064ecfc7a216597114506c6b620724ea17f122887b814d7ad4"
+}

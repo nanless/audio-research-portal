@@ -1,0 +1,62 @@
+{
+  "abstract": "Neural audio representation learning has enabled a range of content-oriented applications, but the resulting features remain limited for tasks involving audio processing. Furthermore, it is not obvious what processing-aware representations should capture: the processing itself, abstracted away from source content, or the processed audio that retains it. Existing approaches implicitly commit to one or the other and also differ in their models, data, and evaluation, obscuring which design choices drive their behavior. We address both questions within a unified framework of three objectives: processing consistency, description alignment, and equivariance via forward prediction. We compare all combinations of the objectives under a controlled setup and reveal their relative strengths and interactions. Our framework produces both a transformation embedding and a processed-audio embedding, and we find that the two play complementary roles: distance-based tasks favor the former, while probe-based tasks favor the latter. Combined with improvements in network architecture and training pipeline, our representations outperform prior baselines across retrieval, probe-based evaluation, and style transfer.",
+  "abstractSha256": "02115d46a86d14bc8ce7a8f04521cd35b91c7a03e499558151f515823aaca003",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "音频检索",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Intelligence and Information, Seoul National University, Seoul, South Korea"
+      ],
+      "name": "Sungho Lee"
+    },
+    {
+      "affiliations": [
+        "Sony AI, Tokyo, Japan"
+      ],
+      "name": "Marco A. Martínez-Ramírez"
+    },
+    {
+      "affiliations": [
+        "Sony AI, Tokyo, Japan"
+      ],
+      "name": "Junghyun Koo"
+    },
+    {
+      "affiliations": [
+        "Sony AI, Tokyo, Japan"
+      ],
+      "name": "Wei-Hsiang Liao"
+    },
+    {
+      "affiliations": [
+        "Department of Intelligence and Information, Seoul National University, Seoul, South Korea"
+      ],
+      "name": "Kyogu Lee"
+    },
+    {
+      "affiliations": [
+        "Sony AI, Tokyo, Japan",
+        "Sony Group Corporation, Tokyo, Japan"
+      ],
+      "name": "Yuki Mitsufuji"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "统一框架以三个目标分别塑造变换嵌入与处理后音频嵌入，距离型任务偏向前者，探针型任务偏向后者，最强组合在跨源条件下拉开差距，代价是源多样性瓶颈与描述依赖。",
+  "originalTitle": "Exploring the Design Space of Representation Learning for Audio Transformations",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-139",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=19e7cn27XWiWZONwTLzplAcD_XkXNonWt&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "音频效果表征应记住处理本身还是记住处理后的声音",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_139.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "07928e32fdb31da04ab8113e22c9709078cc283f05065ea9b690e4a7296a446a"
+}

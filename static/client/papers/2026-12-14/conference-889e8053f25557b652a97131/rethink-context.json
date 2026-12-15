@@ -1,0 +1,51 @@
+{
+  "abstract": "Culture-specific computational musicology approaches a musical culture as a system of interconnected entities requiring adequate digital traces and rigorous formalisation grounded in the culture’s own theoretical frameworks. For Arabic maqām and related modal-music traditions, the gap between documented theory and computationally tractable infrastructure identified by Gedik and Bozkurt has persisted for decades. This paper presents the first practical implementation of culture-specific computational musicology for Arabic maqām, the Digital Arabic Maqām Archive (DiArMaqAr). The multilingual archive brings together historical tanāghīm (tuning systems), ajnās (tri/tetra/pentachords), maqāmāt (modal frameworks), suyūr (melodic pathways), and intiqālāt (modulations) in an open-access interactive web application and corpus, with full bibliographic attribution. All entities are stored as sequences of tuning-system-independent Persian-Arab-Ottoman (PAO) note names, making transposition and rendering across tuning systems computable operations. Aleppine violinist Sāmī al-Shawwā’s 1946 intiqālāt guidelines, the only rule-based treatment of maqām modulation in written theory, are formalised algorithmically for the first time and validated against the modulation targets given by his contemporary Tawfīq al-Ṣabbāgh. Alongside the archive’s design and theoretical grounding, the paper introduces Tanghīm, a downstream open-source cross-platform MIDI plugin that draws on the platform’s REST API to bring accurately tuned maqāmāt into digital audio workstations for music creatives. The paper closes with an analysis of the costs, yields, and portability of the approach to modal-music traditions where the Gedik-Bozkurt gap remains open.",
+  "abstractSha256": "d722e0e6266d08ed668f1f2966a0f70580ba6d5c52c70cf867c44a74ec3a84c3",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Mechanical Engineering, American University of Beirut, Lebanon",
+        "Center for Advanced Mathematical Sciences, American University of Beirut, Lebanon"
+      ],
+      "name": "Khyam Allami"
+    },
+    {
+      "affiliations": [
+        "Department of Mechanical Engineering, American University of Beirut, Lebanon"
+      ],
+      "name": "Ibrahim El Khansa"
+    },
+    {
+      "affiliations": [
+        "Department of Mechanical Engineering, American University of Beirut, Lebanon"
+      ],
+      "name": "Mohammad El Asal"
+    },
+    {
+      "affiliations": [
+        "Department of Mechanical Engineering, American University of Beirut, Lebanon",
+        "Center for Advanced Mathematical Sciences, American University of Beirut, Lebanon"
+      ],
+      "name": "Joseph Bakarji"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以调律无关的音名抽象统一多源玛卡姆理论，用转调规则的形式化验证与实时调律插件说明语料优先路线的收益与代价。",
+  "originalTitle": "Culture-Specific Computational Musicology in Practice: DiArMaqAr (Digital Arabic Maqām Archive)",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-335",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=146nP29j2BOfMpc0b8JN-qvTd7bO1JkIh&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "阿拉伯玛卡姆理论如何变成可计算的档案与可演奏的插件",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_335.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "40c2499f19f320f815f5a405fa7ee4aa139b76f0d9520f51102ce7ccdd20022f"
+}

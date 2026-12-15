@@ -1,0 +1,37 @@
+{
+  "abstract": "The current frontier of Optical Music Recognition (OMR), captured by the Sheet Music Benchmark (SMB), is the full-page transcription of multi-voice scanned piano and ensemble scores. Progress on this frontier is limited by evaluation as much as by models. Established metrics rely on token-level or parser-based comparisons that fail to handle the specific spine structure of **kern and produce scores that are inflated, incomparable across samples, or uncomputable on a large fraction of polyphonic pages. We introduce the Musical Correction Rate (MCR), a format-native metric that parses **kern, ABC, and MusicXML directly, aligns predictions and references at the measure level, and scores individual notes within each measure. Each reported error is localised to a specific note, and in a human study of 46 samples, MCR tracks estimated correction effort more closely than existing metrics. We also train a 184M-parameter DINOv2-based page-level model on a rebalanced and heavily randomised dataset rendered from PDMX. Zero-shot, it reaches 6.38% MCR on SMB and 9.91% on OpenScore Quartets camera pages, versus the larger current state of the art’s 35.92% and 56.23%, respectively, with one-fifth as many parameters.",
+  "abstractSha256": "7d462054516ac7092c60fd0e2ae01a7c832ea79ecb69c25e227b0295d1a6f96e",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "光学乐谱识别",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Hasso Plattner Institute, University of Potsdam, Germany"
+      ],
+      "name": "Tobias Hornbogen"
+    },
+    {
+      "affiliations": [
+        "Hasso Plattner Institute, University of Potsdam, Germany"
+      ],
+      "name": "Josef Valentin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "整页复调难在主干分裂让既有分数失真 ， MCR 以小节对齐加逐音计费实现跨格式可比 ， 184M 参数模型在 SMB 与 OpenScore 上大幅领先而代价集中于合成设计与编码器选择 。",
+  "originalTitle": "Measure for Measure: Reliable Evaluation and a New State of the Art for Full-Page Optical Music Recognition",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-520",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1NZIS87bB-KJqSc9eQjds-qbb0BV_59IE&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "量小节而论订正 整页乐谱识别的评测与新纪录",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_520.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4733462ae4c7d5eb17a7d07645ec0295013465719cd7145cf46403105212d137"
+}

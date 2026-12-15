@@ -1,0 +1,56 @@
+{
+  "abstract": "Automatic Drum Transcription (ADT) is commonly formulated as a direct mapping from a music mixture to symbolic drum events. While effective for transcription, this formulation discards the acoustic stems that are useful for editing, remixing, and production. We revisit an alternative separate-and-detect formulation, where a drum source separation front end first produces five editable drum stems, and a fixed onset detector then converts each stem into symbolic events. The separator is built on a five-stem latent diffusion model that jointly generates kick, snare, toms, hi-hats, and cymbals in a compact VAE latent space. We further study two training-only auxiliary branches — an onset branch (OB) and a timbre branch (TB)—which shape the separator during learning but are discarded at inference. Trained on synthetic drum multitracks and evaluated on MDB Drums and ENST-Drums, the proposed pipeline consistently improves over a strong U-Net-based drum separation baseline in overall transcription F1. It also outperforms a representative end-to-end ADT system on kick and snare F1 under our evaluation protocol, while additionally providing separated audio stems. The ablation results show that OB gives the most stable transcription gains, whereas TB changes the trade-off between reconstruction, acoustic stem quality, and onset detection. These results suggest that generative drum demixing can serve not only as a source separation model, but also as a practical front end for interpretable drum transcription.",
+  "abstractSha256": "1b077a41e0ad23f1e4c75277466c8670d6674654811e2fb56e6834898c29aa96",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 6.9
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Data Science Degree Program, National Taiwan University and Academia Sinica, Taipei, Taiwan",
+        "Institute of Information Science, Academia Sinica, Taiwan"
+      ],
+      "name": "Wei-Han Hsu"
+    },
+    {
+      "affiliations": [
+        "Institute of Information Science, Academia Sinica, Taiwan"
+      ],
+      "name": "Chih-Cheng Chang"
+    },
+    {
+      "affiliations": [
+        "Rhythm Culture Corporation"
+      ],
+      "name": "Bo-Yu Chen"
+    },
+    {
+      "affiliations": [
+        "Institute of Information Science, Academia Sinica, Taiwan"
+      ],
+      "name": "Li Su"
+    },
+    {
+      "affiliations": [
+        "AI Center of Research Excellence (AI-CoRE), National Taiwan University"
+      ],
+      "name": "Yi-Hsuan Yang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以鼓组分离前端加固定起始检测代替直接事件预测，在 MDB Drums 与 ENST-Drums 上以 MSG-LD（＋OB）提升总体转录 F1 并保留可编辑鼓件，代价是 16 kHz 与迭代采样的高频与延迟损失。",
+  "originalTitle": "Separate-and-Detect: Unified Drum Transcription and Stem Generation via Latent Diffusion",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-512",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=11NJHVO860sPvdagzzs93v7Y8qJ2qq27s&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "先分离后检测：五鼓件潜扩散如何同时给出可编辑鼓组与符号事件",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_512.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6f3c9491654315b213b484c35cb3545a5cb3c5fa75c1aa3f9be97bdeae185eea"
+}

@@ -1,0 +1,55 @@
+{
+  "abstract": "The proliferation of AI-generated music in broadcast media raises concerns about transparency and fair compensation, but reliable detection under real broadcast conditions remains unresolved. Existing studies report substantial performance degradation in this domain, yet their evaluations are limited to synthetic broadcast data. To address this gap, we introduce BAMM (Broadcast AI-Music Monitoring), a 40-hour dataset of real-world television recordings containing AI-generated and human-made music. We compare clean-trained and broadcast-trained CNN variants across three progressively more challenging scenarios: Clean Foreground Music (CFM), Synthetic TV Broadcast (STB), and Real TV Broadcast (RTB). Both models achieve near-perfect performance on CFM but degrade substantially under synthetic broadcast conditions. Broadcast-oriented training improves robustness compared with clean training, although performance remains limited. On RTB, evaluated using BAMM, both models degrade further and show substantial score overlap between AI-generated and human-made music. These results expose a critical domain gap and show that current training approaches on CNN-based detectors remain insufficient for reliable AI-generated music detection in broadcast monitoring.",
+  "abstractSha256": "e800a24d60c6befbc3422e7ac5965fcde6bcb5831f7e4ff20c4309b82ff788f9",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "CNN",
+    "primaryTask": "音频深度伪造检测",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "David López-Ayala"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Fernando Garcia de la Cruz"
+    },
+    {
+      "affiliations": [
+        "BMAT Licensing S.L., Barcelona, Spain"
+      ],
+      "name": "Pablo Zinemanas"
+    },
+    {
+      "affiliations": [
+        "BMAT Licensing S.L., Barcelona, Spain"
+      ],
+      "name": "Emilio Molina"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Martín Rocamora"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "清晰训练与仿播出训练的同容量卷积检测器在清晰前台接近完美，却在合成与真实播出中逐级退化，真实电视上前景背景均出现严重得分重叠，仿播出训练仅部分缓解。",
+  "originalTitle": "Assessing AI-Generated Music Detection in Real-World Broadcast Monitoring",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-539",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1fLsBSInprjMPnIDcZrEQK7As_xH4mFzO&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "真实广播中的合成音乐检测为何仍然困难",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_539.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "ad0c3c9ed648a5e277c25569c74cbe42f95c20e4751506d52ee150b552ee49c2"
+}

@@ -1,0 +1,61 @@
+{
+  "abstract": "AI music generators leave predictable spectral artifacts determined by their architecture. Existing detectors exploit these artifacts with near-perfect accuracy on raw generated tracks, but their performance collapses under simple audio manipulations, such as speed modification or pitch shifting. We address this open robustness problem by introducing a frequency-scaling-invariant detection pipeline that aims to prevent this kind of attack by design. Our method maps audio onto a log-frequency axis via a log-STFT remapping. A single learned cross-correlation filter, combined with max-pooling, provides shift invariance at inference time. Training uses a hybrid loss that jointly supervises binary detection and artifact-peak localization, regularizing boundary weights. Because robustness to speed change is built in by design, the detector is also interpretable: it outputs both a binary decision and an estimate of the applied speed-change factor.",
+  "abstractSha256": "f4678d6bfd2ab3a26dbe72fe6bf56edc2a677f78a841c70934907786b6c7ca7d",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "音频深度伪造检测",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science, Ecole Centrale de Lyon, France"
+      ],
+      "name": "Emile Dugelay"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, Ecole Centrale de Lyon, France"
+      ],
+      "name": "Thomas Barand"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, Ecole Centrale de Lyon, France"
+      ],
+      "name": "Aurélien Laouar"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, Ecole Centrale de Lyon, France"
+      ],
+      "name": "Baptiste Campeas"
+    },
+    {
+      "affiliations": [
+        "Deezer Research, Paris, France"
+      ],
+      "name": "Darius Afchar"
+    },
+    {
+      "affiliations": [
+        "Deezer Research, Paris, France"
+      ],
+      "name": "Romain Hennequin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "变速移动伪影峰位导致检测崩溃，本文用对数频率加单滤波器互相关实现结构不变，在干净音频上追平对照并在变速下保持高分，代价是仅覆盖单类攻击与三种生成器。",
+  "originalTitle": "Improved Robustness in AI-Generated Music Detection",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-87",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1EF1TlpTvgHxVZYe4lJJGa0rUYWdQEqY5&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "对数频率平移不变的生成音乐检测",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_87.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "5aebd4a3c93c1409cee16124bef4c1d0899726aae936410b8a0c075e83f5113b"
+}

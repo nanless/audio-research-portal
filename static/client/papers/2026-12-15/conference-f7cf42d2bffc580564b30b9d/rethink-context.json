@@ -1,0 +1,38 @@
+{
+  "abstract": "Despite the rising popularity of immersive audio, binaural music remains underexplored in music information retrieval (MIR), particularly regarding the task of music source separation (MSS). While existing stereo MSS models can process binaural audio, they often degrade the spatial quality of the separated stems and undermine listener immersion. Through a perceptual study comparing binaural and stereo MSS outputs, we evaluate how well objective spatial distortion metrics correlate with human perception. Our findings reveal varied agreement between these metrics and human judgment, highlighting a lack of reliability when used to evaluate binaural music tasks. Specifically, we find that Interaural Time Difference (ITD) estimation is highly sensitive to noise and separation artifacts. In evaluating two alternative ITD estimation methods, we uncover a critical trade-off between robustness and accuracy, particularly for narrow-band instruments like bass. These results underscore the need for accurate, interpretable spatial metrics designed for binaural music to develop models that preserve source localization and listener immersion.",
+  "abstractSha256": "cc580ed028ad4179006ee8c91573c894f993ac121acb5bc059b41c52253cc5ba",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "主观评测",
+    "primaryTask": "音乐源分离",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Music and Audio Research Laboratory, New York University, United States"
+      ],
+      "name": "Richa Namballa"
+    },
+    {
+      "affiliations": [
+        "Music and Audio Research Laboratory, New York University, United States",
+        "Integrated Design and Media, New York University, United States"
+      ],
+      "name": "Magdalena Fuentes"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "立体声模型破坏双耳方位感而现有空间指标未经感知验证，本文以同域重训练与听测证明强度与残差指标相对可靠而时间差估计在窄带贝斯上坍缩并存在稳健与准确的权衡。",
+  "originalTitle": "Spacing Out: On the Reliability of Binaural Music Source Separation Metrics",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-418",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1w7HjUNVorj65uA0cxU4_ducgXaqqBlwX&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "双耳音乐分离指标为何不可靠：人耳偏好与耳间时间差的脆弱性",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_418.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0b7b06a8f787c19b1c3b29b1d7169599372e2cb1fce6794cb47b75d86320f2e7"
+}

@@ -1,0 +1,44 @@
+{
+  "abstract": "Modern music generators remain largely confined to high-latency offline rendering. We introduce training-data-free streaming consistency distillation, which converts a pre-trained text-to-music model into a chunk-wise autoregressive instrument. Prompt-only teacher rollouts eliminate paired target audio and precomputed latent trajectories. A one-step student follows the teacher’s cached trajectory, while latent, spectral, and temporal-difference objectives preserve musical detail under aggressive acceleration. The system continuously extends a latent stream and accepts semantic control updates without restarting playback. On an NVIDIA H200, it reaches 0.086 s first-chunk latent latency and a 0.009 real-time factor. Objective and subjective evaluations show improved fidelity over latent-only streaming and responsive phrase-level steering, reframing text-to-music generation as a playable medium for human–AI co-creation.",
+  "abstractSha256": "a55b5c3d22d1d55d9b49ae4909146a74fabd40dd720a78b812d651d2b9559b3f",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "一致性模型与少步蒸馏",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "DynamiX",
+        "Institute of Information Engineering, Chinese Academy of Sciences"
+      ],
+      "name": "Baisen Wang"
+    },
+    {
+      "affiliations": [
+        "DynamiX"
+      ],
+      "name": "Chenxi Bao"
+    },
+    {
+      "affiliations": [
+        "Cardiff University"
+      ],
+      "name": "Qisong Han"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "离线多步音乐模型难以边播边改，本文用仅提示在线合成的教师轨迹蒸馏出单步流式学生并以潜、谱与时间差分目标保住音色与节奏，在单张 H200 上以 0.086 s 首块潜延迟与 0.009 实时系数实现乐句级实时共创，但质量仍受限于已蒸馏教师与合成轨迹且块长需在响应与连续之间取舍。",
+  "originalTitle": "Real-Time Interactive Music Generation via Training-Data-Free Streaming Consistency Distillation",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-538",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1XHltoRJFGwFRC-GG129d81rG0NLJ1IX_&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "无数据流式蒸馏如何把离线音乐模型变成可演奏乐器",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_538.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0dc3a170b33cf2a05d58ddca7c853b1a9e98ab76fe64c19b65cd188b9a4d0eb7"
+}

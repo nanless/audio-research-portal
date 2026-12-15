@@ -1,0 +1,67 @@
+{
+  "abstract": "Music generative artificial intelligence (AI) is rapidly expanding music content, necessitating automated song aesthetics evaluation for efficient music retrieval and recommendation. However, existing studies largely focus on speech, audio or singing quality, leaving song aesthetics underexplored. Moreover, conventional approaches often predict a precise Mean Opinion Score (MOS) value directly, which struggles to capture the nuances of human perception in song aesthetics evaluation. This paper proposes a song-oriented aesthetics evaluation framework, featuring two novel modules: 1) Multi-Stem Attention Fusion (MSAF) builds bidirectional cross-attention between mixture-vocal and mixture-accompaniment pairs, fusing them to capture complex musical features; 2) Hierarchical Granularity-Aware Interval Aggregation (HiGIA) learns multiple granularity score probability distributions, aggregates them into a score interval, and applies a regression within the interval to produce the final score. We evaluated on two datasets of full-length songs: SongEval dataset (AI-generated) and an internal aesthetics dataset (human-created), and compared with two state-of-the-art (SOTA) models. Results show that the proposed method achieves stronger performance for multi-dimensional song aesthetics evaluation.",
+  "abstractSha256": "9a375b9d6fa5661c2667deaa28433e553c3c08603570e6f699370a99cfe122e2",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音频质量评估",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Xi’an Jiaotong University, Xi’an, China"
+      ],
+      "name": "Yishan Lv"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Xi’an Jiaotong University, Xi’an, China"
+      ],
+      "name": "Jing Luo"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Xi’an Jiaotong University, Xi’an, China"
+      ],
+      "name": "Boyuan Ju"
+    },
+    {
+      "affiliations": [
+        "Central Media Technology Institute, Huawei"
+      ],
+      "name": "Yang Zhang"
+    },
+    {
+      "affiliations": [
+        "Central Media Technology Institute, Huawei"
+      ],
+      "name": "Xinda Wu"
+    },
+    {
+      "affiliations": [
+        "Central Media Technology Institute, Huawei"
+      ],
+      "name": "Bo Yuan"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Xi’an Jiaotong University, Xi’an, China"
+      ],
+      "name": "Xinyu Yang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对整首歌曲人声与伴奏交织且专家打分存在主观不确定性的问题，本文用混合、人声、伴奏三路融合与由粗到细先定区间再回归的策略，在 2,399 首与 1,569 首两个整曲数据集上取得平均最优，但自然度与编曲等维度仍有代价。",
+  "originalTitle": "Song Aesthetics Evaluation with Multi-Stem Attention and Hierarchical Uncertainty Modeling",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-129",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1aLjUkblrO-3gndKS3Zr0FvIqv9YSZiwu&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "整首歌的美学打分：多音轨注意力与分层不确定性建模",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_129.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "bde1a49caafb0b23da7c186d3516a0786ee93d7ee12a603c326f73527e5b56ff"
+}

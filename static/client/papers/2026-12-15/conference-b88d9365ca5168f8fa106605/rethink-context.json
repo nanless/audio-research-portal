@@ -1,0 +1,37 @@
+{
+  "abstract": "This paper presents a real-time automatic music transcription (AMT) architecture that enables low-latency inference without compromising accuracy. Existing online AMT architectures exhibit a latency–accuracy trade-off because their convolutional encoders rely on lookahead to maintain transcription performance. To address this trade-off, we propose Band-Split RNN AMT, a low-latency architecture that processes sub-band features using a fully causal encoder based on recurrent neural networks. This RNN-based encoder requires no lookahead and effectively captures harmonic structure by modeling intra-band temporal and inter-band spectral dependencies. When additional latency is acceptable, the encoder can leverage future context through a flexible lookahead mechanism. In addition, we incorporate several architectural refinements and normalization techniques tailored to online AMT. Experiments on piano and guitar datasets show that the proposed model achieves a superior latency–accuracy trade-off relative to convolutional baselines. Under zero-lookahead configurations, our model improves the note-with-offset F1-score by 8.5 points while reducing latency by 34ms compared to the baselines, supporting practical real-time AMT even with latency below 100ms.",
+  "abstractSha256": "e693cfdd231b76b47a1db0b717e2e8ec3084cfc107c20892a137611578ec05e4",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "RNN",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "MINA Lab, Yamaha Corporation, Japan"
+      ],
+      "name": "Yuta Kusaka"
+    },
+    {
+      "affiliations": [
+        "MINA Lab, Yamaha Corporation, Japan"
+      ],
+      "name": "Akira Maezawa"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对卷积编码器依赖未来帧导致延迟与精度权衡，BSRNN-AMT 以全因果频带时间编码器与可选未来帧聚合实现 94 ms 零前瞻与 174 ms 高精度转谱，钢琴带偏移分数提升 8.5 个百分点，吉他零前瞻仍有明显下滑且离线仍占优。",
+  "originalTitle": "Low-Latency Real-Time Automatic Music Transcription with Band-Split RNN and Temporal Lookahead",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-83",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1Ei3eXzve8NgmS6k5cvlN1DH96Zc3cxQ8&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "低延迟实时音乐转谱的频带切分循环架构",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_83.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "b0c74a9eeb59452f72d892a3cf7220e1942ee6c1e3b3a47eeee77cc6c7a5a431"
+}

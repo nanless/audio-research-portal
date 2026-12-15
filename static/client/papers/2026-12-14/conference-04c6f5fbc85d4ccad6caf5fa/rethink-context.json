@@ -1,0 +1,55 @@
+{
+  "abstract": "Music performance synthesis (MPS) for musical instruments remains challenging due to insufficient expressive datasets and limited modeling of instrument-specific playing techniques. Instruments such as the violin require handling multiple articulations with distinct physical excitation mechanisms, yet existing neural network-based MPS models largely ignore such distinctions. We propose VioLM, a language model (LM)-based violin synthesis framework that generates expressive audio from MIDI scores with articulation labels. To address data scarcity, VioLM combines an expressive data-generation pipeline with a two-stage transfer-learning strategy. We propose the Capriccio synthetic violin dataset, built from large-scale MIDI corpora with velocity simulation, articulation annotation, and high-quality audio rendering. Two-stage transfer learning first adapts a pre-trained piano VALL-E model to the violin domain using Capriccio then enhances audio fidelity via LoRA fine-tuning on real recordings. Experiments show VioLM achieves strong subjective and objective performance as the first neural MPS system with explicit violin articulation control.",
+  "abstractSha256": "c43b9fa79db86632a63a345aec655233b1bf9807f58319fddbcda29db78e6c00",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前50%",
+    "score": 7.1
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science, Peking University, Beijing, China"
+      ],
+      "name": "Sunan Zou"
+    },
+    {
+      "affiliations": [
+        "National Institute of Informatics, Tokyo, Japan"
+      ],
+      "name": "Zhe Zhang"
+    },
+    {
+      "affiliations": [
+        "National Institute of Informatics, Tokyo, Japan"
+      ],
+      "name": "Yigitcan Özer"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, Peking University, Beijing, China"
+      ],
+      "name": "Guojie Luo"
+    },
+    {
+      "affiliations": [
+        "National Institute of Informatics, Tokyo, Japan"
+      ],
+      "name": "Junichi Yamagishi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "小提琴多奏法缺少配对数据，VioLM 以 450 小时合成 Capriccio 中间训练加约 60 小时真实录音低秩微调实现显式奏法控制，微调模型听感落入良好档并降低约 41% 分布距离，但总体奏法增益未达显著且色度仍逊于弯音对照。",
+  "originalTitle": "VioLM: A Neural Language Model for Violin Synthesis with Articulation",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-230",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1dP22GJ5NngQL-Et1cfm-Orn8VBW3A-A1&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "带奏法标注的小提琴语言模型如何从合成数据走向真实录音",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_230.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0b91b9fecc0cbe47b89808b637632b865abbc6eda3115f23cea30ca41e904a7f"
+}

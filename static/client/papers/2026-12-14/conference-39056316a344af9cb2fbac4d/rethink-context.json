@@ -1,0 +1,55 @@
+{
+  "abstract": "We introduce AudioCodex, a fully causal autoencoder for live generative audio applications that compresses stereo audio into compact continuous latent sequences at ∼10 Hz. It combines a Mean Flow magnitude autoencoder with latent hypersphere projection, bounded-noise augmentation, representation alignment, and adversarial phase recovery to learn representations that support both efficient downstream generation and high-quality reconstruction. Through extensive ablations, we show that AudioCodex outperforms the state-of-the-art in terms of generation-reconstruction trade-off, whilst remaining strictly causal in both encoding and decoding. This work paves the way towards truly real-time interactive and streaming generative audio applications. Supplementary results and audio samples are available in the website.",
+  "abstractSha256": "44c3cef0c8f5fea80999b6840f8701842eb784f9183984c21147bbf25bd4d8c9",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "一致性模型与少步蒸馏",
+    "primaryTask": "音频编码",
+    "rankBucket": "前50%",
+    "score": 7.2
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Queen Mary University of London, UK"
+      ],
+      "name": "Marco Pasini"
+    },
+    {
+      "affiliations": [
+        "Sony Computer Science Laboratories, Paris, France"
+      ],
+      "name": "Javier Nistal"
+    },
+    {
+      "affiliations": [
+        "Sony Computer Science Laboratories, Paris, France"
+      ],
+      "name": "Cyran Aouameur"
+    },
+    {
+      "affiliations": [
+        "Sony Computer Science Laboratories, Paris, France"
+      ],
+      "name": "Stefan Lattner"
+    },
+    {
+      "affiliations": [
+        "Queen Mary University of London, UK"
+      ],
+      "name": "György Fazekas"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "AudioCodex 把对数幅度自编码与对抗相位恢复解耦，用平均流单步解码与球面有界噪声学习 ∼ 10 Hz 连续隐变量，在严格因果与可流式条件下改善重建与下游生成的权衡，但因果约束与短时代理仍带来明确代价。",
+  "originalTitle": "AudioCodex: Streaming Autoencoders for Live Audio",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-406",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=17zWa0D3PASMKWIj0vNEj3yXiqagd_TTP&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "流式因果自编码器如何兼顾重建与可生成性",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_406.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "c9365ef88b65f38fae40540b4abcd9c7b0da55d404998845a6b8790b9dd6615f"
+}

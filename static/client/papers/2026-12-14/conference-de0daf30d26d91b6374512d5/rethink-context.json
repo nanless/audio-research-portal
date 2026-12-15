@@ -1,0 +1,44 @@
+{
+  "abstract": "Live music denoising for concerts, live houses, and other music performances has growing demand across music production, broadcasting, archiving, and audience-facing services, yet research in this area remains scarce and realistic data for training and benchmarking are lacking. To address these gaps, we collected clean music segments together with pure noise excerpts from real live performances. With the collected noise data, we produce noise tracks at multiple intensity levels to create controlled test conditions and benchmark a range of deep learning models. We then compared models trained with our live dataset against models trained only on more readily available but less representative data, such as filtered public noise samples and studio recordings, quantifying their performance differences on eliminating genuine live noise. To mitigate the practical difficulty of obtaining labeled live data, we introduce a semi-supervised training strategy that leverages additional unlabeled noisy live recordings and modifies pseudo-label tracks through targeted editing informed by class priors, yielding measurable gains in denoising quality. Experimental results demonstrate that models trained with authentic live material and the proposed semi-supervised refinement generalize better to real live recordings with different noise levels, underscoring the value of realistic data and tailored learning strategies for live music denoising.",
+  "abstractSha256": "497eab92f7ca5f9c219097a74f40b1a41592593732599d937a362d5bdffe4015",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "半监督学习",
+    "primaryTask": "音频修复",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "College of Computer Science and Artiﬁcial Intelligence, Fudan University, China"
+      ],
+      "name": "Penghao He"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science and Artiﬁcial Intelligence, Fudan University, China"
+      ],
+      "name": "Xiankexin Luo"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science and Artiﬁcial Intelligence, Fudan University, China",
+        "Shanghai Key Laboratory of Intelligent Information Processing, Fudan University, China"
+      ],
+      "name": "Wei Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对演唱会欢呼与掌声等加性干扰，本文以分离建模同时输出音乐与噪声两路，用真实采集与多强度合成基准证明真实数据必要性，并以重配对加清洁与噪声轨道编辑缓解类别先验失衡。",
+  "originalTitle": "Live Music Denoising with Authentic Live Data and Track-Editing-Guided Semi-Supervised Learning",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-424",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1yUPXBpkM3UfEyJf7hyJTzQ7uz-te4GFF&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "真实现场数据与轨道编辑半监督学习支撑的现场音乐去噪",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_424.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "49836987db39208732dc5f54abdf536fdc1e5be745b9a0d25e84cb4f81141a02"
+}

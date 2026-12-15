@@ -1,0 +1,49 @@
+{
+  "abstract": "This paper presents, to the best of our knowledge, the first study on detecting human-AI hybrid music tracks created by mixing human-produced and AI-generated stems. Building on recent work showing that AI music detectors can identify decoder-related artifacts in fully generated music, we investigate whether such artifacts remain detectable at the stem level after mixing. Using MUSDB18-HQ database in a two-stem vocal + accompaniment setting, we simulate hybrid mixtures by autoencoding individual stems with a neural codec. We compare two strategies combining AI-generated mix detection and source separation. A naive sequential pipeline, where source separation is followed by detection on separated sources, confirms that artifacts associated with an AI-generated stem are not reliably recovered by generic source separation systems. We therefore propose a parallel architecture in which source separation is only used to estimate source-relative energy within the mixture. We then train simple stem-specific binary classifiers that take as input the generated mix prediction together with the relative energy of the target stem on short audio chunks. Averaging chunk-level predictions yields encouraging track-level results, highlighting the potential of such approaches for detecting AI-generated stems in hybrid music.",
+  "abstractSha256": "171642c73e8db53102076e58ff9dd4285688771c987ed174c4d7b2cc42252737",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "时频分析",
+    "primaryTask": "音频深度伪造检测",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Deezer Research, Paris, France"
+      ],
+      "name": "François Rigaud"
+    },
+    {
+      "affiliations": [
+        "Deezer Research, Paris, France"
+      ],
+      "name": "Gabriel Meseguer Brocal"
+    },
+    {
+      "affiliations": [
+        "Deezer Research, Paris, France"
+      ],
+      "name": "Benjamin Martin"
+    },
+    {
+      "affiliations": [
+        "Deezer Research, Paris, France"
+      ],
+      "name": "Romain Hennequin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "整轨检测器无法区分混合生成，朴素先分离再检测因伪影扩散失效，并行融合混合分数与能量比显著改善但低能量人声仍有代价。",
+  "originalTitle": "Detection of AI-Generated Stems Within Hybrid Human-AI Music",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-327",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1Fp0KdCev1EqpgewdlSzheYkPuSMhtIKj&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "混合人声与伴奏中谁被生成：从整轨检测到分声部判别",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_327.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e834b302e625a702b09e52b594dce1c2d0c9b72a130e8408712ff8fb84ef9099"
+}

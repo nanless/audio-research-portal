@@ -1,0 +1,58 @@
+{
+  "abstract": "Controlling generative models without access to paired or disentangled data remains a fundamental challenge, particularly in domains where attributes such as style are inherently entangled with content. We introduce latent trace guidance, a general framework for controllable generation that operates by aligning a model’s internal representations with an external guidance signal expressed in a compatible latent space. Unlike conventional conditioning or activation steering, the proposed approach does not require explicit supervision or attribute labels, and allows guidance signals to originate from arbitrary sources, provided they can be mapped into the model’s representation space via an adapter. To isolate the core mechanism, we study a pure-form instantiation in the context of symbolic melodic harmonization, where guidance is derived directly from the model’s own latent representations and re-applied during generation. This setting enables a controlled comparison with activation steering across architectures and cross-style scenarios. Experimental results show that latent trace guidance consistently improves alignment with target stylistic characteristics and, in several cases, outperforms activation steering, particularly when counteracting strong model biases. These findings highlight latent-space alignment as a promising direction for controllable generation beyond explicitly supervised settings.",
+  "abstractSha256": "5b20d92960e88fda1df71a30624f5f0011450886ec38a141bb007554c882cc7f",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Adapter",
+    "primaryTask": "符号音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Music Technology and Acoustics, Hellenic Mediterranean University, Greece",
+        "Athena RC, Athens, Greece"
+      ],
+      "name": "Maximos Kaliakatsos-Papakostas"
+    },
+    {
+      "affiliations": [
+        "Department of Music Technology and Acoustics, Hellenic Mediterranean University, Greece"
+      ],
+      "name": "Dimos Makris"
+    },
+    {
+      "affiliations": [
+        "Department of Music Technology and Acoustics, Hellenic Mediterranean University, Greece",
+        "Athena RC, Athens, Greece"
+      ],
+      "name": "Konstantinos-Theodoros Tsamis"
+    },
+    {
+      "affiliations": [
+        "Department of Music Technology and Acoustics, Hellenic Mediterranean University, Greece",
+        "Athena RC, Athens, Greece"
+      ],
+      "name": "Konstantinos Soiledis"
+    },
+    {
+      "affiliations": [
+        "Athena RC, Athens, Greece"
+      ],
+      "name": "Vassilis Katsouros"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对同一旋律只有一种和声标注导致风格与内容纠缠的问题，本文用模型自身末层池化轨迹经特征调制回注生成，对比激活转向，在逐曲跨风格引导中以平均偏离降低为收益，以实例波动与结构保持的权衡为代价。",
+  "originalTitle": "Latent Trace Guidance for Generative Control Without Disentangled Data in Symbolic Melodic Harmonization",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-188",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1IMVMZj7N1HL1ezbbJRD28zNswYf2TMGc&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "无拆分数据时如何用潜在轨迹引导符号旋律配和声",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_188.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8546b381e1a60db73cb7bd7e100e44e6e32e9e6dbe562fec8d42eaca1116a954"
+}

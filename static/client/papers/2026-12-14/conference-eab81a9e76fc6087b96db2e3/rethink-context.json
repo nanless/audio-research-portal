@@ -1,0 +1,49 @@
+{
+  "abstract": "In this work, we propose an approach to music source separation that uses a generative diffusion model as a last-stage refinement on top of a deterministic separator, progressively enhancing the separated sources through iterative denoising. While the diffusion refinement yields measurable quality gains, it requires iterative steps at inference, increasing computational cost. To speed up the inference process, we apply consistency distillation, reducing inference to a single step while maintaining quality; with two or more steps, the distilled model even surpasses the diffusion-based approach. Crucially, our method is architecture-agnostic: we demonstrate state-of-the-art results when applied to both a custom U-Net-based separator on Slakh2100 and the state-of-the-art BS-RoFormer model on MUSDB18, showing that the refinement generalizes across backbone architectures. Sound examples are available at: https://consistency-separation.github.io/",
+  "abstractSha256": "4544d765610b8703701731efe5ffe850b7ea896deb25d977d399ff2ee2b7a2ee",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "一致性模型与少步蒸馏",
+    "primaryTask": "音乐源分离",
+    "rankBucket": "前50%",
+    "score": 7.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of California San Diego, USA"
+      ],
+      "name": "Tornike Karchkhadze"
+    },
+    {
+      "affiliations": [
+        "Bose Corporation, USA"
+      ],
+      "name": "Mohammad Rasool Izadi"
+    },
+    {
+      "affiliations": [
+        "Bose Corporation, USA"
+      ],
+      "name": "Shuo Zhang"
+    },
+    {
+      "affiliations": [
+        "University of California San Diego, USA"
+      ],
+      "name": "Shlomo Dubnov"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "确定性分离残留缺失与串音，冻结主干后以扩散迭代精修补回细节，再经一致性蒸馏压缩为单步推理，在 Slakh2100 与 MUSDB18 上同时提升客观重建指标并控制速度代价。",
+  "originalTitle": "Improving Music Source Separation with Diffusion and Consistency Refinement",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-146",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1V0dW8yV8Sr4FzwFrHmwV4ScJSaUlYV_j&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "扩散与一致性精修提升音乐分离",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_146.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d0ffdc0091af00c3ba893146c9d492bd39c45713e4bf4cd8d680aa999bf66011"
+}

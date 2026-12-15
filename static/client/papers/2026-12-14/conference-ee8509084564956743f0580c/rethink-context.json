@@ -1,0 +1,51 @@
+{
+  "abstract": "What is music style? Though often described using text labels such as \"swing,\" \"classical,\" or \"emotional,\" the real style remains implicit and hidden in concrete music examples. In this paper, we introduce a cross-modal framework that learns implicit music styles from raw audio and applies them to symbolic music generation. Inspired by BLIP-2, our model leverages a Querying Transformer (Q-Former) to extract style representations from a large, pre-trained audio language model (LM), and further applies them to condition a symbolic LM for generating piano arrangements. We adopt a two-stage training strategy: contrastive learning to align auditory style with symbolic expression, followed by generative modeling for music arrangement. Our model generates piano performances jointly conditioned on a lead sheet (content) and a reference audio example (style), enabling controllable and stylistically faithful arrangement. Experiments demonstrate the effectiveness of our approach in piano cover generation, style transfer, and audio-to-MIDI retrieval, achieving substantial improvements in style-aware alignment and music quality.",
+  "abstractSha256": "806f150301c1e14e8d12b3ccd670dc5ffcbc61ba5d49df785032d05fab941b20",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "符号音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Songscription",
+        "School of Computing, National University of Singapore"
+      ],
+      "name": "Jingwei Zhao"
+    },
+    {
+      "affiliations": [
+        "Mohamed bin Zayed University of Artiﬁcial Intelligence (MBZUAI)"
+      ],
+      "name": "Gus Xia"
+    },
+    {
+      "affiliations": [
+        "Mohamed bin Zayed University of Artiﬁcial Intelligence (MBZUAI)",
+        "Courant Institute, New York University"
+      ],
+      "name": "Ziyu Wang"
+    },
+    {
+      "affiliations": [
+        "School of Computing, National University of Singapore"
+      ],
+      "name": "Ye Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以冻结双语言模型加查询变换器瓶颈实现风格与内容解耦，封面与迁移评测显示风格连贯提升而分布内内容保持付出代价。",
+  "originalTitle": "Learning Music Style for Piano Arrangement Through Cross-Modal Bootstrapping",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-363",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1bdzeYv9paHB4lAZHOvQKCWOGHTXXPCnz&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "从音频实例学隐式风格再按主歌单编配钢琴",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_363.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "970aa0216c2d77945704ad4f1408dfd40466d7d23b22dc9cecb61d70fba37832"
+}

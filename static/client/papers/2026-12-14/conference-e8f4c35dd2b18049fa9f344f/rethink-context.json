@@ -1,0 +1,37 @@
+{
+  "abstract": "Physiological signals provide a direct view of how music affects the body, yet remain underexplored as a retrieval modality. Prior work largely maps such signals onto low-dimensional valence–arousal representations, which are subjective and limited as ground truth. We frame physiology-driven music retrieval as a cross-modal contrastive learning task, investigating whether stimulus identity can be recovered directly from electrocardiographic traces and respiration signals of 110 participants listening to 30 classical piano performances. Both physiological and acoustic modalities are summarised using distributional statistics with participant-wise normalisation. Analysis using Earth Mover’s Distance shows true stimulus–response pairs align more strongly than random pairings (88.7% vs 50%, p < 0.001), indicating that the response contains a track specific signature within participants. A contrastive model trained with InfoNCE generalises this across participants to achieve Recall@1 = 0.662, Recall@2 = 0.909, and MRR = 0.814 in a 9-way retrieval task (p < 0.005). Reverse (music-to-physiology) retrieval collapses to chance, indicating shared stimulus-specific responses rather than individual responses. Despite the music features inducing a modest influence, explaining 14.1% of the variance in the physiological response, the effect is consistent across individuals and is sufficient to support cross-modal retrieval directly using physiological queries.",
+  "abstractSha256": "cc1286bf4a1f77b670299364351eb19a6e737dfc83d2c65382f074855c6754ca",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "音乐检索",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "King’s College London"
+      ],
+      "name": "Ananth Venkatesh"
+    },
+    {
+      "affiliations": [
+        "King’s College London"
+      ],
+      "name": "Elaine Chew"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "生理响应含弱而一致的刺激签名，双编码器对比学习在 9 选 1 任务取得 Recall@1 为 0.662 ，反向检索失效且音乐仅解释 14.1% 方差。",
+  "originalTitle": "Physiology-Driven Music Retrieval Using Contrastive Learning",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-201",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1umLjtYZOaIS-uELVzvm70vzbMYnx13O3&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "生理信号直接检索音乐，对比学习跨越个体差异",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_201.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "324d774d2cef0f008e86c91a60a89115caf7de48a15e77d73de71f2fa0686bdf"
+}

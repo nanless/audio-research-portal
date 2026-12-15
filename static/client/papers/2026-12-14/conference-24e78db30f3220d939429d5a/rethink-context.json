@@ -1,0 +1,43 @@
+{
+  "abstract": "State-of-the-art (SOTA) Optical Music Recognition (OMR) models achieve low Symbol Error Rates (SER) on standard benchmarks, which consist almost exclusively of synthetic scores. Publicly available annotated datasets of handwritten historical manuscripts remain scarce, leaving the performance of current models on such sources understudied. We introduce the Debussy dataset, a corpus of 561 system-level and 101 full-page samples drawn from Claude Debussy's (1862–1918) autograph score manuscripts held at the French National Library, paired with MusicXML ground truth. The corpus spans 37 documents encompassing solo piano, double piano, and piano-voice layouts, and features handwriting-specific phenomena currently absent from synthetic benchmarks, such as erasures, idiosyncratic notations, and editorial annotations interleaved with musical content. Zero-shot evaluation of SOTA OMR models reveals near-total failure on this data with SER above 80%, exposing a large domain gap between training-distribution benchmarks and real-world historical sources. Fine-tuning experiments on our dataset reduce SER to 51–64%, confirming that even limited handwritten data can reduce this gap and offering a promising path toward more robust recognition of historical manuscripts.",
+  "abstractSha256": "eb3b3a37acf405b852a11be46ce6526400bd6538bd1e8f4c6e27582d38ea9d44",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Inria, ALMAnaCH, Paris, France"
+      ],
+      "name": "Hugo Scheithauer"
+    },
+    {
+      "affiliations": [
+        "Inria, ALMAnaCH, Paris, France"
+      ],
+      "name": "Thibault Clérice"
+    },
+    {
+      "affiliations": [
+        "EPITA Research Laboratory, Image Processing and Pattern Recognition, Paris, France"
+      ],
+      "name": "Gonzalo Romero-García"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "合成谱训练的识别模型在德彪西手稿上零样本近乎失效，符号错误率高于 80%，有限微调降至约 50% 但仍远未可用",
+  "originalTitle": "The Debussy Dataset: Evaluating Optical Music Recognition on Modern Staff Notation Manuscripts",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-72",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1TwO9-41OAibqrXDbezIROieVkzUn4MnV&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "德彪西手稿如何考验光学乐谱识别",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_72.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "4fc6a43def4554e033dbe93fc866a96aa6e97547820fe5d90a229f98dcb32c02"
+}

@@ -1,0 +1,43 @@
+{
+  "abstract": "Existing reference-free methods for evaluating music perceptual quality alleviate the need for paired noisy-clean data, but they still rely on a background set, which is used to compute aggregated statistics of clean audio samples. In this work, we propose a novel approach that eliminates this requirement, achieving background-set-free and reference-free quality estimation using only a pre-trained Flow Matching backbone. We demonstrate that unconditional Flow Matching inversion via simple Euler integration is sufficient to detect various artificial distortions and accurately rank music generation models against human perceptual judgments. We introduce InvFlowFD, which performs flow inversion and compares a group of inverted samples to the prior distribution. We evaluate our method against prior work, quantitatively and with a thorough human study. Results suggest that InvFlowFD is highly correlated with human perception of sound distortions, as well as generative models' quality, while being more flexible and less restrictive than existing metrics.",
+  "abstractSha256": "0850817b9b8db655304cf525bce2873608ddb46b51084820fc797a63473e1bde",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "音频质量评估",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, The Hebrew University of Jerusalem, Israel"
+      ],
+      "name": "Alon Ziv"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, The Hebrew University of Jerusalem, Israel"
+      ],
+      "name": "Harel Pogoda"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, The Hebrew University of Jerusalem, Israel"
+      ],
+      "name": "Yossi Adi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对背景集合选择带来评价偏置的问题， InvFlowFD 以冻结流匹配骨干的无条件反演加固定先验距离替代背景统计，在局部时序破坏上与人工判断达到 0.73 的相关，而代价是仍需成组样本与高斯假设且依赖骨干训练分布。",
+  "originalTitle": "InvFlowFD: Reference-Free and Background-Set-Free Perceptual Music Quality Metric with Flow Matching Inversion",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-552",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1i46MlajIxs9kUdjraZaI1Aaw09FPonui&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "无需背景集合的音乐感知质量度量：流匹配反演如何充当固定标尺",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_552.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d5422d34d410ba07642ca49093bb1ff618d23767114463c8b19a9694f0e1eb84"
+}

@@ -1,0 +1,44 @@
+{
+  "abstract": "The difficulty of a musical score depends partly on the instrument on which a musician plays it. Estimating the instrumental difficulty of scores aims at understanding and modelling the challenges that musicians face when learning or performing music. Instrumental difficulty labels are not universal: For a given instrument, the same musical excerpt may be assigned different grades depending on grading traditions and pedagogical systems. Do these system have different ways of assessing difficulty? We introduce CCE-ID, a cross-cultural dataset on instrument difficulty in different pedagogical systems. The dataset contains 336 short score excerpts of Western music, with images and encodings, for eight woodwind and string instruments (flute, oboe, clarinet, bassoon, violin, viola, cello, and double bass) from 23 public-domain pedagogical methods published between 1787 and 1951. The excerpts are annotated by 104 teachers according to their perception of the instrumental difficulty. The dataset enables within-system and cross-system difficulty estimation and initial steps towards modelling instrumental difficulty. We present the dataset and analyse agreement patterns across annotators, instruments, and pedagogical systems, and evaluate baseline models linking symbolic score features to perceived difficulty.",
+  "abstractSha256": "0a31f599267b79b27ec0dea9bf3ea9aa0f21751ccda33562a9fa7ddee8b65083",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.6
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Univ. Lille, CNRS, Centrale Lille, UMR 9189 CRIStAL, France"
+      ],
+      "name": "Rui Yang"
+    },
+    {
+      "affiliations": [
+        "Univ. Lille, CNRS, Centrale Lille, UMR 9189 CRIStAL, France"
+      ],
+      "name": "Mathieu Giraud"
+    },
+    {
+      "affiliations": [
+        "Univ. Lille, CNRS, Centrale Lille, UMR 9189 CRIStAL, France",
+        "Université de Picardie Jules Verne, MIS, UR 4290, F-80000 Amiens, France"
+      ],
+      "name": "Florence Levé"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以 336 个谱例与 104 位教师共识解释跨体系难度排序的一致与偏置，说明简单符号特征能复现多少感知难度及其代价。",
+  "originalTitle": "A Cross-Cultural Dataset of Instrumental Difficulty for Woodwinds and Strings",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-322",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=19nre_NlDbJLv5NC02BvU3Aen8Vv-_JwH&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "木管与弦乐器乐难度为何难以通用",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_322.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "8b7acbb8a142534a23d56b02526d862204da27e14cd3e419e7a32414661d58a0"
+}

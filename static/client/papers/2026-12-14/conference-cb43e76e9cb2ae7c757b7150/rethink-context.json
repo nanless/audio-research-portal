@@ -1,0 +1,38 @@
+{
+  "abstract": "Most Music Source Separation (MSS) models do not generalize well to live music recordings because they are trained on studio recordings alone, disregarding the venue acoustics, the speaker system's response and audience noise. We propose to bridge this gap by providing and training a model on two novel datasets. First, we present CrowdioSet: a noise dataset comprising 4800 real ambience tracks from Freesound and synthetic sing-alongs for the vocals in MUSDB18 and MOISESDB datasets, generated from zero-shot singing voice conversions. CrowdioSet enables effective audio denoising for live recordings, resulting in superior separation both in objective and subjective evaluations. Second, we introduce PaRIRset, a stereo impulse response dataset captured across 40 professional concert venues using a microphone array. Our results show that adding PaRIRset RIRs increases the performance of a MSS model compared to using real RIRs from Speech Enhancement tasks alone. We make the examples, code, model weights, PaRIRset, and CrowdioSet freely available to the public.",
+  "abstractSha256": "bd8db80ccab5d573eb0d739044ba37a60d8a881474dbdc9b48303ce3c4b2438b",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音乐源分离",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain",
+        "Eurecat, Centre Tecnològic de Catalunya, Barcelona, Spain"
+      ],
+      "name": "Enric Gusó"
+    },
+    {
+      "affiliations": [
+        "Music Technology Group, Universitat Pompeu Fabra, Barcelona, Spain"
+      ],
+      "name": "Xavier Serra"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "录音室训练的分离模型在观众侧现场因厅堂混响与人群噪声失效，本文以真实噪声库与 40 家音乐厅实测脉冲响应增强 SCNet 训练，人工听测显著占优且干净集几乎无损，代价是合成跟唱仍难分离且噪声加混响联合训练更需调参。",
+  "originalTitle": "CrowdioSet and PaRIRset: Two Datasets Towards Live Music Source Separation",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-51",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1_nx1zzTOlhAyY7ew7o1wATDWW5YQtsab&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "现场音乐分离中观众噪声与音乐厅混响的建模与代价",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_51.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "d8215b05210530ccdf1642c5ab8f789d16ed8b14c3711f59306338091a295de6"
+}

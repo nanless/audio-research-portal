@@ -1,0 +1,44 @@
+{
+  "abstract": "A music inpainting technique combining similarity matching and a diffusion-based generative model is proposed to replace large segments of audio recordings with suitable alternatives. The proposed hybrid method, Similarity-Guided Diffusion Posterior Sampling (SimDPS), retrieves candidate replacement segments from the wider signal based on contextual similarity and uses them to guide the diffusion process toward coherent reconstructions. Being model-agnostic, the framework is compatible with any pre-trained diffusion model operating in either the waveform or latent domain. Objective evaluations demonstrate that SimDPS outperforms widely adopted RePaint and DPS methods across acoustic features and neural-embedding distance metrics. Subjective evaluations on multi-genre music datasets confirm that SimDPS enhances perceptual plausibility compared to previous diffusion-based methods and demonstrates robustness to poorly matched similarity candidates. These findings pave the way for improved music restoration and context-aware audio editing.",
+  "abstractSha256": "e7b7ea0ef6744467ff96b4ceec45b30847a13260c4c74d2ac9a1c4110056d74a",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "检索增强",
+    "primaryTask": "音频补全与局部重绘",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Acoustic Lab, Dept. Information and Communications Engineering, Aalto University, Finland",
+        "Acoustics and Audio Group, University of Edinburgh, United Kingdom"
+      ],
+      "name": "Sean Turland"
+    },
+    {
+      "affiliations": [
+        "Acoustic Lab, Dept. Information and Communications Engineering, Aalto University, Finland"
+      ],
+      "name": "Eloi Moliner"
+    },
+    {
+      "affiliations": [
+        "Acoustic Lab, Dept. Information and Communications Engineering, Aalto University, Finland"
+      ],
+      "name": "Vesa Välimäki"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "长缺口需兼顾结构重复与生成适应，SimDPS 以检索辅助引导冻结扩散先验，在通用音乐客观指标与两类主观听测中提升可信度，但收益依赖匹配质量且对引导强度敏感。",
+  "originalTitle": "Music Inpainting with Similarity-Guided Latent Diffusion",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-527",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1SRkpEA_lYYi_cyZVC1XcnZGH0EKMsU96&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "相似性检索如何引导扩散模型补全长音乐缺口",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_527.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "3458c2dc15379aa78f8116e748588ef5b9d49ab24df5b937c31e9ad714807a39"
+}

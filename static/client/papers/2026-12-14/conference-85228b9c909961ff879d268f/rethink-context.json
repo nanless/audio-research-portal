@@ -1,0 +1,50 @@
+{
+  "abstract": "Playing technique is crucial for expressive violin performance, yet few violin technique detection models exist. Current systems mainly rely on note-level pipelines that first estimate note boundaries and then classify techniques. This is especially problematic for bowed string instruments such as the violin, where soft onsets and continuous bow-string interaction render note segmentation unreliable. Here, we propose VioTech, a frame-level violin technique detection framework that predicts techniques directly at 10 ms resolution without explicit note segmentation. To handle the large temporal-scale variation among techniques, VioTech combines a frozen MERT encoder with a multi-scale Mixture-of-Experts (MoE) architecture and task-specific routing for tonal, articulation, and legato-related predictions. We also introduce VioTech120, the first manually annotated dataset of violin playing techniques constructed from real solo performance recordings, as well as an accompanying note-labeling user interface. Results demonstrate that VioTech achieved consistent improvements over prior methods and significantly enhanced cross-dataset generalization, establishing a new state-of-the-art in violin technique-aware transcription.",
+  "abstractSha256": "ea6865f30592072362516b929a6bbf712687492469005eb3db2a2dcd5f2eff2e",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "混合专家模型",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 6.8
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute of Information Science, Academia Sinica, Taipei, Taiwan",
+        "Original Content Center, Gamania Inc., Taipei, Taiwan"
+      ],
+      "name": "Ting-Kang Wang"
+    },
+    {
+      "affiliations": [
+        "Sony Computer Science Laboratories, Inc., Tokyo, Japan"
+      ],
+      "name": "Vincent K.M. Cheung"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University, Taipei, Taiwan"
+      ],
+      "name": "Nan-Tien Lai"
+    },
+    {
+      "affiliations": [
+        "Institute of Information Science, Academia Sinica, Taipei, Taiwan"
+      ],
+      "name": "Li Su"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对音符分割不可靠与技巧时间尺度冲突，VioTech 以冻结声学表征加多尺度混合专家实现 10 ms 帧级预测，在 RWC 上以宏准确率 90.49% 领先既有方法，代价是换弓长时建模下降且最优专家数随数据漂移。",
+  "originalTitle": "VioTech: Frame-Level Violin Playing Technique Detection with Multi-Scale Mixture-of-Experts",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-494",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1PMkSRII31Myfygu8TQZqULffp_rsZB7P&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "帧级小提琴技巧检测的多尺度混合专家建模",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_494.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "e106b277bf45fd311499be200d09819b01577e4b8c1970cbce67b7e59ea37667"
+}

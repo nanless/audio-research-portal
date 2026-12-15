@@ -1,0 +1,49 @@
+{
+  "abstract": "This paper investigates expressive timing in solo flute performances of early 20th-century repertoire through curated data, audio-to-audio alignment, and pattern-level analysis. We introduce a corpus of 23 performances each of Debussy’s Syrinx and Varèse’s Density 21.5, enabling the study of timing in flexible metronomic contexts. A subset of recordings is manually annotated at the onset level and used as a reference to propagate annotations to the remaining performances via a multi-reference audio-to-audio alignment framework. We extend existing late-fusion strategies to onset-level transfer and introduce a soft weighting scheme based on triple-alignment consistency, replacing hard reference selection with a continuous reliability measure. This improves the stability of onset estimates across heterogeneous interpretations. We further propose a pattern-level framework for expressive timing that extends beyond beat-based representations, enabling systematic comparison of duration and timing fluctuations in both cell- and phrase-level patterns. This allows us to investigate whether performers realise these patterns consistently or variably across different levels of musical organisation. Overall, the proposed pipeline supports the alignment, propagation, and analysis of expressive timing in repertoires with flexible metronomic structure.",
+  "abstractSha256": "0c7d3ebd4973695d8aa89516b02071b0d2ff208d85cc602010bb74af1f755845",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型融合",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.5
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Univ. Lille, CNRS, Centrale Lille, UMR 9189 CRIStAL, F-59000 Lille, France"
+      ],
+      "name": "Patrice Thibaud"
+    },
+    {
+      "affiliations": [
+        "Univ. Bordeaux, CNRS, Bordeaux INP, LaBRI, F-33400 Talence France"
+      ],
+      "name": "Louis Bigo"
+    },
+    {
+      "affiliations": [
+        "Univ. Lille, CNRS, Centrale Lille, UMR 9189 CRIStAL, F-59000 Lille, France"
+      ],
+      "name": "Mathieu Giraud"
+    },
+    {
+      "affiliations": [
+        "Univ. Lille, CNRS, Centrale Lille, UMR 9189 CRIStAL, F-59000 Lille, France"
+      ],
+      "name": "Yann Teytaut"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以三重一致性软加权把少量人工起始点传递到 46 个弹性节拍录音，再用时长与波动揭示 Syrinx 强组织与 Density 21.5 弱组织的对照，代价是经验锐度参数与随版本平方增长的循环计算。",
+  "originalTitle": "Soft Late-Fusion Alignment and Pattern-Based Performance Analysis of Early 20th-Century Solo Flute Music",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-279",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=132S-CbH5H8fs9xZcREh1-zXpxjvvH8ZM&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "弹性节拍下长笛表情时间的软融合对齐与模式分析",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_279.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "71f124eef69ac0f8b875575f03786c6229688b67e5143b46b7874642ef27f020"
+}

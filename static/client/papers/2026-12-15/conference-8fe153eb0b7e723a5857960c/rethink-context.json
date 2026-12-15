@@ -1,0 +1,55 @@
+{
+  "abstract": "DJ mixing requires coordinating multiple musical attributes, yet existing approaches in music information retrieval lack a unified framework for modeling these factors. In this work, we propose MixWeaver, an interpretable framework for automatic DJ transition that captures key aspects of transition quality, including musical structure and alignment, stem-wise coordination, transition timing, and perceptual consistency. We formulate DJ transition as an optimization problem over stem-wise gain functions, enabling a principled representation of how musical elements are exchanged between two tracks over time. Our method constructs a candidate space by combining stem-specific transition templates and musically aligned windows for four stems, and evaluates each candidate using an interpretable objective based on stem-overlap control, gain smoothness, and total energy stability. A genetic algorithm is used to search this large combinatorial space efficiently. Experiments on more than 2,000 transition pairs show that the full system consistently outperforms candidate-space and scoring ablations in objective evaluation, and a subjective listening study further shows preference over a rule-based baseline. These results highlight the value of interpretable stem-aware design for automatic DJ transition generation.",
+  "abstractSha256": "3a3ffa54d20ea283aae9d56b7e39f32c1c6cf0fea99dcc828ba8bb5d3ab037e6",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "进化优化",
+    "primaryTask": "音乐混音",
+    "rankBucket": "前50%",
+    "score": 6.7
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of California San Diego, United States"
+      ],
+      "name": "Xuran Zhou"
+    },
+    {
+      "affiliations": [
+        "University of California San Diego, United States"
+      ],
+      "name": "Xunyi Jiang"
+    },
+    {
+      "affiliations": [
+        "University of California San Diego, United States"
+      ],
+      "name": "Churan Zhi"
+    },
+    {
+      "affiliations": [
+        "University of California San Diego, United States"
+      ],
+      "name": "Junda Wu"
+    },
+    {
+      "affiliations": [
+        "University of California San Diego, United States"
+      ],
+      "name": "Julian McAuley"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "MixWeaver 把 DJ 过渡建模为四分轨增益轨迹在共享重叠区内的离散组合优化，用重叠控制与平滑及能量稳定的可解释评分加遗传搜索寻优，在 2,000 对上以 87.5% 按对胜率与 -0.38 分超过受限候选并在盲听中获偏好，代价是完整搜索耗时最长且响度连续性未胜出。",
+  "originalTitle": "MixWeaver: Stem-Aware Automatic DJ Transition Generation via Structured Discrete Optimization",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-428",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1AaciRYgY_9G7UyVaKr_Uq5cZ4sxyxWHH&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "分轨错峰交接的自动 DJ 过渡优化",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_428.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "700ec991fbfbd3b73e84d46915af0dc16b3763b7d7f5a143e377cd4d4474cb22"
+}

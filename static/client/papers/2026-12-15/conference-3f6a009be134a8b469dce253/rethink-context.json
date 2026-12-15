@@ -1,0 +1,43 @@
+{
+  "abstract": "We present a framework for interactive music transcription (IMT) that enables users to efficiently correct outputs of automatic music transcription (AMT) methods. While existing IMT systems typically use physical time (PT) representations (measured in seconds), which can precisely describe note timings, metrical time (MT) representations (measured in fractions of a beat) are more suitable for score typesetting and can reduce the user’s cognitive cost in understanding musical structure. To enable corrections in MT-based note sequences (MTNSs) derived from PT-based note sequences (PTNSs) produced by AMT methods, and to support coherent and flexible operations across both time domains, we propose data structures consisting of beat annotations, a MTNS, and a PTNS. Moreover, to facilitate user interaction, we develop three core processing methods: rhythm quantization (PTNS to MTNS), onset/offset time alignment (MTNS to PTNS), and candidate generation for note corrections. These methods are formulated within a unified generative model that incorporates statistical knowledge of musical scores and performances. Taking singing transcription as a concrete example, we implemented an IMT system based on the proposed framework, and experimentally examined its potential in improving the human correction process.",
+  "abstractSha256": "00d180511a105927f2dea0a20c2b365208054f8d7781b6c7dc932eb91ca33106",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "生成模型",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Kyushu University, Japan"
+      ],
+      "name": "Yu Sugimoto"
+    },
+    {
+      "affiliations": [
+        "NTT, Inc., Japan"
+      ],
+      "name": "Ryo Nishikimi"
+    },
+    {
+      "affiliations": [
+        "Kyushu University, Japan"
+      ],
+      "name": "Eita Nakamura"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对秒级精确性与拍谱可读性难以兼得的问题，本文以拍标注衔接物理与拍时间音符序列并用统一生成模型支撑量化、对齐与候选生成，在 108 首测试上将起始时间错误率降至 18.82% 但结束与音高仍需人工，候选与用户增益有限且差异无统计显著性",
+  "originalTitle": "Dual-Time Representation Framework for Interactive Music Transcription",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-7",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=15xFj8Ci_lieC_IFMyIrpIi70YFwqj1Xs&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "双时间表示如何支撑交互式歌唱转录的校正",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_7.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "0b4b877b9c4df911db35ad19436dfce217714fabe4a59dc7daf21dc12c9ef391"
+}

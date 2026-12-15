@@ -1,0 +1,62 @@
+{
+  "abstract": "Traditional vocal coaching centers on vocal demonstration, yet voice mismatch between coach and student has long constrained its pedagogical effectiveness. Recent advances in generative AI (GenAI) make it feasible to generate personalized demonstrations in the student's own voice, potentially narrowing this gap. However, it remains unexplored how such demonstrations can be integrated into real-world coaching practice to augment human coaching. In this paper, we present the first controlled real-world study of GenAI-assisted vocal coaching, a new form of coaching in which AI demos in the student's own voice serve as the only source of vocal demonstration while the human coach provides verbal and interpretive guidance. We evaluate the feasibility of this approach with 22 student singers, comparing single-session GenAI-assisted coaching with traditional human coaching under blind expert assessment. The results show that the GenAI-assisted group achieved immediate technical and perceptual gains comparable to expert human coaching. Student and coach feedback further revealed a shift in coaching dynamics, with students gaining greater autonomy, despite an imperfect connection to the cloned voice. These findings provide the first empirical evidence that GenAI-assisted coaching can augment, rather than replace, human coaching in vocal pedagogy, and we derive design implications for future MIR systems supporting GenAI-assisted vocal coaching.",
+  "abstractSha256": "4c7b985ae102825646587b7147debf687617a28c0bdda9b9af3b72eda5b499a1",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "主观评测",
+    "primaryTask": "歌唱生成",
+    "rankBucket": "前50%",
+    "score": 6.4
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computing, National University of Singapore, Singapore",
+        "School of Computer Science, Carnegie Mellon University, Pittsburgh, United States"
+      ],
+      "name": "Tianyu Gao"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, Carnegie Mellon University, Pittsburgh, United States"
+      ],
+      "name": "Shuqi Dai"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, Carnegie Mellon University, Pittsburgh, United States"
+      ],
+      "name": "Roger B. Dannenberg"
+    },
+    {
+      "affiliations": [
+        "School of Computing, National University of Singapore, Singapore"
+      ],
+      "name": "Zhiyong Huang"
+    },
+    {
+      "affiliations": [
+        "School of Computing, National University of Singapore, Singapore"
+      ],
+      "name": "Jin Song Dong"
+    },
+    {
+      "affiliations": [
+        "School of Music, Carnegie Mellon University, Pittsburgh, United States"
+      ],
+      "name": "Jocelyn Dueck"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "声音错配让教师示范难以直接模仿，双管线课前生成学生自己声音的示范并以单次对照验证，两组错误率下降与听感多数投票改进相当，但课中愉悦投入偏低且克隆连接仅 2.64 分，结论限于即时分曲目可行性。",
+  "originalTitle": "Learning to Sing with Your Own Voice: Designing and Evaluating Generative AI-Assisted Vocal Coaching",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-26",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1SCs2-vG4yUiwYobgGE3qBVHJ_8tVK8N-&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "用自己的声音学唱歌：生成式人工智能辅助声乐指导的可行性",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_26.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "9c328f0ef004e04d654aa627a7263ea81405ebfb2f84208ae1d05f7464d08b72"
+}

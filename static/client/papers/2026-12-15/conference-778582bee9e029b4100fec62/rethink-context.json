@@ -1,0 +1,49 @@
+{
+  "abstract": "Audio effects (Fx) representation learning plays a key role in intelligent music production, including automatic mixing and Fx style transfer. Existing methods typically rely on dry or nearly dry references for effect modeling, yet truly unprocessed audio is rarely available in practice, as real recordings inevitably reflect the microphone, room acoustics, and preceding signal processing. Instead of pursuing absolute effect encodings, we argue that the relative effect distance between audio signals is more meaningful for real-world music production. Motivated by this, we propose RelFx, a contrastive learning framework that learns relative effect transformations from general audio collections without requiring dry references during representation training. Our approach uses a dual-branch Siamese encoder equipped with cross-attention and differential gating fusion to infer the shared effect transformation from a reference clip and an effect-processed, content-related clip. We further propose an antisymmetric fusion variant for bidirectional effect encoding, such that swapping the input order directly produces a nearly sign-reversed embedding, a property not explored in earlier work. Moreover, our dry-reference-free formulation eliminates the reliance on dry multitrack datasets and enables training on effect-bearing audio. Experiments on Fx style transfer demonstrate state-of-the-art performance under the standard Fx-Encoder++ MUSDB18 evaluation protocol, consistently outperforming existing approaches across all four instrument categories.",
+  "abstractSha256": "d68deceefe291ea6b5d68f7f2f06acb0e4919064cd08118567bbcc0f4f50225b",
+  "abstractStatus": "available",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "音乐后期制作",
+    "rankBucket": "前50%",
+    "score": 7.0
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Galaxy Audio Effect Team, Tencent Music Entertainment"
+      ],
+      "name": "Xinlu Liu"
+    },
+    {
+      "affiliations": [
+        "Galaxy Audio Effect Team, Tencent Music Entertainment"
+      ],
+      "name": "Huibin Lin"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Weixing Wei"
+    },
+    {
+      "affiliations": [
+        "Galaxy Audio Effect Team, Tencent Music Entertainment"
+      ],
+      "name": "Zhenhai Yan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以有序对相对距离替代干声绝对编码，双分支对比学习在四类风格迁移上占优，检索与迁移背离揭示单一指标不足。",
+  "originalTitle": "Beyond Dry References: Learning Relative Audio Effects Representations via Contrastive Distance Learning",
+  "paperId": "conference:ismir:2026:conference-paper-id:ismir2026-318",
+  "pdfUrl": "https://drive.usercontent.google.com/download?id=1YY96l19gr1lTSvo-IA71xxMp2SY5ZeQ6&export=download",
+  "publicUrlAvailability": "available",
+  "readerTitle": "超越干声参考的相对效果表示学习",
+  "recordUrl": "https://ismir2026program.ismir.net/poster_318.html",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383",
+  "sourceKind": "conference",
+  "sourceSha256": "6f9bbeac867fc90564e31c242b9be259993d3e8c6035180a29dcdd0e5a48547e"
+}
