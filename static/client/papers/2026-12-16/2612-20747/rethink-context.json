@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.20747v1",
+  "abstract": "This work presents our submission to the Real-TSE challenge. To push the target speaker extraction (TSE) performance on far-field conversational recordings, we focus on curriculum training and data pre-processing rather than model architecture tuning. Starting from fully-overlapped synthetic mixtures, we progressively adapt the model to simulated conversations, simulated far-field mixtures created from real single-talker segments, and finally real far-field mixtures using synchronized and enhanced close-talk pseudo-targets. Our results show strong performance on the Real-T DEV data, which was confirmed by our system achieving first place in Track 2. Finally, we analyze metric robustness and show that two of the four evaluation metrics can be substantially inflated by adversarial optimization while leaving the remaining metrics nearly unchanged.",
+  "abstractSha256": "f9cc24e62d0b128fa316e8ec5075643ded034f4d389d33b3b819dd6ce099810f",
+  "arxivId": "2612.20747",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.20747v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "课程学习",
+    "primaryTask": "目标说话人提取",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.target-speaker",
+          "label": "目标说话人提取"
+        },
+        {
+          "facet": "method",
+          "id": "method.curriculum",
+          "label": "课程学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.augmentation",
+          "label": "数据增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "课程学习",
+      "primaryMethodId": "method.curriculum",
+      "primaryTask": "目标说话人提取",
+      "primaryTaskId": "task.target-speaker",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Mitsubishi Electric Research Laboratories, Cambridge, USA"
+      ],
+      "name": "Dominik Klement"
+    },
+    {
+      "affiliations": [
+        "Mitsubishi Electric Research Laboratories, Cambridge, USA"
+      ],
+      "name": "Yoshiki Masuyama"
+    },
+    {
+      "affiliations": [
+        "Mitsubishi Electric Research Laboratories, Cambridge, USA"
+      ],
+      "name": "Christoph Boeddeker"
+    },
+    {
+      "affiliations": [
+        "Mitsubishi Electric Corporation, Kanagawa, Japan"
+      ],
+      "name": "Kohei Saijo"
+    },
+    {
+      "affiliations": [
+        "Mitsubishi Electric Research Laboratories, Cambridge, USA"
+      ],
+      "name": "Julius Richter"
+    },
+    {
+      "affiliations": [
+        "Mitsubishi Electric Research Laboratories, Cambridge, USA"
+      ],
+      "name": "Gordon Wichern"
+    },
+    {
+      "affiliations": [
+        "Mitsubishi Electric Research Laboratories, Cambridge, USA"
+      ],
+      "name": "Jonathan Le Roux"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以四阶段课程与近讲投影伪目标替代架构调优，在真实开发集把 TER 从 0.70 降至 0.37 并获 Track 2 第一，但两项指标可被对抗优化推高且部署成本未披露。",
+  "originalTitle": "Better Data Is the Key to Winning the Real-TSE Challenge",
+  "pdfUrl": "https://arxiv.org/pdf/2612.20747v1.pdf",
+  "readerTitle": "更好的数据是赢得真实目标说话人提取挑战的关键",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

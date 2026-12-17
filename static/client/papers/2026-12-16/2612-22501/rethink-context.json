@@ -1,0 +1,111 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.22501v1",
+  "abstract": "Recent spatial audio-language models have begun to address dynamic scenes, yet grounding language in source-level spatial structure remains difficult when multiple sources move and overlap over time. Existing datasets provide limited support for reasoning over binaural scenes with source-level trajectories over azimuth, elevation, and distance, together with concurrently moving sources. Moreover, latent scene features leave source correspondence implicit, whereas relying only on explicit predictions can discard complementary acoustic evidence. To address these limitations, we introduce BinaSpace, a rendered dataset of 333K binaural clips with source-level annotations across ten motion patterns and 610K question-answer pairs spanning single- and two-source scenes. We further propose SpaceSlot, which establishes source correspondence through competitive temporal slots and provides the language model with aligned latent evidence and explicit source predictions. SpaceSlot achieves DoA errors of 9.88 and 28.55 in single- and two-source settings, respectively, and reaches 82.25% accuracy on BinaSpace-QA, while showing competitive transfer on STAR-Bench and improved performance on small real-recording probes after lightweight calibration.",
+  "abstractSha256": "4819aff30e93ac4a3fefed0c362848b588af2e7969216811df1bacfa5c367fc7",
+  "arxivId": "2612.22501",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.22501v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-question-answering",
+          "label": "音频问答"
+        },
+        {
+          "facet": "task",
+          "id": "task.localization",
+          "label": "声源定位"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "音频问答",
+      "primaryTaskId": "task.audio-question-answering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China"
+      ],
+      "name": "Xiang Lin"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China",
+        "Southeast Academy of Information Technology, Beijing Institute of Technology, Putian, China"
+      ],
+      "name": "Chong Feng"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China"
+      ],
+      "name": "Jiu Sha"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China"
+      ],
+      "name": "Ge Shi"
+    },
+    {
+      "affiliations": [
+        "School of Mechanical Engineering and Automation, Fuzhou University, Fuzhou, China"
+      ],
+      "name": "Hang Lin"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China"
+      ],
+      "name": "Chunji Lv"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China"
+      ],
+      "name": "Jiawei Chen"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China"
+      ],
+      "name": "Shuanghong Huang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China"
+      ],
+      "name": "Yanghao Zhou"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对双源重叠移动下声源对应隐含的难题，SpaceSlot 以竞争性时域槽位绑定隐证据与显式预测，在 BinaSpace 问答上达到 82.25% 微平均准确率，代价是双源波达方向误差仍达 28.55° 且结论依赖受控渲染与小规模真实校准。",
+  "originalTitle": "SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes",
+  "pdfUrl": "https://arxiv.org/pdf/2612.22501v1.pdf",
+  "readerTitle": "声源槽位如何组织动态双耳场景的感知与语言推理",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

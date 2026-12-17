@@ -1,0 +1,93 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.21810v1",
+  "abstract": "Large Audio Language Models (LALMs) are increasingly applied in affective and conversational AI, yet their ability to align with human empathetic judgments in spoken dialogue remains poorly understood. We introduce BAEmpEval, a multimodal evaluation framework for analyzing empathetic response judgment in instruction-following LALMs under subjective conversational settings. The framework contains 5,436 dialogue pairs collected from three speech sources, where models evaluate listener responses across six fine-grained dimensions spanning both vocal perception (Vocal Warmth, Perceived Genuineness, Prosodic Attunement) and conversational response strategies (Exploration, Interpretation, Emotional Reaction). Experiments reveal a challenging setting: experiments across recent LALMs reveal uneven alignment with human relational judgments across empathy dimensions and speech conditions. Our findings suggest that empathetic response judgment remains a challenging multidimensional perceptual task for current LALMs and highlight the importance of evaluation frameworks that account for subjective relational variability. We release benchmark annotations, source identifiers, and evaluation code to support future research in human-centric AI.",
+  "abstractSha256": "85997051cdcdb96ef319840b48f8ea0f94d756718350e4910ae27dcc26ef58a6",
+  "arxivId": "2612.21810",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.21810v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.emotion-recognition",
+          "label": "语音情感识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "语音情感识别",
+      "primaryTaskId": "task.emotion-recognition",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "NLP"
+      ],
+      "name": "Jingxi Liang"
+    },
+    {
+      "affiliations": [
+        "NLP"
+      ],
+      "name": "Pengze Guo"
+    },
+    {
+      "affiliations": [
+        "NLP",
+        "CT Lab, Department of Artificial Intelligence, University of Macau"
+      ],
+      "name": "Zhiwen Xie"
+    },
+    {
+      "affiliations": [
+        "NLP"
+      ],
+      "name": "Qifeng Wang"
+    },
+    {
+      "affiliations": [
+        "School of Data Science and Information Engineering, Guizhou Minzu University, Guizhou, China"
+      ],
+      "name": "Yujia Huo"
+    },
+    {
+      "affiliations": [
+        "NLP"
+      ],
+      "name": "Derek F. Wong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以 5,436 个三源对话与 1,007 个金标注为证据，说明六维声音与策略判断的流程、主观分歧与模型对齐代价。",
+  "originalTitle": "BAEmpEval: A Framework for Probing Large Audio Language Models on Multidimensional Empathetic Response Assessment",
+  "pdfUrl": "https://arxiv.org/pdf/2612.21810v1.pdf",
+  "readerTitle": "多维共情倾听判断为何难以用整体分概括",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

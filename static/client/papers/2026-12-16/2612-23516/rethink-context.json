@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.23516v1",
+  "abstract": "Can an individual's internal state be inferred in the absence of direct observation? This question is increasingly critical in multimodal interaction settings where privacy constraints, occlusion, or sensor failure render self-centric sensing unreliable or unavailable. In this paper, we introduce a novel task formulation for multimodal interaction analysis, termed human-as-a-sensor, in which the state of a target individual is inferred exclusively from the multimodal behavior of their teammates. We investigate this problem in the context of group collaboration, focusing on the estimation of individual engagement and emergent leadership. To address the inherent challenges of this setting, we propose a Latent Group State Model (LGSM), a structured framework that first encodes teammates' multimodal signals into a shared latent representation capturing group interaction dynamics, and subsequently performs target-conditioned inference. We evaluate the proposed formulation and model on a multimodal dataset of three-person teams. Our results demonstrate that LGSM significantly outperforms conventional machine learning, deep learning, and vision-language model baselines in the others-only setting. Analyses indicate that performance gains are most pronounced in interaction-dense segments, that multimodal fusion plays a critical role in improvements. Rather than substituting direct sensing, the proposed formulation offers a complementary paradigm for privacy-aware and robust multimodal interaction analysis in scenarios where direct observation is infeasible or intentionally restricted.",
+  "abstractSha256": "89683dc17d96ed3d611d6c508e1e9e952afcdfd75c92a764374d6e96f7c03bd3",
+  "arxivId": "2612.23516",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.23516v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-attributes",
+          "label": "语音属性识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "语音属性识别",
+      "primaryTaskId": "task.speech-attributes",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Honda Research Institute, San Jose, CA, USA"
+      ],
+      "name": "Zhaobo Zheng"
+    },
+    {
+      "affiliations": [
+        "Rutgers University, New Brunswick, NJ, USA"
+      ],
+      "name": "Navid Salami Pargoo"
+    },
+    {
+      "affiliations": [
+        "Honda Research Institute, San Jose, CA, USA"
+      ],
+      "name": "Kumar Akash"
+    },
+    {
+      "affiliations": [
+        "Honda Research Institute, San Jose, CA, USA"
+      ],
+      "name": "Teruhisa Misu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对目标本人不可见时的投入度与领导力推断，潜组状态模型先压缩队友多模态互动为共享潜状态再做目标条件推理，在他人信号下保持相对更小的跨条件降幅，代价是少数类仍为瓶颈且对视觉依赖相对更大。",
+  "originalTitle": "Human-as-a-Sensor: Inferring Individual States from Teammates Alone via Latent Group State Modeling",
+  "pdfUrl": "https://arxiv.org/pdf/2612.23516v1.pdf",
+  "readerTitle": "仅凭队友信号推断个体状态",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

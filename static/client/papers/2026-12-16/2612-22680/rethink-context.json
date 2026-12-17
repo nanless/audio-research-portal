@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.22680v1",
+  "abstract": "The ability to selectively attend to speakers based on their distance from a listener remains a fundamental challenge for both biological and artificial auditory systems. While humans can reasonably localize sound direction, distance-based auditory segregation is poorly served by human perception, particularly in noisy, multi-talker scenarios. Existing wireless hearables fare no better: their miniature form factor limits each device to a few closely spaced microphones, and they cannot resolve multiple speakers that share the same direction but differ in distance. Here, we present the first wireless hearable system to overcome this barrier. We transform a pair of hearing aid-form-factor devices into a cooperative, deep-learning-based microphone array capable of real-time, distance-based auditory augmentation. The key challenge is that the wireless link between the left and right devices introduces communication delays up to 30 ms, far beyond the sub-10 ms processing windows that real-time augmentation requires. Instead of eliminating this delay, we design neural networks on each device to extract useful spatial cues from the stale audio from the opposite ear, converting a wireless constraint into a perceptual gain. Our models run on-device on a low-power AI accelerator in 5.35 ms and suppress 1-6 out-of-distance speakers by 22.0 dB. In speech-in-noise testing with 256 participants, including 42 with sensorineural hearing loss, our system lowered speech reception thresholds by 4-9 dB when target and interfering talkers shared the same direction, a configuration in which directional processing offers little benefit. Listeners with hearing loss benefited as much as normal-hearing listeners, and with the real-time model and their own prescribed amplification they reported lower listening effort and higher sound quality, and preferred the processed audio on 79 of 88 trials.",
+  "abstractSha256": "8e08cd0657cece405751de9c55bbca906392c0e2144bbd185b998146955d7b0c",
+  "arxivId": "2612.22680",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.22680v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "硬件系统设计与验证",
+    "primaryTask": "语音增强",
+    "rankBucket": "前25%",
+    "score": 7.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-enhancement",
+          "label": "语音增强"
+        },
+        {
+          "facet": "application",
+          "id": "application.hearing-aids",
+          "label": "助听器"
+        },
+        {
+          "facet": "method",
+          "id": "method.hardware-system-design",
+          "label": "硬件系统设计与验证"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "硬件系统设计与验证",
+      "primaryMethodId": "method.hardware-system-design",
+      "primaryTask": "语音增强",
+      "primaryTaskId": "task.speech-enhancement",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Malek Itani"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Tuochao Chen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Arun Raghavan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Riya Yerramilli"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Andrea S. Chen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Gavriel D. Kohlberg"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Shyamnath Gollakota"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "同向不同距离难以分辨，本文以双耳共享与陈旧音频容忍延迟实现端侧距离增强，同向条件下言语接收阈降低 4 dB 至 9 dB，代价是边界模糊、运动未训练与约 5 小时连续续航。",
+  "originalTitle": "Distance-Selective Auditory Augmentation on Wireless Hearables",
+  "pdfUrl": "https://arxiv.org/pdf/2612.22680v1.pdf",
+  "readerTitle": "无线耳机按距离挑选说话人，同向干扰也能抑制",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

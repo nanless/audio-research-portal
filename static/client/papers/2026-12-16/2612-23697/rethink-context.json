@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.23697v1",
+  "abstract": "To understand how the cochlea responds to musical notes, students must connect what they hear with where different frequencies produce the strongest response along the cochlea. 35 Millimeters of Music is a Python toolbox that lets instructors explore this relationship with students through animation and sound. A schematic spiral unfolds into a 35-mm ruler. As each note plays, the animation uses the Greenwood frequency-place function to align a piano key with its position on the ruler. Two curves illustrate how sensitivity differs for soft and loud tones. A separate sequence combines two tones with a synthesized third tone to demonstrate how to calculate the cubic distortion-product frequency. We describe how we used Matplotlib to keep the anatomy, ruler, and keyboard aligned as the view changes. Instructors can supply their own melodies, change the tuning and narration, or export individual scenes. We propose classroom activities and compare two-octave intervals in the opening of Bach's Prelude in C major. The animation illustrates cochlear responses rather than simulating their mechanics. We have not measured its effects on student learning.",
+  "abstractSha256": "986bc88b29696ab9821bd3c5d3cb1b135e8468cc61ef67ca2f3bb29f8b7e1201",
+  "arxivId": "2612.23697",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.23697v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "信号处理",
+    "primaryTask": "数据声化",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.sonification",
+          "label": "数据声化"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "application",
+          "id": "application.education",
+          "label": "教育"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.software",
+          "label": "软件工具"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "数据声化",
+      "primaryTaskId": "task.sonification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Microsoft, Redmond, WA, USA"
+      ],
+      "name": "Dimitra Emmanouilidou"
+    },
+    {
+      "affiliations": [
+        "Microsoft, Redmond, WA, USA"
+      ],
+      "name": "Robert Gordon"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "工具箱以 Greenwood 指数映射把乐音、琴键与示意灵敏度包络放在同一 35 mm 时间轴上，课堂实例量化八度距离依赖起点的特性，代价是只做示意且未测量学习效果。",
+  "originalTitle": "35 Millimeters of Music: A configurable audiovisual toolbox for teaching cochlear tonotopy and nonlinearity",
+  "pdfUrl": "https://arxiv.org/pdf/2612.23697v1.pdf",
+  "readerTitle": "35 毫米音乐：用可配置视听工具教耳蜗频率位置与非线性",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

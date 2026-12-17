@@ -1,0 +1,116 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.21790v1",
+  "abstract": "Generating expressive humanoid motion from speech is essential for natural human-robot interaction. While recent methods have begun to generate motion directly for robot embodiments, achieving coherent and responsive motion during continuous speech remains challenging. Existing approaches typically rely on window-based generation, which is fundamentally ill-suited for causal streaming. To bridge this gap, we present SpeechForcing, a causal speech-to-humanoid motion generation framework that models executable motion directly in the target robot space. We first convert human co-speech motion into humanoid joint trajectories to learn directly from the resulting robot motion distribution. To facilitate robot-space sequence modeling, we introduce a novel representation of humanoid motion. For streaming speech conditioning, SpeechForcing extracts compact semantic-acoustic tokens and jointly models the incoming audio, motion history, and future trajectories within a causal generative sequence. At its core, a forcing-based formulation progressively predicts future states conditioned on previously generated motion. This enables coherent, arbitrary-length synthesis without the computational overhead of regenerating past frames. Extensive experiments demonstrate competitive motion quality and speech-motion synchronization, alongside improvements in temporal continuity and generation efficiency. Real-world experiments further validate the continuous execution of this framework on physical humanoid robots.",
+  "abstractSha256": "23da9e9536b148b18d38862e5a99e7ae7efded92d3a56c7f4a0b806f94c980cd",
+  "arxivId": "2612.21790",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.21790v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "语音驱动手势生成",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-driven-gesture",
+          "label": "语音驱动手势生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "扩散模型",
+      "primaryMethodId": "method.diffusion",
+      "primaryTask": "语音驱动手势生成",
+      "primaryTaskId": "task.speech-driven-gesture",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Chengqun Yang"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Fulong Liu"
+    },
+    {
+      "affiliations": [
+        "Zhongguancun Academy, Beijing"
+      ],
+      "name": "Liang Xu"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Tengjie Zhu"
+    },
+    {
+      "affiliations": [
+        "ZTE"
+      ],
+      "name": "Xuefeng Lu"
+    },
+    {
+      "affiliations": [
+        "ZTE"
+      ],
+      "name": "Fei Shi"
+    },
+    {
+      "affiliations": [
+        "ZTE"
+      ],
+      "name": "Siyuan Fan"
+    },
+    {
+      "affiliations": [
+        "ZTE"
+      ],
+      "name": "Weijie Dong"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Yao Mu"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Yichao Yan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "窗口式生成难以因果流式执行，SpeechForcing 以两阶段机器人原生潜变量与扩散强迫实现任意长合成，在说话人内以相对次优基线下降 53.3% 的分布距离与 0.807 的节拍一致性占优并以零跌倒可执行，代价是冷启动与尾延迟及对 G1 具身的依赖。",
+  "originalTitle": "SpeechForcing: Streaming Co-Speech Motion Generation for Humanoid Robots",
+  "pdfUrl": "https://arxiv.org/pdf/2612.21790v1.pdf",
+  "readerTitle": "流式语音如何直接驱动人形机器人连续动作",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

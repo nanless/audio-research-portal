@@ -1,0 +1,99 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.23463v1",
+  "abstract": "Neonatal feeding relies on gastrointestinal motility, yet objective and non-invasive assessment of intestinal activity remains challenging. Bowel-sound analysis provides a non-invasive means of evaluating intestinal activity, but automated analysis is complicated by low-amplitude sounds and co-occurring physiological and environmental interference in the neonatal intensive care unit (NICU). This study investigates robust neonatal bowel-sound analysis under acoustic interference and extends conventional binary peristaltic-sound detection to multi-label recognition of co-occurring acoustic sources. We first evaluate binary peristaltic-sound detection with noise-aware training using an Audio Spectrogram Transformer (AST)-based approach. We then propose NeoGut, a flexible, backbone-agnostic multi-label framework for simultaneous recognition of peristaltic sounds, heart sounds, rubbing artefacts, and environmental noise. Its modular design allows different pretrained audio representations to be substituted within the same architecture. This flexibility is demonstrated using AST, BEATs, and HuBERT models on abdominal recordings from 49 neonates, evaluated using leave-one-subject-out cross-validation. The binary approach achieved an accuracy of 0.936, AUC of 0.925, and macro-F1 of 0.834. In the multi-label task, NeoGut-AST achieved micro-F1 and macro-F1 scores of 0.882 and 0.843, respectively, after temporal post-processing with a hidden semi-Markov model (HSMM), while NeoGut-BEATs achieved the highest environmental-noise F1-score of 0.780. These results demonstrate the feasibility and versatility of a modular, backbone-agnostic framework for multi-label analysis of co-occurring acoustic sources in neonatal abdominal recordings. The source code is publicly available to support reproducibility and further development (https://bitbucket.org/fmarzbanrad/neogut/).",
+  "abstractSha256": "3f3b45611bbb3edeffec702cb9661c7d9c97ad047478e192922adeb0973c7095",
+  "arxivId": "2612.23463",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.23463v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "LoRA",
+    "primaryTask": "音频事件检测",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.event-detection",
+          "label": "音频事件检测"
+        },
+        {
+          "facet": "application",
+          "id": "application.medical",
+          "label": "医疗音频"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "LoRA",
+      "primaryMethodId": "method.lora",
+      "primaryTask": "音频事件检测",
+      "primaryTaskId": "task.event-detection",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Systems Engineering, Monash University, Clayton, VIC 3800, Australia"
+      ],
+      "name": "Hosna Nasiriyan Rad"
+    },
+    {
+      "affiliations": [
+        "Department of Neonatology, Westmead Hospital Neonatal Intensive Care Unit, Sydney, NSW, Australia",
+        "Grace Neonatal Intensive Care Unit, The Children’s Hospital at Westmead, Sydney, NSW, Australia"
+      ],
+      "name": "Archana Priyadarshi"
+    },
+    {
+      "affiliations": [
+        "Department of Neonatology, Westmead Hospital Neonatal Intensive Care Unit, Sydney, NSW, Australia"
+      ],
+      "name": "Stephanie Morakeas"
+    },
+    {
+      "affiliations": [
+        "Department of Neonatology, Westmead Hospital Neonatal Intensive Care Unit, Sydney, NSW, Australia"
+      ],
+      "name": "Mark Tracy"
+    },
+    {
+      "affiliations": [
+        "School of Biomedical Engineering, The University of Sydney, Camperdown, NSW 2006, Australia"
+      ],
+      "name": "Alistair McEwan"
+    },
+    {
+      "affiliations": [
+        "Monash Newborn, Monash Children’s Hospital, and the Department of Paediatrics, Monash University, Clayton, VIC 3800, Australia"
+      ],
+      "name": "Atul Malhotra"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Systems Engineering, Monash University, Clayton, VIC 3800, Australia"
+      ],
+      "name": "Faezeh Marzbanrad"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对新生儿腹部多声源重叠难以单独判断蠕动的难题，NeoGut 以冻结预训练表示加手工特征与时间平滑实现四标签共存识别，二值准确率 0.936 与多标签微平均 0.8820 为最强证据，代价是小样本不均衡与未验证的长时部署条件。",
+  "originalTitle": "NeoGut: Multi-Label Neonatal Bowel Sound Segmentation Framework",
+  "pdfUrl": "https://arxiv.org/pdf/2612.23463v1.pdf",
+  "readerTitle": "新生儿肠鸣音多标签识别：从噪声感知二值检测到主干可替换框架",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

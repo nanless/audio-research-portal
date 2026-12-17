@@ -1,0 +1,75 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.23763v1",
+  "abstract": "Friction-induced sound and vibration from stroking a garment are closely related to its tactile properties. They depend on the fabric and on the speed, direction and force of the stroke. However, no public dataset records them across diverse commercial garments, which hinders comparison between garments. Here we present the ZOZO Garment Tactile Dataset, a multimodal tactile dataset of 1,854 second-hand commercial garments under motion-controlled robotic sliding. A robot stroked 2,096 garment surfaces under 80 conditions (eight directions, five speeds, two forces), four times each. The dataset contains frictional sound, triaxial acceleration and normal force from 670,720 strokes, with photographs, surface scans and fiber composition. A frictional-sound classifier identified surfaces in held-out repeats with 98.1% accuracy, indicating that recordings are repeatable and distinguish surfaces. Accuracy fell to 49.3-86.2% when both directions along one sliding line were withheld, indicating that recordings depend on sliding direction. The dataset can help develop technologies that analyze and convey tactile properties of clothing, such as remote tactile communication and fabric design.",
+  "abstractSha256": "4eac81fbabe3512f080e12588d5a69ed9339e787111dd18734ff1c459da432c2",
+  "arxivId": "2612.23763",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.23763v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音频分类",
+    "rankBucket": "前50%",
+    "score": 6.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "音频分类",
+      "primaryTaskId": "task.audio-classification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "ZOZO Research, Tokyo, Japan"
+      ],
+      "name": "Takekazu Kitagishi"
+    },
+    {
+      "affiliations": [
+        "University of Tsukuba, Ibaraki, Japan"
+      ],
+      "name": "Michikuni Eguchi"
+    },
+    {
+      "affiliations": [
+        "Cluster Metaverse Lab, Tokyo, Japan"
+      ],
+      "name": "Yuichi Hiroi"
+    },
+    {
+      "affiliations": [
+        "University of Tsukuba, Ibaraki, Japan"
+      ],
+      "name": "Takefumi Hiraki"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以同一传感头在 8 方向、5 速度与 2 目标力下重复采集 2,096 个服装表面的摩擦声与振动，表面识别在匹配条件下达 98.1% 而同线两方向缺失时最低跌至 49.3% ，属性预测仅略超多数类基线且随训练规模缓慢提升。",
+  "originalTitle": "Multimodal tactile dataset of 1,854 garments under motion-controlled robotic sliding",
+  "pdfUrl": "https://arxiv.org/pdf/2612.23763v1.pdf",
+  "readerTitle": "1,854 件服装的摩擦触觉数据集：运动控制滑动如何实现跨服装比较",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

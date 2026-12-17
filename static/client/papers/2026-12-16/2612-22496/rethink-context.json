@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.22496v1",
+  "abstract": "Audio description is the short narration a broadcaster inserts within a movie or TV program so that blind and visually impaired viewers can follow the story. It must convey important visual information without interrupting dialogue or other essential sounds. Determining when to insert a description is challenging, as the suitability of a dialogue gap depends not only on its duration but also on the visual events and narrative context extending through the program. We introduce Mamba-TADL, a multimodal framework that directly localizes AD intervals within full-length programs rather than short, preselected clips. Our approach combines audio, visual, and speech-gap features through CueAlign, a cue-guided modulation mechanism that conditions audiovisual representations on dialogue structure. A multiscale bidirectional Mamba detector learns narrative dependencies across description intervals throughout the entire program in a single forward pass. To support this task, we introduce BBC-AD, a dataset containing 333 full-length television programs, spanning 251 hours and 25,559 professionally produced human AD labels.",
+  "abstractSha256": "5543a4c9ca5a2e959590533f1165435cbb9f14d776e0d6d14d5e8ea099afa36b",
+  "arxivId": "2612.22496",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.22496v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "状态空间模型",
+    "primaryTask": "音频事件检测",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.event-detection",
+          "label": "音频事件检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.state-space",
+          "label": "状态空间模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "状态空间模型",
+      "primaryMethodId": "method.state-space",
+      "primaryTask": "音频事件检测",
+      "primaryTaskId": "task.event-detection",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Surrey, UK"
+      ],
+      "name": "Adrienne Deganutti"
+    },
+    {
+      "affiliations": [
+        "University of Surrey, UK"
+      ],
+      "name": "Simon Hadfield"
+    },
+    {
+      "affiliations": [
+        "University of Surrey, UK"
+      ],
+      "name": "Andrew Gilbert"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "完整节目中暂停只是必要条件，Mamba-TADL 以对白调制与门控融合实现整片一次定位，在 BBC-AD 上超越时长基线与零样本大模型，长间隙拆分仍是误差来源而整片推理保持线性开销。",
+  "originalTitle": "Mamba-TADL: Long-Term Temporal Audio Description Localization",
+  "pdfUrl": "https://arxiv.org/pdf/2612.22496v1.pdf",
+  "readerTitle": "长节目解说定位：对白结构如何调制音视频证据",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

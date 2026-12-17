@@ -1,0 +1,88 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.21820v1",
+  "abstract": "Large Audio Language Models (LALMs) are increasingly used for speech understanding, yet it remains unclear whether they meaningfully utilize subtle speech-conditioned emotional cues beyond coarse acted emotions. In this work, we investigate whether the evaluated LALMs exhibit measurable sensitivity to fine-grained emotional variation in speech through controlled perturbation experiments, fine-grained emotion elicitation tasks, and representation geometry analysis. Our results show that vocal delivery variations systematically influence both model behavior and hidden representations, indicating that the evaluated LALMs encode non-trivial speech-conditioned affective information. However, the evaluated models struggle under emotionally ambiguous settings, particularly for semantically related fine-grained emotions. Representation analysis further suggests that subtle emotional structure is partially preserved in their hidden states despite weak downstream utilization. Overall, our findings suggest that the evaluated LALMs do not completely ignore subtle speech emotion cues, but instead utilize them inconsistently under ambiguous affective conditions.",
+  "abstractSha256": "7e072239d32f6803cbd9018282e8f2f4bc64b4e7f564d5dec34870595a344712",
+  "arxivId": "2612.21820",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.21820v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.emotion-recognition",
+          "label": "语音情感识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "表示探测",
+      "primaryMethodId": "method.representation-probing",
+      "primaryTask": "语音情感识别",
+      "primaryTaskId": "task.emotion-recognition",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "NLP"
+      ],
+      "name": "Jingxi Liang"
+    },
+    {
+      "affiliations": [
+        "NLP"
+      ],
+      "name": "Pengze Guo"
+    },
+    {
+      "affiliations": [
+        "NLP",
+        "CT Lab, Department of Artificial Intelligence, University of Macau"
+      ],
+      "name": "Zhiwen Xie"
+    },
+    {
+      "affiliations": [
+        "NLP"
+      ],
+      "name": "Qifeng Wang"
+    },
+    {
+      "affiliations": [
+        "School of Data Science and Information Engineering, Guizhou Minzu University, Guizhou, China"
+      ],
+      "name": "Yujia Huo"
+    },
+    {
+      "affiliations": [
+        "NLP"
+      ],
+      "name": "Derek F. Wong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "受控扰动能引起行为与表征变化，但语义相近的细粒度情感辨别仍困难，内部几何保留部分结构而行为利用不一致，且残差语音融合仅带来小幅探针增益。",
+  "originalTitle": "Encoded but Not Express: Probing Subtle Speech-Conditioned Emotion in Large Audio Language Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.21820v1.pdf",
+  "readerTitle": "编码但未表达：大音频语言模型对细微语音情感的敏感与利用鸿沟",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

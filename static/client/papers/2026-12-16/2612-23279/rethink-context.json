@@ -1,0 +1,108 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.23279v1",
+  "abstract": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure analysis locate what remains hard: unseen generator families, adversarial filtering, unit selection and commercial voices. To make progress measurable, we introduce the Speech Anti-Spoofing Arena, an open leaderboard of 76 systems on 34 datasets, and three new benchmarks: LRLspoof (66 languages), EchoOfDysarthria (dysarthric speech) and RuASD (Russian under realistic channels). We release the model, code, data and the Arena.",
+  "abstractSha256": "08501830452f14c82e9d185167b90fb5770d8a859d74abfa04b3cacd633e32c8",
+  "arxivId": "2612.23279",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.23279v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "图神经网络",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.gnn",
+          "label": "图神经网络"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "图神经网络",
+      "primaryMethodId": "method.gnn",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "lab260, Yerevan, Armenia",
+        "BitmanagerAI, Dubai, UAE"
+      ],
+      "name": "Kirill Borodin"
+    },
+    {
+      "affiliations": [
+        "lab260, Yerevan, Armenia"
+      ],
+      "name": "Maxim Maslov"
+    },
+    {
+      "affiliations": [
+        "lab260, Yerevan, Armenia",
+        "BitmanagerAI, Dubai, UAE"
+      ],
+      "name": "Vasilii Kudryavtsev"
+    },
+    {
+      "affiliations": [
+        "lab260, Yerevan, Armenia"
+      ],
+      "name": "German Berezin"
+    },
+    {
+      "affiliations": [
+        "lab260, Yerevan, Armenia"
+      ],
+      "name": "Ksenia Lysikova"
+    },
+    {
+      "affiliations": [
+        "lab260, Yerevan, Armenia",
+        "BitmanagerAI, Dubai, UAE"
+      ],
+      "name": "Nikita Vasiliev"
+    },
+    {
+      "affiliations": [
+        "lab260, Yerevan, Armenia"
+      ],
+      "name": "Ivan Viakhirev"
+    },
+    {
+      "affiliations": [
+        "lab260, Yerevan, Armenia",
+        "BitmanagerAI, Dubai, UAE"
+      ],
+      "name": "Grach Mkrtchian"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以 26,000 小时多语料训练的 W2V-BERT 2.0 加八分支图后端在 15 个公开测试集上达到 4.05% 汇聚等错误率，其差距主要来自数据与前端而非单纯增大后端，代价集中在难集、强退化与单阈值失衡上。",
+  "originalTitle": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+  "pdfUrl": "https://arxiv.org/pdf/2612.23279v1.pdf",
+  "readerTitle": "跨生成器泛化从何而来：前端、数据覆盖与增强如何决定语音伪造检测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,117 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.20609v1",
+  "abstract": "Evaluating synthesized speech is a key bottleneck for Text-to-Speech (TTS) systems, as WER and Speaker Similarity have largely plateaued. The central challenge is judging higher-order expressiveness such as prosody, emotion, and naturalness. Human listening tests are accurate but labor-intensive and costly, limiting scalability; MOS predictors output an uninterpretable scalar per clip. Proprietary multimodal LLMs are costly, rate-limited, and cannot be trained. Recent dedicated speech reward models partially close this gap, yet they remain local (limited to pointwise or pairwise judgments), rigid in input cardinality, and biased by candidate ordering. Thus, we present LISTEN, a listwise speech-quality reward model that ingests a text prompt with a variable number of candidates and emits an interpretable analysis, fine-grained per-utterance scores, and a global ranking. LISTEN is built on three ideas: (i) Stronger: listwise judging conditions on all candidates jointly, injecting global ranking information that pointwise and pairwise judging cannot capture, thereby avoiding the intransitive preferences that local comparisons induce; (ii) Broader: a variable-cardinality model handles any number of candidates within one framework, unifying pointwise, pairwise, and listwise judging; and (iii) Fairer: Test-time Position Debiasing (TPD), a training-free procedure that marginalizes out position bias by averaging per-utterance scores over input permutations. LISTEN attains strong agreement with human judgments on scores and rankings, approaching Human Inter-Rater Consistency (Oracle) with only a 0.025 gap, while improving Ranking Spearman Correlation over Gemini-3-Pro by 46%. It also selects higher-quality samples, and improves TTS quality as a GRPO reward. Thus, it turns speech evaluation from an opaque scalar into an interpretable, rankable, trainable and alignable reward infrastructure.",
+  "abstractSha256": "4c5e2e6e22faac0dcb00081e0209c05ba27352daaa60636538b261039e2d0296",
+  "arxivId": "2612.20609",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.20609v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "语音质量评估",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-quality",
+          "label": "语音质量评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.verifiable-reward-rl",
+          "label": "可验证奖励强化学习"
+        },
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.test-time-scaling",
+          "label": "测试时计算扩展"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "可验证奖励强化学习",
+      "primaryMethodId": "method.verifiable-reward-rl",
+      "primaryTask": "语音质量评估",
+      "primaryTaskId": "task.speech-quality",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science, Peking University, Beijing, China",
+        "Tencent, Beijing, China"
+      ],
+      "name": "Songcheng Xu"
+    },
+    {
+      "affiliations": [
+        "Tencent, Beijing, China"
+      ],
+      "name": "Yunzhe Hao"
+    },
+    {
+      "affiliations": [
+        "Institute of Automation, Chinese Academy of Sciences, Beijing, China"
+      ],
+      "name": "Hao Gu"
+    },
+    {
+      "affiliations": [
+        "Tencent, Beijing, China"
+      ],
+      "name": "Jun Yuan"
+    },
+    {
+      "affiliations": [
+        "Tencent, Beijing, China"
+      ],
+      "name": "Zhengkun Tian"
+    },
+    {
+      "affiliations": [
+        "Tencent, Beijing, China"
+      ],
+      "name": "Xiaocheng Yang"
+    },
+    {
+      "affiliations": [
+        "Tencent, Beijing, China"
+      ],
+      "name": "Jinkun Chen"
+    },
+    {
+      "affiliations": [
+        "Tencent, Beijing, China"
+      ],
+      "name": "Ye Bai"
+    },
+    {
+      "affiliations": [
+        "Tencent, Beijing, China"
+      ],
+      "name": "Zhao You"
+    },
+    {
+      "affiliations": [
+        "Tencent, Beijing, China"
+      ],
+      "name": "Shidong Shang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对合成语音高阶表现力难评价与位置偏置问题，Listen 以可变基数列表判断与测试时排列平均实现更强更广更公平的奖励建模，在 800 个样本上接近人类上限并以检索与融合提升优选与对齐效果，代价随排列数线性增长且存在表现力与音色一致的权衡。",
+  "originalTitle": "LISTEN: A General Listwise Speech Reward Model with Test-Time Position Debiasing",
+  "pdfUrl": "https://arxiv.org/pdf/2612.20609v1.pdf",
+  "readerTitle": "列表式语音奖励模型如何实现更强更广更公平的评价",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

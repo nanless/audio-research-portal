@@ -1,0 +1,62 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.24019v1",
+  "abstract": "Reinforcement learning (RL) post-training for video generation relies heavily on automatic reward models, yet their ability to recover human preference rankings across modern generators and how they compare with frontier multimodal LLMs (MLLMs) remains poorly understood. We audit 15 open-source reward and quality models (7 video RL reward models, 5 image preference scorers, 2 MLLM quality models, and DOVER) alongside 3 frontier pairwise MLLM judges (GPT-6.3 Astra, Gemini 4 Neon, and vision-only Qwen4-Max) on 3,915 videos from 50 generators across 113 unique prompts against 6 Artificial Analysis (AA) human Elo leaderboards, using unified same-prompt Bradley--Terry maximum likelihood estimation (BT-MLE). Three findings emerge: (1)~Across the four primary generation tracks (Main-4), native video reward models (VideoScore-v1.1 and VisionReward-Video) outperform image scorers and perceptual quality judges. (2)~On a common 2,883-battle cross-generator schedule, reference-conditioned MLLM judges substantially exceed all open-source baselines: GPT-6.3 Astra reaches Main-4 $ρ= +0.862$ ($+0.321$ over matched VideoScore-v1.1), with no statistically resolved model-level difference vs.\\ Gemini 4 Neon ($+0.842$; $Δρ= +0.020$), while vision-only Qwen4-Max ($+0.722$) drops to $38\\%$--$58\\%$ agreement with Astra on audio-decisive battles vs.\\ $73\\%$--$80\\%$ otherwise. (3)~When quality gaps among generators narrow within the Top-15 frontier (Elo spread $44$--$56$ points), fine-grained ranking discrimination remains difficult and statistically uncertain for all evaluators, including frontier MLLMs.",
+  "abstractSha256": "4528d5471e6638ace716f1a7a4676695e094406d54c63f52799e608f476605cd",
+  "arxivId": "2612.24019",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.24019v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "评测协议",
+    "primaryTask": "视听联合质量评估",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-quality-assessment",
+          "label": "视听联合质量评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.comparison",
+          "label": "模型比较"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "视听联合质量评估",
+      "primaryTaskId": "task.av-quality-assessment",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Xianpan Zhou"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "统一同提示聚合下原生视频奖励模型领先开源基线但远不及参考与音频条件的前沿成对裁判，而窄前沿区间的细粒度排序对所有评估器仍统计不确定且伴随高延迟与天花板代价。",
+  "originalTitle": "Benchmarking Video Reward Models Against Human Preference",
+  "pdfUrl": "https://arxiv.org/pdf/2612.24019v1.pdf",
+  "readerTitle": "视频奖励模型能否复现人类偏好排序",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

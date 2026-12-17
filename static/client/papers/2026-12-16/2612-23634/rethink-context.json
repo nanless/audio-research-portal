@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.23634v1",
+  "abstract": "Speaker identity and emotion share acoustic cues, making speaker verification (SV) sensitive to emotional variation and speech emotion recognition (SER) sensitive to speaker variability. Joint learning offers complementary supervision, but does not inherently separate these attributes. We introduce Three-Embedding Adversarial Disentanglement (TriAD), which combines symmetric cross-embedding adversaries with dual cross-nuisance metric learning to specify both what task representations should suppress and what they should preserve. The metric objectives align utterances from the same speaker across emotions and the same emotion across speakers. A residual embedding, coupled with reconstruction and independence regularization, accommodates information beyond the two supervised attributes. We evaluate joint SV--SER under a seven-source, held-out-IEMOCAP protocol with speaker-disjoint partitions and common evaluation probes. Across four frozen SSL backbones, TriAD reduces EER by 2.25--5.04 percentage points, improves UAR by 0.36--6.90 points, and increases joint balanced success rate (JBSR) by 3.32--6.52 points over Joint-MTL, while also improving SV and SER over their respective single-task baselines.",
+  "abstractSha256": "cdcd0d82ffb9b58319174842c028529495b7a872513ad869549c7d467e512d20",
+  "arxivId": "2612.23634",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.23634v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对抗训练",
+    "primaryTask": "说话人验证",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speaker-verification",
+          "label": "说话人验证"
+        },
+        {
+          "facet": "task",
+          "id": "task.emotion-recognition",
+          "label": "语音情感识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.adversarial-training",
+          "label": "对抗训练"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对抗训练",
+      "primaryMethodId": "method.adversarial-training",
+      "primaryTask": "说话人验证",
+      "primaryTaskId": "task.speaker-verification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Infocomm Technology Cluster, Singapore Institute of Technology, Singapore"
+      ],
+      "name": "Shi Quan Marcus Foo"
+    },
+    {
+      "affiliations": [
+        "Infocomm Technology Cluster, Singapore Institute of Technology, Singapore"
+      ],
+      "name": "Vi Shean Lim"
+    },
+    {
+      "affiliations": [
+        "Infocomm Technology Cluster, Singapore Institute of Technology, Singapore"
+      ],
+      "name": "Pai Chet Ng"
+    },
+    {
+      "affiliations": [
+        "Div. of Natural and Applied Sciences, Duke Kunshan University, China"
+      ],
+      "name": "Xiaoxiao Miao"
+    },
+    {
+      "affiliations": [
+        "Infocomm Technology Cluster, Singapore Institute of Technology, Singapore"
+      ],
+      "name": "Ian McLoughlin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "TriAD 以对称对抗抑制跨任务可预测性并以双跨干扰度量保持目标相似，以残差重构容纳剩余结构，在留一 IEMOCAP 上超越联合基线但以耦合设计与阈值迁移为代价。",
+  "originalTitle": "Who Speaks, How They Feel, and What Lies Between: TriAD for Speaker-Emotion Disentanglement",
+  "pdfUrl": "https://arxiv.org/pdf/2612.23634v1.pdf",
+  "readerTitle": "谁说话、感受如何与之间剩余：TriAD 说话人情绪解耦解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.20632v1",
+  "abstract": "Real-world understanding, reasoning, and control require models to track fine-grained visual and auditory evidence as events unfold. Omni-modal video captioning provides a natural interface, translating audiovisual streams into detailed text for downstream understanding and control. Supervised fine-tuning instills detailed captioning patterns, but teacher-forced imitation introduces exposure bias, allowing errors to compound in long, dense captions. Reinforcement learning enables on-policy optimization beyond imitation learning, but prevalent LLM-as-a-judge rewards reduce open-ended caption quality to a holistic scalar score with limited transparency and verifiability. We propose Verifiable Caption Reward (VCR), which converts fine-grained audiovisual annotations into attribute-level multiple-choice questions (MCQs) spanning visual, auditory, temporal, and cross-modal evidence, and scores each caption by a frozen proxy LLM's answer accuracy. Yet this sequence-level scalar reward does not directly supervise attention allocation across audiovisual and textual tokens. We further propose Advantage-Guided Attention Calibration (AGC), which uses VCR-derived rollout advantages to calibrate attention patterns associated with audiovisual evidence preservation. Using VCR and AGC, we train VINTAGE, a 3B omni-modal captioner that outperforms 7B and 30B open-source baselines across fine-grained captioning, caption-based QA, and audio-only reasoning, achieves the best open-source UGC-VideoCap audio score, and surpasses Gemini-3.0-Pro on VDC accuracy (+4.7 points) and Video-SALMONN2 missing-information error (-1.21). Code will be released at https://github.com/echo-ikun/VINTAGE.",
+  "abstractSha256": "1f0f1744ea7856cb785f94009af385ec6624df166b0ade0bf1744de1b9acea99",
+  "arxivId": "2612.20632",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.20632v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "音频字幕生成",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-captioning",
+          "label": "音频字幕生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.verifiable-reward-rl",
+          "label": "可验证奖励强化学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "可验证奖励强化学习",
+      "primaryMethodId": "method.verifiable-reward-rl",
+      "primaryTask": "音频字幕生成",
+      "primaryTaskId": "task.audio-captioning",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Electronic and Computer Engineering, Peking University"
+      ],
+      "name": "Yuk Kwan Chong"
+    },
+    {
+      "affiliations": [
+        "School of Electronic and Computer Engineering, Peking University"
+      ],
+      "name": "Weihao Gao"
+    },
+    {
+      "affiliations": [
+        "School of Electronic and Computer Engineering, Peking University"
+      ],
+      "name": "Qiao Jin"
+    },
+    {
+      "affiliations": [
+        "School of Electronic and Computer Engineering, Peking University"
+      ],
+      "name": "Zeyu Xie"
+    },
+    {
+      "affiliations": [
+        "School of Electronic and Computer Engineering, Peking University"
+      ],
+      "name": "Haorong Hong"
+    },
+    {
+      "affiliations": [
+        "School of Electronic and Computer Engineering, Peking University"
+      ],
+      "name": "Yuexian Zou"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对长密描述中语音易丢失与整体打分不可验证的问题，VINTAGE 用 10 道属性选择题的可回答率加长度惩罚做奖励并以组内优势校准末层注意力，在 3B 规模上提升细粒度覆盖与问答迁移，但每步增加 196 秒与 9.6 GiB 且幻觉仍高于闭源模型。",
+  "originalTitle": "VINTAGE: Reinforcing Omni-Modal Captioning with Verifiable Fine-Grained Caption Reward and Advantage-Guided Attention Calibration",
+  "pdfUrl": "https://arxiv.org/pdf/2612.20632v1.pdf",
+  "readerTitle": "用可回答问答奖励与注意力校准留住稀疏视听证据",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

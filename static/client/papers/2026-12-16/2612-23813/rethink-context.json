@@ -1,0 +1,62 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.23813v1",
+  "abstract": "Selecting distractors that resemble the correct image can make the answer predictable from the candidate set alone. We reconstruct EVD-Bench Hard-10 from its published sampling rule. Choosing the image most similar on average to the other nine achieves 85% accuracy, against 10% by chance. We define gallery leakage as the advantage of the optimal gallery-only predictor over random guessing. We prove that this advantage vanishes if and only if the target distribution is uniform within every gallery of positive probability. Holding the gallery fixed and rotating each image into the target role with its own genuine query enforces this condition. In eight-way retrieval across three electroencephalography (EEG) cohorts, adding gallery centrality to the retrieval score improves accuracy with anchored targets but reduces it under uniform rotation. To retain hard negatives, we introduce Coverage-maximin. It weights galleries to equalize target frequencies across the image pool and guarantee minimum exposure to designated neighbors in multiple visual spaces. Across two text-to-image datasets and one speech-to-image dataset, it covers 100% of the designated hard negatives in both four- and eight-way retrieval. At matched candidate similarity and identical query and scoring budgets, it reduces the root mean squared error in estimating full-protocol Top-1 accuracy by 0.428-0.672 percentage points relative to multi-space Symmetric-Hard. We recommend reporting both gallery-only accuracy and the gain attributable to correctly paired queries.",
+  "abstractSha256": "fcc212c4077803960770fb51e1cf278b82b686c1f8d26847a8b49f3200a0575b",
+  "arxivId": "2612.23813",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.23813v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "基准设计",
+    "primaryTask": "统一多模态检索",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.unified-multimodal-retrieval",
+          "label": "统一多模态检索"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "统一多模态检索",
+      "primaryTaskId": "task.unified-multimodal-retrieval",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China"
+      ],
+      "name": "Menghao Fang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "目标锚定的难负采样让仅看候选集即可猜中答案，固定画廊下均匀轮换消除该优势而覆盖最小最大在保留难度的同时降低估计误差。",
+  "originalTitle": "When HardNegatives Give Away the Answer in Cross-Modal Retrieval",
+  "pdfUrl": "https://arxiv.org/pdf/2612.23813v1.pdf",
+  "readerTitle": "难负样本为何让候选集泄露答案",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

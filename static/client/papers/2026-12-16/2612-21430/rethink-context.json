@@ -1,0 +1,120 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.21430v1",
+  "abstract": "Humans and marmoset monkeys, separated by ~35 million years of evolution, are cooperative breeders that engage in vocal turn-taking. Yet whether their infants exhibit similar vocal development under naturalistic family interaction remains unclear. Prior lab studies characterized marmoset vocal development under social isolation or visual separation from parents, eliciting long-distance phee calls (over 95% of vocalizations by two months) and establishing a phee-centered account that may not fully generalize to natural interaction. We recorded six marmoset infants continuously through postnatal days 0--104---every vocalization, day and night, with parents and infant housed together---yielding 5,095,407 calls. The repertoire differs sharply in natural contexts: close-range trills outnumber phees roughly 12:1 in parent-infant turn-taking and dominate throughout. Using a single self-supervised neural network (masked autoencoder) applied identically to marmoset and human recordings (five human infants with families over 50 postnatal months; 629,515 verbal and 9,031 affective vocalizations), we found parallel-staged affective development across species; human verbal development continues, with early stage boundaries aligned to affective ones. Parent-infant turn-taking exhibits acoustic adaptation toward the partner, beyond temporal contingency alone. This bidirectional adaptation tracks human perceptual discriminability and marmoset communicative function. Longitudinal MRI (117 scans, 52 human infants) reveals that vocalization-circuit developmental boundaries correspond to vocal behavioral stages. These findings suggest a staged developmental architecture accompanied by social vocal co-adaptation. The shared social-developmental architecture provides support for the hypothesized convergent evolution of socially guided vocal learning mechanisms under cooperative-breeding selection pressures.",
+  "abstractSha256": "4fc943e8c94aa0ab70748a20ec57000794478cd099af18d9033a96dc0543d35a",
+  "arxivId": "2612.21430",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.21430v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "音频事件检测",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.event-detection",
+          "label": "音频事件检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.self-supervised",
+          "label": "自监督学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.clustering",
+          "label": "聚类与类别匹配"
+        },
+        {
+          "facet": "scientific_topic",
+          "id": "scientific_topic.language-acquisition",
+          "label": "语言习得"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "自监督学习",
+      "primaryMethodId": "method.self-supervised",
+      "primaryTask": "音频事件检测",
+      "primaryTaskId": "task.event-detection",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Natural Language Understanding Team, RIKEN Center for Advanced Intelligence Project, Tokyo, Japan"
+      ],
+      "name": "Bin Wu"
+    },
+    {
+      "affiliations": [
+        "Natural Language Understanding Team, RIKEN Center for Advanced Intelligence Project, Tokyo, Japan",
+        "Department of Information and Computer Science, Keio University"
+      ],
+      "name": "Shinnosuke Takamichi"
+    },
+    {
+      "affiliations": [
+        "Laboratory for Molecular Mechanisms of Brain Development, RIKEN"
+      ],
+      "name": "Jay P. Nakamura"
+    },
+    {
+      "affiliations": [
+        "Section of Brain Function Information, National Institute for Physiological Sciences, Okazaki, Japan"
+      ],
+      "name": "Akiko Uematsu"
+    },
+    {
+      "affiliations": [
+        "Laboratory for Molecular Mechanisms of Brain Development, RIKEN"
+      ],
+      "name": "Moe Nakanishi"
+    },
+    {
+      "affiliations": [
+        "Laboratory for Brain Connectomics Imaging, RIKEN Center for Biosystems Dynamics Research, Kobe, Japan"
+      ],
+      "name": "Takuya Hayashi"
+    },
+    {
+      "affiliations": [
+        "Laboratory for Molecular Mechanisms of Brain Development, RIKEN"
+      ],
+      "name": "Reiko Mazuka"
+    },
+    {
+      "affiliations": [
+        "Laboratory for Molecular Mechanisms of Brain Development, RIKEN"
+      ],
+      "name": "Tomomi Shimogori"
+    },
+    {
+      "affiliations": [
+        "Natural Language Understanding Team, RIKEN Center for Advanced Intelligence Project, Tokyo, Japan",
+        "Division of Information Science, Graduate School of Science and Technology, Nara Institute of Science and Technology, Ikoma, Japan"
+      ],
+      "name": "Sakriani Sakti"
+    },
+    {
+      "affiliations": [
+        "Natural Language Understanding Team, RIKEN Center for Advanced Intelligence Project, Tokyo, Japan",
+        "Division of Information Science, Graduate School of Science and Technology, Nara Institute of Science and Technology, Ikoma, Japan",
+        "School of Artificial Intelligence, The Chinese University of Hong Kong"
+      ],
+      "name": "Satoshi Nakamura"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "家庭笼舍录音显示狨猴与人类情感发声均呈三阶段发育并与人类言语脑结构对齐 ， 同一掩码自编码器度量的轮替回应距离小于基线平均距离 ， 但结论受小样本与群体对齐等前提限制 。",
+  "originalTitle": "Staged vocal development under social co-adaptation in marmosets and humans",
+  "pdfUrl": "https://arxiv.org/pdf/2612.21430v1.pdf",
+  "readerTitle": "狨猴与人类婴儿在家庭互动中的分阶段发声与双向声学适应",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

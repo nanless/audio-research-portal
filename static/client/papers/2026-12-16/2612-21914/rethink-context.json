@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.21914v1",
+  "abstract": "Audio-Visual Large Language Models (AV-LLMs) have achieved strong performance across diverse audio-visual understanding tasks, yet remain prone to cross-modal hallucinations, where one modality improperly influences predictions about another and leads to incorrect outputs. Recent methods based on contrastive decoding mitigate such hallucinations by comparing predictions from multiple modality-specific branches. However, our empirical analysis shows that two limitations remain insufficiently addressed: modality attention imbalance and decoding-stage interference from the modality irrelevant to the user instruction. To address these limitations, we propose ABC (Attention Balancing and Cross-Modal Correction), a training-free decoding framework for AV-LLMs. ABC consists of two components. Inter-Modality Attention Balancing (IAB) reduces visual-audio attention imbalance by intervening in visual key representations, while Selective Cross-Modal Correction (SCMC) uses instruction-conditioned modality relevance and branch confidence to restore target-modality evidence and suppress non-target-modality interference during decoding. Extensive experiments on MMA-Bench and AVHBench with VideoLLaMA2-AV and video-SALMONN2+ demonstrate that ABC consistently outperforms state-of-the-art methods. Averaged across the evaluated settings, ABC improves the base models by 10.69 percentage points (pp) on MMA-Bench and by 3.37 pp in QA accuracy and 0.39 in GAVIE-A on AVHBench.",
+  "abstractSha256": "b1bed8585900a01a3958b778da9cf28a35b3aea354b107fa704a2a4220aca301",
+  "arxivId": "2612.21914",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.21914v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.hallucination-faithfulness",
+          "label": "幻觉与忠实度"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "音视频问答",
+      "primaryTaskId": "task.av-question-answering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Inha University, Incheon, Republic of Korea"
+      ],
+      "name": "Jung-Yeon Lee"
+    },
+    {
+      "affiliations": [
+        "Korea University, Seoul, Republic of Korea"
+      ],
+      "name": "Jae-Ho Lee"
+    },
+    {
+      "affiliations": [
+        "Korea University, Seoul, Republic of Korea"
+      ],
+      "name": "Gyeong-Moon Park"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对错位输入下视觉注意力压制音频并在解码阶段引入跨模态干扰的问题，ABC 方法先以视觉键移位平衡注意力再以指令相关性与分支置信度加权恢复与抑制对数几率，并在两个基座上取得错位条件下最大增益，同时以多分支解码为代价保留通用问答能力。",
+  "originalTitle": "When Seeing Overrides Hearing: Mitigating Visual Dominance and Cross-Modal Hallucination in Audio-Visual LLMs",
+  "pdfUrl": "https://arxiv.org/pdf/2612.21914v1.pdf",
+  "readerTitle": "看见压倒听见：免训练两阶段校正如何缓解音视幻觉",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

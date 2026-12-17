@@ -1,0 +1,102 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.24081v1",
+  "abstract": "Recent advances in joint audio-video generation have enabled models to synthesize compelling human-centric videos with speech, environmental sounds, and synchronized actions. Existing benchmarks have advanced evaluation, but their coverage is often shaped by available automatic metrics. Specialist evaluators provide useful quantitative signals, yet scalar outputs offer limited diagnostic detail, while broad dimensions such as realism or visual quality may not fully distinguish specific generation failures. We introduce HAVABench, a failure-driven, metric-first diagnostic benchmark for human-centric audio-video generation. Human experts first collect recurring failures and organize them into six modality-hierarchical dimensions and 20 fine-grained metrics. For each metric, we define what capability is tested and what evidence should be checked in the generated video. We then design generation prompts, evaluation questions, and evaluator routes from these definitions, producing over 1,300 video cases. Expert-constrained autoresearch refines the prompts and metric-specific questions on development generators without changing the expert-defined metrics. HAVABench also enforces modality-isolated evaluation: audio metrics use audio only, video metrics use muted video, and cross-modal metrics use both. MLLMs provide scores and explanations, while specialist models provide complementary measurements. Experiments across representative generators reveal distinct failure profiles and metric-dependent ranking changes that aggregate scores cannot show.",
+  "abstractSha256": "67bcbef6b06da7774c268fb2ef70c35b4ba88dcd28efda8ccbfb901dc56c8754",
+  "arxivId": "2612.24081",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.24081v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "method",
+          "id": "method.human-evaluation",
+          "label": "人类参与评测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shanghai Innovation Institute, GAIR",
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Zijin Zhou"
+    },
+    {
+      "affiliations": [
+        "Tongji University"
+      ],
+      "name": "Zihan Jin"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Yi Jiang"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Yitian Tu"
+    },
+    {
+      "affiliations": [
+        "Shanghai Innovation Institute, GAIR",
+        "Fudan University"
+      ],
+      "name": "Jiadi Su"
+    },
+    {
+      "affiliations": [
+        "Shanghai Innovation Institute, GAIR",
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Ethan Chern"
+    },
+    {
+      "affiliations": [
+        "Shanghai Innovation Institute, GAIR",
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Pengfei Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "HAVABench 先由专家固定失败能力与可观察证据，再用模态隔离和前提门控的冻结路线评测生成器；路线消融中其准确率高于统一基线，但未见生成器验证与专有子集非配对仍限制结论范围",
+  "originalTitle": "HAVABench: A Fine-Grained Benchmark for Human-Centric Joint Audio-Video Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.24081v1.pdf",
+  "readerTitle": "HAVABench 如何用二十项细粒度指标诊断音视频生成失败",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

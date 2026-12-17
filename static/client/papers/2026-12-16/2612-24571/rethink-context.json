@@ -1,0 +1,139 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.24571v1",
+  "abstract": "RH-H3 Infinite sustains end-to-end 1:1 audiovisual generation with the 33B MiniMax-H3 diffusion transformer on eight RTX 5090 GPUs across two PCIe switches without NVLink. Two runs each produced 600.167 s of stereo audio and 768 x 1,344 video at 24 fps. From the first request after warm-up to local publication, they took 596.061 and 596.697 s (real-time factors 0.9932 and 0.9942). A fixed window bounds per-step work but repeatedly exposes the model to its own predictions. We use four-step self-forcing distillation (4-NFE) and fuse rotation with NVFP4-RHT16 packing. One sparse mask schedules both PCIe transfers and CUDA kernel refills. Compaction cuts requested bytes by 66.81% per GPU pair and sparse layer during speech. Mean intervals between decoded windows fall from 4.275 to 4.216 s, below the 4.25 s playback budget. Over ten minutes, correction reduces covariance distance by 16.7% over new latents but barely changes it over the seven latent frames carried forward. A position-matched reference reduces tail distance in all four short-run pairs. Y3 delays a second anchor by one step for fixed cameras. On one GPU, Curve-AdaLN reduces modulation storage by a factor of 335 for two-pass rendering (2+2 or 3+3 steps). The causal SenseNova-Realita model reaches 25.68 fps including decoding on four GPUs. CinemaDirector and a live agent control cuts and response timing. Adaptive 9+3 image and video budgeting halves denoising time at full load.",
+  "abstractSha256": "2e4b3fbc367b7d6b0d15d55484df06c3e067ea9692e7005c6d17c0a02a1bc39e",
+  "arxivId": "2612.24571",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.24571v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前25%",
+    "score": 7.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.quantization",
+          "label": "模型量化"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "扩散模型",
+      "primaryMethodId": "method.diffusion",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Haonan Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Linxin Guo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Hongyuan Liang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Haojie Ren"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yu Tang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Simeng Tao"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Jian Wen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Hao Yang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Xiaoya Yang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Dehai Yu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Huajian Yu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yihan Zhang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Zhu Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "固定 4.25 秒窗口加自强制四步蒸馏与紧凑稀疏传输实现 0.9932 实时系数，新区域距离降 16.7% 而复用尾部几乎不动。",
+  "originalTitle": "RH-H3 Infinite: Real-Time and Long-Horizon Audiovisual Generation with a 33B Diffusion Transformer",
+  "pdfUrl": "https://arxiv.org/pdf/2612.24571v1.pdf",
+  "readerTitle": "八卡无互联下十分钟声画一对一生成的窗口循环与稀疏执行",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

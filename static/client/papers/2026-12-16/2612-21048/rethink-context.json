@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.21048v1",
+  "abstract": "The Face-voice Association across LAnguages and Gender (FLAG) 2027 challenge tests whether face-voice association models rely on gender or language cues instead of speaker identity. Its test set has unseen speakers, an unheard language (Bengali), and gender-constrained trials. Our system, MELP (Multi-Encoder fusion with Linear Projections), projects complementary frozen face and voice embeddings into a shared 256-d space via two linear towers trained on public multilingual data. We train with a same-gender contrastive loss and batches of similar same-gender speakers to focus the model on speakers of the same gender. MELP reaches 13.82% mean equal error rate (EER) on the official evaluation set (baseline 35.32%) and ranks first. Our code and models are available at https://github.com/codernayeem/MELP.",
+  "abstractSha256": "6c85abc82d4b3fa9cab398cb02ea9d2056bb0bb531a271533be19f20cb53cdb1",
+  "arxivId": "2612.21048",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.21048v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型融合",
+    "primaryTask": "人脸与声音身份关联",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.face-voice-association",
+          "label": "人脸与声音身份关联"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-combination",
+          "label": "模型融合"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.cross-lingual",
+          "label": "跨语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型融合",
+      "primaryMethodId": "method.model-combination",
+      "primaryTask": "人脸与声音身份关联",
+      "primaryTaskId": "task.face-voice-association",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Khulna University of Engineering & Technology, Khulna, Bangladesh"
+      ],
+      "name": "Md. Nayeem"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Khulna University of Engineering & Technology, Khulna, Bangladesh"
+      ],
+      "name": "Md. Shakhoyat Rahman Shujon"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Khulna University of Engineering & Technology, Khulna, Bangladesh"
+      ],
+      "name": "Sheikh Md. Galib Mahim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "MELP 冻结十二个互补编码器并只训练两个线性塔，以同性别对比与困难批次在官方评测达到 13.82% 平均 EER，但同性别孟加拉语仍最难且推理代价未披露。",
+  "originalTitle": "MELP: Multi-encoder fusion with linear projections for cross-lingual and gender-constrained face-voice association",
+  "pdfUrl": "https://arxiv.org/pdf/2612.21048v1.pdf",
+  "readerTitle": "多编码器融合与线性投影的人脸—语音关联：同性别与跨语言约束下的解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

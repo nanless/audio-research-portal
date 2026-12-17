@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.21367v1",
+  "abstract": "Neural vocoders achieve high-quality speech synthesis, yet adding new capabilities without modifying pretrained models remains challenging. Existing speech watermarking approaches mainly rely on waveform-level post-processing or are tailored to specific generative architectures, limiting their ability to exploit internal acoustic representations while preserving the original synthesis capability. We propose EchoSeal, a lightweight message-conditioned generative watermarking framework that equips frozen neural vocoders with intrinsic watermarking capability. EchoSeal introduces a plug-in adaptation interface that encodes binary messages into continuous watermark tokens and injects message-conditioned residuals into intermediate vocoder features through gated cross-attention, while keeping the pretrained backbone unchanged. By adapting internal acoustic representations rather than post-processing generated waveforms, EchoSeal preserves the pretrained generation mapping while enabling robust message recovery across feed-forward GAN and iterative diffusion vocoders. Across GAN and diffusion vocoders, EchoSeal achieves bit accuracies of 100%, 99.95%, and 99.68% on directly generated watermarked speech using BigVGAN, DiffWave, and HiFi-GAN, respectively, while the best-performing implementation retains 97.78% average accuracy under compound attacks. Relative to the corresponding frozen vocoders, PESQ decreases by no more than 0.1010, and the lightest configuration requires only 1.22M trainable parameters.",
+  "abstractSha256": "6e96d0071068b8c7f0195a5d014ab86fa970f605feef9022bd91b96100aad732",
+  "arxivId": "2612.21367",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.21367v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Adapter",
+    "primaryTask": "音频水印",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.watermarking",
+          "label": "音频水印"
+        },
+        {
+          "facet": "method",
+          "id": "method.adapter",
+          "label": "Adapter"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "Adapter",
+      "primaryMethodId": "method.adapter",
+      "primaryTask": "音频水印",
+      "primaryTaskId": "task.watermarking",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Yunnan University, Kunming, China"
+      ],
+      "name": "Jihao Hou"
+    },
+    {
+      "affiliations": [
+        "Yunnan University, Kunming, China"
+      ],
+      "name": "Xue Ouyang"
+    },
+    {
+      "affiliations": [
+        "Yunnan University, Kunming, China"
+      ],
+      "name": "Sunwei Yan"
+    },
+    {
+      "affiliations": [
+        "Yunnan University, Kunming, China"
+      ],
+      "name": "Wenxuan Wei"
+    },
+    {
+      "affiliations": [
+        "Yunnan University, Kunming, China"
+      ],
+      "name": "Chaoxun Ma"
+    },
+    {
+      "affiliations": [
+        "JD Explore Academy"
+      ],
+      "name": "Chunhui Wang"
+    },
+    {
+      "affiliations": [
+        "Yunnan University, Kunming, China"
+      ],
+      "name": "Hao Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "冻结声码器难以兼顾合成保真与来源可溯，EchoSeal 以外挂门控残差与广播共识实现跨对抗网络与扩散模型的内生水印，干净恢复接近无误码且链式复合最优平均达 0.9778，代价是扩散分支保真下降更大且仅用神经代理评价。",
+  "originalTitle": "EchoSeal: Robust Message-Conditioned Generative Speech Watermarking across Frozen Neural Vocoders",
+  "pdfUrl": "https://arxiv.org/pdf/2612.21367v1.pdf",
+  "readerTitle": "冻结声码器内生水印：在不改动合成主干下嵌入可恢复比特",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

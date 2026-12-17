@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.23750v1",
+  "abstract": "In multiparty conversations, a voice agent must determine whether to remain silent, acknowledge a speaker, or take the floor based on the audio context. Previous research has primarily focused on turn-taking predictions in two-party dialogues; however, accurate speech forecasts alone do not dictate appropriate agent actions. We introduce RealTimeTurn, an inspectable real-time system for causal multiparty floor awareness and action selection. Every 100 ms, a future-activity predictor estimates participants' speech activity up to 2 s ahead (AUPRC: 0.823 on AMI English and 0.855 on AliMeeting Mandarin), while an action policy selects WAIT, BACKCHANNEL (BC), or SPEAK for silent participants. Across 44 held-out meetings, a support-aligned policy (SA Policy) improves macro-F1 over a gradient-boosted policy (GB Policy) under plausibility-filtered evaluation (0.369 vs. 0.329; paired difference 0.040, 95% CI [0.018, 0.061]), reducing cut-ins and false starts by 71% and 76%, respectively. However, the legacy corpus-event evaluation reverses this ranking. A blind bilingual study of 120 clips found no reliable overall difference in perceived appropriateness (SA minus GB: -0.29, 95% CI [-0.80, 0.21]), motivating retention of the GB Policy for the demonstration. Through replay, live microphone, and hybrid modes, RealTimeTurn exposes predictions, uncertainty, actions, and latency, making the gap between predictive accuracy and action quality inspectable.",
+  "abstractSha256": "e18271d7ce134af436f8031f0303b3ecc902a4a86f598dccc1f5edbe1b1a4c61",
+  "arxivId": "2612.23750",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.23750v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "Transformer",
+    "primaryTask": "轮次切换",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.turn-taking",
+          "label": "轮次切换"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        },
+        {
+          "facet": "method",
+          "id": "method.cnn",
+          "label": "CNN"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "Transformer",
+      "primaryMethodId": "method.transformer",
+      "primaryTask": "轮次切换",
+      "primaryTaskId": "task.turn-taking",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Rutherford A. Patamia"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Tianyuan Liu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Ye Zhu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Akan Cosgun"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Wei Luo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Ming Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对多人对话中静默不等于可发言的实时判断难题，RealTimeTurn 以因果未来活动预测衔接等待与发言选择，在 44 个保留会议的合理性过滤评测中 SA Policy 以宏平均 F1 0.369 超过 GB Policy 的 0.329 并大幅减少打断，但传统事件定义与 120 片段盲评均未确认听感优势且漏检更多，因此演示保留 GB Policy。",
+  "originalTitle": "RealTimeTurn: An Inspectable Real-Time System for Multiparty Turn-Taking via Causal Floor Awareness and Action Selection",
+  "pdfUrl": "https://arxiv.org/pdf/2612.23750v1.pdf",
+  "readerTitle": "多人实时轮次决策的可检验因果系统",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

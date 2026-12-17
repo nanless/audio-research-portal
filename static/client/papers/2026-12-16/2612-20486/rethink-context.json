@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.20486v1",
+  "abstract": "Speech enhancement can introduce processing artifacts that degrade automatic speech recognition (ASR), motivating training objectives aligned with recognition performance. Existing representation matching losses rely on clean-reference supervision without explicitly modeling a prior over the enhanced representations. We propose RepMAP, a maximum a posteriori training objective defined in the representation space of a frozen encoder. Under Gaussian assumptions, RepMAP combines a clean-reference likelihood with a conditional prior centered on the representation of a partially noisy reference. Experimental results show that RepMAP reduces word error rates compared with clean-reference representation matching and other signal-domain objectives. Further analysis reveals reduced processing artifacts alongside increased residual noise. The recognition gains persist across enhancement architectures and noise conditions and are particularly pronounced on ASR backends not used during training.",
+  "abstractSha256": "dfb9ade1c36a4ca4ac11e8ac3fc50bb865dbbddddefe0e5f857feb962397431c",
+  "arxivId": "2612.20486",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.20486v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "正则化",
+    "primaryTask": "语音增强",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-enhancement",
+          "label": "语音增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.regularization",
+          "label": "正则化"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "正则化",
+      "primaryMethodId": "method.regularization",
+      "primaryTask": "语音增强",
+      "primaryTaskId": "task.speech-enhancement",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing 210093, China",
+        "NJU- Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100094, China"
+      ],
+      "name": "Jiadong Zhao"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing 210093, China",
+        "NJU- Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100094, China"
+      ],
+      "name": "Leyan Yang"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing 210093, China",
+        "NJU- Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100094, China"
+      ],
+      "name": "Xiaobin Rong"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing 210093, China",
+        "NJU- Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100094, China"
+      ],
+      "name": "Jiancheng Tao"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing 210093, China",
+        "NJU- Horizon Intelligent Audio Lab, Horizon Robotics, Beijing 100094, China"
+      ],
+      "name": "Jing Lu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "语音增强的伪影会损伤识别，RepMAP 在冻结识别表示中加入部分含噪先验，以 TF-GridNet 在 DNS3 上把未见后端词错误率从 4.43% 降至 3.69% 为最强证据，代价是残留更多噪声。",
+  "originalTitle": "RepMAP: Representation-Space MAP Training for ASR-Oriented Speech Enhancement",
+  "pdfUrl": "https://arxiv.org/pdf/2612.20486v1.pdf",
+  "readerTitle": "表示空间最大后验训练如何降低识别伪影",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

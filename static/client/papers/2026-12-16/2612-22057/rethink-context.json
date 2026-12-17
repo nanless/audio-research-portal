@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.22057v1",
+  "abstract": "Frozen self-supervised encoders avoid the cost of fine-tuning for speech emotion recognition (SER), but their cross-corpus transfer, and how much of the encoder is needed, are less clear. We built three cross-corpus scenarios from four acted English corpora (CREMA-D, RAVDESS, SAVEE, and TESS) with six shared emotions and made every selection on source-corpus validation data. WavLM, HuBERT, and wav2vec 2.0 did not differ significantly; WavLM was kept for its highest validation unweighted average recall (UAR), although wav2vec 2.0 had a slightly higher mean target-corpus UAR. A bidirectional long short-term memory network with multi-head self-attention gave the highest mean UAR of three downstream models, but the same network without attention was better on RAVDESS. The sixth Transformer layer was the best of 13 WavLM representation levels: over five seeds, its mean target-corpus UAR was 57.5%, against 58.0% for a learnable weighted sum of all levels. This difference was not significant, but equivalence within two UAR points could not be shown. Removing the upper six layers left the predictions unchanged and cut latency by 33% on GPU and 30% on CPU and encoder parameters by 45%. Corpus identity remained linearly decodable at every layer, so reduced corpus information does not explain the intermediate-layer advantage. Every self-supervised configuration outperformed an extended Geneva Minimalistic Acoustic Parameter Set (eGeMAPS) baseline, the final one by 28.9 UAR points. Intermediate-layer truncation is therefore a cheaper alternative to full aggregation. Findings are limited to acted English speech, three to five seeds, and target corpora with few speakers.",
+  "abstractSha256": "5fadd92336f84233e5b87aecbe69199ef52bc877e9737a9633cd06c867b38737",
+  "arxivId": "2612.22057",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.22057v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.emotion-recognition",
+          "label": "语音情感识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.self-supervised",
+          "label": "自监督学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "自监督学习",
+      "primaryMethodId": "method.self-supervised",
+      "primaryTask": "语音情感识别",
+      "primaryTaskId": "task.emotion-recognition",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Rımaz Alasaaf"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Canan Zehranur Gökmen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Esra Aykut"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Mahmud Esad Arar"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "跨语料情感识别在冻结 WavLM 上以第 6 层单层取得接近全层聚合的平均召回率，并以截断上半编码器降低约三成端到端延迟，但编码器与下游的平均优势均具场景异质性且等价性多未确立。",
+  "originalTitle": "Efficient Layer Selection and Downstream Architecture Comparison for Frozen SSL-Based Cross-Corpus Speech Emotion Recognition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.22057v1.pdf",
+  "readerTitle": "冻结自监督表征的跨语料情感识别与中间层截断",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,67 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.20675v1",
+  "abstract": "Published Pashto speech recognition results come from read speech or broadcast news, and a single word error rate (WER) mixes several error sources. We evaluate eleven systems (four multilingual models, seven Pashto fine-tunes) on FLEURS read speech and on 9.3 hours of unscripted Pashto from 31 speakers of three varieties in the Omnilingual ASR Corpus, unseen in training by all but OmniASR. Headline results exclude 46 clips whose transcripts the author's audit found not to record the speech; the main rankings hold with them kept. We separate errors by source, with speaker-level intervals and Holm-corrected tests. Read-speech rankings do not hold. SeamlessM4T is 8.7 to 9.0 points behind the best fine-tuned systems on FLEURS but 5.5 to 6.2 points ahead of them on unscripted speech, and a third-party Whisper fine-tune shows the same reversal. OmniASR, trained on this corpus, does not beat them on held-out speakers. For the strongest systems, 18 to 33% of substitutions differ from the reference only in one of Pashto's five yeh letters. A blind, author-led native-speaker audit of 300 such substitutions finds 62% are real errors on grammatical endings and 34% lie in the references, whose spelling is non-standard far more often in Southern (39%) than Central (5%) transcripts. Variety explains at most 26% of per-speaker WER variance. Whisper large-v3 scores near-perfect script fidelity yet writes almost no Pashto-specific letters, so a script check alone passes non-Pashto output. One runaway output adds 3.2 points to a system's WER. We release all hypotheses, annotations and code.",
+  "abstractSha256": "1572823666528755e36eba5ec58a787039280063d6ef6652c5d1b5826831ee73",
+  "arxivId": "2612.20675",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.20675v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.accent-dialect",
+          "label": "口音与方言"
+        },
+        {
+          "facet": "method",
+          "id": "method.human-evaluation",
+          "label": "人类参与评测"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Hanif Rahman"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "单一词错误率混合五种误差，十一套系统在朗读与自发语音上排名反转，耶字母与转写习惯解释主要差距，脚本检查失效与失控解码带来额外代价。",
+  "originalTitle": "Where Pashto ASR errors come from: read versus unscripted speech, variety, orthography and script",
+  "pdfUrl": "https://arxiv.org/pdf/2612.20675v1.pdf",
+  "readerTitle": "朗读排名为何在自发普什图语上反转与误差分源",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

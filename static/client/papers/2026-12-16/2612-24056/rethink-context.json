@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.24056v1",
+  "abstract": "Portable stethoscopes in community screening record standalone phonocardiogram (PCG) audio without synchronized electrocardiograms. Automated analysis therefore requires direct localization of first and second heart sounds (S1 and S2) to separate weak systolic murmurs from valve closures. Frame-wise segmentation scores discrete time bins independently and loses boundary precision at strict intersection-over-union (IoU >= 0.75). In addition, partial-span annotations in clinical archives distort full-recording evaluation. Here we formulate heart sound localization as single-stage, anchor-free continuous interval regression across phase-aligned log-Mel spectrograms (2D-MelRes-YOLO) and raw waveforms (YOLO-1D), paired with an exploratory systolic multiple instance learning probe (MurmurMIL). On subject-disjoint CirCor strict-union windows, 2D-MelRes-YOLO and YOLO-1D-Res achieve mAP@0.75 scores of 0.6449 and 0.6322. Both models outperform weighted, unweighted, and boundary-calibrated 2D segmentation (p < 0.001) primarily by regressing geometric interval midpoints instead of skewed envelope peaks. Simulated partial-span masking on PhysioNet/CinC 2016 confirms that 93.7%-95.8% of detections in unannotated intervals reflect genuine hidden heartbeats. In zero-shot cross-center testing, 2D-MelRes-YOLO transfers more reliably across unfamiliar stethoscopes (mAP@0.75 = 0.6303). By contrast, native 1D detection reduces multiply-accumulate operations by 7.91x, speeds single-core Jetson Orin ARM inference by 5.80x, cuts intrinsic tensor memory by 4.24x, and supports systolic murmur probing at 0.8788 AUC.",
+  "abstractSha256": "b1701e8af3b241d5b43e1022ad2849c9c5168698633e8ecb4d138d05c9a42a70",
+  "arxivId": "2612.24056",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.24056v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "CNN",
+    "primaryTask": "音频事件检测",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.event-detection",
+          "label": "音频事件检测"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "method",
+          "id": "method.cnn",
+          "label": "CNN"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "CNN",
+      "primaryMethodId": "method.cnn",
+      "primaryTask": "音频事件检测",
+      "primaryTaskId": "task.event-detection",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Engineering, Guangzhou Nanfang College, 510970, Guangdong, China"
+      ],
+      "name": "Aolin Zhou"
+    },
+    {
+      "affiliations": [
+        "School of Engineering, Guangzhou Nanfang College, 510970, Guangdong, China"
+      ],
+      "name": "Hanyu Deng"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "独立心音须在严格重叠下定位 S1 与 S2 以分离收缩期杂音，无锚框连续回归以几何中点超越帧分割，严格并集达 mAP@0.75 为 0.6449 ，一维款以 7.91 倍更少运算保持 0.6322 并支撑 0.8788 的杂音 AUC 。",
+  "originalTitle": "From State Frames to Event Intervals: Anchor-Free 1D and 2D Heart Sound Localization with Partial-Span Auditing, Edge Trade-Offs, and Exploratory Systolic Murmur Probing",
+  "pdfUrl": "https://arxiv.org/pdf/2612.24056v1.pdf",
+  "readerTitle": "从状态帧到事件区间的独立心音定位与收缩期杂音探测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

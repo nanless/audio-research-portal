@@ -1,0 +1,128 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.21454v1",
+  "abstract": "Generating contextually appropriate expressiveness requires spoken language models to render complex, fine-grained nuances. While explicit control modeling addresses this, scaling annotated data is prohibitively expensive. Existing LLM-plus-TTS pipelines provide a scalable alternative, but often entangle speaker timbre with emotion, and assume, rather than verify, that the specified controls can be acoustically realized. To overcome this, we propose EchoLoc, a zero-resource data generation paradigm dedicated to controllable, highly expressive synthesis. EchoLoc leverages a multi-agent collaboration framework to mine situated queries from fiction and plan hierarchical expressive specifications, including valence-arousal-dominance coordinates and explicit emotion trajectories. A dual-path synthesis strategy assigns global timbre and local affect to complementary disentangled configurations. To ensure these complex controls are acoustically realizable, an automated closed loop diagnoses synthesis failures and iteratively refines the specifications. Crucially, we use this high-quality corpus to train a Thinker-Talker dialogue model that embeds these explicit controls as an intermediate representation. Rather than a black-box generation, the model is trained to first think by predicting the explicit control variables based on context before it talks to render the acoustic speech. Experiments demonstrate that internalizing this explicit control planning significantly enhances the model's contextual appropriateness, making complex and controllable expressiveness a reality, while ablation studies confirm the contribution of closed-loop calibration.",
+  "abstractSha256": "5ba4e6eb1d4f660adfd31ec9e57523c3d892fbc1fd396269b4a8e895db9a09a1",
+  "arxivId": "2612.21454",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.21454v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-dialogue",
+          "label": "语音对话系统"
+        },
+        {
+          "facet": "task",
+          "id": "task.prosody-style-control",
+          "label": "韵律与风格控制"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "method",
+          "id": "method.sft",
+          "label": "SFT"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "语音对话系统",
+      "primaryTaskId": "task.speech-dialogue",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tianjin Key Laboratory of Cognitive Computing and Application, School of Artificial Intelligence, Tianjin University, Tianjin, China"
+      ],
+      "name": "Siyuan Zhang"
+    },
+    {
+      "affiliations": [
+        "Tianjin Key Laboratory of Cognitive Computing and Application, School of Artificial Intelligence, Tianjin University, Tianjin, China"
+      ],
+      "name": "Tianrui Wang"
+    },
+    {
+      "affiliations": [
+        "Tianjin Key Laboratory of Cognitive Computing and Application, School of Artificial Intelligence, Tianjin University, Tianjin, China"
+      ],
+      "name": "Junyu Wang"
+    },
+    {
+      "affiliations": [
+        "Tianjin Key Laboratory of Cognitive Computing and Application, School of Artificial Intelligence, Tianjin University, Tianjin, China"
+      ],
+      "name": "Jian Zong"
+    },
+    {
+      "affiliations": [
+        "Tianjin Key Laboratory of Cognitive Computing and Application, School of Artificial Intelligence, Tianjin University, Tianjin, China"
+      ],
+      "name": "Peiyuan Jiang"
+    },
+    {
+      "affiliations": [
+        "Tianjin Key Laboratory of Cognitive Computing and Application, School of Artificial Intelligence, Tianjin University, Tianjin, China"
+      ],
+      "name": "Xiaobao Wang"
+    },
+    {
+      "affiliations": [
+        "Tianjin Key Laboratory of Cognitive Computing and Application, School of Artificial Intelligence, Tianjin University, Tianjin, China"
+      ],
+      "name": "Longbiao Wang"
+    },
+    {
+      "affiliations": [
+        "Huawei Technologies Co., Ltd., Shenzhen, Guangdong, China"
+      ],
+      "name": "Shihai Xiao"
+    },
+    {
+      "affiliations": [
+        "Huawei Technologies Co., Ltd., Shenzhen, Guangdong, China"
+      ],
+      "name": "Wang Geng"
+    },
+    {
+      "affiliations": [
+        "Huawei Technologies Co., Ltd., Shenzhen, Guangdong, China"
+      ],
+      "name": "Bo Wen"
+    },
+    {
+      "affiliations": [
+        "Tianjin Key Laboratory of Cognitive Computing and Application, School of Artificial Intelligence, Tianjin University, Tianjin, China"
+      ],
+      "name": "Yuexian Hou"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences, Shenzhen, China"
+      ],
+      "name": "Jianwu Dang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "EchoLoc 以小说挖掘与听后校准构造可实现情感控制，再训练先预测控制再渲染的思考发声模型，接口隔离与人工听测证实增益，代价为延迟与显存小幅上升",
+  "originalTitle": "Think Acoustically, Speak Expressively: Zero-Resource Agent-Driven Synthesis for Controllable Speech Dialogue",
+  "pdfUrl": "https://arxiv.org/pdf/2612.21454v1.pdf",
+  "readerTitle": "先思考声学控制再发声：零资源可控对话语音合成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

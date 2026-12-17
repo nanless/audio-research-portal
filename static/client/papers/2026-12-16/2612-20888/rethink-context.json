@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.20888v2",
+  "abstract": "Audio large language models (ALLMs) enable real-time, full-duplex dialogue. Before acting on sensitive requests, voice assistants must verify the speaker's identity without interrupting the conversation. Can ALLMs support this check by detecting spoofed speech directly? Prior studies have evaluated ALLMs on audio deepfake detection (ADD), but few have examined replay attack detection (RAD). Both human and synthetic speech can be replayed. A model can flag a replayed deepfake based on synthesis cues alone and still miss the replay. We introduce ReplayBench, a three-level audio question answering benchmark for ADD and RAD. For each clip, we evaluate source, presentation, and authenticity separately, test joint recognition of source and presentation, and measure consistency across answers. Across the five ALLMs, supervised fine-tuning raises the average joint macro-F1 on EchoFake Open from 13.52% to 69.33%. On both cross-corpus tests of joint recognition, most fine-tuned ALLMs outperform the strongest conventional detector based on self-supervised learning.",
+  "abstractSha256": "c3f43c8422626633b2a43c8f12b4e8d5828275fc5a873a0039d72f9d9842c302",
+  "arxivId": "2612.20888",
+  "arxivVersion": 2,
+  "arxivVersionedId": "2612.20888v2",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.audio-language",
+          "label": "音频大模型"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Hong Kong Polytechnic University, Hong Kong SAR, China"
+      ],
+      "name": "Yuankun Xie"
+    },
+    {
+      "affiliations": [
+        "Communication University of China, Beijing, China"
+      ],
+      "name": "Xiaoxuan Guo"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong Polytechnic University, Hong Kong SAR, China"
+      ],
+      "name": "Shaole Li"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong Polytechnic University, Hong Kong SAR, China"
+      ],
+      "name": "Siqing Qin"
+    },
+    {
+      "affiliations": [
+        "Beijing Institute of Technology, Beijing, China"
+      ],
+      "name": "Xiaopeng Wang"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong Polytechnic University, Hong Kong SAR, China"
+      ],
+      "name": "Kong Aik Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "ReplayBench 用三层问答检验音频大语言模型对来源与呈现的独立与联合判断，任务专用监督微调大幅提升封闭与开放条件下的联合识别，但重播检测的跨语料代价更大且一致不代表正确。",
+  "originalTitle": "ReplayBench: Can Audio Large Language Models Detect Speech Deepfakes and Replay Attacks?",
+  "pdfUrl": "https://arxiv.org/pdf/2612.20888v2.pdf",
+  "readerTitle": "重播语音与合成语音如何被同一模型分别识破",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

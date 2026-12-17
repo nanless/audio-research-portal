@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.22203v2",
+  "abstract": "Multimodal early depression detection (MEDD) from social media streams aims to identify depressed users as early as possible by chronologically observing their posted videos. Unlike static video-level depression detection, MEDD requires models to handle noisy longitudinal multimodal signals and dynamically decide whether to issue an alert or wait for further evidence. Existing methods usually rely on simple feature concatenation and timestep-wise supervised classification, leading to weak temporal user representations and myopic stopping decisions. In this paper, we propose STREAM, a Sentiment-enhanced Temporal Reinforcement learning framework for EArly Multimodal depression detection. STREAM first constructs a robust user-level representation via Emotion-Guided Cross-Attention, User-level Contrastive Learning, and a Causal and Early Bias Mask, which jointly enhance depression-related affective cues while reducing daily fluctuations. It then formulates MEDD as a sequential decision-making problem and employs Group Relative Policy Optimization to learn an explicit stopping policy that balances accuracy and earliness. Extensive experiments demonstrate that STREAM achieves the best accuracy-earliness trade-off among the compared methods. Attribution and psychiatrist analyses provide exploratory evidence that STREAM attends to meaningful early-stage depression behavioral cues.",
+  "abstractSha256": "37a2cc7173ea92f7eb32629432b765ff3c0ab706a81cd1d9e6ddc2dc9336f476",
+  "arxivId": "2612.22203",
+  "arxivVersion": 2,
+  "arxivVersionedId": "2612.22203v2",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "会话抑郁风险筛查",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.conversational-depression-screening",
+          "label": "会话抑郁风险筛查"
+        },
+        {
+          "facet": "method",
+          "id": "method.verifiable-reward-rl",
+          "label": "可验证奖励强化学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "可验证奖励强化学习",
+      "primaryMethodId": "method.verifiable-reward-rl",
+      "primaryTask": "会话抑郁风险筛查",
+      "primaryTaskId": "task.conversational-depression-screening",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Harbin Institute of Technology"
+      ],
+      "name": "Yixin Sun"
+    },
+    {
+      "affiliations": [
+        "Harbin Institute of Technology"
+      ],
+      "name": "Bichen Wang"
+    },
+    {
+      "affiliations": [
+        "Harbin Institute of Technology"
+      ],
+      "name": "Yufei Hou"
+    },
+    {
+      "affiliations": [
+        "Harbin Institute of Technology"
+      ],
+      "name": "Weixiang Zhao"
+    },
+    {
+      "affiliations": [
+        "Harbin Institute of Technology"
+      ],
+      "name": "Yu Zhang"
+    },
+    {
+      "affiliations": [
+        "Harbin Institute of Technology"
+      ],
+      "name": "Yanyan Zhao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "STREAM 先以情感引导检索与用户级对比学习构建时间稳健的用户表示，再以组相对策略优化学习何时停止，在 MUD3 上实现 Flatency 为 0.7509 与 Accuracy 为 0.7242 的最优权衡，代价是单平台数据与阳性样本评估的局限。",
+  "originalTitle": "STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depression Detection in Social Media Streams",
+  "pdfUrl": "https://arxiv.org/pdf/2612.22203v2.pdf",
+  "readerTitle": "社交媒体视频流中抑郁风险的早期准确权衡与停止决策",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

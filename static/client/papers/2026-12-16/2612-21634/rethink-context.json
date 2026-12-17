@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.21634v1",
+  "abstract": "Privacy-preserving speech processing typically disentangles speech into components such as speaker identity, phonemes, and intonation. However, protecting a single sensitive component is not sufficient, as components may leak information about each other. State-of-the-art neural models also cannot ensure that the utility of the components is preserved in the output, known as the release. We propose privacy protections using differential privacy on all components with a shared privacy budget. The protections are characterized by three properties: no loss, calibrated protection, and non-interaction. This provides optimal, predictable utility. Our experiments with three voice conversion systems from the VoicePrivacy Challenge show that the complete budget raises the equal error rate of an adapted attacker from 20 % to 25 % at a cost of 1.9 points of word error rate.",
+  "abstractSha256": "1b0651d3554b126eada63c42440c36a22f62b800924310ebe1f0b49836aae3ec",
+  "arxivId": "2612.21634",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.21634v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "形式化分析",
+    "primaryTask": "说话人匿名化",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.anonymization",
+          "label": "说话人匿名化"
+        },
+        {
+          "facet": "task",
+          "id": "task.voice-conversion",
+          "label": "语音转换"
+        },
+        {
+          "facet": "method",
+          "id": "method.formal-analysis",
+          "label": "形式化分析"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.privacy",
+          "label": "隐私保护"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "形式化分析",
+      "primaryMethodId": "method.formal-analysis",
+      "primaryTask": "说话人匿名化",
+      "primaryTaskId": "task.anonymization",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Tom Bäckström"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Dāvis Šterns"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文把差分隐私预算分给语音的每个分量与每个时间窗，用无损耗、校准与非交互使效用代价可预知并给出闭式最优划分，在连续语音转换系统上以 1.9 个百分点的词错误率为代价把自适应攻击等错误率从 20% 提高到 25%，但预算绝对值仍大且神经解码器远未满足要求。",
+  "originalTitle": "Budgeting Differential Privacy Across Disentangled Speech Components",
+  "pdfUrl": "https://arxiv.org/pdf/2612.21634v1.pdf",
+  "readerTitle": "为整句语音做一份完整隐私预算：解耦、校准与效用代价",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

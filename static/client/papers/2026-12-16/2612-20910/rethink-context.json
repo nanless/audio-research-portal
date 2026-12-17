@@ -1,0 +1,75 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.20910v1",
+  "abstract": "Multimodal Sentiment Analysis (MSA) aims to understand human emotions by integrating complementary yet heterogeneous modalities. Existing adaptive methods mitigate this heterogeneity by estimating the reliability or uncertainty of each modality to directly guide multimodal fusion, thereby conflating three distinct concepts: predictive uncertainty, relative utility, and fusion weights. To leverage their distinct roles in the decision-making process, we present Utility-aware Adaptive Expert Routing (UAER), a hierarchical framework that models these quantities separately with three corresponding components: Modality-Group Probabilistic Experts (MPE), Utility-Aware Router (UAR), and Preference-to-Fusion Calibration (PFC). More specifically, aleatoric and epistemic uncertainties are quantified by MPE, serving as auxiliary inputs to UAR rather than direct learning objectives. As an alternative supervisory signal for UAR routing, we introduce relative utility estimated via out-of-fold (OOF) cross-fitting to alleviate optimistic bias. As routing alone cannot guarantee prediction performance, the final fusion weights are calibrated by PFC while preserving the ordering of preference scores obtained by UAR. Comprehensive experiments on CMU-MOSI, CMU-MOSEI, and CH-SIMS demonstrate that UAER achieves state-of-the-art MAE scores of 0.6817, 0.5079, and 0.3503, respectively, while delivering transparent, sample-wise attribution of routing behavior. Code is available at https://github.com/And-Ocean/UAER.",
+  "abstractSha256": "64f214125d7b1d32f1ff16dc9ed6b1039d3f9bc53c6fd81a2b4180f941fb7e42",
+  "arxivId": "2612.20910",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.20910v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "混合专家模型",
+    "primaryTask": "多模态情感极性分析",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.multimodal-sentiment",
+          "label": "多模态情感极性分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.moe",
+          "label": "混合专家模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.uncertainty-estimation",
+          "label": "不确定性估计与校准"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "混合专家模型",
+      "primaryMethodId": "method.moe",
+      "primaryTask": "多模态情感极性分析",
+      "primaryTaskId": "task.multimodal-sentiment",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "College of Computer Science, Sichuan University, Chengdu 610065, China"
+      ],
+      "name": "Haiyang He"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science, Sichuan University, Chengdu 610065, China"
+      ],
+      "name": "Jianwei Zhang"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science, Sichuan University, Chengdu 610065, China"
+      ],
+      "name": "Junfeng Wang"
+    },
+    {
+      "affiliations": [
+        "College of Computer Science, Sichuan University, Chengdu 610065, China"
+      ],
+      "name": "Wenchao Du"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "多模态情感分析把自信误当有用，UAER 以折外相对效用学习偏好再保序校准，在三套数据上取得最优平均绝对误差，代价是数十次专家拟合与验证集校准依赖。",
+  "originalTitle": "Utility-Aware Adaptive Expert Routing for Multimodal Sentiment Analysis",
+  "pdfUrl": "https://arxiv.org/pdf/2612.20910v1.pdf",
+  "readerTitle": "自信不等于有用：效用感知路由拆开不确定性与融合权重",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

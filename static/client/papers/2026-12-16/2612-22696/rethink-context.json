@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.22696v1",
+  "abstract": "We present the first wireless active noise cancellation (ANC) system for open-ear smart glasses. Our glasses cancel environmental noise at the wearer's ears while keeping the ear canal open, and run entirely on the glasses without any wired connection to external hardware. We evaluate our system live on five people in five different rooms, with noise playing in the room while the glasses play speech or music. With ANC on, the word error rate of a speech recognizer on audio played by the glasses fell from 48% to 16%, and predicted speech intelligibility and music quality improved in all 15 runs. In a listening study with 20 participants, listeners identified 72% of words with ANC on compared to 55% with ANC off, and all 20 participants preferred ANC on.",
+  "abstractSha256": "d8886420ff87ea6e2d4715e6a0c824fc752df739625a765879b54b173cdb68d9",
+  "arxivId": "2612.22696",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.22696v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "硬件系统设计与验证",
+    "primaryTask": "主动降噪",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.active-noise-control",
+          "label": "主动降噪"
+        },
+        {
+          "facet": "method",
+          "id": "method.hardware-system-design",
+          "label": "硬件系统设计与验证"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.subjective-evaluation",
+          "label": "主观评测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "硬件系统设计与验证",
+      "primaryMethodId": "method.hardware-system-design",
+      "primaryTask": "主动降噪",
+      "primaryTaskId": "task.active-noise-control",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Vishal Choudhari"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Malek Itani"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Elliot Metcalf"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Irtaza Shahid"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Jason Beissel"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Shyamnath Gollakota"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "开放式眼镜因无声密封而难降噪，本文用镜上 12 k 参数模型加一次校准实现全无线实时消噪，真人实测与 20 人听音均显示语音更易听清，代价是评测场景有限且多项信号与训练细节未披露。",
+  "originalTitle": "Open-Ear Active Noise Cancellation on Wireless Smart Glasses",
+  "pdfUrl": "https://arxiv.org/pdf/2612.22696v1.pdf",
+  "readerTitle": "开放式智能眼镜如何在耳处实现无线主动降噪",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

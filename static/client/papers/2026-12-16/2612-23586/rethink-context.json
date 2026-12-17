@@ -1,0 +1,69 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.23586v1",
+  "abstract": "Spatial voice conversion (SVC) is a task to convert only the target speaker's voice, preserving spatial information and non-target signals. In this paper, we propose graph neural network-based modeling for SVC. Conventional work introduced a blind source separation, voice conversion (VC), and remix cascade. However, it relies on a known steering vector, and deep learning approaches without it remain largely unexplored. Our method models a multi-microphone scene as a graph, with sources as nodes and propagation as edges. A graph neural network jointly infers clean-source representations and propagation descriptors from multi-channel observations alone, in a single forward pass. Experimental results indicate that, in a MUSHRA test with fixed ground-truth utterances and varying propagation, spatial consistency approaches the hidden reference at reflection coefficients r = 0.1 and 0.5 (84.0 vs. 87.5 at r = 0.1), suggesting a viable approach to SVC. At r = 0.9, it drops to 26.5, below both anchors.",
+  "abstractSha256": "5decfab151d21101de058abff3292387f037d00845936a4bcea4ac4f95f393bd",
+  "arxivId": "2612.23586",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.23586v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "图神经网络",
+    "primaryTask": "语音转换",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.voice-conversion",
+          "label": "语音转换"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-separation",
+          "label": "语音分离"
+        },
+        {
+          "facet": "task",
+          "id": "task.rir-estimation",
+          "label": "房间脉冲响应估计"
+        },
+        {
+          "facet": "method",
+          "id": "method.gnn",
+          "label": "图神经网络"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "图神经网络",
+      "primaryMethodId": "method.gnn",
+      "primaryTask": "语音转换",
+      "primaryTaskId": "task.voice-conversion",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Keio University, Japan"
+      ],
+      "name": "Xiaoyang Liu"
+    },
+    {
+      "affiliations": [
+        "Keio University, Japan",
+        "The University of Tokyo, Japan"
+      ],
+      "name": "Shinnosuke Takamichi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "仅用多通道观测以图神经网络同时估计干净源与传播来实现空间语音转换，在弱混响下空间感接近隐藏参考，在强混响下空间与纯净度同时失效。",
+  "originalTitle": "Observation-Only Spatial Voice Conversion: Joint Source and Propagation Estimation with Graph Neural Networks for SVC",
+  "pdfUrl": "https://arxiv.org/pdf/2612.23586v1.pdf",
+  "readerTitle": "仅凭观测恢复声源与传播：图神经网络的空间语音转换初探",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

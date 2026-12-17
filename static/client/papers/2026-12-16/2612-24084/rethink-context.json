@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.24084v1",
+  "abstract": "Auscultation is a fundamental clinical practice for detecting respiratory abnormalities, but accurate interpretation requires specialized medical expertise. With the increasing adoption of electronic stethoscopes, large-scale datasets have enabled active deep learning research on abnormal lung sound detection. However, electronic stethoscopes remain costly and impractical for widespread use in everyday care. Smartphones, by contrast, are ubiquitous and equipped with sensitive microphones, offering a promising alternative for accessible auscultation and remote patient monitoring (RPM). Nevertheless, the scarcity of labeled smartphone recordings and acoustic disparities between consumer-grade microphones and medical-grade stethoscopes pose significant challenges for robust deep learning models. To address this gap, we recruited 611 pediatric patients, of whom 147 provided immediate-sequence paired recordings using both an electronic stethoscope and a smartphone, enabling direct analysis of device-specific spectral shifts. An additional external cohort of 48 patients was recorded only with smartphones at a separate site for independent validation. We developed a domain-adaptive deep learning framework that integrates a smartphone-specific preprocessing pipeline to mitigate acoustic mismatch with a directional MixStyle module embedded in an audio spectrogram transformer, thereby adapting stethoscope features toward the smartphone domain. The framework achieved AUROCs of 0.911 on the primary dataset and 0.862 on the external smartphone-only cohort, consistently outperforming models trained solely on smartphone recordings. These findings demonstrate that combining stethoscope and smartphone data through domain adaptation enables accurate smartphone-based detection of abnormal lung sounds, establishing a validated pathway for scalable and cost-effective in-home respiratory RPM.",
+  "abstractSha256": "184459ac5494420bb322327ab694797ddea880ace799bc402b18b594e6e66e3b",
+  "arxivId": "2612.24084",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.24084v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "领域适应",
+    "primaryTask": "异常声音检测",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.anomaly-detection",
+          "label": "异常声音检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.domain-adaptation",
+          "label": "领域适应"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "领域适应",
+      "primaryMethodId": "method.domain-adaptation",
+      "primaryTask": "异常声音检测",
+      "primaryTaskId": "task.anomaly-detection",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Applied Artificial Intelligence, Seoul National University of Science and Technology, Seoul 01811, Republic of Korea"
+      ],
+      "name": "Seunggyu Jeong"
+    },
+    {
+      "affiliations": [
+        "Department of Pediatrics, Woori Children’s Hospital, Guro-gu, Seoul 08291, Republic of Korea"
+      ],
+      "name": "Sungwoo Nam"
+    },
+    {
+      "affiliations": [
+        "Department of Pediatrics, Woori Children’s Hospital, Guro-gu, Seoul 08291, Republic of Korea"
+      ],
+      "name": "Seongkwan Jung"
+    },
+    {
+      "affiliations": [
+        "Department of Applied Artificial Intelligence, Seoul National University of Science and Technology, Seoul 01811, Republic of Korea"
+      ],
+      "name": "Seong-Eun Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在儿科配对数据上，八阶低通对齐是主驱动，方向性 MixStyle 提供较小的外部增益，完整方法在主队列 AUROC 达到 0.911、外部手机队列达到 0.862，但证据限于单一手机型号与受控临床采集。",
+  "originalTitle": "Smartphone-Based Detection of Abnormal Lung Sounds Using Domain-Adaptive Deep Learning",
+  "pdfUrl": "https://arxiv.org/pdf/2612.24084v1.pdf",
+  "readerTitle": "智能手机异常肺音检测：信号对齐与方向性特征混合如何弥合设备差距",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

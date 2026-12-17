@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.21896v1",
+  "abstract": "Diffusion and flow matching based text-to-speech (TTS) models have achieved strong generation quality across both non-autoregressive and autoregressive architectures, yet their iterative sampling process remains a major latency bottleneck. Average velocity modeling serves as an effective acceleration mechanism for flow-matching-based TTS models, while current methodologies typically rely on instantaneous velocity learning and static time-sampling strategies. In this work, we propose the Boundary and Expansion Driven (BED) framework, a unified approach designed to enhance the efficiency of average velocity modeling. BED integrates boundary-condition-driven target reconstruction, which utilizes boundary condition to explicitly reconstruct short-interval targets, with a dynamic temporal-scale expansion strategy that facilitates a local-to-global curriculum learning process, thereby collectively bypassing the need for explicit instantaneous velocity learning. Experimental results on F5-TTS and a DiTAR-style Flow Matching model demonstrate that our approach enables high-fidelity synthesis in only three sampling steps, consistently outperforming SplitMeanFlow while substantially reducing the Real-Time Factor (RTF).",
+  "abstractSha256": "bf51a985261481f29d711381d084109ff37894f678c13780a25cdd5df4132e1c",
+  "arxivId": "2612.21896",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.21896v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "一致性模型与少步蒸馏",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.consistency-distillation",
+          "label": "一致性模型与少步蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.curriculum",
+          "label": "课程学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "一致性模型与少步蒸馏",
+      "primaryMethodId": "method.consistency-distillation",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tsinghua Shenzhen International Graduate School, Shenzhen, China"
+      ],
+      "name": "Dongfu Song"
+    },
+    {
+      "affiliations": [
+        "Ant Group, Hangzhou, China"
+      ],
+      "name": "Zhiyu Cui"
+    },
+    {
+      "affiliations": [
+        "Tsinghua Shenzhen International Graduate School, Shenzhen, China"
+      ],
+      "name": "Mingyu Zhao"
+    },
+    {
+      "affiliations": [
+        "Tsinghua Shenzhen International Graduate School, Shenzhen, China"
+      ],
+      "name": "Yixuan Zhou"
+    },
+    {
+      "affiliations": [
+        "Tsinghua Shenzhen International Graduate School, Shenzhen, China"
+      ],
+      "name": "Zijian Lin"
+    },
+    {
+      "affiliations": [
+        "Tsinghua Shenzhen International Graduate School, Shenzhen, China"
+      ],
+      "name": "Zhiyong Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "流匹配多步采样延迟严重，BED 以双时间接口、边界重建与课程扩展实现 3 步合成，在 F5-TTS 与 DiTAR 风格上超越同预算 SplitMeanFlow 并大幅降低实时率，但仍未追平多步教师且依赖教师与第二阶段训练。",
+  "originalTitle": "BED: Boundary and Expansion Driven Framework for Accelerating Speech Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.21896v1.pdf",
+  "readerTitle": "边界重建与区间扩展如何实现三步高质量语音生成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

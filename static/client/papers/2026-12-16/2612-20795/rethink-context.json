@@ -1,0 +1,97 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.20795v1",
+  "abstract": "We present Hojo-TTS-Light V2, a lightweight streaming zero-shot text-to-speech (TTS) model based on the autoregressive diffusion model (ARDM) framework. Unlike conventional TTS systems that rely on discrete speech tokens, Hojo-TTS-Light V2 directly employs frame-level continuous VAE features as the modeling units of the autoregressive backbone, avoiding discrete quantization and retaining rich acoustic information for high-fidelity speech generation. To further enhance the reconstruction of fine-grained acoustic details, a diffusion-based generative head models the continuous speech latents conditioned on the autoregressive representations. To improve generation stability in this compact autoregressive architecture, we introduce Stop-Aware Reinforcement Learning (RL) as a post-training strategy following supervised fine-tuning. This further improves synthesis quality and mitigates generation instability, particularly in challenging synthesis scenarios. Extensive evaluations show that Hojo-TTS-Light V2 achieves a new performance level among models of approximately 100M parameters, attaining 1.19% CER on Seed-ZH and 1.85% WER on Seed-EN. It also achieves strong speaker similarity, with performance remaining competitive against substantially larger models without parameter-count constraints. Furthermore, we apply few-step distillation with classifier-free guidance (CFG) to substantially reduce the diffusion sampling cost, enabling synthesis with as few as 1~4 function evaluations while largely preserving intelligibility and speaker similarity. These results highlight the potential of Hojo-TTS-Light V2 for efficient on-device deployment. On an NVIDIA GeForce RTX 4090 GPU, the distilled model achieves a mean first-audio latency of 11.9 ms and a real-time factor (RTF) of 0.032, while on an Intel Xeon CPU, it achieves 105.1 ms mean first-audio latency and an RTF of 0.71.",
+  "abstractSha256": "017963f344dc5876bf92828b39d7c9c68c86281c4b5b44747afbaff022298018",
+  "arxivId": "2612.20795",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.20795v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "语音克隆",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.voice-cloning",
+          "label": "语音克隆"
+        },
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "扩散模型",
+      "primaryMethodId": "method.diffusion",
+      "primaryTask": "语音克隆",
+      "primaryTaskId": "task.voice-cloning",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Feipeng Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Wanli Sun"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Mingjie Jin"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Haihai Ren"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Guohui Cui"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Dan Su"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "连续潜变量自回归易漂移， Hojo-TTS-Light V2 以冻结编解码器加扩散头实现端到端联合优化，再以停止感知强化与少步蒸馏兼顾稳定与延迟，代价是相似度随步数下降且长句韵律仍受限。",
+  "originalTitle": "Hojo-TTS-Light V2 Technical Report",
+  "pdfUrl": "https://arxiv.org/pdf/2612.20795v1.pdf",
+  "readerTitle": "轻量连续自回归语音克隆：冻结表示、停止感知强化与少步蒸馏",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

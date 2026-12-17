@@ -1,0 +1,105 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.21802v1",
+  "abstract": "Long-form audiovisual storytelling requires generated shots to convey the actions and dialogue that later events depend on. When a shot omits such information, the agent must decide how to revise the current shot and whether to adapt the remaining story plan. We present \\method, an agentic harness that coordinates these decisions through \\emph{Revise, Replan, and Remember}. \\revise uses audiovisual feedback to revise and regenerate the current shot within a bounded budget. \\replan uses the selected audiovisual sequence and its feedback to update the remaining screenplay, shot sequence, timing, and assets while preserving committed shots and respecting the source story's causal structure and creative intent. A shared hierarchical critique interface separates observation of generated media from assessment against production requirements, combining visual evidence, speech verification, and audiovisual consistency checks. \\remember records production context, feedback, interventions, and observed outcomes, and retrieves relevant records to guide later revision and replanning within the same story. Together, these operations enable self-improvement during production with fixed generation models. We evaluate \\method on our newly constructed LAVStoryBench, demonstrating its effectiveness in improving narrative coherence, audiovisual consistency, and story fidelity in long-form audiovisual storytelling.",
+  "abstractSha256": "ccb1ff622d5e714e39eb9829b95354d157a3ff4f7c3c7bc60058904247bfebee",
+  "arxivId": "2612.21802",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.21802v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "检索增强",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.retrieval-augmented",
+          "label": "检索增强"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "检索增强",
+      "primaryMethodId": "method.retrieval-augmented",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Nanjing University",
+        "Meituan"
+      ],
+      "name": "Chen Zhao"
+    },
+    {
+      "affiliations": [
+        "Nanjing University"
+      ],
+      "name": "Yahui Zhao"
+    },
+    {
+      "affiliations": [
+        "Meituan"
+      ],
+      "name": "Hongyu Li"
+    },
+    {
+      "affiliations": [
+        "Meituan"
+      ],
+      "name": "Qilong Huang"
+    },
+    {
+      "affiliations": [
+        "Meituan"
+      ],
+      "name": "Daqin Chen"
+    },
+    {
+      "affiliations": [
+        "Meituan"
+      ],
+      "name": "Zhuoliang Kang"
+    },
+    {
+      "affiliations": [
+        "Meituan"
+      ],
+      "name": "Xiaoming Wei"
+    },
+    {
+      "affiliations": [
+        "Nanjing University"
+      ],
+      "name": "Ying Tai"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "长片因缺失前提而难懂，R3 Video Agent 用视听反馈协调当前镜头改写与剩余故事重排并在故事内复用经验，原文报告 11 个维度均最高且叙事与视听连贯性各高出约 9.44 分与 9.43 分，代价是有限预算重试与单故事记忆约束。",
+  "originalTitle": "Revise, Replan, Remember: An Agentic Harness for Self-Improving Long-Form Audiovisual Storytelling",
+  "pdfUrl": "https://arxiv.org/pdf/2612.21802v1.pdf",
+  "readerTitle": "改写、重排与记忆如何支撑长片视听叙事",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

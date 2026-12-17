@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.22063v1",
+  "abstract": "Language-queried audio source separation (LASS) enables the extraction of sound sources specified by text prompts, yet its evaluation remains fragmented across distortion-based, semantic, distributional, and learned metrics. It is unclear which metrics best align with human perception across data domains and, crucially, whether their alignment depends on the discriminative or generative nature of the separation approach. We address these questions through a comprehensive evaluation of LASS quality assessment across representatives of both separation paradigms. We benchmark a broad set of reference-based and reference-free instrumental metrics on datasets that cover synthetic data with vs. real-world data without ground-truth sources, and datasets with simple labels vs. full captions as text prompts. We additionally conduct subjective listening experiments on subsets of all domains and analyze correlations between instrumental metrics and human perception, explicitly disentangling the effects of data domain and LASS model type. Our analysis reveals that two small and low-complexity models rank best overall, and that a composite metric including both, reference-free and reference-based measures is recommended for all model paradigms as it has highest correlation with subjective results. Upon paper acceptance, we will release the per-file instrumental metrics and subjective votes collected in our listening study for further study.",
+  "abstractSha256": "c580b16a8b7777e08cd7a38044ca8c49a941732091480432d472cad17717bf10",
+  "arxivId": "2612.22063",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.22063v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "主观评测",
+    "primaryTask": "音频分离",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-separation",
+          "label": "音频分离"
+        },
+        {
+          "facet": "method",
+          "id": "method.subjective-evaluation",
+          "label": "主观评测"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "主观评测",
+      "primaryMethodId": "method.subjective-evaluation",
+      "primaryTask": "音频分离",
+      "primaryTaskId": "task.audio-separation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute for Communications Technology, Technische Universität Braunschweig Schleinitzstraße 22, 38106 Braunschweig, Germany"
+      ],
+      "name": "Julian Miguel von Aspern"
+    },
+    {
+      "affiliations": [
+        "NXP Semiconductors, Interleuvenlaan 80, 3001 Leuven, Belgium"
+      ],
+      "name": "Bruno Defraene"
+    },
+    {
+      "affiliations": [
+        "NXP Semiconductors, Interleuvenlaan 80, 3001 Leuven, Belgium"
+      ],
+      "name": "Anastasios Vafeiadis"
+    },
+    {
+      "affiliations": [
+        "Institute for Communications Technology, Technische Universität Braunschweig Schleinitzstraße 22, 38106 Braunschweig, Germany"
+      ],
+      "name": "Tim Fingscheidt"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对文本提示分离评价碎片化，本文在合成与真实四域上对比判别与生成方法与人耳听测，发现轻量判别模型平均排序靠前而复合指标 SARA 跨域最稳，但重排计算代价高出数量级。",
+  "originalTitle": "Comparative Study and Analysis of Language-Queried Audio Source Separation Methods and Metrics",
+  "pdfUrl": "https://arxiv.org/pdf/2612.22063v1.pdf",
+  "readerTitle": "语言查询音频分离的评价之争：失真、语义与人耳何时一致",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

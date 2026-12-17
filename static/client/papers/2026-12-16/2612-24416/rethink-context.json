@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.24416v1",
+  "abstract": "Sound Source Localization (SSL) aims to identify sound-emitting regions in an image given an audio-image pair. Most existing approaches encode the entire audio signal into a single global representation and align it with local visual features via contrastive learning. However, real-world audio signals contain semantically heterogeneous components, such as background noise and ambient sounds, which are often not visually grounded in the scene and are indiscriminately treated as alignment signals in conventional frameworks. This results in alignment ambiguity, leading to unstable audio-visual correspondence and degraded localization performance. To address this, a two-component learning framework is introduced to selectively regulate the contribution of audio components to audio-visual alignment. Visual-Guided Selective Perception (VGSP) performs selective feature reweighting conditioned on visual cues, preserving scene-consistent audio candidates within the global audio representation while suppressing scene-irrelevant components. Building on these candidate representations, Coarse-to-Fine Semantic Alignment (CFSA) introduces a dedicated alignment objective that progressively enforces alignment consistency, encouraging audio components of the true sound source to form strong audio-visual correspondences. By explicitly controlling which audio components participate in alignment, the proposed framework enables stable and fine-grained audio-visual correspondence under heterogeneous acoustic conditions. Extensive experiments on six benchmarks (Flickr-SoundNet-Test, VGG-SS, Extended Flickr, Extended VGG-SS, AVSBench, and VPO) demonstrate strong and stable localization performance across diverse acoustic conditions, with consistent improvements over state-of-the-art methods in most settings. Project page: https://visualsciencelab-khu.github.io/AWM_project.",
+  "abstractSha256": "2581fa0d51489a9c6c38a5128846bff23f709521a7b45c8153daee38674c7f42",
+  "arxivId": "2612.24416",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.24416v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "声源定位",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.localization",
+          "label": "声源定位"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "声源定位",
+      "primaryTaskId": "task.localization",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, Kyung Hee University, Yongin-si 17104, Republic of Korea"
+      ],
+      "name": "Wongyu Lee"
+    },
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, Kyung Hee University, Yongin-si 17104, Republic of Korea"
+      ],
+      "name": "YoungBin Kim"
+    },
+    {
+      "affiliations": [
+        "Department of Software Convergence, Kyung Hee University, Yongin-si 17104, Republic of Korea"
+      ],
+      "name": "KunHo Heo"
+    },
+    {
+      "affiliations": [
+        "Department of Software Convergence, Kyung Hee University, Yongin-si 17104, Republic of Korea"
+      ],
+      "name": "MyeongAh Cho"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "真实混杂动摇全局对齐，视觉引导提炼场景候选并以退火对齐逐步聚焦声源，强噪声下保持稳定但多声源与计算开销仍存代价。",
+  "originalTitle": "Align What Matters: Selective Source-Oriented Audio-Visual Alignment for Sound Source Localization",
+  "pdfUrl": "https://arxiv.org/pdf/2612.24416v1.pdf",
+  "readerTitle": "混杂声中聚焦声源，选择性对齐如何稳定定位",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

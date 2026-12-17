@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.23091v1",
+  "abstract": "Spiking neural networks (SNNs) have recently shown promising results for efficient intracortical phoneme decoding, with connection delays improving performance under constrained model capacity. However, the mechanisms through which these delays contribute to phoneme decoding remain unclear. In this work, we investigate how connection delays affect temporal information processing and phoneme decoding across three independent participants. We examine how much historical neural information is retained in hidden representations and how phoneme decodability evolves relative to estimated emissions under the connectionist temporal classification (CTC) objective. Our results show that delays substantially reduce phoneme error rates across all three participants, with relative reductions ranging from 9.9 % to 27.4 %. Furthermore, delayed SNNs retain more recoverable information about past neural activity and exhibit higher phoneme decodability before the corresponding CTC emission. These findings suggest that synaptic delays help preserve temporally distributed neural information relevant to phoneme discrimination, providing insight into their contribution to intracortical speech decoding.",
+  "abstractSha256": "7f48fcb0366053c91296842e4be365a307e3e7a7322a818ee9a2ceb67029c32a",
+  "arxivId": "2612.23091",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.23091v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "脉冲神经网络",
+    "primaryTask": "言语神经解码",
+    "rankBucket": "前50%",
+    "score": 6.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.neural-speech-decoding",
+          "label": "言语神经解码"
+        },
+        {
+          "facet": "method",
+          "id": "method.spiking-neural-network",
+          "label": "脉冲神经网络"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.neural",
+          "label": "脑信号"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "脉冲神经网络",
+      "primaryMethodId": "method.spiking-neural-network",
+      "primaryTask": "言语神经解码",
+      "primaryTaskId": "task.neural-speech-decoding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Dept. of Artificial Intelligence, Korea University, Seoul, Republic of Korea"
+      ],
+      "name": "Aleksandra Wisniewska"
+    },
+    {
+      "affiliations": [
+        "Dept. of Artificial Intelligence, Korea University, Seoul, Republic of Korea"
+      ],
+      "name": "Jun-Young Kim"
+    },
+    {
+      "affiliations": [
+        "Dept. of Artificial Intelligence, Korea University, Seoul, Republic of Korea"
+      ],
+      "name": "Seo-Hyun Lee"
+    },
+    {
+      "affiliations": [
+        "Dept. of Artificial Intelligence, Korea University, Seoul, Republic of Korea"
+      ],
+      "name": "Seong-Whan Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "颅内尝试发声的音素解码需在弱监督下利用历史信息，固定延迟脉冲网络通过显式延迟在三位参与者上降低音素错误率并提升发射前可解码性，但收益受基线难度与延迟选择的代价约束。",
+  "originalTitle": "Temporal Processing with Delays in Spiking Neural Networks for Intracortical Phoneme Decoding",
+  "pdfUrl": "https://arxiv.org/pdf/2612.23091v1.pdf",
+  "readerTitle": "突触延迟如何让脉冲网络记住过去并提前判别音素",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

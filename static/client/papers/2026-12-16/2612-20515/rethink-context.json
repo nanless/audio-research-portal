@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.20515v1",
+  "abstract": "Music representation learning is fundamental to both music compression and generation. However, existing neural representations often fail to adequately reflect the non-uniform distribution of musical information across frequency and to preserve fine-grained time-frequency structures, limiting spectral fidelity and the exploitation of spectral organization in generative modeling. We propose a music representation learning framework that learns spectrally expressive music representations through frequency-dependent and structure-preserving spectrogram modeling. Specifically, we introduce a subband representation backbone that allocates representation capacity according to the frequency-dependent characteristics of music. To preserve spectral structures, we further develop aliasing-controlled and input-adaptive sampling mechanisms that mitigate distortion caused by conventional downsampling operations. Building upon the learned tokens, we propose a generative modeling scheme structured around their intrinsic spectral dependencies. These designs constitute MuseCodec for compression and MuseGen for generation. Extensive experiments demonstrate state-of-the-art reconstruction quality, together with improved generation coherence and efficiency, highlighting the proposed framework as an effective foundation for high-fidelity music compression and generation.",
+  "abstractSha256": "c57e4c51c2421297236650a861bdc4d95496691dfcbf861962607ad6f867bd99",
+  "arxivId": "2612.20515",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.20515v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "神经编解码与离散单元",
+    "primaryTask": "音频编码",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-coding",
+          "label": "音频编码"
+        },
+        {
+          "facet": "task",
+          "id": "task.music-generation",
+          "label": "音乐生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.neural-codec",
+          "label": "神经编解码与离散单元"
+        },
+        {
+          "facet": "method",
+          "id": "method.autoregressive",
+          "label": "自回归模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "神经编解码与离散单元",
+      "primaryMethodId": "method.neural-codec",
+      "primaryTask": "音频编码",
+      "primaryTaskId": "task.audio-coding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "National Engineering Research Center for Multimedia Software, School of Computer Science, Wuhan University, China"
+      ],
+      "name": "Fei Shi"
+    },
+    {
+      "affiliations": [
+        "National Engineering Research Center for Multimedia Software, School of Computer Science, Wuhan University, China"
+      ],
+      "name": "Weiping Tu"
+    },
+    {
+      "affiliations": [
+        "National Engineering Research Center for Multimedia Software, School of Computer Science, Wuhan University, China"
+      ],
+      "name": "Yuhong Yang"
+    },
+    {
+      "affiliations": [
+        "National Engineering Research Center for Multimedia Software, School of Computer Science, Wuhan University, China"
+      ],
+      "name": "Huiyu Zhang"
+    },
+    {
+      "affiliations": [
+        "National Engineering Research Center for Multimedia Software, School of Computer Science, Wuhan University, China"
+      ],
+      "name": "Yang Yang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "音乐信息随频率非均匀分布且常规降采样易损瞬态，本文用子带骨干加双分支与自适应采样学谱码元并按谱依赖半自回归生成，在展示的频带误差与配对谱一致性上占优，代价是编码延迟与显存上升。",
+  "originalTitle": "Learning Spectrally Expressive Music Representations through Frequency-Dependent and Structure-Preserving Spectrogram Modeling",
+  "pdfUrl": "https://arxiv.org/pdf/2612.20515v1.pdf",
+  "readerTitle": "按频率倾斜容量并保住瞬态的音乐谱表征与生成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

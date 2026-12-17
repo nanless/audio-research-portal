@@ -1,0 +1,111 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.24481v1",
+  "abstract": "Song generation confronts a gap between representational fidelity and autoregressive reliability. At comparable per-token capacity, higher frame rates can preserve more temporal and acoustic detail, but lengthen the prediction chain over which errors accumulate; lower rates ease modeling but can limit fidelity. This tension is acute for music, where vocals and accompaniment evolve together over minutes. Specialized predictors distribute the modeling burden, but can complicate direct transfer of a text language model's instruction-following behavior. We present Cockatiel Singer, which retains a 25-Hz mixed-music representation and one pretrained instruct backbone, addressing long-horizon generation through post-training. On-policy self-distillation offers dense token-level feedback, yet disrupts normal continuation in our music experiment. We hypothesize that its transfer to music is limited partly by representational ambiguity: similar musical content can correspond to substantially different token sequences. Perturbation probes reveal low code agreement despite high audio-embedding similarity. This motivates Attention-Anchored Policy Optimization (AAPO), which combines rewards on decoded songs with an attention anchor on context usage. The anchor allows code predictions to change while regulating how the model draws on lyrics, directions and musical history. SongEval, SongBench and Audiobox evaluations show improved generation over supervised training; under the same reward, the anchor further raises all three scores and retains more text alignment and measured model behavior than unanchored optimization.",
+  "abstractSha256": "c3fe7ff74e4cb83902f0ec6ad016fd7b92ccf550f1f6f6ec44ebffb51f92e125",
+  "arxivId": "2612.24481",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.24481v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "强化学习",
+    "primaryTask": "歌唱生成",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.singing",
+          "label": "歌唱生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.audio-language",
+          "label": "音频大模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "强化学习",
+      "primaryMethodId": "method.reinforcement",
+      "primaryTask": "歌唱生成",
+      "primaryTaskId": "task.singing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of New South Wales, Sydney, NSW 2052, Australia",
+        "ByteDance"
+      ],
+      "name": "Xiangyu Zhang"
+    },
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Xiaohuai Le"
+    },
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Lishi Zuo"
+    },
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Xiong Cai"
+    },
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Xinlei Niu"
+    },
+    {
+      "affiliations": [
+        "University of New South Wales, Sydney, NSW 2052, Australia"
+      ],
+      "name": "Daijiao Liu"
+    },
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Xianjun Xia"
+    },
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Chuanzeng Huang"
+    },
+    {
+      "affiliations": [
+        "University of New South Wales, Sydney, NSW 2052, Australia"
+      ],
+      "name": "Lina Yao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "25 Hz 单码流保真但长链易冻结，自蒸馏破坏停止而注意力锚定在共享奖励上进一步提升三项评测并保留对齐，代价为参考时长依赖与二次注意力开销。",
+  "originalTitle": "Cockatiel Singer: A Unified Song Foundation Model with Attention-Anchored Post-Training",
+  "pdfUrl": "https://arxiv.org/pdf/2612.24481v1.pdf",
+  "readerTitle": "Cockatiel Singer 的 25 Hz 单码流与注意力锚定后训练",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

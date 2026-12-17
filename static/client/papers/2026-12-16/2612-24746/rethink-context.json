@@ -1,0 +1,82 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.24746v1",
+  "abstract": "3D face reconstruction from monocular videos remains challenging in real-world scenarios where facial regions are frequently occluded by hands, microphones, or other objects. Vision-only methods degrade under such conditions, while audio-driven approaches capture articulation but lack geometric fidelity. To address these challenges, we propose FAVOR, an audio-visual framework for robust monocular 4D face reconstruction under occlusion. FAVOR integrates cross-modal attention that aggregates nearby acoustic features using visual cues, together with a Soft-DTW loss that reduces sensitivity to small local temporal shifts between predictions and targets. Modality dropout and synthetic occlusion augmentation further improve robustness during training. We also introduce two occlusion-focused benchmarks: FAVOR-bench, which, to the best of our knowledge, is the first benchmark of talking-face videos with real physical occlusions and corresponding per-frame 3D reference meshes, and VOCASET-occl, which augments the VOCASET dataset with realistic synthetic occlusions. Experiments show that FAVOR outperforms state-of-the-art audio-visual and visual-only methods in both quantitative metrics and perceptual preference.",
+  "abstractSha256": "a22210c1469ce5345d2158f306bc2cdb181b5d4c832af0da796f1d397552c219",
+  "arxivId": "2612.24746",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.24746v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音频驱动三维对象生成",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-driven-3d-generation",
+          "label": "音频驱动三维对象生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "音频驱动三维对象生成",
+      "primaryTaskId": "task.audio-driven-3d-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "HERON – Hellenic Robotics Center of Excellence, Athena Research Center, Greece",
+        "National Technical University of Athens, School of Electrical and Computer Engineering, Greece"
+      ],
+      "name": "Angeliki Tsinouka"
+    },
+    {
+      "affiliations": [
+        "HERON – Hellenic Robotics Center of Excellence, Athena Research Center, Greece"
+      ],
+      "name": "George Retsinas"
+    },
+    {
+      "affiliations": [
+        "HERON – Hellenic Robotics Center of Excellence, Athena Research Center, Greece",
+        "National Technical University of Athens, School of Electrical and Computer Engineering, Greece"
+      ],
+      "name": "Petros Maragos"
+    },
+    {
+      "affiliations": [
+        "HERON – Hellenic Robotics Center of Excellence, Athena Research Center, Greece"
+      ],
+      "name": "Panagiotis P. Filntisis"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "FAVOR 用局部交叉注意力融合邻近音频、对比同步与软时间对齐，在合成与真实物理遮挡下降低唇部误差并提高口型时间相关，代价是 126.0 M 参数与对干净同步音频的依赖。",
+  "originalTitle": "FAVOR: Robust Audio-Visual 4D Face Reconstruction Under Occlusion",
+  "pdfUrl": "https://arxiv.org/pdf/2612.24746v1.pdf",
+  "readerTitle": "遮挡下音视频联合重建三维人脸：FAVOR 方法解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.21839v1",
+  "abstract": "Autoregressive (AR) text-to-speech (TTS) models can stream high-quality speech, making them attractive for full-duplex dialogue. However, adapting these models for full-duplex systems poses two challenges. The model must reliably synthesize difficult or long responses, and the dialogue system must know how much of a reply was spoken before an interruption. Addressing both challenges through model retraining or fine-tuning is costly, yet a pretrained TTS model's attention already encodes the correspondence between text and speech. We propose AFTER, a framework that uses this intrinsic alignment feedback for robust and alignment-aware synthesis while keeping the pretrained model frozen. We fit a Gaussian mixture hidden Markov model to each head's attention to infer its alignment state during synthesis. In Attention-Constrained Inference 2, these states guide soft masks that preserve each selected head's characteristic attention pattern and are applied efficiently within fused attention kernels. A lightweight calibrator reuses the same states to estimate text-speech alignment. Experiments across four AR TTS families show relative recognition-error reductions of up to 25.7% for English and 45.2% for Chinese on challenging inputs compared with unconstrained decoding, while preserving speaker similarity and predicted speech quality. Moreover, alignment calibration enables frozen TTS models to recover word boundaries both offline and online, achieving alignment accuracy comparable to dedicated forced aligners. Together, these results show that intrinsic alignment feedback can turn frozen pretrained AR TTS models into reliable, interruption-aware backbones for full-duplex spoken dialogue.",
+  "abstractSha256": "3cc0775f01f0d58a615017a96eddd65e1a979b967e109221014d6c5f6d17e32e",
+  "arxivId": "2612.21839",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.21839v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "task",
+          "id": "task.forced-alignment",
+          "label": "强制对齐"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "method",
+          "id": "method.autoregressive",
+          "label": "自回归模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "X-LANCE Lab, School of Computer Science, Shanghai Jiao Tong University, China, and MoE Key Lab of Artificial Intelligence, Jiangsu Key Lab of Language Computing, China"
+      ],
+      "name": "Hankun Wang"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, School of Computer Science, Shanghai Jiao Tong University, China, and MoE Key Lab of Artificial Intelligence, Jiangsu Key Lab of Language Computing, China"
+      ],
+      "name": "Borui Zhang"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, School of Computer Science, Shanghai Jiao Tong University, China, and MoE Key Lab of Artificial Intelligence, Jiangsu Key Lab of Language Computing, China"
+      ],
+      "name": "Bohan Li"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, School of Computer Science, Shanghai Jiao Tong University, China, and MoE Key Lab of Artificial Intelligence, Jiangsu Key Lab of Language Computing, China"
+      ],
+      "name": "Zhihan Li"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, School of Computer Science, Shanghai Jiao Tong University, China, and MoE Key Lab of Artificial Intelligence, Jiangsu Key Lab of Language Computing, China"
+      ],
+      "name": "Yiwei Guo"
+    },
+    {
+      "affiliations": [
+        "X-LANCE Lab, School of Computer Science, Shanghai Jiao Tong University, China, and MoE Key Lab of Artificial Intelligence, Jiangsu Key Lab of Language Computing, China"
+      ],
+      "name": "Kai Yu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "AFTER 在主干冻结下用单头高斯混合隐马尔可夫模型提取对齐状态，再以软掩码改善困难与长文本合成并以轻量标定器恢复物理时间戳，相似度与预测质量基本保持。",
+  "originalTitle": "AFTER: Intrinsic Alignment Feedback for Robust and Alignment-Aware Text-to-Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2612.21839v1.pdf",
+  "readerTitle": "冻结主干如何靠内在注意力同时做稳健合成与进度追踪",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

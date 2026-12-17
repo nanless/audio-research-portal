@@ -1,0 +1,62 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.20587v1",
+  "abstract": "A developer unlawfully copies a catalogue of songs, produces different melodies from it, deletes the originals and supplies the new melodies to another developer for model training. What can the rights holder prohibit at that point? We call this transfer through a replacement corpus corpus laundering. We argue that, under Articles 10 and 11 of the EU Enforcement Directive, a court can suppress such a corpus only if it contains protected material, served principally to make infringing goods, or supports continuing or threatened infringement; unlawful derivation alone is not enough. A learning capability, considered apart from those grounds, is not itself the protected work. We introduce external indexing as a third route, alongside rearrangement and generation: a reconstruction of Yesterday selects passages from independently existing songs. Experiments preserve a specified Markov model exactly, approximate longer-context predictions in a Bach example and transfer a delayed musical relation through samples from a source-trained neural generator. The Beatles replacement still permits reconstruction of source passages; a replacement free of protected source expression is a limiting case, not an experimental finding. We trace this limit to the structure of copyright: it attaches to individual works, whereas the training value transferred is a property of the corpus. Recognising a corpus as a legal object would require defining its boundaries, holder, protected interest and reserved uses. We set out these conditions and their costs.",
+  "abstractSha256": "435840210c465a365cc943a41f251b61482ec1399754a609c2bab2250729abb8",
+  "arxivId": "2612.20587",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.20587v1",
+  "assessment": {
+    "documentType": "理论研究",
+    "primaryMethod": "比较法律分析",
+    "primaryTask": "符号音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.symbolic-music",
+          "label": "符号音乐生成"
+        },
+        {
+          "facet": "task",
+          "id": "task.music-understanding",
+          "label": "音乐分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.comparative-legal-analysis",
+          "label": "比较法律分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "比较法律分析",
+      "primaryMethodId": "method.comparative-legal-analysis",
+      "primaryTask": "符号音乐生成",
+      "primaryTaskId": "task.symbolic-music",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "LIP6, Sorbonne Université, CNRS, Paris, France"
+      ],
+      "name": "François Pachet"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "非法复制已定之后，问题是替换语料与后续训练能否被禁，实验显示指定预测可保留而源片段仍可恢复，极限无表达情形则缺少压制依据且承认语料需付出代价。",
+  "originalTitle": "Corpus Laundering and the Limits of Post-Infringement Copyright Control",
+  "pdfUrl": "https://arxiv.org/pdf/2612.20587v1.pdf",
+  "readerTitle": "替换语料库传递学习能力后版权还能管住什么",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
