@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.27208v1",
+  "abstract": "Production audio description (AD) cannot anticipate every detail that blind and low-vision (BLV) viewers may want to know. In 360-degree virtual reality (VR) musicals, actions unfold around viewers and narration must fit around dialogue, lyrics, and music. We present Explorative AD, a conversational interface that complements production AD by allowing viewers to pause playback, ask spoken questions, receive personalized descriptions, and explore different viewing directions before resuming. The system combines each question with conversation history and a current head-aligned image. In a study with 15 BLV adults, participants first watched a 360-degree VR musical excerpt with production AD and then repeated it with Explorative AD. Across 54 pauses, we analyzed 111 questions: 84 (75.7%) were outside the scene-overview category, and 60 (54.1%) depended on earlier conversation or playback context. Of 57 within-pause follow-ups, 41 (71.9%) sought new or additional information. Although only 49 questions (44.1%) were answered correctly through the complete speech-to-answer pipeline, 31 of these successful questions concerned specific details outside the overview category and 26 depended on earlier context. Fourteen participants (93.3%) valued asking questions, and participants reported greater ability to picture performers' actions and understand events after the augmented repeat viewing. Our findings characterize what viewers want to know beyond production AD and the evidence required to answer their questions. We derive design requirements for future conversational AD systems to maintain relevant referents, retrieve appropriate evidence across viewpoints and playback time, distinguish current from outdated scene information, support clarification and repair, and preserve viewer control while helping viewers discover opportunities for exploration.",
+  "abstractSha256": "5c1acdaf35ad8269eddad8dbf10ced2cc300ef56e807d22d88f4d6065be0b5cf",
+  "arxivId": "2612.27208",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.27208v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "用户研究",
+    "primaryTask": "语音交互",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-interaction",
+          "label": "语音交互"
+        },
+        {
+          "facet": "application",
+          "id": "application.accessibility",
+          "label": "无障碍"
+        },
+        {
+          "facet": "method",
+          "id": "method.user-study",
+          "label": "用户研究"
+        },
+        {
+          "facet": "method",
+          "id": "method.subjective-evaluation",
+          "label": "主观评测"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "用户研究",
+      "primaryMethodId": "method.user-study",
+      "primaryTask": "语音交互",
+      "primaryTaskId": "task.speech-interaction",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "New Jersey Institute of Technology, Newark, New Jersey, USA, Rutgers University, New Brunswick, New Jersey, USA"
+      ],
+      "name": "Khang Dang"
+    },
+    {
+      "affiliations": [
+        "New Jersey Institute of Technology, Newark, New Jersey, USA"
+      ],
+      "name": "Prajwal Shah"
+    },
+    {
+      "affiliations": [
+        "New Jersey Institute of Technology, Newark, New Jersey, USA"
+      ],
+      "name": "Sooyeon Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用 15 名盲与低视力成人的 111 个问题说明，暂停式语音问答能补充固定音频描述，但回答正确率仍受跨视角、跨时间证据和身份知识限制，且两阶段固定顺序与捆绑增强使体验变化不能归因于单一功能。",
+  "originalTitle": "Explorative AD: Toward Conversational Audio Description for a $360^{\\circ}$ VR Musical Experience with Blind and Low-Vision Viewers",
+  "pdfUrl": "https://arxiv.org/pdf/2612.27208v1.pdf",
+  "readerTitle": "面向盲与低视力观众的 360° VR 音乐探索式对话音频描述",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.26447v1",
+  "abstract": "This paper addresses online blind speech separation. It proposes an efficient combining of adaptive whitening with nonholonomic natural-gradient independent vector analysis (NG-IVA). Recursive mean and covariance estimates are used to extract and whiten the dominant L-dimensional source subspace before applying the square NG-IVA update. The resulting framework exploits the full microphone array using the conventional IVA structure. Experiments on simulated reverberant mixtures show improved interference rejection and artifact suppression, with particularly large gains in the three-speaker configuration. The additional performance comes at increased computational cost, mainly due to repeated framewise eigendecompositions.",
+  "abstractSha256": "c911fd2ae048b3e9ef21848f518a1016d3b0c4052a05b0338c27f304881d2a7c",
+  "arxivId": "2612.26447",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.26447v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "语音分离",
+    "rankBucket": "后50%",
+    "score": 5.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-separation",
+          "label": "语音分离"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.microphone-array",
+          "label": "麦克风阵列"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.online-inference",
+          "label": "在线推理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "语音分离",
+      "primaryTaskId": "task.speech-separation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Electrical Engineering Department/LDCCP, Ecole Nationale Polytechnique, Algiers, Algeria"
+      ],
+      "name": "Idriss Merah"
+    },
+    {
+      "affiliations": [
+        "Electrical Engineering Department/LDCCP, Ecole Nationale Polytechnique, Algiers, Algeria"
+      ],
+      "name": "Ahmed-Zakaria Ghecham"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "为处理七麦克风、2 或 3 个声源的超定混合，论文用逐帧递推协方差抽取秩 L 白化子空间，再运行方形 NG-IVA；在 2F+1M 仿真上，跨输出平均 SIR、SDR、SAR 分别由 5.62、13.09、7.02 dB 升至 11.75、17.06、13.94 dB，但逐频点特征分解令 27 s 真实录音耗时约 150 s、基线约 78 s，且比较不是等通道消融、实现也未达到实时。",
+  "originalTitle": "Adaptive Whitening for Online Independent Vector Analysis in Blind Speech Separation Scenarios",
+  "pdfUrl": "https://arxiv.org/pdf/2612.26447v1.pdf",
+  "readerTitle": "自适应白化如何把七支麦克风接入在线独立向量分析",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

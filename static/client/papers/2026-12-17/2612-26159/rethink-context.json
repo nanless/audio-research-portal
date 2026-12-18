@@ -1,0 +1,211 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.26159v1",
+  "abstract": "We introduce LIVoice-Simul, an open-weight family of end-to-end streaming models for simultaneous speech-to-speech translation. The 0.6B model translates between Chinese and English, and the 4B model supports ten directions across Chinese, English, Japanese, and Korean. Both use a Thinker--Talker architecture with explicit read/write decisions. A gated bridge passes committed text and contextual states to the Talker, and a causal acoustic backend renders speech in the source speaker's voice. A five-stage training curriculum teaches the models to maintain prosody across consecutive commits. At inference time, asynchronous queues coordinate streaming generation, RelayCache bounds the 4B model's cache memory, and an adjustable write threshold controls startup latency without retraining.   A translation can start promptly and still stall mid-phrase. We introduce \\textbf{FluentS2STBench}, a benchmark for playback continuity covering 13 subsets of RealSI, ACL~60/60, and FLEURS. Its core metric, the Grammar-Aware Pause Score (GAP), measures excess silence in seconds per 100 non-whitespace characters. GAP allows longer pauses between sentences than within words.   LIVoice-Simul 4B ranks first or second by GAP on 12 of 13 subsets and achieves the lowest GAP in both directions into Korean. It averages 23.17 ASR-BLEU across ten FLEURS directions and ranks first in speaker similarity and prosody preservation on ACL~60/60 English-to-Chinese. On RealSI, the 0.6B model delivers first audio in a median of 1.33~s for English-to-Chinese and 1.38~s for Chinese-to-English.",
+  "abstractSha256": "2652c22aea02c96a44ccea6abc20fe90e6fe5c496752f9aac4238cfa40d24cf2",
+  "arxivId": "2612.26159",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.26159v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "端到端学习",
+    "primaryTask": "语音到语音翻译",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-to-speech-translation",
+          "label": "语音到语音翻译"
+        },
+        {
+          "facet": "method",
+          "id": "method.end-to-end-learning",
+          "label": "端到端学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "端到端学习",
+      "primaryMethodId": "method.end-to-end-learning",
+      "primaryTask": "语音到语音翻译",
+      "primaryTaskId": "task.speech-to-speech-translation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Hao Guo"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Wenqiang Liu"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Zeyang Song"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Haoming Li"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Yangjing Zhou"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Zihan Li"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Zezhong Jin"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Zaitian Wang"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Jin Li"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Aokai Hao"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Junyao Yang"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Zhaoyu Wang"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Boyu Di"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Zegao Yu"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Xinyu Yang"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Songqing Yang"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Xiaoping Lei"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Yuchen Song"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Yucheng Huang"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Junxuan Huang"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Haiman Situ"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Hao Fu"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Liang Wang"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Ruidong Wang"
+    },
+    {
+      "affiliations": [
+        "IEGG, Tencent"
+      ],
+      "name": "Zeng Zhao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "LIVoice-Simul 以解耦的思考器–发声器、只在不可撤回提交处启用的门控桥，以及直接条件于源说话人参考的因果声学后端，把读写时机与语音停顿分开；多方向实验显示 0.6B 起播更快、4B 质量与连续性更强，但相对强基线仍有方向性差距，且缺少人工听测、方差与完整部署开销。",
+  "originalTitle": "LIVoice-Simul Technical Report",
+  "pdfUrl": "https://arxiv.org/pdf/2612.26159v1.pdf",
+  "readerTitle": "流式同声传译如何兼顾快起播与连续播放",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

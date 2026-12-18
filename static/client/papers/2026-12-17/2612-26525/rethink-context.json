@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.26525v1",
+  "abstract": "This paper presents a controlled dialect-aware wordlevel benchmark for evaluating automatic speech recognition (ASR) systems on Sri Lankan Tamil speech. The benchmark comprises 2,800 isolated-word recordings from 140 native speakers representing four target dialect groups: Colombo, Jaffna, Upcountry, and Muslim Tamil. Each speaker recorded 20 words selected from a linguistically informed vocabulary covering diverse lexical and phonological patterns. Five multilingual ASR models, including Whisper, XLSR-53, and MMS-based systems, were fully fine-tuned and evaluated using Character Error Rate (CER). Under the controlled fine-tuning protocol, Whisper- Medium achieved the lowest overall CER, while dialect-wise evaluation showed larger descriptive variation than gender-wise evaluation. Although modest in scale and limited to isolated-word speech, the resource is intended as a controlled pronunciation-sensitive benchmark rather than a substitute for sentence-level or conversational ASR corpora. It provides an initial resource for studying dialect-sensitive multilingual ASR behaviour in Sri Lankan Tamil.",
+  "abstractSha256": "4d4c684417fbcc4eb91c777a03fd29f94163ec1c8d528e4f476339e3f01a7062",
+  "arxivId": "2612.26525",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.26525v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.low-resource",
+          "label": "低资源"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.comparison",
+          "label": "模型比较"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Engineering, University of Peradeniya, Sri Lanka"
+      ],
+      "name": "Bhaveenthan Kajanikanth"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science & Engineering, University of Moratuwa, Sri Lanka"
+      ],
+      "name": "Uthayasanker Thayasivam"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以 140 位说话人、2,800 条孤立词录音构建四种斯里兰卡泰米尔方言的受控基准，并以说话人独立划分比较五种多语言识别模型的全量微调表现；Whisper-Medium 取得最低整体 CER，但零样本与微调后的排序反转、方言柱状图的例外以及缺少显著性检验界定了这一结论的适用边界。",
+  "originalTitle": "A Controlled Dialect-Aware Benchmark for Sri Lankan Tamil Low-Resource ASR",
+  "pdfUrl": "https://arxiv.org/pdf/2612.26525v1.pdf",
+  "readerTitle": "斯里兰卡泰米尔语孤立词基准如何检验方言敏感识别",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

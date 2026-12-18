@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.26353v1",
+  "abstract": "Virtual humans are increasingly deployed across different platforms in several domains, yet little is known about how they influence the perception of audiovisual speech. We introduce SyDH, a large-scale corpus of audio-driven digital humans designed to address this gap. Our pipeline follows industry-standard workflows for 3D character creation, using Character Creator, facial animation with NVIDIA's Audio2Face, and real-time rendering in Unity, ensuring compatibility with practical deployment scenarios. The corpus comprises 27,200 video clips (22.6+ hours) from 12 digital humans, with a subset varying lighting, expressiveness, facial symmetry, and temporal smoothing. Quality metrics confirm high fidelity, and automatic audiovisual speech recognition experiments demonstrate audiovisual benefit under noise. SyDH enables researchers to investigate how talking digital humans shape human perception and communication, informing the design of more effective and naturalistic virtual avatars across multimedia applications. The complete Unity project and the SyDH corpus are released for non-commercial use.",
+  "abstractSha256": "173ac89fb73a483490a779769f72554489cd1ae0716453d845840698fcffb350",
+  "arxivId": "2612.26353",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.26353v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音频驱动视频生成",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-driven-video",
+          "label": "音频驱动视频生成"
+        },
+        {
+          "facet": "task",
+          "id": "task.av-asr",
+          "label": "音视频语音识别"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "音频驱动视频生成",
+      "primaryTaskId": "task.audio-driven-video",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Technical University of Berlin, Berlin, Germany"
+      ],
+      "name": "Dinh Nam Pham"
+    },
+    {
+      "affiliations": [
+        "Technical University of Berlin, Berlin, Germany"
+      ],
+      "name": "Alexander Wißmann"
+    },
+    {
+      "affiliations": [
+        "Friedrich-Alexander University of Erlangen–Nuremberg, Erlangen, Germany"
+      ],
+      "name": "Jasmin Riegel"
+    },
+    {
+      "affiliations": [
+        "Friedrich-Alexander University of Erlangen–Nuremberg, Erlangen, Germany"
+      ],
+      "name": "Tobias Reichenbach"
+    },
+    {
+      "affiliations": [
+        "Technical University of Berlin, Berlin, Germany"
+      ],
+      "name": "Dorothea Kolossa"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "SyDH 用 Character Creator、Audio2Face 与 Unity 构建可参数控制的 3D 数字人视听语料，以 AV-HuBERT 和 Auto-AVSR 的 WER 作为语音可懂度的代理；在强噪声和未知说话人条件下，合成数字人视频把纯音频 WER 从 71.69% 降至 14.34%，但自然视频仍略占优，且尚缺真人听测。",
+  "originalTitle": "SyDH: An Audiovisual Speech Corpus of Audio-Driven Digital Humans",
+  "pdfUrl": "https://arxiv.org/pdf/2612.26353v1.pdf",
+  "readerTitle": "SyDH：音频驱动数字人语料及其噪声下视听识别增益",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

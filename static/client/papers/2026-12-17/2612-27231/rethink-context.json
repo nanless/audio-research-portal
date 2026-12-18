@@ -1,0 +1,118 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.27231v1",
+  "abstract": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off. Moreover, we establish a principle for choosing and even combining representation targets: a target that excels at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability. With these designs, our NoLA (Noisy Latent Alignment) VAEs substantially raise the reconstruction-diffusability upper bound for both images and videos against community-released VAEs. The approach also extends naturally to other modalities such as speech.",
+  "abstractSha256": "5d49bd4c0cdaaab3fab42d4f2d273b6e9da6ea1f391c88b74f2d35db6e74c8ce",
+  "arxivId": "2612.27231",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.27231v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "生成模型",
+    "primaryTask": "视频生成",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-generation",
+          "label": "视频生成"
+        },
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.generative",
+          "label": "生成模型"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.comparison",
+          "label": "模型比较"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "生成模型",
+      "primaryMethodId": "method.generative",
+      "primaryTask": "视频生成",
+      "primaryTaskId": "task.video-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The University of Hong Kong",
+        "Meta Superintelligence Labs"
+      ],
+      "name": "Shilong Zhang"
+    },
+    {
+      "affiliations": [
+        "Meta AI"
+      ],
+      "name": "Shoufa Chen"
+    },
+    {
+      "affiliations": [
+        "The University of Hong Kong",
+        "Meta AI"
+      ],
+      "name": "Yatai Ji"
+    },
+    {
+      "affiliations": [
+        "Meta Superintelligence Labs"
+      ],
+      "name": "Hui Ding"
+    },
+    {
+      "affiliations": [
+        "Meta AI"
+      ],
+      "name": "Wei Peng"
+    },
+    {
+      "affiliations": [
+        "Meta AI"
+      ],
+      "name": "Fanny Yang"
+    },
+    {
+      "affiliations": [
+        "Meta AI"
+      ],
+      "name": "Lu Guo"
+    },
+    {
+      "affiliations": [
+        "Meta AI"
+      ],
+      "name": "Mindi Yuan"
+    },
+    {
+      "affiliations": [
+        "Meta AI"
+      ],
+      "name": "Wei Liu"
+    },
+    {
+      "affiliations": [
+        "The University of Hong Kong"
+      ],
+      "name": "Ping Luo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文指出生成器看到的是不同噪声水平的潜变量，因而用信噪比归一化、均匀噪声采样、带文本描述的临时去噪器和等容量约束，把对齐监督移到带噪潜变量，并在图像、视频和零样本语音合成上提高生成与编辑表现，代价是部分重建与分布指标、宽度选择和工程算力仍需权衡。",
+  "originalTitle": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+  "pdfUrl": "https://arxiv.org/pdf/2612.27231v1.pdf",
+  "readerTitle": "噪声潜变量语义如何扩展变分自编码器的重建—生成前沿",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

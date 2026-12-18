@@ -1,0 +1,62 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.25814v1",
+  "abstract": "Diffusion Transformers (DiTs) with full spatiotemporal attention achieve high-fidelity video and audiovisual generation, yet quadratic cost overlong token sequences dominates inference latency. Because attention weights concentrate on a small fraction of critical tokens, sparse attentionaccelerates generation by skipping negligible query-key pairs. Existing video DiT methods primarily select coarse token blocks; because criticaltokens are scattered across space and time, block selection wastes computation on irrelevant neighbors, misses isolated details, or requires costlyonline permutation. Conversely, selecting individual tokens independently per query yields low arithmetic intensity on GPUs because ungroupedqueries cannot share key-value memory loads, and incurs high per-query scoring cost. We propose CubeSA, a token-level sparse attention frameworkfor pretrained DiTs. CubeSA groups local spatiotemporal queries into cubes sharing a dynamically selected list of individual keys, amortizingkey-value memory traffic and scoring across the cube while evaluating distinct weights per query. Keys are selected online by a low-rank indexercalibrated via layerwise self-distillation without backbone backpropagation. Across joint audiovisual generation, image- and reference-conditionedtasks, and few-step schedules, CubeSA achieves $1.40\\text{--}1.63\\times$ measured DiT speedups and $+2.7\\text{--}5.7$ dB audiovisual PSNR overdynamic BF16 block sparsity, winning 119 of 128 held-out audiovisual clips ($+2.91$ dB, 95% CI $[2.50, 3.31]$).",
+  "abstractSha256": "abd10bbdfd27f169f082ad05efeaf09c7650bcceaed858cbf306271adc098a85",
+  "arxivId": "2612.25814",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.25814v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Kerry Yi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "CubeSA 将相邻视频查询打包为共享词元清单的三维立方体，在冻结的 MiniMax-H3 上用低秩值感知索引器在线选键，取得 1.40–1.63× DiT 去噪加速并在多项任务上以更高 PSNR 保真度超过动态块稀疏基线；代价是需一次性逐层校准和至少 1 步稠密预热，加速只覆盖注意力，且证据限于单一主干与自动指标，没有人工听测。",
+  "originalTitle": "CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers",
+  "pdfUrl": "https://arxiv.org/pdf/2612.25814v1.pdf",
+  "readerTitle": "CubeSA 如何用三维查询立方体实现音视频扩散模型的词元级稀疏注意力",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

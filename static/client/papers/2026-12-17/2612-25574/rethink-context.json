@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.25574v1",
+  "abstract": "German-language benchmarks for deepfake speech detection differ in their sources of bona fide speech and in the methods used to generate spoofed utterances. We therefore survey publicly available benchmarks that include German speech and investigate how these differences affect detector performance across speech sources, synthesis methods, datasets, and languages. To this end, we first train a WavLM-Large-based detector with attentive statistics pooling, cross entropy loss, and center contrastive loss on the German subsets of ML-DF and CVoiceFake, both separately and jointly. We then evaluate the proposed models on diverse datasets and corpus of SCDF, HQ-MPSD, XMAD-Bench, TUDA-De corpus, and RVG1 corpus. Through extensive experiments, we identify two key factors in training a generalizable model for deepfake speech detection. First, the training dataset should encompass a diverse range of generator types and bona fide speech sources. Second, the decision threshold for inference should be selected after evaluating the model on different datasets and thoroughly analyzing the equal error rates (EERs) and their corresponding thresholds.",
+  "abstractSha256": "3f9b8c3c1ea5de48cfb835f89cde9bf5c4480e8e719a91c245111e4dadffaffd",
+  "arxivId": "2612.25574",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.25574v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "后50%",
+    "score": 5.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.cross-lingual",
+          "label": "跨语言"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.comparison",
+          "label": "模型比较"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对比学习",
+      "primaryMethodId": "method.contrastive",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Adéla Skryjová"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Lam Pham"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "David Fischinger"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Martin Boyer"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该文以 WavLM-Large 分段探测器比较德语真实语音来源与合成方式的影响，并用跨数据集结果说明高排序可分性仍需按数据集选阈值，而降低阈值会以真实语音误报换取向 TTS 漏检的减少。",
+  "originalTitle": "Deepfake Speech Detection in German: The Effects of Bona Fide Speech Sources and Synthesis Methods",
+  "pdfUrl": "https://arxiv.org/pdf/2612.25574v1.pdf",
+  "readerTitle": "德语伪造语音检测：真实语音来源、合成方式与判决阈值",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

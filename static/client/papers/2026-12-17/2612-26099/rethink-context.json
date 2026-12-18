@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.26099v1",
+  "abstract": "In graph-based beam search, acoustic hotword filters control both prefix support and completed-word rewards. We vary support while preserving every complete path's final score. On 17,786 GigaSpeech requests with no eligible rewards, support alone changed 35.4\\% of transcripts and added 4.68 errors per 1,000 words. As bias rises from $s_1$ to $s_2$, we predict that new recoveries peak in the acoustic deficit band $(-s_2, -s_1)$. With same-model CTC scores and linear per-token rewards, the band endpoints need no calibration. The peak shifted by one unit as predicted on Mandarin speech. Across six settings, new recovery rates in this band exceeded those in both neighboring bins by at least 24 percentage points. Reward eligibility alone did not ensure recovery. On LibriSpeech, extending support at fixed rewards raised hits from 172 to 375 among 516 newly eligible targets. We recommend testing reward eligibility and search support separately.",
+  "abstractSha256": "2c53aefbcf9933e1516eb5fcdbc33a5d93c295cef8e80f0cc2267288499ed209",
+  "arxivId": "2612.26099",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.26099v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "VoxNexus, Singapore"
+      ],
+      "name": "Yuanzhong Zheng"
+    },
+    {
+      "affiliations": [
+        "VoxNexus, Singapore"
+      ],
+      "name": "An Zhu"
+    },
+    {
+      "affiliations": [
+        "VoxNexus, Singapore"
+      ],
+      "name": "Mingjie Chen"
+    },
+    {
+      "affiliations": [
+        "VoxNexus, Singapore"
+      ],
+      "name": "Youhai Jiang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把图结构束搜索的热词筛选拆成前缀支持与完整词奖励两路，在冻结识别器和严格声学亏缺阈值下证明：即使没有可用词奖励，前缀支持也会改变束剪枝与转写；预测亏缺区间内的新恢复率在六个设置中均高于相邻区间，而恢复资格仍需足够搜索支持和更合适的验证器排序，代价是背景错误与阈值预算之间的权衡。",
+  "originalTitle": "One Gate, Two Channels: Separating Prefix Support from Word Rewards in Acoustic Hotword Filtering",
+  "pdfUrl": "https://arxiv.org/pdf/2612.26099v1.pdf",
+  "readerTitle": "一个筛选门、两条评分通道：声学热词筛选如何分离前缀支持与词奖励",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

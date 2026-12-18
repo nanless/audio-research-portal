@@ -1,0 +1,69 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.27220v1",
+  "abstract": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds.",
+  "abstractSha256": "d48c1f37b856db6d20cc794ebeb6868ba952a9b4ecb31955d9f5c90f71db27e1",
+  "arxivId": "2612.27220",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.27220v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音乐源分离",
+    "rankBucket": "前50%",
+    "score": 7.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-separation",
+          "label": "音乐源分离"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "音乐源分离",
+      "primaryTaskId": "task.music-separation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "FAIR at Meta",
+        "The Hebrew University of Jerusalem"
+      ],
+      "name": "Or Tal"
+    },
+    {
+      "affiliations": [
+        "The Hebrew University of Jerusalem"
+      ],
+      "name": "Yossi Adi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "面向 12 个乐器组轨的音乐分离受频谱纠缠、标签多义与稀疏偏斜所困；DeFormer 在瓶颈让 12 路潜变量显式互注意，再由共享解码器一次输出全部波形，以分组损失和梯度配平取得内部留出集 6.59 dB 平均 cSDR 及 80 人盲听优势，但音高打击乐与音效仍塌缩、训练算力高且内部语料不公开。",
+  "originalTitle": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+  "pdfUrl": "https://arxiv.org/pdf/2612.27220v1.pdf",
+  "readerTitle": "DeFormer 如何把音乐源分离扩展到 12 个乐器组轨",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

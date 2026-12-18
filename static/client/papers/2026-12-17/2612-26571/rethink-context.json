@@ -1,0 +1,97 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.26571v1",
+  "abstract": "Respiratory sound classification (RSC) has continued to evolve through advances in methods and models. However, inconsistencies across experimental protocols make it difficult to accurately assess research progress and limit the reproducibility of reported results. To address this issue, we introduce RSC-Toolkit, which aims to standardize model training, evaluation, and cross-dataset comparison under a unified experimental framework. Using the toolkit, we benchmark 35 model configurations on ICBHI and SPRSound, including zero-shot transfer from ICBHI to SPRSound. For directly comparable published results, the median absolute reproduction gap is 0.85 percentage points. Relative method rankings change under cross-dataset evaluation, suggesting that stronger ICBHI performance does not consistently imply better transfer. We release the source code, experimental configurations, and usage examples to support reproducible evaluation on public benchmarks and researchers' own datasets.",
+  "abstractSha256": "77e65dd6ce57d7ea19f60ce05e344ce2d4e9f12bfeefa27d3480bca9d0617480",
+  "arxivId": "2612.26571",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.26571v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音频分类",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.open-source-tool",
+          "label": "开源工具"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "音频分类",
+      "primaryTaskId": "task.audio-classification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Wonkwang University, South Korea"
+      ],
+      "name": "Doyoung Kwon"
+    },
+    {
+      "affiliations": [
+        "RSC LAB, MODULABS, South Korea"
+      ],
+      "name": "Miika Toikkanen"
+    },
+    {
+      "affiliations": [
+        "Hanbat National University, South Korea"
+      ],
+      "name": "Jaesin Ahn"
+    },
+    {
+      "affiliations": [
+        "RSC LAB, MODULABS, South Korea"
+      ],
+      "name": "Taewon Park"
+    },
+    {
+      "affiliations": [
+        "Seoul National University Bundang Hospital, South Korea"
+      ],
+      "name": "Kyunghoon Kim"
+    },
+    {
+      "affiliations": [
+        "Wonkwang University, South Korea"
+      ],
+      "name": "June-Woo Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "RSC-Toolkit 以统一工作流复现并基准评测 35 组呼吸音分类配置，显示直接可比结果的复现差中位数为 0.85 个百分点，同时揭示跨库排序变化、测试集选检查点的乐观偏差与较大的分布外运行方差。",
+  "originalTitle": "RSC-Toolkit: Toward Unified and Reproducible Evaluation of Respiratory Sound Classification",
+  "pdfUrl": "https://arxiv.org/pdf/2612.26571v1.pdf",
+  "readerTitle": "呼吸音分类的统一复现与跨库评测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

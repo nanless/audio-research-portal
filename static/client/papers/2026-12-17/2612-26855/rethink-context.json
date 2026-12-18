@@ -1,0 +1,67 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.26855v1",
+  "abstract": "A consumer voice-training app wants to tell users how their voice sounds, but at scale it has only self-reported gender and age, which describe the person rather than the voice. We study the gap between the two on 886k recordings of 170k app users. A blind perceptual gold set of 300 recordings rated by three listeners (Fleiss kappa = 0.929 for gender, Krippendorff alpha = 0.723 for age) is the reference for perceived gender. An end-to-end WavLM-Base+ model trained on self-report and calibrated with an explicit ambiguous zone reaches a gender ROC-AUC of 0.992 against self-report. The gold set is enriched with recordings on which self-report and a third-party detector disagree, so it is not a random sample. On the 226 unambiguous gold voices with a self-reported gender the model agrees with the listeners on 0.973 and self-report on 0.912 (McNemar p = 0.001); the difference comes from the enriched quota, and weighted to the population the two estimates are 0.984 and 0.974. For age in four buckets it reaches 0.590 exact and 0.955 within-one accuracy against self-report, and against the listeners it is not worse than self-report (0.429 vs. 0.382 on the 275 gold recordings with a determined age, intervals overlap). On a benchmark server with two vCPUs it processes 0.52 recordings per second; in production one serving task holds 0.33. Over three weeks in production, first in shadow mode and then live, it answered 98.7% of 59,724 recordings at a median request latency of 3.6 s. We report the data, the protocol, the failure modes and the ethical framing; data, code and model are not released.",
+  "abstractSha256": "0ce900d095902318758a8fd316899c3f2ed9c6250f0f83a9e9e40ce536564a6a",
+  "arxivId": "2612.26855",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.26855v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "SFT",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-attributes",
+          "label": "语音属性识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.sft",
+          "label": "SFT"
+        },
+        {
+          "facet": "method",
+          "id": "method.uncertainty-estimation",
+          "label": "不确定性估计与校准"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "SFT",
+      "primaryMethodId": "method.sft",
+      "primaryTask": "语音属性识别",
+      "primaryTaskId": "task.speech-attributes",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Mikalai Karaliou"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对消费级嗓音训练应用只有自报性别与年龄、却需反馈陌生人听感的问题，作者用 886,092 条录音训练只接收音频的 WavLM-Base+ 模型，并由 300 条三人听者盲评录音检验；同批配对显示模型在自报与第三方检测器冲突的配额中为 0.957 对自报 0.819，而按总体加权后为 0.984 对 0.974 且区间重叠，代价是黄金集小且非随机、听者来自同一公司、数据与模型不公开，年龄仍受听者分歧和 2 vCPU 部署预算限制。",
+  "originalTitle": "Perceived vs. self-reported gender and age from voice: a study on 886k consumer app recordings",
+  "pdfUrl": "https://arxiv.org/pdf/2612.26855v1.pdf",
+  "readerTitle": "用自报标签逼近陌生人听感：嗓音性别与年龄模型",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

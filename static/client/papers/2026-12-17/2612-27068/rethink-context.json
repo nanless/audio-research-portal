@@ -1,0 +1,122 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.27068v1",
+  "abstract": "In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded dialogues teaches a model to imitate individual replies but gives it no opportunity to observe how clients respond to its own interventions. We introduce Lyncia-o1, a Chinese counseling model that combines SFT with interactive reinforcement learning (RL) on Qwen3-Omni-30B-A3B. We build a simulated client whose hidden state evolves with the conversation and controls what the client discloses. We pair the simulator with a counselor agent to synthesize multi-session dialogues for SFT and check their format, speaker alternation, repetition, and skill annotations. Our RL curriculum progressively introduces reward criteria, increases client difficulty, and extends sessions before adding dynamic rubrics. On the Omni-PsyBench text track, Lyncia-o1 scored 7.45 and 9.23 under two judges, compared with 7.49 and 9.28 for Claude Fable 5.2, the highest-scoring system under both. On the speech track, Lyncia-o1 with Talker scored 9.41 across five simulated clients, compared with 9.16 for the highest-scoring baseline, Claude Opus 5.5 with text-to-speech synthesis. On PsychEval, Lyncia-o1 achieved the highest four-scale mean among the systems we evaluated (7.85). We release the model and training code at https://github.com/Lingxi-mental-health/Lyncia-o1",
+  "abstractSha256": "f1d5cbe354bc5c56423a9abb784156619eb55086692a6f2e5f93b1e160b46c7c",
+  "arxivId": "2612.27068",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.27068v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "强化学习",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 6.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-dialogue",
+          "label": "语音对话系统"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.curriculum",
+          "label": "课程学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "强化学习",
+      "primaryMethodId": "method.reinforcement",
+      "primaryTask": "语音对话系统",
+      "primaryTaskId": "task.speech-dialogue",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Shihao Xu"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Weiling Chen"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Zhenlin Zhang"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Xinying Zhang"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Mingcong Zuo"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "He Hu"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Yuqi Zhang"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Yuting Yan"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Haiyang Geng"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Dongjie Tao"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Minghao Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "Lyncia-o1 用隐藏状态控制披露的模拟来访者生成多会话数据，并以六阶段课程和评分细则强化学习训练咨询策略；它在 30 个 Omni-PsyBench 文字档案上贴近最高分，在 5 个语音档案上取得描述性最高综合分，但收益受单一种子、语音样本有限与缺少人工临床验证约束。",
+  "originalTitle": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
+  "pdfUrl": "https://arxiv.org/pdf/2612.27068v1.pdf",
+  "readerTitle": "Lyncia-o1：有状态模拟来访者驱动的多会话咨询与语音轨评测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

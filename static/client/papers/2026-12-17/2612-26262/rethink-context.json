@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.26262v1",
+  "abstract": "Gain direction is defined relative to a source recording, yet acoustic probes often use a single hidden state. We introduce AcousticCompass, which compares matched recordings through independent state differences or order-sensitive paired representations. Across two frozen Audio Language Models and two speech corpora, matched probes achieve 82.79--97.71% accuracy versus 53.36--64.05% for single-state probes. The order-sensitive component has a scale-corrected within-class variance ratio of 0.80--1.07%. Despite high probe accuracy, the models' native A/B loudness judgments remain near chance.",
+  "abstractSha256": "c53660aac6aae70810e307a8702de2d57a68790ab7b3087c6e94557d370df183",
+  "arxivId": "2612.26262",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.26262v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-attributes",
+          "label": "语音属性识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.interpretability",
+          "label": "可解释性"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.audio-language",
+          "label": "音频大模型"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "表示探测",
+      "primaryMethodId": "method.representation-probing",
+      "primaryTask": "语音属性识别",
+      "primaryTaskId": "task.speech-attributes",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "College of Artificial Intelligence"
+      ],
+      "name": "Jiaming Li"
+    },
+    {
+      "affiliations": [
+        "College of Software"
+      ],
+      "name": "Zilu Zong"
+    },
+    {
+      "affiliations": [
+        "College of Cryptology and Cyber Science"
+      ],
+      "name": "Xin Deng"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "AcousticCompass 用受控数字增益构造参考—干预匹配录音，把冻结音频语言模型的单状态探测扩展为独立状态差与联合表示的交换反对称分量，在两类模型和两个英语语料上把方向解码提高到 82.79–97.71%，报告的交换反对称分量尺度校正类内方差比为 0.80–1.07%，但模型自身 A/B 判断仍接近机会水平，结论受限于受控增益、必须成对参照以及表示可达性而非模型因果使用。",
+  "originalTitle": "AcousticCompass: Matched Representations Reveal Gain Direction in Audio Language Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.26262v1.pdf",
+  "readerTitle": "匹配录音如何揭示音频语言模型中的增益方向",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

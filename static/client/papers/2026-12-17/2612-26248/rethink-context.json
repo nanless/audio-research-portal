@@ -1,0 +1,62 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.26248v1",
+  "abstract": "Tree structures provide a natural representation of music notation, particularly regarding rhythmic aspects, as they capture hierarchical organization and relationship with metre. In this paper, we propose a representation based on Directed Acyclic Graphs (trees with shared nodes) that encodes all temporal information exclusively within the graph structure, while node labels, drawn from a finite alphabet, carry only non-temporal attributes. Based on this clear separation between types of content, we propose the application to such structures of theoretical tools from the domains of tree and graph rewriting rewriting, formal languages, and tree metrics. Finally, we briefly illustrate how this model serves as an Intermediate Representation for addressing challenging problems in music score comparison and automatic music transcription.",
+  "abstractSha256": "f38b891a20393d9cba42ad3174fc0a49bae1fc095371b8109d7f6620c58a8b9f",
+  "arxivId": "2612.26248",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.26248v1",
+  "assessment": {
+    "documentType": "理论研究",
+    "primaryMethod": "形式化分析",
+    "primaryTask": "音乐分析",
+    "rankBucket": "后50%",
+    "score": 5.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-understanding",
+          "label": "音乐分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.formal-analysis",
+          "label": "形式化分析"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.theory",
+          "label": "理论分析"
+        },
+        {
+          "facet": "scientific_topic",
+          "id": "scientific_topic.music-information",
+          "label": "音乐信息检索"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "形式化分析",
+      "primaryMethodId": "method.formal-analysis",
+      "primaryTask": "音乐分析",
+      "primaryTaskId": "task.music-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Inria Paris, France"
+      ],
+      "name": "Florent Jacquemard"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文提出 Tree Score Model：用带标签的有序有向无环图把通用西方记谱法的时值放入结构，再以重写、图语法和并行下降支持谱面比较与 MIDI 转谱；最强证据是规则语义、形式性质和多例算例，主要代价是有向无环图语法成员性为 NP 完全、重写需选择策略、复调声部分离依赖额外算法，且正文没有定量基准、统计检验或已确认的公开资源。",
+  "originalTitle": "Tree Score Model",
+  "pdfUrl": "https://arxiv.org/pdf/2612.26248v1.pdf",
+  "readerTitle": "用树状有向无环图刻画乐谱时间：Tree Score Model 的表示、转换与应用",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

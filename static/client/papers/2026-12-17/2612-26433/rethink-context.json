@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.26433v1",
+  "abstract": "Microphones on autonomous vehicles can detect sirens and occluded road users, and road-acoustics simulators increasingly supply training and test data for these functions. Yet these acoustic digital twins model microphones as points above ground, whereas sound from the far side reaches body-mounted microphones only around the vehicle, weaker and later. We introduce the Vehicle-Related Transfer Function (VRTF), which describes this change in level and arrival time per microphone and direction, and estimate it between 315 Hz and 8 kHz from balloon bursts around the vehicle. Referencing each burst to its line-of-sight microphones cancels its unknown level and spectrum, so no calibrated source or reference microphone is needed. A compact model over source azimuth is integrated into a simulator as a receiver response. Against independent loudspeaker measurements, the level error at shadowed microphones above 1 kHz is 20 to 27 dB without the VRTF and about 5 dB with it, and the inter-microphone level-difference error drops to about a third. A moving source confirms this within about 5 m, while beyond 8 m on a pass-by the measured shadow is shallower than predicted. The vehicle body thus becomes part of the simulated receiver instead of an unmodeled sim-to-real gap.",
+  "abstractSha256": "2223af903a37573b9746cb35d02fe4677039a52bd78f7ea3b07df93877f59560",
+  "arxivId": "2612.26433",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.26433v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "系统脉冲响应辨识",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.impulse-response-identification",
+          "label": "系统脉冲响应辨识"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.microphone-array",
+          "label": "麦克风阵列"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "系统脉冲响应辨识",
+      "primaryTaskId": "task.impulse-response-identification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Professorship of Autonomous Vehicle Systems, TUM School of Engineering and Design, Technical University of Munich, 85748 Garching, Germany"
+      ],
+      "name": "Marvin Seegert"
+    },
+    {
+      "affiliations": [
+        "Professorship of Autonomous Vehicle Systems, TUM School of Engineering and Design, Technical University of Munich, 85748 Garching, Germany"
+      ],
+      "name": "Johannes Betz"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用气球爆裂的相对测量估计逐麦克风、随角方位变化的车辆相关传递函数（VRTF），以延迟和紧凑滤波器接入传播模拟器，在近距离阴影中明显降低声级与到达时差误差，但远距、环境反射和未验证扇区限制外推。",
+  "originalTitle": "Hearing the Vehicle's Shadow: Vehicle-Related Transfer Functions for Acoustic Digital Twins",
+  "pdfUrl": "https://arxiv.org/pdf/2612.26433v1.pdf",
+  "readerTitle": "车身遮蔽如何改变车载麦克风响应并校正道路声学仿真",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

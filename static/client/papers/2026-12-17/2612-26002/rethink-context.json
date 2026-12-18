@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.26002v1",
+  "abstract": "Active Speaker Detection (ASD) aims to determine if a visible person in a video is speaking by analyzing audio-visual cues. Existing approaches predominantly rely on lip motion as the primary visual feature, leading to a shortcut bias that makes them vulnerable to occlusion, blur, or side-view scenarios. Instead of introducing additional input modalities or increasing model complexity to mitigate this issue, we propose an Information Bottleneck based disentanglement framework that decomposes visual representations into speaker-relevant and speaker-irrelevant components. Our method employs three mutual information objectives specifically designed to align with the multi-modal structure of ASD. Furthermore, a random masking strategy is incorporated to suppress spatially localized shortcut including lips during training. Without requiring additional supervision or input modalities, our method learns robust and generalizable representations. Extensive experiments on AVA-ActiveSpeaker, Columbia, Talkies, WASD, and real-world corruptions show consistent improvements in both standard and occlusion-challenged settings.",
+  "abstractSha256": "710bdfa0b3678eb9218539e837b94a4bd38e4404d351636f94f22584588998fd",
+  "arxivId": "2612.26002",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.26002v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "可见活跃说话人检测",
+    "rankBucket": "前50%",
+    "score": 6.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.active-speaker-detection",
+          "label": "可见活跃说话人检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.augmentation",
+          "label": "数据增强"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对比学习",
+      "primaryMethodId": "method.contrastive",
+      "primaryTask": "可见活跃说话人检测",
+      "primaryTaskId": "task.active-speaker-detection",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, Chung-Ang University, Seoul, Republic of Korea"
+      ],
+      "name": "Jisoo Park"
+    },
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, Chung-Ang University, Seoul, Republic of Korea"
+      ],
+      "name": "Jin Hong"
+    },
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence, Chung-Ang University, Seoul, Republic of Korea"
+      ],
+      "name": "Junseok Kwon"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对口型捷径，论文在视觉基础特征上以训练专用的相关、无关投影和三条互信息约束重分配信息，并配合随机掩码，在不增加输入模态、模型仅 1.07M 参数的情况下提高跨域和遮挡表现；但实时延迟、统计不确定性、完整信号规格与可复现资源仍有明显缺口。",
+  "originalTitle": "Structured Cross-Modal Bottleneck for Robust Active Speaker Detection",
+  "pdfUrl": "https://arxiv.org/pdf/2612.26002v1.pdf",
+  "readerTitle": "结构化跨模态瓶颈如何抑制主动说话人检测的口型捷径",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

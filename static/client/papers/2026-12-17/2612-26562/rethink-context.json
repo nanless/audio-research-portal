@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.26562v1",
+  "abstract": "Automatic figure skating assessment is dominated by end-to-end regression, where a model watches an entire program and predicts its final score in a single step. Official judging works differently: the technical element score (TES) is assembled element by element, the exact identity of each element determines a base value fixed by the rulebook, and only execution quality is left to judgment. Direct regression therefore entangles a value that should be looked up with a quality that should be assessed. We present a rule-aligned framework that restores this structure: it spots each element, spells its exact name among 205 rule-defined categories, retrieves the corresponding base value from the official table rather than predicting it, and scores execution separately. Naming each element exactly poses two challenges, one temporal and one structural: the decisive evidence, such as a single rotation, can be briefer than the temporal resolution of program-level features, and the 205 names form a long-tailed vocabulary whose members share components and ordinal relations. We address them with Temporal Foveation, which re-examines localised jumps and spins at sub-second density, and the Atom Patch, which injects compositional and ordinal structure into name prototypes. A separate audio-visual branch with an explicit rhythm representation predicts the program component score (PCS). On the figure skating benchmark FineFS, our method achieves state-of-the-art performance on all TES metrics and most PCS metrics, and produces an auditable score sheet of segments, exact names, base values, and execution grades. The project page is at: https://happy-new-bears.github.io/spot-spell-score/.",
+  "abstractSha256": "04b337182f150a678dabb777fecf98bfc11b8484a74e5cb43b9db3dc0dfc4550",
+  "arxivId": "2612.26562",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.26562v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "视频动作识别",
+    "rankBucket": "前50%",
+    "score": 6.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-action-recognition",
+          "label": "视频动作识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "视频动作识别",
+      "primaryTaskId": "task.video-action-recognition",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The MIx Group, School of Computer Science, University of Birmingham, UK"
+      ],
+      "name": "Han Hu"
+    },
+    {
+      "affiliations": [
+        "The MIx Group, School of Computer Science, University of Birmingham, UK"
+      ],
+      "name": "Dongheng Lin"
+    },
+    {
+      "affiliations": [
+        "The MIx Group, School of Computer Science, University of Birmingham, UK"
+      ],
+      "name": "Jianbo Jiao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "把技术分拆成元素定位、205 类精确名称检索、基础分值查表与执行分评估，并以时间中央凹、原子补丁和独立音视频节奏分支改进预测，但结果仅限 FineFS 与当前规则，时延、参数和部分训练细节仍未披露。",
+  "originalTitle": "Spot, Spell, Score: Rule-Aligned Fine-Grained Figure Skating Assessment",
+  "pdfUrl": "https://arxiv.org/pdf/2612.26562v1.pdf",
+  "readerTitle": "先定位、再拼名、后评分：花样滑冰规则对齐评分如何工作",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

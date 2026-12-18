@@ -1,0 +1,97 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.25904v1",
+  "abstract": "Unrelated audio is widely viewed as a disturbance that degrades textual reasoning in large audio-language models (LALMs); we show that non-speech audio can instead steer and even improve reasoning by eliciting chain-of-thought (CoT) generation. Across 10 open-weight LALMs, prepending one second of silence often suppresses CoT, whereas a selected one-second synthetic sound can restore or further encourage CoT without a text reasoning instruction in most evaluated settings and frequently improves accuracy. This effect operates largely through the first response token. Hidden-state analysis points to a partly shared cross-modal mechanism: effective sounds shift late-layer representations along a direction elicited by a text CoT instruction, and intervening along this direction reproduces or removes much of the effect. Scored by forward passes along this direction alone, a gradient-free evolution strategy stably discovers sounds that elicit CoT in every searched setting where a selected sound does. These findings show that cross-modal input in LALMs can steer explicit reasoning in both directions, reframing unrelated non-speech audio from solely a failure mode into an interpretable channel for targeting internal reasoning representations.",
+  "abstractSha256": "0b27203118b503c8ccea0b395ace133b03a7007113765ed0ed62ba5678bf3a26",
+  "arxivId": "2612.25904",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.25904v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "激活因果干预",
+    "primaryTask": "音频系统攻击与防御",
+    "rankBucket": "前25%",
+    "score": 7.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-system-attack-defense",
+          "label": "音频系统攻击与防御"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.audio-language",
+          "label": "音频大模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.activation-intervention",
+          "label": "激活因果干预"
+        },
+        {
+          "facet": "method",
+          "id": "method.evolutionary-optimization",
+          "label": "进化优化"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.interpretability",
+          "label": "可解释性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "激活因果干预",
+      "primaryMethodId": "method.activation-intervention",
+      "primaryTask": "音频系统攻击与防御",
+      "primaryTaskId": "task.audio-system-attack-defense",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University, USA"
+      ],
+      "name": "Xiutian Zhao"
+    },
+    {
+      "affiliations": [
+        "HHMI Janelia Research Campus, USA"
+      ],
+      "name": "Fengtong Du"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University, USA"
+      ],
+      "name": "Ismail Rasim Ulgen"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University, USA"
+      ],
+      "name": "Aurosweta Mahapatra"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University, USA"
+      ],
+      "name": "Philipp Koehn"
+    },
+    {
+      "affiliations": [
+        "Center for Language and Speech Processing (CLSP), Johns Hopkins University, USA"
+      ],
+      "name": "Berrak Sisman"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在冻结的大音频—语言模型中，同一模型—提示设置共用的一段 1 s 合成声可在无文字推理提示时把思维链率最多提高 22.96 个百分点、准确率最多提高 7.00 个百分点，并在四个被干预设置中得到沿末层指令方向的直接干预支持，在多数显著设置中显示首个响应词元的传导；但效果依赖模型、提示格式与音频位置，准确率贡献份额（Accuracy Share）只指直接作答转为显式思维链的项目对显著准确率增益的贡献，不等于总体准确率占比。",
+  "originalTitle": "How Synthetic Sounds Steer Chain-of-Thought in Large Audio-Language Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.25904v1.pdf",
+  "readerTitle": "合成声如何引导大音频—语言模型的思维链",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

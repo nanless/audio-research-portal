@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.26533v1",
+  "abstract": "Bird populations are a key indicator of environmental health, yet they are usually monitored with smartphones or autonomous recorders whose audio is analysed only days or weeks later. This approach delays insight, produces large volumes of data and can capture human speech, which raises privacy concerns. Low-power wide-area networks could report detections in near real time, but their limited throughput rules out sending audio. This paper therefore presents a solar-powered acoustic sensor node that classifies bird vocalisations on an ESP32-S3 microcontroller and transmits only a 2 B result over LoRaWAN, so that no audio is stored or sent. A 74.8 kB INT8 depthwise-separable convolutional neural network with a per-channel energy normalisation (PCEN) mel front-end that mirrors the training pipeline distinguishes 18 common species and a noise class. On a recording-level test split, it classifies 89.3% of 3 s frames and 96.1% of the bird recordings correctly. A measured detection cycle costs 0.60 J, dominated by the recording rather than the classification. With a wake-on-sound trigger, the node would use about 495 J per day at 500 detections, and a 1.2 W solar panel supplies twice that on average even in a dark December, which keeps the node energy-neutral year-round.",
+  "abstractSha256": "3cc7845fb4028e345d0ca2cb4055722122ff33dfd36fc4e0590b9d7fc969cd2e",
+  "arxivId": "2612.26533",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.26533v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "CNN",
+    "primaryTask": "生态物种识别与分布预测",
+    "rankBucket": "前50%",
+    "score": 6.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.ecological-species-prediction",
+          "label": "生态物种识别与分布预测"
+        },
+        {
+          "facet": "method",
+          "id": "method.cnn",
+          "label": "CNN"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.on-device",
+          "label": "端侧运行"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.hardware",
+          "label": "硬件原型"
+        },
+        {
+          "facet": "application",
+          "id": "application.bioacoustics",
+          "label": "生物声学监测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "CNN",
+      "primaryMethodId": "method.cnn",
+      "primaryTask": "生态物种识别与分布预测",
+      "primaryTaskId": "task.ecological-species-prediction",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Bert Pyck"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Jona Cappelle"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Lieven De Strycker"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Liesbet Van der Perre"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以 16 kHz 声学前端、74.8 kB INT8 深度可分离卷积网络和 2 B LoRaWAN 回传，在单次 0.60 J、录音占主导的预算内实现 18 种鸟与噪声的端侧分类，但声音唤醒器件、现场录音条件和完整能量估算仍待验证。",
+  "originalTitle": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
+  "pdfUrl": "https://arxiv.org/pdf/2612.26533v1.pdf",
+  "readerTitle": "太阳能 TinyML 节点如何分类鸟鸣并只回传 2 B 结果",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
