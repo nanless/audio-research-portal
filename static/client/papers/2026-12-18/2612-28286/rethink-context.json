@@ -1,0 +1,127 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.28286v1",
+  "abstract": "Clinical risk interviews depend on who said what and on meaning-critical cues such as negation, modality/uncertainty, and time. We present DIALOG-DeID, a configurable pipeline for long-form clinical dialogue that integrates ASR, diarization, automatic role mapping (clinician vs. interviewee), and transcript de-identification within a unified segment representation. We propose an evaluation recipe beyond WER by combining (i) speaker-attributed WER (sWER) to capture misattribution, and (ii) Qualifier/Temporal Preservation (QTP-F1), an auditable lexical cue metric targeting negation, modality/uncertainty, and temporal anchors. On PSYCHS-Bench, the best aggregate WER was 13.3$\\pm$1.4 while role-attributed sWER remained 33.1$\\pm$6.7; semantic audit found cue drops in 20-24% of snippets and hard negation flips in 2-4%, motivating meaning-aware evaluation for privacy-constrained clinical ASR. Code: https://github.com/GuiCamargoX/dialog-deid.",
+  "abstractSha256": "ddecf03496d61cbf3b829282b749a4d86cf308b514abd4b19e7827cc058cd3ba",
+  "arxivId": "2612.28286",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.28286v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.diarization",
+          "label": "说话人分离标注"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.privacy",
+          "label": "隐私保护"
+        },
+        {
+          "facet": "application",
+          "id": "application.medical",
+          "label": "医疗音频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Monash University"
+      ],
+      "name": "Guilherme C. Oliveira"
+    },
+    {
+      "affiliations": [
+        "Centre for Youth Mental Health, University of Melbourne"
+      ],
+      "name": "Dominic Dwyer"
+    },
+    {
+      "affiliations": [
+        "Monash University"
+      ],
+      "name": "Stephanie Fong"
+    },
+    {
+      "affiliations": [
+        "São Paulo State University"
+      ],
+      "name": "Leandro A. Passos"
+    },
+    {
+      "affiliations": [
+        "Monash University"
+      ],
+      "name": "Dan Mo"
+    },
+    {
+      "affiliations": [
+        "Emory University"
+      ],
+      "name": "Benjamin Dixon"
+    },
+    {
+      "affiliations": [
+        "Emory University"
+      ],
+      "name": "Phillip Wolff"
+    },
+    {
+      "affiliations": [
+        "Yale University"
+      ],
+      "name": "Scott W. Woods"
+    },
+    {
+      "affiliations": [
+        "Harvard Medical School"
+      ],
+      "name": "Martha Shenton"
+    },
+    {
+      "affiliations": [
+        "Centre for Youth Mental Health, University of Melbourne"
+      ],
+      "name": "Barnaby Nelson"
+    },
+    {
+      "affiliations": [
+        "Monash University"
+      ],
+      "name": "Zongyuan Ge"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "面向高隐私临床对话，DIALOG-DeID 把自动语音识别、说话人分离、角色映射、文本去标识化和评分串在统一分段接口上，并用 sWER 与 QTP-F1 揭示总 WER 低时仍存在的角色错配和否定、模态、时间线索丢失；在精神科访谈和会议语料上的证据表明 sWER 可明显高于汇总 WER，且去标识化后仍保留一定评分信号，代价是临床样本小、远场与压缩下不稳、缺少声学匿名化和完整部署耗时。",
+  "originalTitle": "DIALOG DeID: Role and Privacy Aware Transcription for Clinical Interviews Beyond WER",
+  "pdfUrl": "https://arxiv.org/pdf/2612.28286v1.pdf",
+  "readerTitle": "角色归属与意义线索约束下的临床访谈去标识化",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

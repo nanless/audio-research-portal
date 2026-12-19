@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.28147v1",
+  "abstract": "Standard metrics for partial speech deepfake detection do not assess whether models can recognize a mismatch between reported and actual edit locations. We audited two explain-then-decide audio-language models, VeriSpoof and ThinkOmni. Linear probes distinguished edited from unedited regions using final-layer audio-token representations. Yet on PartialSpoof, even when the first edit lasting at least 200 ms began after 150 ms, over 91% of timestamped reports placed the first edit onset within 50 ms of the recording start. With the audio fixed, spoof scores depended far more on whether an edit was claimed than where. To assess explanation reliability, we combined localization overlap with verifying the claimed interval. Paired tests inserted a spoofed segment at two positions in genuine speech, requiring matching claims to outscore displaced ones at both. Guided by a white-box study, we trained low-rank adapters with frozen acoustic encoders using group relative policy optimization (GRPO) for localization followed by counterfactual supervision for verification. On PartialSpoof, GRPO improved localization in both models, more than doubling VeriSpoof's mean intersection over union from 0.177 to 0.438. Both models nevertheless accepted all 488 displaced claims. Subsequent counterfactual training reduced these counts to 60 (VeriSpoof) and 190 (ThinkOmni). Compared with single-stage baselines on the same speaker-disjoint split, two-stage alignment improved localization while preserving or lowering utterance-level equal error rates. Paired ranking accuracy rose from 12.5% to 98.0% for VeriSpoof and 84.5% for ThinkOmni. On an ADD 2023 Track 2 subset, both reached 84.0% without further training, up from 2.0% and 3.0%, respectively.",
+  "abstractSha256": "01a34ef0f26ca795e7c16d804109eecae135f3e7d6502e9b5e6e4ab079c78f10",
+  "arxivId": "2612.28147",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.28147v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "音频深度伪造检测",
+    "rankBucket": "前25%",
+    "score": 7.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-deepfake",
+          "label": "音频深度伪造检测"
+        },
+        {
+          "facet": "task",
+          "id": "task.forgery-localization",
+          "label": "伪造片段定位"
+        },
+        {
+          "facet": "method",
+          "id": "method.verifiable-reward-rl",
+          "label": "可验证奖励强化学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.hallucination-faithfulness",
+          "label": "幻觉与忠实度"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "可验证奖励强化学习",
+      "primaryMethodId": "method.verifiable-reward-rl",
+      "primaryTask": "音频深度伪造检测",
+      "primaryTaskId": "task.audio-deepfake",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute of Acoustics, Chinese Academy of Sciences, No. 21, North Fourth Ring Road West, Haidian District, Beijing, 100190, China"
+      ],
+      "name": "Yunlong Wang"
+    },
+    {
+      "affiliations": [
+        "Institute of Acoustics, Chinese Academy of Sciences, No. 21, North Fourth Ring Road West, Haidian District, Beijing, 100190, China"
+      ],
+      "name": "Zengqiang Shang"
+    },
+    {
+      "affiliations": [
+        "Institute of Acoustics, Chinese Academy of Sciences, No. 21, North Fourth Ring Road West, Haidian District, Beijing, 100190, China"
+      ],
+      "name": "Li Wang"
+    },
+    {
+      "affiliations": [
+        "Institute of Acoustics, Chinese Academy of Sciences, No. 21, North Fourth Ring Road West, Haidian District, Beijing, 100190, China"
+      ],
+      "name": "Pengyuan Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文先审计两类先解释后判定音频语言模型中隐藏状态已编码篡改位置、文本时间戳却塌缩到句首且判定只跟随声明存在性的双重失效，再用冻结声学编码器上的两阶段低秩适配提升定位与声明区间核验，代价是长思维链模型仍有延迟、阈值校准和跨语料残余偏差。",
+  "originalTitle": "Ungrounded Spans and Unverified Claims: Auditing and Aligning Explain-then-Decide Models for Partial Audio Deepfake Detection",
+  "pdfUrl": "https://arxiv.org/pdf/2612.28147v1.pdf",
+  "readerTitle": "部分音频深伪检测：从时间戳脱节到两阶段核验对齐",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

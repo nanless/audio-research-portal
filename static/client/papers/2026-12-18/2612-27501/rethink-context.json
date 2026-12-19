@@ -1,0 +1,67 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.27501v1",
+  "abstract": "Routed memory lets a sequence layer decide, token by token, whether to keep a token in an exact key-value cache or fold it into a fixed-size recurrent state. We test it in speech recognition with five CTC encoders of about 29M parameters, trained identically for 12,000 steps on 100 hours of speaker-filtered Kazakh: a bidirectional Transformer and Conformer, a causal Conformer, and the causal Conformer with its attention replaced by Ark routed memory or by Mamba-2. All are far from converged: the models that trained have roughly three to four times the 15.6% word error rate (WER) published for this corpus. We registered the protocol before training, but the registered accuracy test gave no usable answer, so the comparison we report is post hoc. Against the causal Conformer it replaces, the tested routed-memory configuration raised KSC2 Test WER from 65.8% to 68.7% at 12,000 steps (paired bootstrap 95% intervals of the difference, one per seed: 2.3-2.9 and 3.0-3.6 points). At approximately matched logged compute (seed 0: its checkpoint at 0.315 GPU-hours against the Conformer's final 0.319) it was at 80.8% against 65.7%. The registered efficiency test also failed in both modes: each memory or throughput gain came with a loss on the other measure. We ran no fixed-ratio control, so the gap may come from folding 90% of frames rather than from learned routing. We report two pitfalls of small comparisons, one with a fix: a speaker filter that removes 99.998% of training data through multiple comparisons, repaired by a pseudo-speaker centroid test, and a seed-spread tie margin that stops discriminating when one run fails.",
+  "abstractSha256": "79d19f410c3e6b3e709917e47fd90dcd7b15b8bb09334feb14bf5e01a1d3daef",
+  "arxivId": "2612.27501",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.27501v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "method",
+          "id": "method.state-space",
+          "label": "状态空间模型"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.comparison",
+          "label": "模型比较"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.long-audio",
+          "label": "长音频处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Amirlan Kalmukhan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在约 29M 参数的 5 类 CTC 语音编码器上，Ark 路由记忆替换因果 Conformer 的自注意力后，短语音 WER 从 65.8% 升到 68.7%，训练算力约增至 2.10 倍；长录音差异又受长度泛化与参考解码实现牵制，且缺少固定折叠比例对照。",
+  "originalTitle": "Keep or Fold? Routed Memory in a Small Speech Encoder, and Two Pitfalls of Small Architecture Comparisons",
+  "pdfUrl": "https://arxiv.org/pdf/2612.27501v1.pdf",
+  "readerTitle": "保留还是折叠：小语音编码器中的路由记忆与小型架构比较陷阱",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

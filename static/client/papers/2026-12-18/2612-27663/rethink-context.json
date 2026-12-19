@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.27663v1",
+  "abstract": "Prompt-based contextual biasing, which gives a speech large language model (speech LLM) a list of relevant names in its prompt, improves automatic speech recognition, but current models are too large and too slow with long lists for devices such as wearables. We bring prompt-based biasing to a small streaming speech LLM through two parallel efforts. For accuracy, biasing supervised fine-tuning (SFT) on lists that mix true entities with many distractors is followed by biasing-aware reinforcement learning (RL) that rewards the right list entries and penalizes wrong ones. For efficiency, batch-shared lists let training utterances share one list, masked list attention exposes the list to only a few decoder layers, and a train-free per-step top-k retrieval keeps only the best-matching entries visible at each step. With 1000-entry lists, the model reduces word error rate (WER) by 10% on six public test sets, with 69% fewer entity-word errors, and by 46% on non-public test sets with each user's contact list, all relative to non-biasing baselines. On device with 4-bit weights, top-k retrieval makes each decoding step 1.9x faster than attending to the whole list, and without a list, the model stays within 0.2 WER points of a model trained without lists.",
+  "abstractSha256": "05f57984b8ee050970fdf441c3d7a2cf8be569076d2e43b9400da76abd001b09",
+  "arxivId": "2612.27663",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.27663v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "强化学习",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.retrieval-augmented",
+          "label": "检索增强"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "强化学习",
+      "primaryMethodId": "method.reinforcement",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Meta Reality Labs"
+      ],
+      "name": "Mohammad Sadegh Rasooli"
+    },
+    {
+      "affiliations": [
+        "Meta Reality Labs"
+      ],
+      "name": "Chao-Wei Huang"
+    },
+    {
+      "affiliations": [
+        "Meta Reality Labs"
+      ],
+      "name": "Suwon Shon"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文面向设备端长联系人列表使语音大语言模型变慢且易写错专名的问题，用掩码列表注意力和共享列表训练增强偏置，并用只在推理启用的前 32 条逐词步检索降低每步列表成本；在 1,000 条列表下，完整列表把六个公开集的宏平均实体词错误率从 17.83% 降到 5.45%，公开与非公开词错误率分别相对下降 10.4% 与 46.0%，但前 32 检索会把该实体词错误率升到 6.83%，并伴随多词实体首词漏选、听写误报和本文模型设备端延迟尚未实测的限制。",
+  "originalTitle": "Streaming Contextual Biasing for On-Device Speech LLMs",
+  "pdfUrl": "https://arxiv.org/pdf/2612.27663v1.pdf",
+  "readerTitle": "设备端流式语音大模型的联系人列表偏置",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

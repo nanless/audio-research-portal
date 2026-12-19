@@ -1,0 +1,166 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.29252v1",
+  "abstract": "A key challenge in audio editing is to accurately follow natural-language instructions while preserving the content and acoustic attributes of non-target audio. To address this challenge, we propose Muguet, an audio editing system that combines supervised fine-tuning with reinforcement learning guided by fine-grained rubrics. In the ICASSP 2027 Audio Editing Challenge, Muguet achieves an exact match rate of 21.13%, ranking second in the single-model track. Demos are available at https://muguet-audio.github.io/.",
+  "abstractSha256": "e14d14f807c50679bafc441256c3a42ec93287ebb1136a1583c8ac1b0148b9d6",
+  "arxivId": "2612.29252",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.29252v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "强化学习",
+    "primaryTask": "音频编辑",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-editing",
+          "label": "音频编辑"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "method",
+          "id": "method.sft",
+          "label": "SFT"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "强化学习",
+      "primaryMethodId": "method.reinforcement",
+      "primaryTask": "音频编辑",
+      "primaryTaskId": "task.audio-editing",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Nanjing University"
+      ],
+      "name": "Hao Liang"
+    },
+    {
+      "affiliations": [
+        "Nanjing University",
+        "Jilin University"
+      ],
+      "name": "Shangyue Jia"
+    },
+    {
+      "affiliations": [
+        "Waseda University"
+      ],
+      "name": "Xu Shen"
+    },
+    {
+      "affiliations": [
+        "Nanjing University",
+        "Tsinghua University"
+      ],
+      "name": "Shiyu Lou"
+    },
+    {
+      "affiliations": [
+        "Waseda University"
+      ],
+      "name": "Siyu Chen"
+    },
+    {
+      "affiliations": [
+        "Jilin University"
+      ],
+      "name": "Jingru Ma"
+    },
+    {
+      "affiliations": [
+        "Nanjing University"
+      ],
+      "name": "Enze Zhao"
+    },
+    {
+      "affiliations": [
+        "Northwestern Polytechnical University"
+      ],
+      "name": "Wenhao Li"
+    },
+    {
+      "affiliations": [
+        "Northwestern Polytechnical University"
+      ],
+      "name": "Lijian Yang"
+    },
+    {
+      "affiliations": [
+        "Northwestern Polytechnical University"
+      ],
+      "name": "Yike Zhu"
+    },
+    {
+      "affiliations": [
+        "Northwestern Polytechnical University"
+      ],
+      "name": "Jingbin Hu"
+    },
+    {
+      "affiliations": [
+        "Northwestern Polytechnical University"
+      ],
+      "name": "Huakang Chen"
+    },
+    {
+      "affiliations": [
+        "Central South University"
+      ],
+      "name": "Xupeng Liu"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Pimei Technology Co., Ltd."
+      ],
+      "name": "Yunxiang Chen"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Pimei Technology Co., Ltd."
+      ],
+      "name": "Houdun Liu"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Pimei Technology Co., Ltd."
+      ],
+      "name": "Su Feng"
+    },
+    {
+      "affiliations": [
+        "Northwestern Polytechnical University"
+      ],
+      "name": "Lei Xie"
+    },
+    {
+      "affiliations": [
+        "Nanjing University"
+      ],
+      "name": "Liumeng Xue"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对指令式音频编辑既要改对目标又要保住无关内容的问题，Muguet 冻结 AuK 主干，仅训练 Transformer 内的 LoRA，并经大规模有监督微调与细粒度评分奖励驱动的 DiffusionART 强化更新，在挑战集达到 21.13% 的精确匹配率、单模型赛道排名第二，同时强化阶段相对有监督微调阶段承受了一致性率回落的代价。",
+  "originalTitle": "Muguet: Precise Audio Editing - Change What You Want, Preserve the Rest",
+  "pdfUrl": "https://arxiv.org/pdf/2612.29252v1.pdf",
+  "readerTitle": "Muguet：两阶段微调与细粒度评分驱动的精确音频编辑",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

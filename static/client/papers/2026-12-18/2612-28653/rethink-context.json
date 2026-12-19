@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.28653v1",
+  "abstract": "Background: Music conveys emotions such as joy, sadness and fear, and machine learning can help recognise them for music recommendation, film scoring and music generation. However, many models work on audio, where the musical cues behind a prediction are hard to identify. MIDI files record notes, timing, loudness and instruments directly, making interpretable analysis possible. This study examined whether machine learning models trained on interpretable MIDI features can distinguish 11 emotions.   Methods: We randomly sampled 6,000 files from the XMIDI dataset and retained 5,951 after cleaning and de-duplication. From each piece, 63 features describing basic statistics, key, harmony, rhythm, melody and instruments were extracted. Logistic regression, random forest, LightGBM and a multilayer perceptron were compared on 893 held-out pieces.   Results: LightGBM performed best, with 44.6% accuracy and a macro F1 of 0.449, against 0.134 for a genre-only baseline. Instrument and harmony features gave the largest gains. High and low arousal were separated with 82.1% accuracy, and 86.4% of macro F1 was retained on unseen genres.   Conclusion: Interpretable MIDI features carry useful information about emotion, with instrumentation and harmony adding the most to basic features. Larger samples are needed to confirm these findings.",
+  "abstractSha256": "d463c9063963452bbe37ba00a9abe211d6315f1a917fe3f0cc1f199925aaf444",
+  "arxivId": "2612.28653",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.28653v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "声音感知情感估计",
+    "rankBucket": "前50%",
+    "score": 6.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-affect-estimation",
+          "label": "声音感知情感估计"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "scientific_topic",
+          "id": "scientific_topic.music-information",
+          "label": "音乐信息检索"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.interpretability",
+          "label": "可解释性"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "统计分析",
+      "primaryMethodId": "method.statistical-analysis",
+      "primaryTask": "声音感知情感估计",
+      "primaryTaskId": "task.audio-affect-estimation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Mountain Top University, Ibafo, Ogun State, Nigeria"
+      ],
+      "name": "Abiola Mayokun Aderoju"
+    },
+    {
+      "affiliations": [
+        "Mountain Top University, Ibafo, Ogun State, Nigeria"
+      ],
+      "name": "Great Linus Etim"
+    },
+    {
+      "affiliations": [
+        "Federal University of Technology, Akure, Ondo State, Nigeria"
+      ],
+      "name": "Adekunle Oyewumi Ojewande"
+    },
+    {
+      "affiliations": [
+        "Mountain Top University, Ibafo, Ogun State, Nigeria"
+      ],
+      "name": "Mba Obasi Odim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在从 XMIDI 抽出的 6,000 首并清洗至 5,951 首 MIDI 中，LightGBM 以 63 个可解释特征达到 0.446 准确率和 0.449 宏 F1，高于仅用流派的 0.134 宏 F1，但 893 首测试集、较宽置信区间、未检出的移调或改谱重复以及单一整曲标签限制了结论外推。",
+  "originalTitle": "Music Emotion Recognition Using Interpretable MIDI Features: An Empirical Study of 6,000 XMIDI Files",
+  "pdfUrl": "https://arxiv.org/pdf/2612.28653v1.pdf",
+  "readerTitle": "用 63 个可解释 MIDI 特征识别 11 类音乐情绪：主结果、特征组消融与流派泛化边界",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

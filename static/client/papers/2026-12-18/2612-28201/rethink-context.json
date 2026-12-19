@@ -1,0 +1,121 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.28201v1",
+  "abstract": "Standard benchmarks broadly evaluate large audio-language models (LALMs). However, regional audio understanding falls outside their scope. This paper proposes MMAX-ja, a Japanese audio understanding benchmark suite that extends MMAU, MMAU-Pro, and MMAR with regional sounds. MMAX-ja localizes the three benchmarks into Japanese (7305 items) to test universal audio understanding, and extends them with 775 items using Japanese-sourced audio to test how that understanding applies to regional sounds. A human-in-the-loop process with LLM-human quality gates translates and generates the items. Its cross-lingual verification also audits the original benchmarks, uncovering 394 questionable items that distort sub-category scores and 231 local-knowledge items that add difficulty beyond listening. Evaluations of five LALMs confirm that scores stay consistent across translation, and that the extended items assess audio understanding of regional sounds. We release our benchmark to foster reliable LALM evaluation in the Japanese context.",
+  "abstractSha256": "fd5b325a4eb9845d60f03e378da128618ef0daa952edd66ebe631db0234f54ce",
+  "arxivId": "2612.28201",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.28201v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-question-answering",
+          "label": "音频问答"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-reasoning",
+          "label": "音频推理"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.cross-lingual",
+          "label": "跨语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "音频问答",
+      "primaryTaskId": "task.audio-question-answering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Noetra Corp., Tokyo, Japan"
+      ],
+      "name": "Daisuke Niizumi"
+    },
+    {
+      "affiliations": [
+        "Noetra Corp., Tokyo, Japan"
+      ],
+      "name": "Yukiya Hono"
+    },
+    {
+      "affiliations": [
+        "Noetra Corp., Tokyo, Japan"
+      ],
+      "name": "Haesung Jeon"
+    },
+    {
+      "affiliations": [
+        "Noetra Corp., Tokyo, Japan"
+      ],
+      "name": "Ryo Sato"
+    },
+    {
+      "affiliations": [
+        "Noetra Corp., Tokyo, Japan"
+      ],
+      "name": "Hayato Futami"
+    },
+    {
+      "affiliations": [
+        "Noetra Corp., Tokyo, Japan"
+      ],
+      "name": "Quentin Jodelet"
+    },
+    {
+      "affiliations": [
+        "Noetra Corp., Tokyo, Japan"
+      ],
+      "name": "Yu Nakagome"
+    },
+    {
+      "affiliations": [
+        "Noetra Corp., Tokyo, Japan"
+      ],
+      "name": "Yuki Ito"
+    },
+    {
+      "affiliations": [
+        "Noetra Corp., Tokyo, Japan"
+      ],
+      "name": "Yusuke Fujita"
+    },
+    {
+      "affiliations": [
+        "Noetra Corp., Tokyo, Japan"
+      ],
+      "name": "Yui Sudo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "全球音频基准进入日语场景时，单纯翻译会把翻译噪声、上游错题与本地知识混入成绩；MMAX-ja 以 7,305 条本地化题和 775 条日本音源扩展题共 8,080 条，在 5 个大型音频语言模型上显示总体跨语言一致性并暴露歌声细粒度属性短板，同时审计出 394 条可疑题和 231 条本地知识题，但其构建依赖大量人工与模型闸门，且采样、硬件和公开可下载性尚未得到完整证实。",
+  "originalTitle": "MMAX-ja: A Japanese Audio Benchmark that Localizes, Extends, and Audits Its Source Benchmarks",
+  "pdfUrl": "https://arxiv.org/pdf/2612.28201v1.pdf",
+  "readerTitle": "MMAX-ja：日语音频基准的本地化、区域音源扩展与上游审计",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

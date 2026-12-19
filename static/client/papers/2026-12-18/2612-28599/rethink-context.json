@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.28599v1",
+  "abstract": "Before a system edits a video's soundtrack, it has to know which sounds are actually in the audio and which are only suggested by the picture. We test this with source-level counterfactuals. Starting from human-audited source stems for 300 multi-source videos, we sum the stems into a full soundtrack and then leave one stem out, keeping the video and the other stems unchanged. This gives 636 paired probes. Across five model interfaces, the removed source is still reported as audible in 47.6-82.7% of cases. The clearest case is the native audio-visual model Qwen3-Omni. It calls a removed sound audible 32.5% of the time with audio alone and 80.2% of the time when the video is added to the same audio, even though it picks the source-containing version in 93.4% of paired comparisons. The same pattern appears in a task closer to editing, where the model marks each candidate sound as audible or absent: adding video lowers success from 43% to 29% on 50 new videos and from 47.5% to 30.0% on an independent 100-video replication (paired difference -17.5 points, 95% CI [-26.0, -9.0]). In an exploratory control on those 100 videos, swapping in an unrelated video raises correct absence judgments for removed targets from 57% to 83%, but the model then recognizes fewer of the sounds that are still present. Our results concern the input side of audio-aware editing; we did not test their effect on generated audio.",
+  "abstractSha256": "e86b7624f841c45ed0166c036862648a19877a41611b3130c75012faac1951e1",
+  "arxivId": "2612.28599",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.28599v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "音视频问答",
+      "primaryTaskId": "task.av-question-answering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Sogang University, Republic of Korea"
+      ],
+      "name": "HaeJun Yoo"
+    },
+    {
+      "affiliations": [
+        "Sogang University, Republic of Korea"
+      ],
+      "name": "Myoung-Wan Koo"
+    },
+    {
+      "affiliations": [
+        "Sogang University, Republic of Korea"
+      ],
+      "name": "Du-Seong Chang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在 300 个父视频互不重叠片段与 636 个源移除配对中，5 个模型接口均会把已移除声继续判为可听，Qwen3-Omni 加入原视频后该比例由 32.5% 升到 80.2%，并把独立候选清单复现成功率由 47.5% 压到 30.0%；代价是原场景同时能帮助识别仍存在声，且未验证任何生成音频或下游编辑质量。",
+  "originalTitle": "What Sounds Are Actually There? Source-Level Counterfactual Evaluation for Audio-Visual Editing Inventories",
+  "pdfUrl": "https://arxiv.org/pdf/2612.28599v1.pdf",
+  "readerTitle": "真实存在哪些声音：音视频编辑清单的源级反事实评测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

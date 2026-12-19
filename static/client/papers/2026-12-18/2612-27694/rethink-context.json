@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.27694v1",
+  "abstract": "Music source separation is conventionally formulated as a purely supervised learning problem, where models train on mixtures paired with ground-truth isolated stems. However, high-quality multitrack recordings with separated stems are scarce compared to the vast corpora of mixed audio available for self-supervised representation learning. We introduce Stem Fission, a music source separation architecture that conditions a separator on features extracted from a self-supervised music foundation model, PupuM2D, pre-trained on millions of songs without access to isolated stems. Stem Fission bridges the gap between stem-labeled datasets and large-scale unlabeled music.   We conduct systematic, single-variable ablation studies across conditioning backbones, encoder scale, spectral front ends, band counts, transformer geometry, temporal context, and more, isolating the design choices that govern separation performance. On the standard MUSDB18-HQ four-stem benchmark, our model achieves a 14.97 dB average cSDR (15.30 vocals, 16.84 drums, 15.68 bass, 12.05 other; 14.48 dB even under the strictest joint museval protocol), establishing a new state of the art across every stem that substantially exceeds all prior published academic baselines and commercial products.",
+  "abstractSha256": "84db8ad2f23fbce6b3d567ef94212581c5e6fce823387e4023ede410852010ca",
+  "arxivId": "2612.27694",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.27694v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "音乐源分离",
+    "rankBucket": "前50%",
+    "score": 7.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-separation",
+          "label": "音乐源分离"
+        },
+        {
+          "facet": "method",
+          "id": "method.transfer",
+          "label": "迁移学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.pretraining",
+          "label": "预训练"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "迁移学习",
+      "primaryMethodId": "method.transfer",
+      "primaryTask": "音乐源分离",
+      "primaryTaskId": "task.music-separation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Reuben Dunn"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Labinot Polisi"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Zhentian Qian"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Jiahui Cheng"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Gene-Ping Yang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "Stem Fission 用冻结的频率感知音乐基础表征经多层零初始化门控注入 256 频带 SFC 分离主干，并以三阶段课程与三遍 MIMO 将 MUSDB18-HQ 四声部平均 cSDR 推到 14.97 dB（四声部联合的最严口径 14.48 dB），代价是依赖私有分轨数据、推理较慢且多数消融仅单种子。",
+  "originalTitle": "Stem Fission: Source Separation Using Pre-learned Embeddings",
+  "pdfUrl": "https://arxiv.org/pdf/2612.27694v1.pdf",
+  "readerTitle": "冻结音乐基础表征如何提升四声部音乐分离",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

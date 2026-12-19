@@ -1,0 +1,88 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.28781v1",
+  "abstract": "In audio-visual test-time adaptation, a model can assign high confidence to a prediction driven by a corrupted modality. Minimizing entropy can reinforce that error, while discarding every uncertain prediction wastes information about the distribution of classes in a batch. We propose Fuzzy Granular Routing (FGR), a source-free method that uses agreement between weakly and strongly augmented views to decide how each unlabeled example contributes to adaptation. Reliable examples guide evidential alignment, moderately reliable ones receive gentle entropy sharpening, and uncertain ones encourage diversity across the batch. An inverse-risk controller balances these objectives online, while a trust floor restores the source parameters and suspends further updates when reliable examples remain scarce. FGR adapts only the query, key, and value projections of the first fusion block, about 1.1% of the backbone, and leaves the inference graph unchanged. On Kinetics50-C and VGGSound-C, FGR outperforms READ across all 15 video corruptions on each benchmark. When both modalities degrade together on Kinetics50-C, FGR raises mean accuracy from 11.8% to 20.3% across twelve combinations of video noise and recorded environmental sounds.",
+  "abstractSha256": "0b4aa4774962f2baee0a81930390b89fb468fe609c87275990a0aa3505abee4d",
+  "arxivId": "2612.28781",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.28781v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "测试时自适应",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-understanding",
+          "label": "音视频理解"
+        },
+        {
+          "facet": "method",
+          "id": "method.test-time-adaptation",
+          "label": "测试时自适应"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        },
+        {
+          "facet": "method",
+          "id": "method.peft",
+          "label": "参数高效微调"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "测试时自适应",
+      "primaryMethodId": "method.test-time-adaptation",
+      "primaryTask": "音视频理解",
+      "primaryTaskId": "task.av-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Key Laboratory of High Confidence Software Technologies (Peking University), Ministry of Education",
+        "School of Computer Science, Peking University, Beijing 100871, China"
+      ],
+      "name": "Yuanpeng He"
+    },
+    {
+      "affiliations": [
+        "Department of Computer and Information Science, University of Macau, Macau, China"
+      ],
+      "name": "Lijian Li"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of High Confidence Software Technologies (Peking University), Ministry of Education",
+        "School of Computer Science, Peking University, Beijing 100871, China"
+      ],
+      "name": "Chung-ju Huang"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of High Confidence Software Technologies (Peking University), Ministry of Education",
+        "School of Computer Science, Peking University, Beijing 100871, China"
+      ],
+      "name": "Wenpin Jiao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "FGR 用弱强视图一致性把无标签音视频样本软分为高信任、中信任和不确定粒度，分别施加证据式对齐、温和锐化与批多样性正则，并由逆风险控制器和信任保底回滚约束漂移；它在无源注意力融合下改善多种腐蚀，但收益受批大小、轻度腐蚀、错误一致和额外反向传播成本限制。",
+  "originalTitle": "Beyond Binary Selection: Fuzzy Granular Routing for Audio-Visual Test-Time Adaptation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.28781v1.pdf",
+  "readerTitle": "模糊粒度路由如何缓解音视频测试时适应中的可靠性偏差",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

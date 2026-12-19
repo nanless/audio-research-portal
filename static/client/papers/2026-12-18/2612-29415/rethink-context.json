@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.29415v1",
+  "abstract": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belongs to the user or to the agent. Eviction under a budget can also leave the model taking the turn while the reply loses its content, a failure that the next-token loss tracks poorly because the loss scores a given reply token by token rather than the reply that the model generates under eviction. We propose DuplexKV, a lightweight $L_0$-Gate trained jointly with the backbone under a fixed cache budget with an $L_0$-regularized objective and combined with attention and recency at inference, together with Judged Eviction Tuning (JET), which tunes the gate on an LLM judge's verdicts about the replies the model generates. On the user interruption task of Full-Duplex-Bench, DuplexKV with JET attains the highest judge score among prior eviction policies on both backbones even at small budgets, responding to almost every interruption, and its advantage grows as conversations become longer.",
+  "abstractSha256": "4b4d5c123eb5d24ae0f7c7667e7e8fecbcb5fa0ab2fc70b6e6a7f661dbc565a7",
+  "arxivId": "2612.29415",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.29415v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型压缩",
+    "primaryTask": "全双工语音交互",
+    "rankBucket": "前25%",
+    "score": 7.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.full-duplex",
+          "label": "全双工语音交互"
+        },
+        {
+          "facet": "method",
+          "id": "method.compression",
+          "label": "模型压缩"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.long-audio",
+          "label": "长音频处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型压缩",
+      "primaryMethodId": "method.compression",
+      "primaryTask": "全双工语音交互",
+      "primaryTaskId": "task.full-duplex",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "KAIST AI"
+      ],
+      "name": "Jungwon Choi"
+    },
+    {
+      "affiliations": [
+        "Kakao"
+      ],
+      "name": "Saehoon Kim"
+    },
+    {
+      "affiliations": [
+        "Kakao"
+      ],
+      "name": "Byungseok Roh"
+    },
+    {
+      "affiliations": [
+        "KAIST AI"
+      ],
+      "name": "Juho Lee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "全双工语音模型即使静音也持续写入键值缓存，DuplexKV 用轻量 \\(L_0\\) 门控联合注意力和近因，在每键值头固定预算下淘汰词元，并用大语言模型评审器的判定调优门控；在 Full-Duplex-Bench v1.0 用户打断任务中，它在原文比较里以每键值头 32 与 64 个词元的预算取得最高评审分并扩大长会话优势，代价是额外训练、判定收集以及质量结论仍依赖模型评审而非人工听测。",
+  "originalTitle": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.29415v1.pdf",
+  "readerTitle": "全双工语音模型的键值缓存淘汰：内容、说话流与固定预算",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

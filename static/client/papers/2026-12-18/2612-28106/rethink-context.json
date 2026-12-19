@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.28106v1",
+  "abstract": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are of utmost importance in a voice AI setting. Audio decision models offer a more efficient and cheaper way to integrate acoustic signals directly in a voice AI system. We introduce DECIDE, a benchmark for evaluating audio decision models on grounded tasks with real-world complexity. We used 570 production AI-human call recordings to create 4867 questions covering tasks like business intent, intent routing, tool selection, turn-taking and voice properties. These questions are based on clips with durations ranging from 3 seconds to 25 seconds, extracted from these AI-human call recordings.",
+  "abstractSha256": "b9624553b37625c8223f40ba1e20ab9ebeb07fb2af61ae6e19669716d3e38099",
+  "arxivId": "2612.28106",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.28106v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-dialogue",
+          "label": "语音对话系统"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "语音对话系统",
+      "primaryTaskId": "task.speech-dialogue",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tazo Labs"
+      ],
+      "name": "Harsh Pare"
+    },
+    {
+      "affiliations": [
+        "Tazo Labs"
+      ],
+      "name": "Naman Jain"
+    },
+    {
+      "affiliations": [
+        "Tazo Labs"
+      ],
+      "name": "Jayakrishna Sahit Patnala"
+    },
+    {
+      "affiliations": [
+        "Tazo Labs"
+      ],
+      "name": "Sachin Kumar Singh"
+    },
+    {
+      "affiliations": [
+        "Bolna"
+      ],
+      "name": "Siddharth Batra"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "DECIDE 用 570 通真实智能体与人工通话制成 4,867 道有限选项题，按同一截断时刻比较直接音频与语音转文本路径，并用准确率、延迟和整套成本的综合分揭示最高准确率与最高排序分并不一致。",
+  "originalTitle": "DECIDE Benchmark: Decision Evaluation in Calls",
+  "pdfUrl": "https://arxiv.org/pdf/2612.28106v1.pdf",
+  "readerTitle": "DECIDE 如何评测生产通话中的音频决策",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

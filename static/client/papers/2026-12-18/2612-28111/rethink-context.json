@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.28111v1",
+  "abstract": "Real-time voice conversion systems struggle to achieve high speaker similarity in zero-shot scenarios, especially under lightweight computational constraints. This challenge stems from a lack of model expressivity and the difficulty of capturing comprehensive speaker-relevant information within the strict la- tency requirements. We propose a real-time voice conversion framework that addresses this limitation by adding lost prosody explicitly through an excitation signal and by fusing comple- mentary information into the conventional global speaker em- beddings. To ensure robust feature disentanglement, we fur- thermore employ an encoder-specific information perturbation strategy during training. Our approach maintains causal infer- ence requirements and preserves prosodic and linguistic con- tent while operating under low-latency constraints. Experimen- tal evaluations demonstrate improvements in speaker-matching metrics over state-of-the-art real-time baselines.",
+  "abstractSha256": "3c7648efe105f4c767e8fba9df7e76d9b68b7934be7f688d247c2f3921cf2ef0",
+  "arxivId": "2612.28111",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.28111v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "语音转换",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.voice-conversion",
+          "label": "语音转换"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.zero-shot",
+          "label": "零样本"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.causal",
+          "label": "严格因果"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "语音转换",
+      "primaryTaskId": "task.voice-conversion",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Aalborg University, Copenhagen, Denmark",
+        "Khora & Heka VR, Copenhagen, Denmark"
+      ],
+      "name": "Anders R. Bargum"
+    },
+    {
+      "affiliations": [
+        "Khora & Heka VR, Copenhagen, Denmark"
+      ],
+      "name": "Simon Lajboschitz"
+    },
+    {
+      "affiliations": [
+        "Technical University of Denmark, Ballerup, Denmark"
+      ],
+      "name": "Stefania Serafin"
+    },
+    {
+      "affiliations": [
+        "Aalborg University, Copenhagen, Denmark"
+      ],
+      "name": "Cumhur Erkut"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该文针对低延迟零样本变声在轻量模型下说话人相似度不足的问题，用显式激励、全局与互补时变说话人嵌入的因果融合及编码器特定扰动提升说话人匹配；客观说话人编码余弦相似度（SECS）与基频 PCC 优于两条实时基线，但 WER 未超过 StreamVC、主观质量与自然度未最优、CPU 时延慢于 RT-VC，且 6 名未见目标说话人与未达显著的主观说话人相似度限制了结论强度。",
+  "originalTitle": "Improving Model Expressivity and Speaker Matching in Low-Latency Voice Conversion",
+  "pdfUrl": "https://arxiv.org/pdf/2612.28111v1.pdf",
+  "readerTitle": "低延迟零样本变声中的表现力与互补说话人匹配",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

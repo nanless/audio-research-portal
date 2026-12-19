@@ -1,0 +1,139 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.28948v1",
+  "abstract": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse profiles that maintains persistent memory and evolving affective and cognitive states across sessions. To assess longitudinal competence, we built a multidimensional evaluation framework integrating clinical instruments with goal-oriented, client-state, and safety measures, refined via expert calibration and examined across multiple automated judges. We evaluated 22 text models and 11 speech systems, and we found frontier models were rated highly on empathy, yet rated relatively low among the CBT skills. We also observed that native interactive speech systems still trail cascaded text-to-speech pipelines, underscoring substantial room for improvement in end-to-end spoken counseling. By unifying stateful multi-session simulation, stage-aware clinical evaluation, and text-and-speech benchmarking, Omni-PsyBench provides a principled testbed for longitudinal, multimodal AI counseling systems. We release our evaluation code at https://github.com/Lingxi-mental-health/Omni-PsyBench",
+  "abstractSha256": "f53c3938812fc63b35b3d207d29bebd773f95fb23d24288500542dc213f1c6bf",
+  "arxivId": "2612.28948",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.28948v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-dialogue",
+          "label": "语音对话系统"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "application",
+          "id": "application.mental-health",
+          "label": "精神健康筛查"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "语音对话系统",
+      "primaryTaskId": "task.speech-dialogue",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Shihao Xu"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Mingcong Zuo"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Xinying Zhang"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Zhenlin Zhang"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Jiani Cheng"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Wenbo Wang"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Weiling Chen"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Yuqi Zhang"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Yuting Yan"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Jingwen Jin"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Haiyang Geng"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Dongjie Tao"
+    },
+    {
+      "affiliations": [
+        "Lyncia Lab"
+      ],
+      "name": "Minghao Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "Omni-PsyBench 用有状态来访者、跨会话记忆、证据门控与双评审，在中文认知行为治疗模拟中评测文本和语音系统，显示高共情分仍掩盖议程设置薄弱、阶段门控稀少及语音协议混杂。",
+  "originalTitle": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+  "pdfUrl": "https://arxiv.org/pdf/2612.28948v1.pdf",
+  "readerTitle": "Omni-PsyBench：多会话中文心理咨询的文本与语音评测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

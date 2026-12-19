@@ -1,0 +1,103 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.28142v1",
+  "abstract": "Large Audio-Language Models (LALMs) suffer from high latency due to the autoregressive decoding of long audio sequences. We propose Audio-NSP (Next Sequence Prediction), a framework that activates semi-autoregressive parallel generation in pre-trained LALMs solely through data-centric Supervised Fine-Tuning. By restructuring training sequences with blockwise attention, Audio-NSP enables simultaneous multi-token prediction without architectural modifications. Crucially, applying this to audio reveals a decoding dilemma caused by the entropy gap between deterministic text and highly variable audio tokens. To resolve this, we introduce a modality-aware dynamic truncation strategy. It applies strict thresholds for text and lenient thresholds for audio, preventing degeneration into single-step decoding while preserving fidelity. Experiments show Audio-NSP achieves speedups of up to 3.42x while significantly outperforming Multi-Token Prediction baselines in quality preservation.",
+  "abstractSha256": "758a1b0b13087c3d0d09abc21724437aba560737f1a3cb2bf6b349af0ae06e21",
+  "arxivId": "2612.28142",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.28142v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "SFT",
+    "primaryTask": "语音合成",
+    "rankBucket": "后50%",
+    "score": 5.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-synthesis",
+          "label": "语音合成"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.sft",
+          "label": "SFT"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.audio-language",
+          "label": "音频大模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "SFT",
+      "primaryMethodId": "method.sft",
+      "primaryTask": "语音合成",
+      "primaryTaskId": "task.speech-synthesis",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Liang Cao"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University, China"
+      ],
+      "name": "Xize Cheng"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University, China"
+      ],
+      "name": "Dongjie Fu"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Weihao Wu"
+    },
+    {
+      "affiliations": [
+        "Tencent, China"
+      ],
+      "name": "Fuming You"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University, China"
+      ],
+      "name": "Zhiyong Wu"
+    },
+    {
+      "affiliations": [
+        "Tencent, China"
+      ],
+      "name": "Haifeng Hu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "Audio-NSP 不改主干结构，而以追加锚点—掩码块的监督微调和文本、音频分模态置信阈值，把长音频自回归解码改为可变接受长度的块并行预测；最高理论加速 3.42×，代价是自动转写与问答指标仍低于原始基线，且缺少真实硬件时延证据。",
+  "originalTitle": "Audio-NSP: Data-Centric Semi-Autoregressive Generation for Large Audio-Language Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.28142v1.pdf",
+  "readerTitle": "Audio-NSP：用模态感知动态截断加速大音频语言模型",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

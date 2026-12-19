@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.28509v1",
+  "abstract": "Recent audio-language models show strong performance on long-form audio tasks, and large language model (LLM)-based judges are widely used to evaluate such benchmarks. However, a subtle but critical flaw undermines the reliability of this evaluation pipeline: as generated text lengthens, both generator and judge models become increasingly reliant on language-model priors while gradually detaching from the actual audio content, thus producing untrustworthy evaluation results. To address this issue, we propose the Causal Acoustic Grounding (CAG) Loop, a closed-loop framework that enforces acoustic grounding on both the generation and evaluation sides. During generation, CAG employs a dual-stream suppression decoding strategy that adaptively attenuates the dominance of text priors when acoustic influence weakens. During evaluation, we devise a confidence metric to quantify the reliability of judge models by examining whether their outputs change correspondingly with semantic perturbations in audio signals. These metric scores are then converted into weights on the leaderboard, down-weighting judges that lack authentic audio perception. Experiments demonstrate that reliable long-audio evaluation requires both the generation and evaluation sides to be grounded in acoustic signals. The CAG loop effectively mitigates language prior reliance during generation, identifies judge models with insufficient acoustic grounding, and improves ranking stability under unreliable evaluation conditions. Furthermore, it provides a general framework for constructing long-form audio benchmarks that reflect genuine audio capabilities.",
+  "abstractSha256": "9dfa54bcac3b7576dd8702705e937a1ca96984d25a02ab90bfca8372d2baa9e0",
+  "arxivId": "2612.28509",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.28509v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音频理解",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-understanding",
+          "label": "音频理解"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.long-audio",
+          "label": "长音频处理"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.comparison",
+          "label": "模型比较"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "音频理解",
+      "primaryTaskId": "task.audio-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications"
+      ],
+      "name": "Zekai Sun"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications"
+      ],
+      "name": "Huanjie Wang"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications"
+      ],
+      "name": "Yuhua Wen"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications"
+      ],
+      "name": "Keqi Chen"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications"
+      ],
+      "name": "Huijun Lian"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications"
+      ],
+      "name": "Yingming Gao"
+    },
+    {
+      "affiliations": [
+        "Beijing University of Posts and Telecommunications"
+      ],
+      "name": "Ya Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文指出长音频生成器与大语言模型裁判会共同受文本先验支配，提出生成侧 TPSD、评估侧 CCPC 与可靠性重加权的 CAG 闭环，并以留出对照、裁判审查和构造污染实验说明其收益与边界。",
+  "originalTitle": "Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.28509v1.pdf",
+  "readerTitle": "评审模型是否真的在听：长音频生成与评估的因果声学依据闭环",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

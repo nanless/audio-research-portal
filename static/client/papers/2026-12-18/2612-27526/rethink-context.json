@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.27526v1",
+  "abstract": "A phone often needs many decisions about the same audio clip: quality ratings, speaker verification, and whether there is background noise, of what type, and at what signal-to-noise ratio (SNR). We present Gemjev-EG2, which answers 17 such decisions in one non-autoregressive forward pass of EmbeddingGemma 2 (EG2), an open on-device multimodal embedding model whose audio tower we find to be bit-identical to the Gemma 4 E2B audio encoder. Gemjev appends one learned decision token per decision to the audio tokens; a decision mask lets each token read only the shared context and itself, and typed readouts return scores, binary margins or class distributions. We prove that the mask makes the model extensible: the context never depends on which decisions are asked, each decision depends only on the context and its own token, and an enrollment reaches only the verification decision. On the full EG2 trunk, appending an 18th decision changes the 17 existing outputs by at most 1.3x10-12, against a 38% relative change when decision tokens attend to each other. With speaker- and source-disjoint splits the model reaches a mean Pearson correlation of 0.770 on nine spatial and 0.864 on four mono quality dimensions, 1.85% VoxCeleb1-O equal error rate (EER), 87.5% noise-type accuracy and 1.14 dB SNR error from the waveform alone. Adding spoofed-speech detection to the trained model leaves every existing output unchanged and reaches 13.9% EER on ASVspoof 5 attacks and codecs unseen in training.",
+  "abstractSha256": "ac3e2ae91eaf497b7b8f5531850e54688eb8b4d3306417d15246a8fe3a0cad10",
+  "arxivId": "2612.27526",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.27526v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "参数高效微调",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-attributes",
+          "label": "语音属性识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.peft",
+          "label": "参数高效微调"
+        },
+        {
+          "facet": "task",
+          "id": "task.speaker-verification",
+          "label": "说话人验证"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.multitask",
+          "label": "多任务学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "参数高效微调",
+      "primaryMethodId": "method.peft",
+      "primaryTask": "语音属性识别",
+      "primaryTaskId": "task.speech-attributes",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Chandan Karadagur Ananda Reddy"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Artem Dementyev"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Bala Manikya Prasad Puram"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "Gemjev-EG2 以冻结音频编码器提取特征，经 24 层嵌入主干与类型化决策令牌及读取掩码，一次前向回答 17 项音频判断，且各决策互不干扰；在说话人与源录音分组测试上取得空间和单声道质量平均皮尔逊相关系数（PCC）0.770 与 0.864、VoxCeleb1-O 等错误率（EER）1.85% 与信噪比平均绝对误差（SNR MAE）1.14 dB，并能在冻结基座后追加伪造语音检测（13.9% EER）而不改变既有输出，代价是新增决策仍占主干计算且编解码鲁棒性有待真实数据验证。",
+  "originalTitle": "Gemjev-EG2: Extensible Single-Pass Audio Decisions with Typed Decision Tokens on EmbeddingGemma 2",
+  "pdfUrl": "https://arxiv.org/pdf/2612.27526v1.pdf",
+  "readerTitle": "Gemjev-EG2：用类型化决策令牌在嵌入主干上做可扩展的单次音频判断",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

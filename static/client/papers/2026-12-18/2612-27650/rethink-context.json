@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.27650v1",
+  "abstract": "Audio effects are crucial to music production. Typically, producers work with a personal library of effects from which they construct distinct chains to achieve a desired sound. Yet most prior approaches to automatic estimation of effect parameters are incompatible with this workflow, relying instead on fixed chains, specialised differentiable implementations, or parametric proxies. In this work, we instead approach blind audio effects estimation in a manner that reflects this practice: given a fixed library of effects, we aim to select an ordered chain of effects to replicate the processing present in a target signal. Naturally, this problem is ill-posed, as the multiple possible orderings and combinations create symmetries, where many different configurations can produce the same result. We therefore adopt a generative framework based on a permutation-equivariant flow matching architecture. Across audio reconstruction metrics and a listening test, we find that our method outperforms both regression and inference-time optimisation baselines, at a fraction of the latter's inference cost and without requiring a dry reference signal.",
+  "abstractSha256": "49c684f887ee9c6ade8f15ba3b55b32a8954da0a196f6639fe4d2c257ad945cc",
+  "arxivId": "2612.27650",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.27650v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "声学系统参数估计",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.acoustic-parameter-estimation",
+          "label": "声学系统参数估计"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "声学系统参数估计",
+      "primaryTaskId": "task.acoustic-parameter-estimation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Sony Computer Science Laboratories, Paris, France"
+      ],
+      "name": "Tancrède Martinez"
+    },
+    {
+      "affiliations": [
+        "Sony Computer Science Laboratories, Paris, France"
+      ],
+      "name": "Ben Hayes"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在只给湿信号且不要求效果可微的盲设定下，该方法联合训练 AST 编码器并使 DiT 速度场在参数、旁路与连续顺序表示上做条件流匹配，在域内随机顺序重建、人工听测和未见 VST 整链上优于回归或搜索路线，代价是 100 步积分、随候选数线性增长的渲染选择成本以及对库内近邻效果的依赖。",
+  "originalTitle": "Blind audio effects estimation with parameter-domain flow matching",
+  "pdfUrl": "https://arxiv.org/pdf/2612.27650v1.pdf",
+  "readerTitle": "盲音效估计中的参数域条件流匹配",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

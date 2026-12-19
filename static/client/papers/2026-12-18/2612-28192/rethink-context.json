@@ -1,0 +1,94 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.28192v1",
+  "abstract": "Lead sheets compactly represent a song's melody, chords, and lyrics, yet no existing systems transcribe them completely. We introduce Audio-to-Lead-Sheet (A2LS) transcription, the task of transcribing melody notation, chords, and syllable-aligned lyrics from audio in a single pipeline. We also present SheetSage-A2LS, a dataset containing 5,919 popular music clips (37.5 hours) with real recordings and corresponding lead sheets. We adopt and compare two complementary A2LS paradigms: a modular pipeline combining audio-to-score transcription, lyrics transcription, forced alignment, and syllable-to-note mapping; and an end-to-end model that directly transcribes complete lead sheets. Our top model adopts the modular pipeline and achieves 19.81% total Symbol Error Rate, establishing a first benchmark for complete A2LS. Inference code and a demonstration page are publicly available.",
+  "abstractSha256": "5c7d27e7cbc38c8dfbfb66b027698941ab043aa2c965036b49b8eb4d8758c272",
+  "arxivId": "2612.28192",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.28192v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音乐转录",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.transcription",
+          "label": "音乐转录"
+        },
+        {
+          "facet": "task",
+          "id": "task.forced-alignment",
+          "label": "强制对齐"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "音乐转录",
+      "primaryTaskId": "task.transcription",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Great Bay University, Dongguan, Guangdong, China",
+        "Tsinghua Shenzhen International Graduate School, Guangdong, China"
+      ],
+      "name": "Alexandre D'Hooge"
+    },
+    {
+      "affiliations": [
+        "University College Dublin, Dublin, Ireland",
+        "Great Bay University, Dongguan, Guangdong, China"
+      ],
+      "name": "Eoin Cummins"
+    },
+    {
+      "affiliations": [
+        "Guangxi Normal University, Guilin, China",
+        "Great Bay University, Dongguan, Guangdong, China"
+      ],
+      "name": "Zhongyi Huang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua Shenzhen International Graduate School, Guangdong, China"
+      ],
+      "name": "Benjamin Honeray Lee"
+    },
+    {
+      "affiliations": [
+        "Great Bay University, Dongguan, Guangdong, China"
+      ],
+      "name": "Yaolong Ju"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文提出同时恢复旋律、和弦与歌词的音频到领谱转录任务和 SheetSage-A2LS 数据集，并比较端到端联合解码与不训练的分模块组合；在 503 个测试片段上，调用预训练 [5] 与 Qwen3-ASR-1.7B 的分模块方案取得 19.81% 总符号错误率，但优势依赖预训练资源，统计稳定性、时延和跨语言外推均未验证。",
+  "originalTitle": "Complete audio-to-lead-sheet transcription using modular and end-to-end approaches on the new SheetSage-A2LS dataset",
+  "pdfUrl": "https://arxiv.org/pdf/2612.28192v1.pdf",
+  "readerTitle": "从音频同时转写旋律、和弦与歌词：分模块与端到端路线及 SheetSage-A2LS 基准",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

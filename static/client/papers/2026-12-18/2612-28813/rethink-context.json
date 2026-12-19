@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.28813v1",
+  "abstract": "While Conformer-Transducers offer state-of-the-art ASR performance, their excessive memory footprints create a bottleneck for on-device deployment. Conventional integer quantization is fundamentally constrained by a discrete grid, imposing a structural lower bound of 1 bit per parameter. To address this challenge, we propose LittleASR, a mixed-precision framework based on variable-rank binary decomposition. Guided by a gradient-aware sensitivity metric, LittleASR identifies and compresses non-critical layers to the sub-1-bit regime, pushing the limits of compression beyond the boundaries of standard quantization while maintaining a favorable trade-off between extreme memory reduction and recognition accuracy.",
+  "abstractSha256": "ffcf4de2a8566522a5a6a66d79c16c54899b4cc926fb0f7d487f7d99f49489c3",
+  "arxivId": "2612.28813",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.28813v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "低秩压缩",
+    "primaryTask": "语音识别",
+    "rankBucket": "后50%",
+    "score": 5.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.low-rank-compression",
+          "label": "低秩压缩"
+        },
+        {
+          "facet": "method",
+          "id": "method.quantization",
+          "label": "模型量化"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "低秩压缩",
+      "primaryMethodId": "method.low-rank-compression",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Samsung Research, Samsung Electronics, Republic of Korea"
+      ],
+      "name": "Jinsu Yeo"
+    },
+    {
+      "affiliations": [
+        "Samsung Research, Samsung Electronics, Republic of Korea"
+      ],
+      "name": "Banseok Lee"
+    },
+    {
+      "affiliations": [
+        "Samsung Research, Samsung Electronics, Republic of Korea"
+      ],
+      "name": "Youngmin Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文面向端侧 Conformer-Transducer，把受 1 bit 整数栅格限制的权重压缩改写为由秩控制的可调有效位宽，并用梯度灵敏度把预算从鲁棒编码器转给敏感解码器；在 LibriSpeech 的 10 MB 预算附近取得明确收益，但极端压缩的词错误率、缺少端侧时延与统计不确定性仍构成代价。",
+  "originalTitle": "Pushing the Limits of Compression: Sub-1-Bit Conformer via Variable-Rank Binary Decomposition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.28813v1.pdf",
+  "readerTitle": "用可变秩二元分解把 Conformer 压到 1 bit 以下",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

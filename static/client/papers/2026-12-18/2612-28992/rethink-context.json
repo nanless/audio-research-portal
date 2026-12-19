@@ -1,0 +1,109 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.28992v1",
+  "abstract": "A silent video of a basketball game suggests several sounds. How can a generator produce the whistle without the crowd or the bouncing ball? We find that ControlFoley already makes this choice when given an isolated audio reference. Swapping the content and timbre inputs independently shows that the content input controls which source dominates. We train a 1.31M-parameter adapter, the Clean Source Isolation Operator (CSIO), to predict that input from a caption using human-audited stems from StemFoleyDB-3.3K. The generator stays frozen. At inference, SelFoley needs only a silent video and a caption, and strengthens visual guidance early in sampling to improve timing. On 113 targets in 50 natural scenes, SelFoley selects the requested source in 78.76% of cases under M2D-CLAP TargetSel, compared with 51.33% for official SelVA. On 20 separate scenes, 18 listeners rate SelFoley higher for suppressing other sounds (3.30 vs. 1.98 out of 5), but lower for synchronization and naturalness. Predicting the native reference condition also improves selection on two other frozen generators, although the extra isolation losses show a clear benefit only on ControlFoley.",
+  "abstractSha256": "07960a375a4b77b218f70b260f6985c15eb58069897f24928365a4641a28dce7",
+  "arxivId": "2612.28992",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.28992v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Adapter",
+    "primaryTask": "视频到声音生成",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-to-audio",
+          "label": "视频到声音生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.adapter",
+          "label": "Adapter"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "Adapter",
+      "primaryMethodId": "method.adapter",
+      "primaryTask": "视频到声音生成",
+      "primaryTaskId": "task.video-to-audio",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Sogang University, Republic of Korea"
+      ],
+      "name": "HaeJun Yoo"
+    },
+    {
+      "affiliations": [
+        "Sogang University, Republic of Korea"
+      ],
+      "name": "Danni Shen"
+    },
+    {
+      "affiliations": [
+        "Sogang University, Republic of Korea"
+      ],
+      "name": "Gwangwoong Park"
+    },
+    {
+      "affiliations": [
+        "Sogang University, Republic of Korea"
+      ],
+      "name": "Doeun Jeong"
+    },
+    {
+      "affiliations": [
+        "Sogang University, Republic of Korea"
+      ],
+      "name": "Insung Lee"
+    },
+    {
+      "affiliations": [
+        "Sogang University, Republic of Korea"
+      ],
+      "name": "Taeyoung Jeong"
+    },
+    {
+      "affiliations": [
+        "Sogang University, Republic of Korea"
+      ],
+      "name": "Myoung-Wan Koo"
+    },
+    {
+      "affiliations": [
+        "Sogang University, Republic of Korea"
+      ],
+      "name": "Du-Seong Chang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在自然多源视频中，SelFoley 用 1,310,000 个参数的小型适配器把目标文本映射到冻结 ControlFoley 的语义参考通路，以 78.76% 的 M2D-CLAP TargetSel 超过官方 SelVA 的 51.33%，并用 3.54 个百分点选择率换取更低的 DeSync；代价是同步与自然度听感仍低于 SelVA、推理更昂贵且无法显式控制事件时序。",
+  "originalTitle": "SelFoley: Turning Audio-Conditioned Video-to-Audio Models into Text-Guided Source Selectors",
+  "pdfUrl": "https://arxiv.org/pdf/2612.28992v1.pdf",
+  "readerTitle": "SelFoley：用文本预测源内容条件的多源视频音频生成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
