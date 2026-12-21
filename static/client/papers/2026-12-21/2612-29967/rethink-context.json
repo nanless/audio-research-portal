@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.29967v1",
+  "abstract": "Expressive dubbing resynthesis requires speech that mirrors the emotional arc and delivery style of the original performance. Many expressive TTS systems use static emotion labels, text-only prompts, or utterance-level style cues that overlook the visual and acoustic context human dubbing artists naturally use. We introduce PromptDub, a multimodal dubbing-director pipeline that converts video, audio, and script into concise, human editable natural language directions for an LLM based TTS model. A vision language model captures scene dynamics and character affect; an audio language model extracts vocal delivery cues; and an LLM fuses both into structured director prompts encoding global affect and within-utterance emotional progression. We also introduce a DTW-based emotion trajectory metric for evaluating frame-level temporal emotional coherence in synthesized speech. On the MELD-ST benchmark, PromptDub improves global emotion similarity to 0.90 (vs. 0.87), reduces emotion-trajectory DTW distance by up to 54%, and is preferred in 91% of human ABX judgments for emotion and prosody alignment over strong expressive TTS baselines, without introducing a new acoustic or vocoder backbone.",
+  "abstractSha256": "80c882f76b809c3731f0ca0ee4562ddb10c986e42afcffb6cd3be53396f48509",
+  "arxivId": "2612.29967",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.29967v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "文本到语音",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "method",
+          "id": "method.autoregressive",
+          "label": "自回归模型"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "dept. of Computer Science and Engineering, Texas A&M University, College Station, United States"
+      ],
+      "name": "Waris Quamer"
+    },
+    {
+      "affiliations": [
+        "Amazon, Seattle, United States"
+      ],
+      "name": "Fanjie Kong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把视频、源音频与文本压成≤ 45 词的导演提示，只微调 550M 参数的语音标记生成器，使短片段重建在保留目标说话人音色的同时改善全局情绪与时间轨迹；客观轨迹误差与 91% 的人工偏好支持这一接口，但收益仍受架构与数据混杂、粗粒度时间控制、重型离线提取以及时延和公开资源证据不足的限制。",
+  "originalTitle": "PromptDub: Multimodal Director Prompts for Expressive Dubbing Resynthesis",
+  "pdfUrl": "https://arxiv.org/pdf/2612.29967v1.pdf",
+  "readerTitle": "多模态导演提示如何驱动表达性配音重合成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

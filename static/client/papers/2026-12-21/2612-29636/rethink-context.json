@@ -1,0 +1,89 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.29636v1",
+  "abstract": "Dyadic gesture generation requires jointly synthesizing the motions of two interlocutors while preserving individual motion characteristics and conversational coordination. Although existing speech-driven gesture synthesis methods have achieved realistic single-person motion, many dyadic approaches focus on predicting one participant's motion rather than generating both motion streams together. To address this limitation, we propose DyaGes, a unified two-stage framework that jointly generates coordinated gestures for both interlocutors from conversational audio and their respective style motion references. In the first stage, we independently train two residual vector quantized variational autoencoders (RVQ-VAEs) to learn separate representations of holistic hand-body motion for both interlocutors. In the second stage, a shared dyadic Transformer jointly predicts both motion streams within their respective latent spaces. An interaction-aware fusion module integrates complementary interlocutor-ordered acoustic contexts through successive cross-attention operations to model evolving conversational dependencies. Furthermore, a depth-wise autoregressive RVQ generation mechanism models dependencies across residual quantization levels to progressively refine fine-grained hand-body motion representations while predicting temporal positions within each level in parallel. Differentiable codebook expectations construct continuous motion latents, which are decoded into both interlocutors' motion streams through their corresponding frozen decoders. Extensive experiments and a user study demonstrate that DyaGes outperforms state-of-the-art methods on the Seamless Interaction dataset.",
+  "abstractSha256": "91a8b7d0d136a69636cc0b36b0f2c4d4bb7f7006aa114d2e924c404193055646",
+  "arxivId": "2612.29636",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.29636v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "向量量化",
+    "primaryTask": "语音驱动手势生成",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-driven-gesture",
+          "label": "语音驱动手势生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.vector-quantization",
+          "label": "向量量化"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.subjective-evaluation",
+          "label": "主观评测"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "向量量化",
+      "primaryMethodId": "method.vector-quantization",
+      "primaryTask": "语音驱动手势生成",
+      "primaryTaskId": "task.speech-driven-gesture",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Max Planck Institute for Psycholinguistics",
+        "Donders Institute for Brain Cognition and Behaviour",
+        "Utrecht University"
+      ],
+      "name": "Lanmiao Liu"
+    },
+    {
+      "affiliations": [
+        "Max Planck Institute for Psycholinguistics",
+        "Donders Institute for Brain Cognition and Behaviour"
+      ],
+      "name": "Esam Ghaleb"
+    },
+    {
+      "affiliations": [
+        "Max Planck Institute for Psycholinguistics",
+        "Donders Institute for Brain Cognition and Behaviour"
+      ],
+      "name": "Aslı Özyürek"
+    },
+    {
+      "affiliations": [
+        "Utrecht University"
+      ],
+      "name": "Zerrin Yumak"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "DyaGes 以独立 RVQ-VAE 运动先验和共享交互 Transformer 同时生成双人对话手势，在 Seamless Interaction 的两个生成基线比较中占优，但实时性、面部与环境交互以及公开复现材料仍未得到验证。",
+  "originalTitle": "DyaGes: A Unified Model for Simultaneous Dyadic Gesture Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.29636v1.pdf",
+  "readerTitle": "DyaGes 双人对话手势生成：独立运动先验、交互融合与深度量化",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

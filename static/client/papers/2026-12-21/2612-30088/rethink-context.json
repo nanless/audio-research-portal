@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.30088v1",
+  "abstract": "Language-queried target sound extraction aims to recover the sound specified by a natural language query from an audio mixture. Most prior work has focused on separator design, leaving the role of audio representations less explored. We find that, under the same separator architecture, three representative self-supervised audio representations consistently outperform magnitude spectra in extraction despite higher reconstruction errors. To understand this discrepancy, we examine how well these representations capture sound events, align with natural language descriptions, and support target extraction with a lightweight separator. These findings motivate RAESep, which combines a constrained representation autoencoder (C-RAE) with a flow-matching separator. We train the C-RAE by augmenting reconstruction with three auxiliary objectives: audio feature distillation, caption alignment, and auxiliary target extraction. The resulting C-RAE encodes 32~kHz audio at a low frame rate of 12.5~Hz while preserving rich semantic cues for extraction. Together with the separator, RAESep substantially outperforms the purely acoustic autoencoder baseline and several existing methods across five datasets. Audio examples are available at https://aisaka0v0.github.io/RAESep_demo/.",
+  "abstractSha256": "fe9befa0fdc85cf7644fdcc14ead74c5b9cfbdb324036239e55ed64b3097bbd8",
+  "arxivId": "2612.30088",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.30088v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "音频分离",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-separation",
+          "label": "音频分离"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "音频分离",
+      "primaryTaskId": "task.audio-separation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Marine Science and Technology, Northwestern Polytechnical University, Shaanxi, China",
+        "Institute of Artificial Intelligence, China Telecom (TeleAI)"
+      ],
+      "name": "Hao Ma"
+    },
+    {
+      "affiliations": [
+        "Institute of Artificial Intelligence, China Telecom (TeleAI)"
+      ],
+      "name": "Xiao-Lei Zhang"
+    },
+    {
+      "affiliations": [
+        "Institute of Artificial Intelligence, China Telecom (TeleAI)"
+      ],
+      "name": "Xuelong Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在固定分离器结构下，重构误差低并不意味着语言查询提取强；RAESep 用辅助蒸馏、说明对齐和成对目标提取塑造 12.5 Hz、32 kHz 潜表示，再以流匹配分离器在五项测验上超过纯声学基线，但代价是更多训练阶段、引导时双倍速度场计算以及仍缺人工听测。",
+  "originalTitle": "RAESep: Shaping Latent Representations for Language-Queried Target Sound Extraction",
+  "pdfUrl": "https://arxiv.org/pdf/2612.30088v1.pdf",
+  "readerTitle": "RAESep：塑造面向语言查询声音提取的潜表示",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

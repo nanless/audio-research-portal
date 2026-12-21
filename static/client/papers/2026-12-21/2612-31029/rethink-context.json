@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.31029v1",
+  "abstract": "Learned underwater acoustic localizers are usually compared by their mean absolute error (MAE). On a simulated benchmark, however, a competitive MAE does not show that a model localizes from the acoustics: it can also be reached through shortcuts the generator leaves open, such as recognizing source trajectories seen in training or extrapolating a track. We exhibit two models whose MAEs differ by only 11% but whose mechanisms are opposite. Replacing the acoustic signal with noise multiplies the error of the first by 24 and leaves the second unchanged, whereas shuffling the context multiplies the error of the second by ten. We propose a control protocol that separates such models. Input-side controls test whether a trained model uses its acoustic features and the order of its context. A data-side control retrains it with the repeated trajectories removed. Two benchmarks give every deployment its own trajectories and hold out one factor each, the hydrophone layout and the propagation environment. We apply the protocol to Neural Processes with and without a spatial front end that makes them agnostic to the number and order of hydrophones. Trained on the same data, a recurrent model ignores the acoustics without this front end and uses them with it. A Prior-Data Fitted Network with the same front end uses the acoustics and generalizes to unseen deployments and environments. It matches the error of the strongest recurrent model, but does not depend on the order of its context: breaking that order multiplies the recurrent model's error by more than six while leaving the PFN's unchanged.",
+  "abstractSha256": "85b81d57ff3587f8d2ff7f7c46a1b2486f294ed6681669c6aa5b81f04b6102f1",
+  "arxivId": "2612.31029",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.31029v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "基准设计",
+    "primaryTask": "声源追踪",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.source-tracking",
+          "label": "声源追踪"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "声源追踪",
+      "primaryTaskId": "task.source-tracking",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Information Processing and Telecommunications Center, ETSI Telecomunicación, Universidad Politécnica de"
+      ],
+      "name": "Fernando Fernández Salvador"
+    },
+    {
+      "affiliations": [
+        "Autonomous Learning Robots, Karlsruhe Institute of Technology, Karlsruhe, Germany"
+      ],
+      "name": "Philipp Dahlinger"
+    },
+    {
+      "affiliations": [
+        "Information Processing and Telecommunications Center, ETSI Telecomunicación, Universidad Politécnica de"
+      ],
+      "name": "Juan Parras"
+    },
+    {
+      "affiliations": [
+        "Autonomous Learning Robots, Karlsruhe Institute of Technology, Karlsruhe, Germany"
+      ],
+      "name": "Gerhard Neumann"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文指出竞争性的平均绝对误差不能证明水声模型真的使用声学信号，提出输入扰动、撤去重复轨迹重训与分区留出基准，并用带空间前端和掩码联合读出的先验数据拟合网络证明声学依赖、次序不变性及对新布放和新环境的泛化，但其证据仍局限于模拟声道、缺少阵元间到达时差，且深水误差高于最强循环模型、真实海试与部署代价尚未验证。",
+  "originalTitle": "A Competitive Mean Absolute Error Does Not Demonstrate Localization: Control Protocol and Benchmarks for Sensor-Agnostic Underwater Acoustic Localization With Prior-Data Fitted Networks",
+  "pdfUrl": "https://arxiv.org/pdf/2612.31029v1.pdf",
+  "readerTitle": "竞争性平均绝对误差不能证明定位：水声传感器无关定位的控制协议与先验数据拟合网络基准",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

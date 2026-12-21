@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.29940v1",
+  "abstract": "In multimodal fusion, a modality's marginal contribution can depend on the combination of modalities already present, which defines its context. Viewing fusion as a vector-valued set function over modality subsets shows that this context dependence is equivalent to interactions of order two or higher. We therefore develop a formulation of multimodal fusion on the Boolean lattice of modality subsets, capturing global higher-order interactions by structuring local context dependence. Building on this formulation, we introduce LatFuse, which constructs fused representations for each subset of modalities in a bottom-up manner on the Boolean lattice, using single-modality extensions as reusable units for fusion. Across four benchmarks comprising three or four modalities and spanning multiomics classification, sentiment analysis, and semantic segmentation, LatFuse outperforms the strongest baselines on all task metrics. By constructing every subset state, LatFuse can infer directly on sublattices and is more robust than the baselines under most missing-modality conditions. On synthetic tasks, LatFuse largely recovers the known interaction orders, supporting analysis of higher-order interactions.",
+  "abstractSha256": "6eed682327bb026878b4e6b22596641186582c8b24ac0f111b64ff95e704bb2a",
+  "arxivId": "2612.29940",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.29940v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "多模态情感极性分析",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.multimodal-sentiment",
+          "label": "多模态情感极性分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.interpretability",
+          "label": "可解释性"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "多模态情感极性分析",
+      "primaryTaskId": "task.multimodal-sentiment",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, South China University of Technology, Guangzhou, 510006, China"
+      ],
+      "name": "Yiwei Qu"
+    },
+    {
+      "affiliations": [
+        "RIKEN Center for Computational Science (R-CCS), Tokyo, 103-0027, Japan"
+      ],
+      "name": "Lingqi Zhang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, South China University of Technology, Guangzhou, 510006, China"
+      ],
+      "name": "Xiaorou Zheng"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, South China University of Technology, Guangzhou, 510006, China"
+      ],
+      "name": "Shoubin Dong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "LATFUSE 把多模态融合写成模态子集格上的向量值集合函数，用共享的上下文条件单模态扩展构造任意子集状态，并在四个基准上改善全模态与缺失模态表现，但完整格的状态数随模态数指数增长，现有验证只到 4 模态。",
+  "originalTitle": "Multimodal Fusion on the Boolean Lattice: From Local Context Dependence to Global Higher-Order Interactions",
+  "pdfUrl": "https://arxiv.org/pdf/2612.29940v1.pdf",
+  "readerTitle": "布尔格上的多模态融合如何连接局部上下文与高阶交互",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

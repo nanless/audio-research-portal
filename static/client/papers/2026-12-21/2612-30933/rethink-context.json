@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.30933v1",
+  "abstract": "Pretrained symbolic-music models output embedding spaces whose geometry may reflect musically meaningful dimensions. We test this idea with an anchor-based projection method that builds a one-dimensional axis from a small set of labeled examples and predicts target values from positions along that axis. We compare handcrafted symbolic descriptors extracted with musif (which includes jSymbolic and music21 features) against global MIDI embeddings from the pretrained ARIA and CLaMP3 models. We evaluate four continuous axes: composition chronology, valence, arousal, and pitch. Model selection uses a grid search over anchor-selection rules, anchor cardinality, representation-space transformations, and projection variants, with validation based on Spearman correlation. On music LLM embeddings, our method improves rank recovery on most settings while typically selecting simpler pipelines and smaller anchor sets. On ASAP chronology, embeddings reach Spearman 0.93 versus 0.72 for handcrafted descriptors. On VG-MIDI, embeddings improve valence to 0.76 compared with 0.50 and arousal to 0.76 compared with 0.60. On the controlled synthetic pitch set, where duration and velocity vary, the pitch ordering is recovered almost perfectly (Spearman 0.96). In other words, the embedding space already contains directions that 2 to 28 samples can expose with a simple linear readout. Across representations, both ARIA and CLaMP3 C2 embeddings outperform musif traditional features for predicting arousal/valence and music composition year. The source code is available at: https://github.com/LaudareProject/music_llm_understanding.",
+  "abstractSha256": "e7a159a042b3a466163be0c93aa530abec65cff8c5aa4c92dfebf3c5d9e9f8b8",
+  "arxivId": "2612.30933",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.30933v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-understanding",
+          "label": "音乐分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.few-shot",
+          "label": "少样本"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.comparison",
+          "label": "模型比较"
+        },
+        {
+          "facet": "scientific_topic",
+          "id": "scientific_topic.music-information",
+          "label": "音乐信息检索"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "表示探测",
+      "primaryMethodId": "method.representation-probing",
+      "primaryTask": "音乐分析",
+      "primaryTaskId": "task.music-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Gran Sasso Science Institute, L’Aquila, Italy"
+      ],
+      "name": "Federico Simonetta"
+    },
+    {
+      "affiliations": [
+        "Gran Sasso Science Institute, L’Aquila, Italy"
+      ],
+      "name": "J.J. Morgado-Vega"
+    },
+    {
+      "affiliations": [
+        "Instituto de Ciencias de la Computación, UBA-CONICET/Departamento de Computación, Universidad de Buenos Aires, Argentina"
+      ],
+      "name": "Esteban Feuerstein"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文显示冻结的 ARIA 与 CLaMP3 C2 符号音乐嵌入可在年代、情绪与音高目标上用少量锚点和一维投影改善排序恢复，但收益受预训练曲库匹配、近似标签、离线评估与线性校准限制。",
+  "originalTitle": "Musical Concepts in the Latent Space of Symbolic Music LLMs",
+  "pdfUrl": "https://arxiv.org/pdf/2612.30933v1.pdf",
+  "readerTitle": "符号音乐嵌入中的连续概念：少样本锚点投影能读出什么",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

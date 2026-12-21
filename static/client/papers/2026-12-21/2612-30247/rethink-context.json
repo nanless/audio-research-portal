@@ -1,0 +1,109 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.30247v1",
+  "abstract": "We present COMUS, an end-to-end conversational multi-talker S2ST framework that jointly models speaker-attributed translation and speaker-consistent speech generation leveraging full conversational context. Built on Qwen3-Omni, COMUS adapts the Thinker to autoregressively predict a single stream of text, speaker-label, and BiCodec speech tokens, replacing the original multi-token speech-generation module. Specifically, given the entire recording, COMUS predicts speaker profile tokens for each speaker alongside semantic tokens tagged with speaker labels, indicating speaker turns within a single autoregressive generation process. To provide the required supervision, we construct SODA-SoulX, comprising approximately 26K hours of paired speaker-consistent conversational speech across English and Chinese. Experiments on real conversational datasets, including AMI and AliMeeting, demonstrate that COMUS achieves speaker-attributed ASR-BLEU of 31.9 and 20.4 for English-to-Chinese and Chinese-to-English translation, respectively, outperforming most of the cascaded baselines. Further evaluations show translation advantages under noise and overlapping speech. Subjective listening tests show consistent advantages of COMUS in speaker similarity, translation accuracy and conversational naturalness over most cascaded baselines.",
+  "abstractSha256": "9154df8b3a698dc6a6e85959c586fa521e852f8f55a10f4100773e21e8f4742c",
+  "arxivId": "2612.30247",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.30247v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "端到端学习",
+    "primaryTask": "语音到语音翻译",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-to-speech-translation",
+          "label": "语音到语音翻译"
+        },
+        {
+          "facet": "method",
+          "id": "method.end-to-end-learning",
+          "label": "端到端学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.autoregressive",
+          "label": "自回归模型"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.cross-lingual",
+          "label": "跨语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "端到端学习",
+      "primaryMethodId": "method.end-to-end-learning",
+      "primaryTask": "语音到语音翻译",
+      "primaryTaskId": "task.speech-to-speech-translation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The University of Texas at Dallas, USA"
+      ],
+      "name": "Haoyuan Yang"
+    },
+    {
+      "affiliations": [
+        "Amazon, USA"
+      ],
+      "name": "Dongmei Wang"
+    },
+    {
+      "affiliations": [
+        "Amazon, USA"
+      ],
+      "name": "Yang Liu"
+    },
+    {
+      "affiliations": [
+        "Amazon, USA"
+      ],
+      "name": "Xiaohang Sun"
+    },
+    {
+      "affiliations": [
+        "Amazon, USA"
+      ],
+      "name": "Fanjie Kong"
+    },
+    {
+      "affiliations": [
+        "Amazon, USA"
+      ],
+      "name": "Zhu Liu"
+    },
+    {
+      "affiliations": [
+        "Amazon, USA"
+      ],
+      "name": "Rohith Mysore Vijaya Kumar"
+    },
+    {
+      "affiliations": [
+        "Amazon, USA"
+      ],
+      "name": "Yuzong Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "COMUS 把说话人档案与带说话人标签的语义标记放进同一次自回归生成，在真实会议翻译、音质、重叠语音和人工听测上取得优势，但长对话仍受文本收益不足和语音标记序列过长的限制。",
+  "originalTitle": "Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.30247v1.pdf",
+  "readerTitle": "完整会议录音如何直接转成保留说话人身份的目标语音：COMUS 的方法、证据与边界",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

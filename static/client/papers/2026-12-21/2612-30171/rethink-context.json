@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.30171v1",
+  "abstract": "Audio-Visual Navigation (AVN) empowers embodied agents to use target-specific acoustic cues to complement visual perception, enabling them to locate sound sources that are visually occluded or outside their immediate field of view. Previous AVN methods predominantly derive directional guidance by estimating the geometric source direction, the direct spatial vector from the agent to the target. However, this paradigm struggles in authentic indoor environments, where multi-source interference obscures target cues and reverberation causes the perceived acoustic Direction of Arrival (DOA) to diverge significantly from the direct source path. We propose D2AVN, a novel direction-decoupled framework that explicitly isolates target acoustic arrival evidence before translating it into actionable navigation guidance. D2AVN employs a target-conditioned DOA (TargetDOA) module that extracts target-specific arrival distributions directly from complex acoustic mixtures, utilizing paired target-only acoustic references that exclude competing sources while preserving environmental propagation. Our Depth-conditioned Reward-Aligned Egocentric Affordance Modeling (DREAM) module reshapes these arrival distributions into reward-aligned navigation direction preferences by incorporating local geometry and egomotion-aligned history. To facilitate robust policy learning in these complex spaces, we implement a training pipeline with effective online acoustic rendering and reinforcement learning. Extensive validation demonstrates that D2AVN achieves a 42.6% success rate with First-Order Ambisonics (FOA) and 26.4% with binaural audio. Notably, under matched binaural input, D2AVN outperforms the strongest evaluated baseline, MAGNet, by 54.4% in Success weighted by Path Length (SPL) and 98.3% in Success weighted by Number of Actions (SNA), demonstrating substantial gains in navigation efficiency.",
+  "abstractSha256": "78f9f3ff3e7b454f44eabaface2fb23a87c13da355ed705d9bec81f3fe951195",
+  "arxivId": "2612.30171",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.30171v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "强化学习",
+    "primaryTask": "视听导航",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-visual-navigation",
+          "label": "视听导航"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "task",
+          "id": "task.localization",
+          "label": "声源定位"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "强化学习",
+      "primaryMethodId": "method.reinforcement",
+      "primaryTask": "视听导航",
+      "primaryTaskId": "task.audio-visual-navigation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "EmPACT Lab, School of EEE, Nanyang Technological University, Singapore"
+      ],
+      "name": "Kaimin Mao"
+    },
+    {
+      "affiliations": [
+        "EmPACT Lab, School of EEE, Nanyang Technological University, Singapore"
+      ],
+      "name": "Haitian Zhang"
+    },
+    {
+      "affiliations": [
+        "EmPACT Lab, School of EEE, Nanyang Technological University, Singapore"
+      ],
+      "name": "Mohan Liu"
+    },
+    {
+      "affiliations": [
+        "EmPACT Lab, School of EEE, Nanyang Technological University, Singapore"
+      ],
+      "name": "Addison Lin Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "D2AVN 先用目标单独声学参考训练冻结的 TargetDOA 估计到达分布，再让 DREAM 结合深度与历史经策略目标改写为导航偏好；在模拟多声源基准上以双耳输入取得 26.4% 成功率并提高路径与动作效率，但证据仍限于仿真且缺少实时成本与实机验证。",
+  "originalTitle": "D2AVN: Efficient Direction-Decoupled Audio-Visual Navigation in Multi-Source and Reverberant Soundscapes",
+  "pdfUrl": "https://arxiv.org/pdf/2612.30171v1.pdf",
+  "readerTitle": "混响与多声源中的方向解耦：D2AVN 音频视觉导航解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

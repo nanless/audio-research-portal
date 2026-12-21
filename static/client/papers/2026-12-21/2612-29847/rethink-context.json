@@ -1,0 +1,97 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.29847v1",
+  "abstract": "The emergence of real-time AI assistants such as OpenAI's Skydive has raised privacy concerns about what AI can infer from everyday audio and video. Social media has been flooded with demonstrations of AI reading handwriting from pen movements, recovering typed text from keystroke sounds, and guessing phone passcodes without seeing the screen. In this technical report, we present an initial study of 90 publicly reported cases collected in the wild to understand the nature of these privacy risks and the evidence behind them. While many reported successes are based on a single trial, all the physical side channels observed in these cases have been documented in decades of security research. What makes these risks particularly concerning today is how easily they can be exploited. In some cases, a single prompt was sufficient for a general-purpose AI model to perform an analysis that previously required specialized knowledge. Our collection is publicly available at https://github.com/sumleo/awesome-astra-side-channel.",
+  "abstractSha256": "ce2492b5cc86be70dae1003981ba5c899e0ab66aa29883e9f8fcf348eabe65d1",
+  "arxivId": "2612.29847",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.29847v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "案例研究与实践报告",
+    "primaryTask": "音频隐私攻击与防御",
+    "rankBucket": "前50%",
+    "score": 6.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.privacy-attack-defense",
+          "label": "音频隐私攻击与防御"
+        },
+        {
+          "facet": "method",
+          "id": "method.case-study",
+          "label": "案例研究与实践报告"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.security",
+          "label": "音频安全"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.privacy",
+          "label": "隐私保护"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "案例研究与实践报告",
+      "primaryMethodId": "method.case-study",
+      "primaryTask": "音频隐私攻击与防御",
+      "primaryTaskId": "task.privacy-attack-defense",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Griffith University"
+      ],
+      "name": "Yi Liu"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Gelei Deng"
+    },
+    {
+      "affiliations": [
+        "Deakin University"
+      ],
+      "name": "Yutao Wu"
+    },
+    {
+      "affiliations": [
+        "University of New South Wales"
+      ],
+      "name": "Yuekang Li"
+    },
+    {
+      "affiliations": [
+        "City University of Hong Kong"
+      ],
+      "name": "Xiang Zheng"
+    },
+    {
+      "affiliations": [
+        "City University of Hong Kong"
+      ],
+      "name": "Cong Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "这篇技术报告用 90 条公开演示说明，GPT-6.3 Astra 的侧信道命中主要来自语言先验、窄搜索空间与可执行分析工具，而非稳定超越专用系统；最可信的隐私风险是工程门槛降低，最需要的证据是模态消融、随机目标与主机隔离。",
+  "originalTitle": "Off the Record: Demystifying Multimodal Side-Channel Inference by Frontier Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.29847v1.pdf",
+  "readerTitle": "多模态侧信道推断：公开演示、工具编排与可验证边界",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

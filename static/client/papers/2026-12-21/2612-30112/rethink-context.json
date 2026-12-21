@@ -1,0 +1,107 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.30112v1",
+  "abstract": "Converting research papers into presentation videos requires narration, slides, cursor motion, and talking-head composition to remain aligned both semantically and temporally. Existing pipelines decompose the task into loosely coupled stages, forcing each module to re-derive content from the paper or upstream outputs. We identify this semantic re-derivation problem as the root cause of two recurring failures: cross-modal drift during generation, and full-pipeline reruns for even localized edits. We present PaperContract, which maintains a persistent, machine-readable contract state throughout generation and revision. The contract organizes each paper into ordered presentation units with narration, on-slide text, visual references, and downstream dependencies. It is then extended with word-level timing records to synchronize subtitles, cursor motion, and talking-head composition. User instructions are translated into contract updates, and structural differencing identifies only the affected assets for regeneration. On the Paper2Video benchmark, PaperContract reaches a 43.0% PresentArena win rate against author-recorded videos and 72.5% IP Memory accuracy, while a localized revision round consumes roughly 29% of the tokens, 47% of the wall-clock time, and 21% of the API cost of a full regeneration.",
+  "abstractSha256": "92aeb786d32cdb8b97ee09990a3ccff6d1abea0275dfc472d60f3eb66af1a5e7",
+  "arxivId": "2612.30112",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.30112v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.rule-based",
+          "label": "规则与词典方法"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.software",
+          "label": "软件工具"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "规则与词典方法",
+      "primaryMethodId": "method.rule-based",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Southern University of Science and Technology",
+        "Zhongguancun Academy, Beijing, China"
+      ],
+      "name": "Jingqi Wu"
+    },
+    {
+      "affiliations": [
+        "Li Auto Inc."
+      ],
+      "name": "Zheng Li"
+    },
+    {
+      "affiliations": [
+        "VCIP, CS, Nankai University",
+        "NKIARI, Shenzhen Futian"
+      ],
+      "name": "Xiang Li"
+    },
+    {
+      "affiliations": [
+        "VCIP, CS, Nankai University",
+        "NKIARI, Shenzhen Futian"
+      ],
+      "name": "Ming-Ming Cheng"
+    },
+    {
+      "affiliations": [
+        "Zhongguancun Academy, Beijing, China",
+        "Zhongguancun Institute of Artificial Intelligence, Beijing, China"
+      ],
+      "name": "Shikun Feng"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science and Engineering, Southern University of Science and Technology"
+      ],
+      "name": "Shiqi Yu"
+    },
+    {
+      "affiliations": [
+        "College of Foreign Languages, Fujian Normal University"
+      ],
+      "name": "Qinghe Huang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "PaperContract 以持久、可机读的契约状态统一幻灯片、旁白、字幕、光标与说话人视频，在 Paper2Video 上取得 43.0% 的 PresentArena 胜率和 72.5% 的 IP Memory，并把一轮局部修订压到全量约 29% 的词元、47% 的时间和 21% 的费用，但其主要证据是自动评分、未报方差的受控消融和由错题触发的分布内修复。",
+  "originalTitle": "PaperContract: Coordinated Paper-to-Video Generation and Localized Revision via a Persistent State",
+  "pdfUrl": "https://arxiv.org/pdf/2612.30112v1.pdf",
+  "readerTitle": "持久契约如何协调论文转讲解视频与局部修订",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.29697v1",
+  "abstract": "In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception. We test whether such a model transfers to live dialogue by adapting TRIBE v2 to a dataset of unscripted participant-confederate conversations, with separate audio streams for the two speakers. Given the same text, audio, and video features, the adapted model predicts held-out BOLD 17% better than a participant-specific ridge encoder (r=0.187 vs. 0.160), a gain that depends on both pretrained initialization and fine-tuning the shared trunk. The adapted model transfers zero-shot to an independent conversational corpus (r=0.100 vs. 0.018 for raw TRIBE v2) and is a better initialization for fine-tuning there, on measured and motion-denoised targets alike. To separate stimulus content from temporal turn structure, we compare against the same architecture given only the sequence of speaking, listening, overlap, and silence states. Turn structure alone already outperforms every linear encoder, including ridge given the same 100s context. Beyond turn structure, stimulus features still improve our model on both corpora, and on NeuroEngage the margin grows after motion denoising. These results show that pretraining on passive perception transfers to live dialogue, and that conversational brain encoders should be benchmarked against turn-structure baselines.",
+  "abstractSha256": "82d49d11297084e389c814da35086a5a04bf50b4b4bbbf3dc242704e9f883ed6",
+  "arxivId": "2612.29697",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.29697v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "刺激到脑响应预测",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.brain-response-encoding",
+          "label": "刺激到脑响应预测"
+        },
+        {
+          "facet": "method",
+          "id": "method.transfer",
+          "label": "迁移学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.neural",
+          "label": "脑信号"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "迁移学习",
+      "primaryMethodId": "method.transfer",
+      "primaryTask": "刺激到脑响应预测",
+      "primaryTaskId": "task.brain-response-encoding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "KTH Royal Institute of Technology"
+      ],
+      "name": "Ricardo Santana"
+    },
+    {
+      "affiliations": [
+        "KTH Royal Institute of Technology"
+      ],
+      "name": "Ekaterina Torubarova"
+    },
+    {
+      "affiliations": [
+        "Stockholm University"
+      ],
+      "name": "Julia Udden"
+    },
+    {
+      "affiliations": [
+        "KTH Royal Institute of Technology"
+      ],
+      "name": "Andre Pereira"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "为检验被动感知预训练能否迁移到自然对话，本文将 TRIBE v2 改为双说话人音频合并的全脑编码器，在留出运行、跨语料与留参与者设置下超过线性及说话人状态基线，但超越状态的刺激增量通常只有 \\(\\Delta z\\approx0.01\\)，并受小样本、头动去噪与离线双向窗口限制。",
+  "originalTitle": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+  "pdfUrl": "https://arxiv.org/pdf/2612.29697v1.pdf",
+  "readerTitle": "自然对话中的全脑预测：被动感知预训练如何迁移",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

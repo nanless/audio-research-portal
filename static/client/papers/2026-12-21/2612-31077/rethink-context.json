@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.31077v1",
+  "abstract": "This paper describes the FAST-Fair submission to the FLAG 2027 face-voice association challenge. All pretrained encoders are kept frozen. Faces are represented by CLIP ViT-L/14 embeddings and voices by the concatenated embeddings of six pretrained speech models, from which a nuisance attribute projection removes eight directions related to language. A head with separate face and voice branches is trained with an identity classification loss, an orthogonal projection loss and a supervised contrastive loss between face and voice embeddings. Training uses the challenge data, MAV-Celeb v1 to v3 and up to 2,352 VoxCeleb2 identities, with clips detected as Bengali removed. The best evaluation submission, the equally weighted average of two systems, obtains a mean EER of 23.43%. Code and trained models are available at https://github.com/mubashrafayyaz-cs/flag2027",
+  "abstractSha256": "4d3e36e254e1a00a52589c51439739aac66bd45f702e39e88450adc7e33afc5f",
+  "arxivId": "2612.31077",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.31077v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "对比学习",
+    "primaryTask": "人脸与声音身份关联",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.face-voice-association",
+          "label": "人脸与声音身份关联"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.cross-lingual",
+          "label": "跨语言"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对比学习",
+      "primaryMethodId": "method.contrastive",
+      "primaryTask": "人脸与声音身份关联",
+      "primaryTaskId": "task.face-voice-association",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "National University of Computer and Emerging Sciences, Karachi, Pakistan"
+      ],
+      "name": "Mubashra Fayyaz"
+    },
+    {
+      "affiliations": [
+        "Al-Ghazali University, Karachi, Pakistan"
+      ],
+      "name": "Rauf Ahmed Shams Malick"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文要解决英语训练下对孟加拉语及同性别冒名的人脸—声音核验，用冻结的 CLIP 与 6 路语音编码器、去除 8 个语言干扰方向和训练期监督对比约束，把进度集平均等错误率（EER）降至 21.92%、评测集最终提交取得 23.43%，代价是未见孟加拉语的同性别条件仍差、若干改动只在部分条件有收益且部署时延未披露。",
+  "originalTitle": "Multiple frozen encoders with language nuisance projection and supervised contrastive alignment for cross-lingual face-voice association",
+  "pdfUrl": "https://arxiv.org/pdf/2612.31077v1.pdf",
+  "readerTitle": "冻结多编码器、语言干扰投影与监督对比对齐的跨语言人脸—声音关联",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,99 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.30684v1",
+  "abstract": "Unified omni-modal language models store dense audio streams and sparse video frames in a shared key-value (KV) cache. Existing training-free compressors only prune cached tokens and cannot recover missed visual details. Across three model generations, white-box probes and random-eviction controls reveal the bottleneck: audio tokens occupy 61.9% to 77.8% of audio-visual slots and proportionally crowd out visual attention. To reverse this trade-off, we propose OmniRefill, a training-free framework for active KV budget reallocation. OmniRefill drops low-importance audio tokens in place, refills freed slots with dense local frames in monotonic order, and merges global and local predictions via inverse-entropy fusion. Across three benchmarks, OmniRefill surpasses full-KV accuracy at 0.835x active KV and gains +4.52 points on long videos using only 0.449x KV. It also outperforms three recent omni-modal compressors across all twelve matched-budget settings and accelerates a 30B MoE cascade by 1.42x-1.73x with comparable accuracy.",
+  "abstractSha256": "b2ae620b1ac920eafa599abe03fc3a98c1545c8323393d2c43624affc189023f",
+  "arxivId": "2612.30684",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.30684v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "动态计算与早退",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.dynamic-computation",
+          "label": "动态计算与早退"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.long-context",
+          "label": "长上下文"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.omni-multimodal",
+          "label": "全模态模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "动态计算与早退",
+      "primaryMethodId": "method.dynamic-computation",
+      "primaryTask": "音视频问答",
+      "primaryTaskId": "task.av-question-answering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tsinghua University",
+        "Wuhan University of Technology"
+      ],
+      "name": "Zhiruo Zhou"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Zelin Li"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University",
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Xiwen Chen"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Kangkang Dong"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Xiaojun Zhu"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Houde Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "共享 KV 中音频词元挤占视觉注意力；OmniRefill 在冻结模型上用显著性定位、原位回收、局部重填与熵融合，在 0.835× 平均活动 KV 下把池化准确率由 52.53% 提到 53.80% 或融合后的 53.53%，代价是单轮多一次局部前向且代码可用性未确认。",
+  "originalTitle": "OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos",
+  "pdfUrl": "https://arxiv.org/pdf/2612.30684v1.pdf",
+  "readerTitle": "共享缓存里怎样回收音频词元并补回局部画面",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

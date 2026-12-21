@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.30820v1",
+  "abstract": "Intracortical brain-computer interfaces (BCIs) for communication remain difficult to scale across participants because their input is heterogeneous: individuals differ in the number and placement of implanted arrays, and each channel samples a distinct neural population. Decoders are therefore typically trained one participant at a time, forgoing the benefits of pooled data. We introduce CorticAll, a multimodal intracortical decoder that accepts heterogeneous channel sets and supports speech, handwriting, and typing decoding alongside cursor control. A shared Channel Tokeniser processes each channel, Channel Identity embeddings preserve its identity, and a cross-attention Channel Mixer maps any number of channels to a fixed-size representation, enabling end-to-end training across datasets. Using supervised training on 11 datasets from 7 participants, spanning 4 cortical regions and 4 modalities (173 h), a regime we term supervised-on-scale, we study when additional data helps. Pooling datasets within a modality improves decoding, pooling across modalities yields one model for all four at a modest, modality-dependent cost, and adapting to an unseen participant requires calibration, with a participant-dependent benefit of pretraining. Fine-tuning the pooled model gives lower error than published results on 7 of 8 datasets with a comparator. Latent-space analyses reveal substantial shared structure across modalities and participants.",
+  "abstractSha256": "09081fce95ea166edb053406568d9b6083de8a9c63f41e1b6f245c6a955c66f6",
+  "arxivId": "2612.30820",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.30820v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多任务学习",
+    "primaryTask": "言语神经解码",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.neural-speech-decoding",
+          "label": "言语神经解码"
+        },
+        {
+          "facet": "method",
+          "id": "method.multitask",
+          "label": "多任务学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.neural",
+          "label": "脑信号"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多任务学习",
+      "primaryMethodId": "method.multitask",
+      "primaryTask": "言语神经解码",
+      "primaryTaskId": "task.neural-speech-decoding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tether Evo"
+      ],
+      "name": "Michal Olak"
+    },
+    {
+      "affiliations": [
+        "Tether Evo"
+      ],
+      "name": "Margarida Sousa"
+    },
+    {
+      "affiliations": [
+        "Tether Evo"
+      ],
+      "name": "Tommaso Boccato"
+    },
+    {
+      "affiliations": [
+        "Tether Evo"
+      ],
+      "name": "Forough Habibollahi"
+    },
+    {
+      "affiliations": [
+        "Tether Evo"
+      ],
+      "name": "Moein Khajehnejad"
+    },
+    {
+      "affiliations": [
+        "Tether Evo"
+      ],
+      "name": "Francesco Jamal Sheiban"
+    },
+    {
+      "affiliations": [
+        "Tether Evo"
+      ],
+      "name": "Matteo Ferrante"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "CorticAll 通过共享通道分词、身份嵌入、跨通道注意力和时间 Transformer，在跨参与者、跨模态汇集监督数据后改善多数通信解码任务，但对新参与者、非因果部署、光标目标和词级通信仍有明确边界。",
+  "originalTitle": "CorticAll: A Universal Intracortical Decoder For Communication BCIs",
+  "pdfUrl": "https://arxiv.org/pdf/2612.30820v1.pdf",
+  "readerTitle": "CorticAll 如何用共享前端汇集异质皮层通道并解码四类通信行为",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
