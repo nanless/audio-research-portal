@@ -1,0 +1,62 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.32453v1",
+  "abstract": "We introduce the beta window, a beta-distribution density on a finite interval, and the betatone filter, a finite-impulse-response (FIR) filter whose impulse response is a tone modulated by a beta window. Symmetric beta windows are powers of the parabolic or Welch window; having no truncation step, their spectra decay faster than the truncated Gaussian's $-6$ dB/octave, and their betatones approximate Gabor filters with constant group delay. Asymmetric beta windows give gammatone-like betatones with fast onsets; they relax toward symmetry for narrow-bandwidth filters, and approach gammatones for wide ones.   Betatone filters can be designed for any 3 dB bandwidth above the rectangular-window limit of 0.886 cycles per window length, exactly or with closed forms accurate to about 0.2% (symmetric) and 0.4% (asymmetric, along the gammatone peak rule). In an auditory filterbank on Moore's ERB scale, the lowest channels request noise bandwidths narrower than a 25 ms FIR filter allows. There, a truncated Gabor filter with LEAF's closed-form $σ$ silently comes out up to 29% wider than requested; no 25 ms filter can meet those requests, and a betatone makes the limit explicit with a configurable floor, delivering the requested bandwidth wherever it is feasible. With 32 ms filters, a 40-channel auditory betatone bank can match every channel's noise bandwidth to the Glasberg-Moore ERB at its center frequency.   Judged against 3 dB bandwidth rather than harris's worst-case processing loss, beta windows have far-out leakage comparable to Kaiser-Bessel and sine-power windows and lower than truncated Gaussians, at the cost of higher near-in sidelobes. For a 155 Hz channel with 53 Hz bandwidth and 25 ms support, the symmetric betatone's response from 1 to 8 kHz is 28 to 53 dB below that of a truncated Gabor filter with the same 3 dB bandwidth.",
+  "abstractSha256": "3f6c3ee77caef3e6be133e6fba49223ff8a8afb340d62d345f59ab2dd92e7c2d",
+  "arxivId": "2612.32453",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.32453v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "时频分析",
+    "primaryTask": "音频特征提取",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-feature-extraction",
+          "label": "音频特征提取"
+        },
+        {
+          "facet": "method",
+          "id": "method.time-frequency",
+          "label": "时频分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "时频分析",
+      "primaryMethodId": "method.time-frequency",
+      "primaryTask": "音频特征提取",
+      "primaryTaskId": "task.audio-feature-extraction",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Google Research, Mountain View, CA"
+      ],
+      "name": "Richard F. Lyon"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在固定长度 FIR 约束下，Beta 窗用一个可调包络统一对称 Gabor 近似与非对称类伽马音滤波器，显式暴露并处理听觉 ERB 带宽下限，以较高近旁瓣换取更低远区泄漏。",
+  "originalTitle": "The beta window, betatone filters, and FIR auditory filterbanks",
+  "pdfUrl": "https://arxiv.org/pdf/2612.32453v1.pdf",
+  "readerTitle": "Beta 窗与贝塔音滤波器：有限长 FIR 听觉滤波器组的带宽边界",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

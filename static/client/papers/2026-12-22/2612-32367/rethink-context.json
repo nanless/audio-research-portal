@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.32367v1",
+  "abstract": "Inverse acoustic problems are important in aero- and hydro-acoustics, wave propagation, environmental acoustics, and non-intrusive material characterization, where unknown physical parameters must be inferred from limited field observations. In this work, a physics-informed inverse solver is developed to estimate the speed of sound in air from acoustic field data. The formulation is based on the one-dimensional linearized Euler equations, which govern the evolution of small-amplitude pressure and velocity perturbations in a compressible medium. A physics-informed neural network (PINN) is employed to simultaneously reconstruct the acoustic fields and identify the unknown speed of sound by minimizing a composite loss function that combines measurement consistency and governing-equation residuals. The framework uses pressure and velocity information together with boundary and initial constraints to regularize the inverse problem and improve physical consistency. The proposed methodology is assessed over a range of sound-speed cases, with particular attention to low-speed regimes where inverse estimation becomes more challenging due to reduced sensitivity and optimization difficulty. Results show that the approach can recover the unknown acoustic parameter with good accuracy in moderate and high sound-speed cases, while also highlighting the need for tailored initialization or pre-estimation strategies in low-speed regimes. The study demonstrates that physics-informed learning provides a promising route for robust inverse acoustic identification in air without requiring a full conventional numerical inversion pipeline.",
+  "abstractSha256": "771fd873cbfdb3bc1d4c9e38c5b674865411f1f37a74ecc734dbe9a29a7d297b",
+  "arxivId": "2612.32367",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.32367v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "端到端学习",
+    "primaryTask": "声学系统参数估计",
+    "rankBucket": "后50%",
+    "score": 5.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.acoustic-parameter-estimation",
+          "label": "声学系统参数估计"
+        },
+        {
+          "facet": "task",
+          "id": "task.sound-field",
+          "label": "声场重建"
+        },
+        {
+          "facet": "method",
+          "id": "method.end-to-end-learning",
+          "label": "端到端学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.regularization",
+          "label": "正则化"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "端到端学习",
+      "primaryMethodId": "method.end-to-end-learning",
+      "primaryTask": "声学系统参数估计",
+      "primaryTaskId": "task.acoustic-parameter-estimation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Mechanical and Industrial Engineering, Texas A&M University–Kingsville, Kingsville, TX, 78363, USA"
+      ],
+      "name": "Avinash Potluri"
+    },
+    {
+      "affiliations": [
+        "Department of Mechanical and Industrial Engineering, Texas A&M University–Kingsville, Kingsville, TX, 78363, USA"
+      ],
+      "name": "Arturo Rodriguez"
+    },
+    {
+      "affiliations": [
+        "Department of Mechanical and Industrial Engineering, Texas A&M University–Kingsville, Kingsville, TX, 78363, USA"
+      ],
+      "name": "Venkata Sai Subbarao A. Chennapragada"
+    },
+    {
+      "affiliations": [
+        "Department of Mechanical and Industrial Engineering, Texas A&M University–Kingsville, Kingsville, TX, 78363, USA"
+      ],
+      "name": "Tejas B. G"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对稀疏压力与质点速度观测下声速不可直接确定的问题，基于线性化欧拉方程的物理信息神经网络（PINN）在 5 个测点的一维合成 Ricker 小波场景中把 75.0 m/s 初始值恢复到 342.502075 m/s，但代价是依赖精确已知的单向右行波、边界与源条件，且缺少分项消融、统计重复、真实测量和耗时报告。",
+  "originalTitle": "Inverse Estimation of Speed of Sound using Physics-Informed Neural Networks and Linearized Euler Equations",
+  "pdfUrl": "https://arxiv.org/pdf/2612.32367v1.pdf",
+  "readerTitle": "稀疏声学观测下的声速反演：物理信息神经网络与线性化欧拉方程",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

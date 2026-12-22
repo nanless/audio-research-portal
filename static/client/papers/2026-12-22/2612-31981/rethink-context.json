@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.31981v1",
+  "abstract": "Full-duplex spoken language models can process user speech and generate responses concurrently, but most do not incorporate visual information from the surrounding environment. We propose D2-Omni, an open-source, low-latency multimodal full-duplex model that extends the full-duplex speech model D2 with streaming visual representations from a pretrained vision encoder. The model receives synchronized audio and video input while generating spoken responses in real time. We evaluate whether streaming vision improves audiovisual understanding on AVQA, whether the model uses both modalities, as measured by controlled ablations, and how visual conditioning affects latency and real-time performance. We study whether visual context can improve full-duplex interaction without substantially reducing responsiveness or otherwise impairing performance. After building our own training set across different tasks, we find that the introduction of the visual component results in 91% accuracy on AVQA (compared with 76.9% for audio-only D2) while maintaining low latency and conversational turn-taking with minimal additional computational cost. We end with a demonstration that the resulting model allows for seamless conversation with visual awareness of what the user is doing, letting you play rock-paper-scissors live with your LLM.",
+  "abstractSha256": "22865fba8eafa5c9e1c0c3e22991e0a3b978cbdbb5766499a545554e8b38ec0d",
+  "arxivId": "2612.31981",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.31981v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "全双工语音交互",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.full-duplex",
+          "label": "全双工语音交互"
+        },
+        {
+          "facet": "task",
+          "id": "task.av-interaction",
+          "label": "音视频交互"
+        },
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "全双工语音交互",
+      "primaryTaskId": "task.full-duplex",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Massachusetts Institute of Technology (MIT)"
+      ],
+      "name": "Aidan Duncan"
+    },
+    {
+      "affiliations": [
+        "Massachusetts Institute of Technology (MIT)"
+      ],
+      "name": "Arthur Ferencei"
+    },
+    {
+      "affiliations": [
+        "Massachusetts Institute of Technology (MIT)"
+      ],
+      "name": "Cheng-Kuang Chang"
+    },
+    {
+      "affiliations": [
+        "Massachusetts Institute of Technology (MIT)"
+      ],
+      "name": "Emma Zheng"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "D2-Omni 在保留 D2 的 80 ms 更新节拍下，把每秒 1 帧视频编码为 12 个视觉词元并接入双工推理，使 AVQA 达到 91.0%，同时以 326 ms 回应完成话轮，但细手势采样、跨模态整合与部署证据仍有限。",
+  "originalTitle": "Can Your Large Language Model Play Rock Paper Scissors with You?",
+  "pdfUrl": "https://arxiv.org/pdf/2612.31981v1.pdf",
+  "readerTitle": "给全双工语音模型加上流式视觉：D2-Omni 的时序、代价与边界",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

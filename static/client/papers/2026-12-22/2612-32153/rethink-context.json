@@ -1,0 +1,81 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.32153v1",
+  "abstract": "Optical Music Recognition (OMR) of lead sheets converts page images of scores that combine melody and chords into symbolic music data, making large music collections searchable, editable, playable, and usable by computational music systems. Progress on this task has been limited by the lack of lead sheet datasets. We introduce SheetSage-OMR, a large-scale dataset that pairs lead sheet images with compact symbolic transcriptions, nearly 90 times larger than JAZZMUS, the only existing lead sheet OMR dataset. We additionally construct a real-image test set of scanned and photographed lead sheet images to evaluate performance under real acquisition conditions. Beyond data scarcity, existing lead sheet OMR systems have made limited use of large-scale visual pretraining. To investigate the use of pre-trained visual encoders for lead sheet OMR, we replace the original visual encoder of an autoregressive encoder-decoder model with ConvNeXt V2-Tiny and MuSViT, both of which are fine-tuned jointly with the decoder. On SheetSage-OMR and JAZZMUS, the best-performing configuration reduces the Symbol Error Rate (SER) from 5.28 to 0.28 and from 11.90 to 7.27, respectively. Together, these results establish a new performance benchmark for lead sheet OMR. The code and dataset will be made publicly available.",
+  "abstractSha256": "9a2feaac43cbfb3e1161944394ee310353c18e9df9533488804d1c215f9dadd2",
+  "arxivId": "2612.32153",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.32153v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "光学乐谱识别",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.optical-music-recognition",
+          "label": "光学乐谱识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "method",
+          "id": "method.transfer",
+          "label": "迁移学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.augmentation",
+          "label": "数据增强"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "光学乐谱识别",
+      "primaryTaskId": "task.optical-music-recognition",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Great Bay University, Dongguan, China",
+        "Guangxi Normal University, Guilin, China"
+      ],
+      "name": "Zhongyi Huang"
+    },
+    {
+      "affiliations": [
+        "Great Bay University, Dongguan, China",
+        "Tsinghua Shenzhen International Graduate School, Shenzhen, China"
+      ],
+      "name": "Alexandre D'Hooge"
+    },
+    {
+      "affiliations": [
+        "Great Bay University, Dongguan, China"
+      ],
+      "name": "Yaolong Ju"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对主旋律谱数据稀缺及旋律与和弦时间对齐的要求，SheetSage-OMR 以 26,144 个样本建立渲染和真实采集评测，预训练视觉编码器联合微调把渲染集与真实图像集的符号错误率降至 0.28% 和 0.30%，但手写 JAZZMUS 仍为 7.27%，并受数据覆盖、比较口径和未披露部署成本限制。",
+  "originalTitle": "Optical Music Recognition of Lead Sheets Using the New SheetSage-OMR Dataset",
+  "pdfUrl": "https://arxiv.org/pdf/2612.32153v1.pdf",
+  "readerTitle": "主旋律谱的光学识别：SheetSage-OMR 数据与预训练视觉编码器",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

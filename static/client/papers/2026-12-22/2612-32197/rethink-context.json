@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.32197v1",
+  "abstract": "Pictogram-based Augmentative and Alternative Communication (AAC) supports people with complex communication needs, yet open models and datasets for French remain scarce. Our previous work, FRAAC, showed that RAPS, which combines rule-based methods with LLMs, produces text-pictogram annotations close to human ones. However, its main pre-training corpus and model could not be released due to licensing restrictions, and the model could not take speech as input. In this work, we address both limitations. We build a new training corpus of about 1.9 million examples from openly licensed sources and train \\panta, a fully open-source multimodal model that translates between speech, text and pictograms and answers questions asked in any of these modalities. Finally, to further improve pictogram generation quality, we investigate a reinforcement learning approach for both speech and pictogram generation, and show that it yields improvements in both cases. The resulting model matches our previous model on text-to-pictogram generation while being trained on open data only, outperforms it on pictogram-to-text translation, and generates pictograms from speech almost as well as from text.",
+  "abstractSha256": "45eb6c1977eaddc2104bb93d18e1b240604f6986e0b9006075ccfa2e4541d642",
+  "arxivId": "2612.32197",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.32197v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "通用多模态问答",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.generic-multimodal-qa",
+          "label": "通用多模态问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.model-weights",
+          "label": "模型权重"
+        },
+        {
+          "facet": "application",
+          "id": "application.accessibility",
+          "label": "无障碍"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "通用多模态问答",
+      "primaryTaskId": "task.generic-multimodal-qa",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Alexandre Audibert"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "François Portet"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用开放许可的法语文本—图示与单说话人语音数据训练 Panta-v3，通过三阶段冻结与微调和语音、图示两类 GRPO 奖励，实现三种模态的输入输出与问答；主要收益是图示理解、说话人相似度与预测语音质量，但人工证据规模小且由单名作者排序，AAC 使用者、实时部署与资源当前可用性仍未验证。",
+  "originalTitle": "FRAAC-v2: An Open Speech-Enabled French Multimodal LLM and Dataset for Pictogram-Based AAC",
+  "pdfUrl": "https://arxiv.org/pdf/2612.32197v1.pdf",
+  "readerTitle": "法语图示辅助沟通的三模态语音模型：开放许可语料、三阶段训练与证据边界",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

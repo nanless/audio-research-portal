@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.31703v1",
+  "abstract": "We investigate whether a non-touch laptop can serve as a physical input surface using one finger-mounted vibration exciter and its built-in microphone. A fixed orthogonal frequency-division multiplexing (OFDM) probe and multilayer perceptron distinguish eight static fingertip contact configurations. In the original single-participant evaluation, using 470 ms of signal per trial (hold), the development-selected model achieves 88.1% exact-set accuracy on 126 aligned test holds (with detected synchronization chirps) from 16 sessions; an exploratory model achieves 89.7%. Transfer tests without retraining yield 47.9% for a different wearer and 52.1% for a shifted exciter position. These results suggest that the received response contains recognizable contact patterns, while limited training diversity motivates further evaluation across wearers and exciter positions.",
+  "abstractSha256": "1d78955aed53f7782478101661802c98fbb5aa22714cf253b12c8463e1856cdc",
+  "arxivId": "2612.31703",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.31703v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "音频分类",
+    "rankBucket": "后50%",
+    "score": 5.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.single-channel",
+          "label": "单通道"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "音频分类",
+      "primaryTaskId": "task.audio-classification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Michigan, Ann Arbor, MI, USA"
+      ],
+      "name": "Wooyoung Song"
+    },
+    {
+      "affiliations": [
+        "University of Michigan, Ann Arbor, MI, USA"
+      ],
+      "name": "Nicholas Lu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在单佩戴者、固定笔记本与激振器位置的条件下，固定正交频分复用探针配合多层感知机可从单个指戴激振器和内置麦克风的接收信号中区分 8 种静态指尖接触组合，但换佩戴者或移动激振器后准确率显著下降。",
+  "originalTitle": "Vibration-Based Recognition of Fingertip Contact Combinations on a Laptop Using a Single Exciter",
+  "pdfUrl": "https://arxiv.org/pdf/2612.31703v1.pdf",
+  "readerTitle": "单个激振器与笔记本麦克风如何识别指尖接触组合",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

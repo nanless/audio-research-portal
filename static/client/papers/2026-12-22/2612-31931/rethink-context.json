@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.31931v1",
+  "abstract": "High-stakes workplace conversations require both knowledge of communication strategies and practice applying them. We present Prelude, a system that guides learners through four preparation steps before they practice a workplace conversation by voice with an AI partner. At each step, the AI coach checks the learner's answer against criteria drawn from Crucial Conversations and asks for revisions when needed. In a between-subjects study (N = 24), we compared AI-guided preparation with a self-guided worksheet covering the same content. Both groups used the same learning materials, roleplay scenarios, and feedback procedures. Guided participants scored significantly higher on a new scenario completed without additional preparation (16.08 vs. 12.75 out of 20, p = .027). Analysis of 48 transcripts revealed three patterns. Guided participants often asked about a colleague's difficulties without explaining their own. On the prepared scenario, the groups differed most at the lower end of the score distribution. In the new scenario, ten of twelve guided participants used strategies they had practiced. Several combined an observation, a tentative interpretation, and a question in their first turn. These findings show how AI-guided preparation tasks shape what learners practice, where scaffolding raises the floor of conversational performance, and how learners transfer a practiced opening to a new situation.",
+  "abstractSha256": "8c1460f488dd4e5f79477694c3345202dbc08a4c56e90df86c29252fcaf47658",
+  "arxivId": "2612.31931",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.31931v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "用户研究",
+    "primaryTask": "语音交互",
+    "rankBucket": "后50%",
+    "score": 5.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-interaction",
+          "label": "语音交互"
+        },
+        {
+          "facet": "method",
+          "id": "method.user-study",
+          "label": "用户研究"
+        },
+        {
+          "facet": "application",
+          "id": "application.education",
+          "label": "教育"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "用户研究",
+      "primaryMethodId": "method.user-study",
+      "primaryTask": "语音交互",
+      "primaryTaskId": "task.speech-interaction",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Northeastern University, United States"
+      ],
+      "name": "Yuxin Li"
+    },
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou), China"
+      ],
+      "name": "Xian Li"
+    },
+    {
+      "affiliations": [
+        "Northeastern University, United States"
+      ],
+      "name": "Hang Jiang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "Prelude 用大语言模型质量门要求学习者修订四步准备答案；在 24 人随机组间研究中，AI 引导组在未准备的新场景比内容匹配的工作表组高 3.33 分，但自评效能、系统可用性以及时间、反馈与修订的独立作用仍未确定。",
+  "originalTitle": "Prelude: AI Scaffolding for High-Stakes Workplace Conversations",
+  "pdfUrl": "https://arxiv.org/pdf/2612.31931v1.pdf",
+  "readerTitle": "质量门式准备如何支持高利害职场对话的即时迁移",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

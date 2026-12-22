@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.32368v1",
+  "abstract": "Digital maps for blind and low vision (BLV) people are limited by rigid, turn-by-turn navigation, leaving little room for holistic spatial understanding or free exploration. This creates anxiety, dependency, and fragmented understanding of urban environments. We designed MapFlâneur, a non-visual map interface supporting BLV people with mental spatial modelling and unconstrained exploration through integrated allocentric and egocentric perspectives. MapFlâneur combines touch with progressive audio feedback, auditory icons, and contextual descriptions. 22 individuals participated in a study, sharing their lived experience with spatial learning, and exploring unfamiliar urban maps using MapFlâneur. Qualitative analysis reveals widespread frustration with current map tools and provides partial evidence that MapFlâneur supported participants in constructing integrated, layered spatial models across bird's-eye and street-level exploration. Participants appreciated how MapFlâneur manages cognitive load while preserving exploratory agency, and reported heightened engagement, reduced anxiety, and increased confidence in pre-trip planning.",
+  "abstractSha256": "daa7045dbfea0e535fb11d4d4f184df8a8902898855e570e5479a82666643ddd",
+  "arxivId": "2612.32368",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.32368v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "用户研究",
+    "primaryTask": "数据声化",
+    "rankBucket": "后50%",
+    "score": 5.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.sonification",
+          "label": "数据声化"
+        },
+        {
+          "facet": "method",
+          "id": "method.user-study",
+          "label": "用户研究"
+        },
+        {
+          "facet": "application",
+          "id": "application.accessibility",
+          "label": "无障碍"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.accessible-interface-adaptation",
+          "label": "界面无障碍适配与设计议程"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.software",
+          "label": "软件工具"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "用户研究",
+      "primaryMethodId": "method.user-study",
+      "primaryTask": "数据声化",
+      "primaryTaskId": "task.sonification",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Victoria, Victoria, BC, Canada"
+      ],
+      "name": "Yichun Zhao"
+    },
+    {
+      "affiliations": [
+        "University of Victoria, Victoria, BC, Canada"
+      ],
+      "name": "Miguel A. Nacenta"
+    },
+    {
+      "affiliations": [
+        "University of Lethbridge, Lethbridge, Alberta, Canada"
+      ],
+      "name": "Tait Hoyem"
+    },
+    {
+      "affiliations": [
+        "Google Research, Boulder, Colorado, United States"
+      ],
+      "name": "Shaun K. Kane"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把异我中心与自我中心地图、多点触控和按需音频反馈组合成可在普通触屏运行的 MapFlâneur，并以 22 人定性研究给出支持空间心智模型与探索自主性的初步证据，但其模型可靠性、尺度处理和客观效果仍有限。",
+  "originalTitle": "MapFlâneur: Non-Visual Maps for Mental Spatial Modelling and Free Exploration",
+  "pdfUrl": "https://arxiv.org/pdf/2612.32368v1.pdf",
+  "readerTitle": "MapFlâneur：以双视角和分层声音支持非视觉空间探索",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

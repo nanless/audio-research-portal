@@ -1,0 +1,97 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.31840v1",
+  "abstract": "Recent unified models for multi-track music generation and source separation typically assume a fixed, small number of stems or generate each stem sequentially with iterative conditioning updates, introducing additional computational overhead. We propose InterStem, a unified latent diffusion framework that goes beyond predefined stem sets by jointly modeling stems to support total generation, partial generation, and source separation for a variable number of stems. A single weight-shared Diffusion Transformer denoises a variable-size set of stem latents simultaneously, avoiding sequential per-stem iteration. To promote coherence across parallel stems, we introduce an Inter-Stem Transformer (IST) layer, which enables explicit information exchange across stems during denoising. Across diverse multi-track datasets, InterStem achieves superior or competitive performance with fewer parameters and lower inference compute than existing unified baselines.",
+  "abstractSha256": "48cb2430cd809f6420c2ac0277527d5ff9b32d781164e0fe44a56f0064078557",
+  "arxivId": "2612.31840",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.31840v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-generation",
+          "label": "音乐生成"
+        },
+        {
+          "facet": "task",
+          "id": "task.music-separation",
+          "label": "音乐源分离"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "扩散模型",
+      "primaryMethodId": "method.diffusion",
+      "primaryTask": "音乐生成",
+      "primaryTaskId": "task.music-generation",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yunkee Chae"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Christoph Boeddeker"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yoshiki Masuyama"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Julius Richter"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Gordon Wichern"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Jonathan Le Roux"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "InterStem 用共享权重的 DiT 与带 SRoPE 的 IST 在一次潜空间扩散采样中联合处理可变数量分轨，以较少参数和计算取得生成、补全与分离的竞争力，但受 16 kHz 单声道、10.24 s 片段、多轨监督和自动指标限制。",
+  "originalTitle": "InterStem: Joint Variable-Stem Modeling for Simultaneous Music Generation and Separation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.31840v1.pdf",
+  "readerTitle": "InterStem：可变分轨数音乐生成与分离的联合建模",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

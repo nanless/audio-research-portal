@@ -1,0 +1,57 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.32131v1",
+  "abstract": "Predictive accounts of music cognition have largely focused on how recipients respond to surprise and uncertainty, leaving comparatively unexplored how signal producers organize information to shape predictive processing. Applying a generalized Bayesian observer to 898 movements of Western tonal music, I examined how composers coordinated dynamics and melody with two geometric features of inferred tonal states: displacement between adjacent posterior distributions over 24 candidate keys and their summed concentration, a measure of tonal clarity. Dynamic discontinuities (abrupt shifts in notated loudness) preferentially coincided with peaks in tonal-state displacement. Both increases and decreases in loudness became more likely at larger displacement peaks and were more frequent at key changes identified by expert annotators. In melody, motivic sequences (melodic patterns restated at successive pitch levels) preferentially occurred under tonal ambiguity. Across diverse observer settings and in analyses with movement fixed effects, joint models consistently linked dynamic discontinuities primarily to high displacement and motivic sequences primarily to low posterior concentration. These findings suggest two principles of cross-dimensional signal organization: dynamic discontinuity to mobilize attention in preparation for evidence of a new key, and melodic regularity to recruit short-term memory and sustain predictability without resolving tonal ambiguity. Together, these results illustrate how corpus analysis can shed light on the possible cognitive functions of compositional choices.",
+  "abstractSha256": "1d987e78e7a2bb4e0d72d8efa15d834c83c44a03155e7c1ef853f9a94ea8632e",
+  "arxivId": "2612.32131",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.32131v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-understanding",
+          "label": "音乐分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "scientific_topic",
+          "id": "scientific_topic.auditory-cognition",
+          "label": "听觉与音乐认知"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "统计分析",
+      "primaryMethodId": "method.statistical-analysis",
+      "primaryTask": "音乐分析",
+      "primaryTaskId": "task.music-understanding",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Chen-Gia Tsai"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在符号乐谱语料中，力度突变主要对应调性后验分布的大位移峰值，动机模进主要出现在后验集中度较低的调性模糊区域，但证据来自观察性统计关联而非听觉或因果实验。",
+  "originalTitle": "Abrupt Shifts in Loudness Highlight Key Changes, and Motivic Sequences Sustain Predictability Under Tonal Ambiguity",
+  "pdfUrl": "https://arxiv.org/pdf/2612.32131v1.pdf",
+  "readerTitle": "响度突变与动机模进如何对应调性状态的不同几何特征",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

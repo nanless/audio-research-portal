@@ -1,0 +1,106 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.19105v1",
+  "abstract": "Omni models possess diverse perceptual capabilities, yet whether they can jointly use the evidence required by a question and distinguish it from cross-modal distractions remains insufficiently understood. To assess this ability, we introduce OEABench, a fine-grained evidence attribution benchmark comprising 5,154 questions across ten directed tasks involving visual content, speech semantics, non-speech sounds, and paralinguistic attributes. Guided by Minimal Sufficient Evidence Sets, we use controlled audiovisual composition to construct questions requiring associations between cue and answer evidence from different modalities, enabling targeted assessment of joint understanding across evidence combinations. Option provenance annotations distinguish segment-association errors, intra-modal hallucinations, and cross-modal hallucinations, extending error analysis beyond answer correctness to the content models confuse. We evaluate 17 open-weight and proprietary omni models and conduct evidence deletion and counterfactual text interventions to examine responses to missing evidence and misleading information. OEABench provides a systematic framework for assessing joint understanding and evidence attribution, revealing specific capability gaps obscured by aggregate audiovisual performance.",
+  "abstractSha256": "d32d35078ad17150b073b090a58ff35b0e031c05606cebf6e9643a6e890612c7",
+  "arxivId": "2612.19105",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.19105v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.omni-multimodal",
+          "label": "全模态模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "音视频问答",
+      "primaryTaskId": "task.av-question-answering",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Meituan",
+        "Zhejiang University"
+      ],
+      "name": "Wenxu Jia"
+    },
+    {
+      "affiliations": [
+        "Meituan",
+        "Zhejiang University"
+      ],
+      "name": "Zihan Zhang"
+    },
+    {
+      "affiliations": [
+        "Meituan",
+        "Zhejiang University"
+      ],
+      "name": "Yongbo He"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Yihang Zhang"
+    },
+    {
+      "affiliations": [
+        "Meituan"
+      ],
+      "name": "Linjun Li"
+    },
+    {
+      "affiliations": [
+        "Meituan"
+      ],
+      "name": "Wenshi Chen"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Tao Jin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "OEABench 用最小充分证据集和十种有向任务检验全模态模型能否按题目联合使用视觉、语音语义、非语音声音与副语言证据，结果显示总体宏平均领先的模型仍在方向反转、缺失证据与冲突文本下暴露明显依赖与干扰代价。",
+  "originalTitle": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.19105v1.pdf",
+  "readerTitle": "多模态模型能否真正联合使用所需证据",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

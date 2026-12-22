@@ -1,0 +1,62 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.32027v1",
+  "abstract": "We describe a production model that predicts how listeners perceive a voice -- confident, deep, monotone, nasal, non-native, and so on -- from a short recording. It is trained on 7.2 million tag selections by 425,000 users of a voice-training application on 648,000 recordings in six languages, two to three orders of magnitude more ratings than prior crowd-rated voice-trait datasets. We report four results. First, split-half rater agreement is not the ceiling for such a model: a head trained on one half of the raters predicts the other half 1.32x better than the first half does, and against the attenuation-corrected ceiling the deployed model reaches 0.85 of the achievable correlation on the twelve most reliable tags. Second, a head on frozen WavLM-Large and Whisper-large-v3 features is sufficient: fine-tuning WavLM, attentive pooling, reliability-aware losses, per-language normalisation, auxiliary speaker attributes and per-rater modelling each change Spearman correlation by a few thousandths or hurt. The one change that helps is self-distillation -- shrinking each recording's crowd shares toward the model's own prediction -- which gives +0.007 (95% CI [+0.006,+0.008]). Third, the predictions transfer to public speech: on Common Voice and the Edinburgh International Accents corpus the non_native score separates second-language from native English (AUC 0.89 per clip, 0.82 per speaker) and places Indian, Singaporean and Filipino English with the second-language group; on VoxCeleb2 trait tags are stable within a speaker while situational tags are not, and a tag's stability correlates with the reliability of its labels. Fourth, the distilled model transfers better than the undistilled one on every accent and speech-rate metric, so its gain is not a fit to our raters. The dataset and code are not released.",
+  "abstractSha256": "32b85b899aedd80b483ba824d0b42418c0c2af0bd0184a7cb3944a518cd02e78",
+  "arxivId": "2612.32027",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.32027v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 7.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-attributes",
+          "label": "语音属性识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.comparison",
+          "label": "模型比较"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "语音属性识别",
+      "primaryTaskId": "task.speech-attributes",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Mikalai Karaliou"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "这篇论文表明，在 7,210,736 次众包听感选择上，冻结 WavLM-Large 与 Whisper-large-v3 特征加轻量预测头已接近标签可靠性上限，唯一稳定增益来自一轮自蒸馏，但跨语言差距、外圈口音语义、未公开数据代码与有限外部真值限制了外推和复现。",
+  "originalTitle": "Predicting Perceived Voice Attributes from 8.5 Million Crowd Ratings: Label Reliability, What Limits the Model, and Transfer to Public Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2612.32027v1.pdf",
+  "readerTitle": "众包听感标签的可靠性上限、冻结特征预测与自蒸馏迁移",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

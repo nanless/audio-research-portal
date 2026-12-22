@@ -1,0 +1,110 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.32271v1",
+  "abstract": "Continuous diffusion language models such as Embedded Language Flows (ELF) incur high inference cost by repeatedly processing the full sequence with a bidirectional Transformer. Since discrete tokens emerge only at the end of sampling, no observable signal indicates which computation can be reused. We find that first-step conditioning representations remain reusable in summarization, whereas generated positions stabilize at markedly different steps. We therefore propose Lock Settled Tokens (LST), a training-free method that decouples continuous state evolution from Transformer recomputation. LST reuses first-step conditioning representations, locks generated positions once their predictions stabilize, and packs remaining active positions; locked states bypass the Transformer yet keep evolving under the sampler. Across three ELF scales, LST raises OpenWebText throughput by 1.27x-1.39x while lowering perplexity. On XSum, LST with sequence slicing reaches 5.26x the throughput of full recomputation and improves ROUGE-L from 27.59 to 28.12. LST also complements reduced-step sampling and accelerates speech-conditioned generation by 7.48x-11.03x.",
+  "abstractSha256": "203d2f8cb9332fc6cb845ce892d96b46212b12456d23d945dd5bb0941dbf44ae",
+  "arxivId": "2612.32271",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.32271v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "动态计算与早退",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.dynamic-computation",
+          "label": "动态计算与早退"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-translation",
+          "label": "语音翻译"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "动态计算与早退",
+      "primaryMethodId": "method.dynamic-computation",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "cbc73274c47fbd5c437b03f452ad95d0291094f5a9ad2c3685220ebf41c4afcf",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Laboratory of Digitizing Software for Frontier Equipment, National University of Defense Technology, Changsha 410073, China",
+        "National Key Laboratory of Parallel and Distributed Computing, College of Computer Science and Technology, National University of Defense Technology, Changsha 410073, China"
+      ],
+      "name": "Ya Zhang"
+    },
+    {
+      "affiliations": [
+        "Laboratory of Digitizing Software for Frontier Equipment, National University of Defense Technology, Changsha 410073, China",
+        "National Key Laboratory of Parallel and Distributed Computing, College of Computer Science and Technology, National University of Defense Technology, Changsha 410073, China"
+      ],
+      "name": "Yonggang Che"
+    },
+    {
+      "affiliations": [
+        "Laboratory of Digitizing Software for Frontier Equipment, National University of Defense Technology, Changsha 410073, China",
+        "National Key Laboratory of Parallel and Distributed Computing, College of Computer Science and Technology, National University of Defense Technology, Changsha 410073, China"
+      ],
+      "name": "Tong Lei"
+    },
+    {
+      "affiliations": [
+        "Laboratory of Digitizing Software for Frontier Equipment, National University of Defense Technology, Changsha 410073, China",
+        "National Key Laboratory of Parallel and Distributed Computing, College of Computer Science and Technology, National University of Defense Technology, Changsha 410073, China"
+      ],
+      "name": "Yao Chen"
+    },
+    {
+      "affiliations": [
+        "Laboratory of Digitizing Software for Frontier Equipment, National University of Defense Technology, Changsha 410073, China",
+        "National Key Laboratory of Parallel and Distributed Computing, College of Computer Science and Technology, National University of Defense Technology, Changsha 410073, China"
+      ],
+      "name": "Chuanfu Xu"
+    },
+    {
+      "affiliations": [
+        "Laboratory of Digitizing Software for Frontier Equipment, National University of Defense Technology, Changsha 410073, China",
+        "National Key Laboratory of Parallel and Distributed Computing, College of Computer Science and Technology, National University of Defense Technology, Changsha 410073, China"
+      ],
+      "name": "Haozhong Qiu"
+    },
+    {
+      "affiliations": [
+        "Laboratory of Digitizing Software for Frontier Equipment, National University of Defense Technology, Changsha 410073, China",
+        "National Key Laboratory of Parallel and Distributed Computing, College of Computer Science and Technology, National University of Defense Technology, Changsha 410073, China"
+      ],
+      "name": "Yusong Tan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "连续扩散语言模型可在每个位置预测稳定后停止 Transformer 重算、同时让状态继续按采样器演化，从而在文本与语音条件任务中提高吞吐，但需以阈值校准、锁定策略和部分语音翻译质量为代价。",
+  "originalTitle": "Lock Settled Tokens: Accelerating Continuous Diffusion Language Models by Decoupling State Evolution from Recomputation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.32271v1.pdf",
+  "readerTitle": "锁定已稳定位置：连续扩散语言模型如何分离状态推进与重算",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
