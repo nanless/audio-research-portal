@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.34401v1",
+  "abstract": "Commercial voice services in Uzbek need speech synthesis that is intelligible, fast enough for telephony, free of non-commercial licence restrictions, and ready for the Latin alphabet adopted in 2026, which replaces the digraphs o', g', sh and ch by ö, ğ, ş and ç. We train VITS from scratch on a proprietary single-speaker corpus of 25.67 h whose text was read without punctuation and whose audio is segmented at pauses, using the new letters directly as input units. We formalise the orthographic conversion, the corpus partition by text group, a spoken-form normaliser whose rewrite cascade and pause function produce phrases that match the segmentation of the training data, and a serving model in which deterministic synthesis enables phrase caching. Evaluated with an Uzbek speech recogniser on 200 held-out sentences, the 600k-step model reaches a character error rate of 0.44% and a word error rate of 3.06%, against 0.46% and 3.10% for the recordings; the paired bootstrap difference in WER is -0.04 [-0.96, +0.92] points. Intelligibility saturates after 400k steps, and deterministic durations lower the WER by 0.52 points (not significant). On an RTX 5090 the first audio chunk is ready after a median of 13.4 ms (real-time factor 0.010); one server process delivers 91-121 s of speech per second. The system is integrated with the FreeSWITCH telephony platform through a two-level cache.",
+  "abstractSha256": "d15a5ecada285f6e0c5eee69893bfc4ac76b7ef8889000cb0c75fd0db45dd0a7",
+  "arxivId": "2612.34401",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.34401v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "生成模型",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.generative",
+          "label": "生成模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.rule-based",
+          "label": "规则与词典方法"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "生成模型",
+      "primaryMethodId": "method.generative",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Ilyos Khujayarov"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Mannon Ochilov"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Malika Abdullaeva"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Muhammadjon Musaev"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在无标点、按停顿切分的单说话者语料上，从零训练 2026 拉丁字母 VITS 并以口语化短语、确定性缓存接入电话系统，可在 200 句测试集上用识别器错误率匹配录音；但结论仍受单说话者、代理评测和非真实话务测试限制。",
+  "originalTitle": "Low-Latency Uzbek Speech Synthesis in the 2026 Latin Alphabet: VITS Trained on a Punctuation-Free, Pause-Segmented Corpus and Its Deployment for Telephony",
+  "pdfUrl": "https://arxiv.org/pdf/2612.34401v1.pdf",
+  "readerTitle": "无标点停顿分段语料上的乌兹别克语低延迟语音合成与电话部署",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

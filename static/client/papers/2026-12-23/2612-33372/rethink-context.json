@@ -1,0 +1,131 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33372v1",
+  "abstract": "Coding agents create editable animations via iterative code-render-inspect loops, yet sustaining coherent structural, causal, and cross-modal relations over time remains challenging. We introduce FrontierAnimation, the first comprehensive animation generation benchmark tailored to models' empirical weaknesses, unifying 115 event- and fact-grounded 2D and 3D tasks across fourteen domains, four rendering stacks, three specification-first instruction levels, and multimodal inputs. Cross-model filtering yields 1,437 binary criteria partitioning nine diagnostic categories across structural kinematics, causal interaction, and scene presentation. Our evaluation pairs prerequisite-gated rubric judging with anchored visual quality grading, grounding decisions in visual and audio evidence and inspection of code and project state. Across 1,265 deliverables from eleven frontier agents, Claude Opus 5.5 leads with an overall score of 70.1 out of 100, yet passes only 47.3% of the Physical Dynamics criteria, where even the strongest model reaches just 50.2%. Substantial gaps persist across all nine diagnostic categories, showing that these targeted weaknesses pose formidable challenges to code-driven video generation. Human evaluation confirms reliable model comparison, with rubric and overall scores exactly reproducing the human model ranking.",
+  "abstractSha256": "ec3f61657eaaf080d94c0284afbf60771159275df11821d2f68d622e54db90b6",
+  "arxivId": "2612.33372",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33372v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "视频生成",
+    "rankBucket": "前50%",
+    "score": 6.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-generation",
+          "label": "视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "视频生成",
+      "primaryTaskId": "task.video-generation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "CUHK MMLab",
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Qihang Peng"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group",
+        "Beijing University of Posts and Telecommunications"
+      ],
+      "name": "Jiawen Qian"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Chunjiang Ge"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Yuchong Sun"
+    },
+    {
+      "affiliations": [
+        "University of Hong Kong"
+      ],
+      "name": "Chenye Yang"
+    },
+    {
+      "affiliations": [
+        "CUHK MMLab"
+      ],
+      "name": "Dian Zheng"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group",
+        "University of Hong Kong"
+      ],
+      "name": "Xuhong Huang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Hang Zhang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Shuai Bai"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Que Shen"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Dayiheng Liu"
+    },
+    {
+      "affiliations": [
+        "CUHK MMLab"
+      ],
+      "name": "Hongsheng Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该基准以事件和事实约束的任务、三层前置门控规则及视觉、音频、工程证据，揭示编程智能体画面精致却常失守运动、因果与跨模态关系，且词元、成本与自检次数不能保证质量。",
+  "originalTitle": "FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33372v1.pdf",
+  "readerTitle": "FrontierAnimation 如何检验编程智能体的复杂 2D 与 3D 动画能力",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

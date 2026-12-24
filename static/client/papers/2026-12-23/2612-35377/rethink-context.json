@@ -1,0 +1,130 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.35377v1",
+  "abstract": "Audio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral assessments, and language proficiency tests. Prior work in natural language processing has primarily focused on how LMs respond to socially-driven textual variation. With the growing use of LMs that natively process audio, similar robustness and fairness issues arise for speech variation. In our work, we examine how accent variation in English inputs affects audio LMs' assessments of speakers. We evaluate six audio LMs on speech across five accent groups: American, British, Chinese, Indian, and Nigerian English. We find that several LMs assign lower speech delivery scores to Chinese- and Nigerian-accented speakers, regardless of content quality. At the individual level, delivery scores correlate negatively with acoustic distance from American English across three widely-used models (Spearman ρ= -0.35 to -0.66, all p < .05), suggesting that English speech is scored against an implicit American acoustic norm. Even though models are able to transcribe the speech in our studies, their assessment and perceptions of speakers may result in allocational harm. We release our code and corpus to support future analyses of bias in audio LMs.",
+  "abstractSha256": "c703fc2e87269beb67a02864f5cc55ebe40ae3096c06c58e04e6a3568c6bd8c9",
+  "arxivId": "2612.35377",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.35377v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-attributes",
+          "label": "语音属性识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.fairness",
+          "label": "公平性"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.audio-language",
+          "label": "音频大模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "语音属性识别",
+      "primaryTaskId": "task.speech-attributes",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Washington"
+      ],
+      "name": "Aruna Srivastava"
+    },
+    {
+      "affiliations": [
+        "University of Washington"
+      ],
+      "name": "Orevaoghene Ahia"
+    },
+    {
+      "affiliations": [
+        "University of Washington",
+        "UW-Madison"
+      ],
+      "name": "Li Lucy"
+    },
+    {
+      "affiliations": [
+        "University of Toronto"
+      ],
+      "name": "Ashley Christendat"
+    },
+    {
+      "affiliations": [
+        "University of Washington"
+      ],
+      "name": "Sameep Chattopadhyay"
+    },
+    {
+      "affiliations": [
+        "University of Toronto"
+      ],
+      "name": "Farhan Samir"
+    },
+    {
+      "affiliations": [
+        "CISPA Helmholtz Center"
+      ],
+      "name": "Tejumade Afonja"
+    },
+    {
+      "affiliations": [
+        "LMU Munich",
+        "Munich Center for Machine Learning"
+      ],
+      "name": "Valentin Hofmann"
+    },
+    {
+      "affiliations": [
+        "The Ohio State University"
+      ],
+      "name": "Sachin Kumar"
+    },
+    {
+      "affiliations": [
+        "University of Washington",
+        "Allen Institute for AI"
+      ],
+      "name": "Noah A. Smith"
+    },
+    {
+      "affiliations": [
+        "University of Washington"
+      ],
+      "name": "Yulia Tsvetkov"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文用受控脚本、合成语音和真人录音，在招聘、学术报告与英语测试三类高风险场景中评测六个音频语言模型，发现多个模型会压低偏离美国英语参照的口音群体的语音呈现评分，而词错误率与组内离散不足以解释这一模式；同时，小样本、脚本化输入与提示依赖限制了外推。",
+  "originalTitle": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.35377v1.pdf",
+  "readerTitle": "口音差异的代价：音频语言模型中的口音偏差",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

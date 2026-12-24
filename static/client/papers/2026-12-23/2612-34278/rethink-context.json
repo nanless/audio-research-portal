@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.34278v1",
+  "abstract": "Recent progress in text-to-music generation has enabled high-quality audio synthesis from natural language prompts. However, such models are at risk of unintended replication, raising concerns regarding originality and intellectual property. While training-time mitigation strategies can address this issue, they typically require retraining or curated datasets, limiting their practicality for large-scale systems. Inference-time methods provide a lightweight alternative but often involve a trade-off between fidelity and memorization risk. This work introduces repulsive guidance (RG), a systematic inference-time mitigation strategy that reduces memorization without disrupting the intended conditional guidance from the text prompt. RG operates by enforcing divergence between dual diffusion trajectories through a repulsive term applied only during early denoising steps, without reversing the conditional guidance from the prompt. Experiments on MusicBench with the Tango model demonstrate that RG offers a complementary mitigation strategy, providing new insights into balancing fidelity and memorization risk.",
+  "abstractSha256": "ce31648cdb948142e881930a2cfe15ed4c2fa220315dd10fe9b28ef71c091039",
+  "arxivId": "2612.34278",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.34278v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "音乐生成",
+    "rankBucket": "后50%",
+    "score": 5.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-generation",
+          "label": "音乐生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.subjective-evaluation",
+          "label": "主观评测"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.offline-inference",
+          "label": "离线推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "扩散模型",
+      "primaryMethodId": "method.diffusion",
+      "primaryTask": "音乐生成",
+      "primaryTaskId": "task.music-generation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "AI Graduate School, Gwangju Institute of Science and Technology, Gwangju 61005, Republic of Korea"
+      ],
+      "name": "Taehyeon Kim"
+    },
+    {
+      "affiliations": [
+        "AI Graduate School, Gwangju Institute of Science and Technology, Gwangju 61005, Republic of Korea"
+      ],
+      "name": "Hangyeol Lee"
+    },
+    {
+      "affiliations": [
+        "AI Graduate School, Gwangju Institute of Science and Technology, Gwangju 61005, Republic of Korea"
+      ],
+      "name": "Chang Wook Ahn"
+    },
+    {
+      "affiliations": [
+        "Convergence of AI, Chonnam National University, Gwangju 61186, Republic of Korea"
+      ],
+      "name": "Man-Je Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在 Tango 的 MusicBench 实验中，推理期双轨迹排斥引导通过早期推离与累计风险选样降低训练音频相似度，大体保留保真度，但带来约 1.78 倍整批耗时，且相似度收益幅度有限。",
+  "originalTitle": "Repulsive Guidance for Memorization Mitigation in Text-to-Music Diffusion Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.34278v1.pdf",
+  "readerTitle": "排斥引导如何缓解文本到音乐扩散模型的记忆化",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

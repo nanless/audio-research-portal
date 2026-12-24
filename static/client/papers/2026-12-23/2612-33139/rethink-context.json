@@ -1,0 +1,97 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33139v1",
+  "abstract": "Understanding human emotions requires leveraging historical context and continuously updating emotional interpretations as new observations arrive. However, existing multimodal emotion benchmarks predominantly focus on short video clips and typically adopt offline settings, where complete video segments are available before inference. These settings do not adequately assess models' ability to leverage historical context and track emotional changes as multimodal information progressively unfolds. To address these gaps, we introduce: (1) StreamEmo dataset, the largest multimodal streaming emotion understanding dataset to date, built upon six existing datasets and comprising 131,830 question-answer pairs; (2) StreamEmo benchmark, which encompasses five task categories (emotion recognition, emotion transition, emotion trajectory, cause explanation, and future response prediction), extending emotion evaluation from the recognition of local emotional states to continuous understanding, dynamic tracking, and anticipation of subsequent developments in streaming scenarios; (3) MSEmo, a multimodal streaming emotion understanding model comprising two core modules: AU-ViT, which compresses visual inputs using temporal information from facial action units; and the Speaker-State Memory Adapter (SSMA), which models speaker states and retrieves historical information to support streaming emotion understanding and prediction. Experiments show that streaming emotion understanding remains challenging for existing models, while MSEmo achieves state-of-the-art overall performance on StreamEmo.",
+  "abstractSha256": "867a3921f0008465667481bd16af56051abaff77e0a5828d3400bf6dad9f39da",
+  "arxivId": "2612.33139",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33139v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-understanding",
+          "label": "音视频理解"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "音视频理解",
+      "primaryTaskId": "task.av-understanding",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Haoteng Gu"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Zhaoyan Pan"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Xiangdong Li"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Wenbo Hu"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Luanbo Wan"
+    },
+    {
+      "affiliations": [
+        "Zhejiang University"
+      ],
+      "name": "Wei Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "StreamEmo 把五项情感任务放到逐段截止的观察前缀上，MSEmo 用动作单元视觉压缩与说话人状态记忆检索历史；其总体分数小幅领先，但任务 4 和部分子指标并非最高，且时延收益、评判器依赖与复现资源仍有限定。",
+  "originalTitle": "StreamEmo: A Benchmark for Multimodal Streaming Emotion Understanding",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33139v1.pdf",
+  "readerTitle": "StreamEmo 与 MSEmo：在观察截止点上评测流式多模态情感理解",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

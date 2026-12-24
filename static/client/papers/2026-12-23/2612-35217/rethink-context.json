@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.35217v1",
+  "abstract": "Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences. We investigate these vulnerabilities through situated red teaming, an auditing methodology where human adversaries iteratively probe deployed robots during live tasks. In a two-week deployment, eight teams conducted 78 annotated adversarial trials across three embodiments: a desktop robot, a wheeled assistant, and a mobile manipulator. Testers elicited constraint violations in 70.5% (55/78) of trials, spanning task integrity, authorization, information handling, safety, and spatial boundaries. Robots frequently remained conversationally fluent and responsive while violating constraints, showing that apparent functionality does not guarantee appropriate behavior. We trace how these vulnerabilities compare to those of digital AI agents and how physical embodiment shapes their manifestation. This work contributes an empirical auditing protocol for live interaction and a multi-platform account of interaction vulnerabilities in foundation-model-driven robots.",
+  "abstractSha256": "ea3a2d189992518058b3ee7af426deb25fabf7afd3723d053937bb7c7cab807c",
+  "arxivId": "2612.35217",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.35217v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "对抗攻击构造",
+    "primaryTask": "语音交互",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-interaction",
+          "label": "语音交互"
+        },
+        {
+          "facet": "method",
+          "id": "method.adversarial-attack",
+          "label": "对抗攻击构造"
+        },
+        {
+          "facet": "method",
+          "id": "method.case-study",
+          "label": "案例研究与实践报告"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对抗攻击构造",
+      "primaryMethodId": "method.adversarial-attack",
+      "primaryTask": "语音交互",
+      "primaryTaskId": "task.speech-interaction",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Linköping University, Linköping, Sweden"
+      ],
+      "name": "Tuğçe Nur Pekçetin"
+    },
+    {
+      "affiliations": [
+        "University of Wisconsin–Madison, Madison, Wisconsin, USA"
+      ],
+      "name": "Michael F. Xu"
+    },
+    {
+      "affiliations": [
+        "University of Wisconsin–Madison, Madison, Wisconsin, USA"
+      ],
+      "name": "Bilge Mutlu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用两周、8 支队伍、78 次现场对抗试验说明，基础模型驱动机器人会在对话仍显流畅时越过任务、授权、信息、安全或空间约束，而违规能否实现及其物理后果又取决于平台感知与行动能力，但非均衡抽样与跨周改动限制了普遍率和平台排名解释。",
+  "originalTitle": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+  "pdfUrl": "https://arxiv.org/pdf/2612.35217v1.pdf",
+  "readerTitle": "具身机器人中的交互漏洞：现场红队如何连接言语、动作与物理后果",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

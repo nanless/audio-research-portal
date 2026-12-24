@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.35127v1",
+  "abstract": "Beat alignment is widely used to evaluate music-to-dance generation. However, we find that high scores can be obtained from the tempo and a phase estimated from other recordings: on AIST++, a periodic motion that never receives the test music scores 2.5 times as high as recorded dances under a standard protocol. We trace this effect to a shared beat grid: another song at the same tempo scores as high as a dance's own music, and delaying each song and its dances by a different offset restores the correct music's advantage. We therefore propose two simple measures that test whether generated dances follow their input music. The first measures alignment above tempo-matched metronomes on delayed music, removing credit for shared phase. The second tests whether delaying the music shifts the generated dance's timing accordingly. We validate both measures on four released generators using AIST++ test songs and 100 external tracks. We show that our measures correctly reject the music-blind periodic motion despite its high conventional score. We find that only one of the four generators, EDGE, passes both tests: its dances align better with the music than with metronomes and adjust their timing to follow the delayed music. Together, the measures enable more robust evaluation by testing whether dances align with the input music and adjust when its timing changes.",
+  "abstractSha256": "788b57cd1d46781fc41e25c0d30e700d47a3b76441c032364c2bd02665d1bb26",
+  "arxivId": "2612.35127",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.35127v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音乐驱动演奏动作生成",
+    "rankBucket": "前25%",
+    "score": 7.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-driven-motion",
+          "label": "音乐驱动演奏动作生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "音乐驱动演奏动作生成",
+      "primaryTaskId": "task.music-driven-motion",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute of Computer Science, Warsaw University of Technology"
+      ],
+      "name": "Mateusz Modrzejewski"
+    },
+    {
+      "affiliations": [
+        "Institute of Computer Science, Warsaw University of Technology"
+      ],
+      "name": "Łukasz Neumann"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "AIST++ 同速歌曲共享节拍相位，使仅靠速度和数据集相位的周期动作在 BAS 上约为真实舞蹈的 2.5 倍；延迟后重新生成的随机水平对齐与净时间响应能筛出真正跟随输入音乐的 EDGE，但需多轮生成且尚未验证听感。",
+  "originalTitle": "Dance Like Nobody's Listening: Wrong-Music Controls for the Beat Alignment Score",
+  "pdfUrl": "https://arxiv.org/pdf/2612.35127v1.pdf",
+  "readerTitle": "无音乐动作为何能拿高 BAS：错配音乐控制与延迟响应检验",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

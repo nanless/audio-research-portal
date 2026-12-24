@@ -1,0 +1,121 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.32933v1",
+  "abstract": "Reinforcement learning for text-to-music generation requires rewards that reflect both alignment with the input text and perceptual quality. We introduce DuetJudge, an on-policy reward model that learns to directly compare two instrumental pieces conditioned on the same caption, without assigning independent scalar scores to each. Given a caption and two music clips, DuetJudge predicts A, B, or Tie. It prioritizes caption alignment and uses perceptual quality to distinguish similarly aligned candidates. DuetJudge achieves 71% agreement with human preferences on our test set, outperforming all evaluated score-based baselines. To use DuetJudge as a reward model in text-to-music RL, we (i) design a reward score based on aggregated pairwise preference probabilities, and (ii) introduce classifier-free guidance (CFG)-aware policy optimization for text-to-music models trained with CFG. We test DuetJudge using multiple in-distribution and out-of-distribution text-to-music models, and find systematic improvements in both automatic metrics and human ratings. Ablation studies further favor direct pairwise rewards over a Bradley-Terry scalar baseline under the same training settings. These results confirm the effectiveness of our proposed DuetJudge, our data curation and augmentation methods, our reward model training recipes and our text-to-music RL training recipes.",
+  "abstractSha256": "e8aa0f43ca2f484b49d6e24c65902054df11c60cbeae609cd950f059cfa0619e",
+  "arxivId": "2612.32933",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.32933v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "强化学习",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-generation",
+          "label": "音乐生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.preference-optimization",
+          "label": "偏好优化"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "强化学习",
+      "primaryMethodId": "method.reinforcement",
+      "primaryTask": "音乐生成",
+      "primaryTaskId": "task.music-generation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Texas at Austin"
+      ],
+      "name": "Zhisheng Zheng"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Zhifeng Kong"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Sang-gil Lee"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Mingbo Ma"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Jaehyeon Kim"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Arushi Goel"
+    },
+    {
+      "affiliations": [
+        "University of Texas at Austin"
+      ],
+      "name": "David Harwath"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Mohammad Shoeybi"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Bryan Catanzaro"
+    },
+    {
+      "affiliations": [
+        "NVIDIA"
+      ],
+      "name": "Wei Ping"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "DuetJudge 以同一文本描述下的两两比较学习“对齐优先、质量其次” 的 A、B、平局判定，再把三分类概率聚合成组内相对奖励，借无分类器引导感知的序列策略优化改善多尺度音乐生成；收益限于 10 秒器乐与已测生成器，两两评审本身也不等于绝对质量或防奖励失真保证。",
+  "originalTitle": "Reinforcement Learning for Music Generation with Pairwise Reward Modeling",
+  "pdfUrl": "https://arxiv.org/pdf/2612.32933v1.pdf",
+  "readerTitle": "同题成对判定如何把文本对齐与音质送入音乐生成强化学习",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,103 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33695v1",
+  "abstract": "Encoder-free omnimodal models use a shared model for audio-visual representation learning and language processing. This end-to-end design adapts perceptual features to downstream tasks without coordinating separate modality networks. However, long sequences of raw audio and visual tokens make inference costly. Pruning could reduce this cost, but existing methods expect pre-encoded features and a clear encoder boundary; encoder-free models provide neither. We find that effective pruning must jointly consider modality ordering, which controls causal information flow, and depth-dependent token allocation, which follows changing token roles. These findings yield a training-free strategy that improves the accuracy-compute trade-off, retaining near-dense accuracy at roughly half the compute cost. They also allow for more effective adaptations of existing pruning methods to encoder-free models.",
+  "abstractSha256": "5a1df004c139b78f67b9877a88de9db0630f6d9e2a4bcb527a77189601f6714b",
+  "arxivId": "2612.33695",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33695v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型剪枝",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.pruning",
+          "label": "模型剪枝"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.multimodal",
+          "label": "多模态模型"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.interpretability",
+          "label": "可解释性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型剪枝",
+      "primaryMethodId": "method.pruning",
+      "primaryTask": "音视频问答",
+      "primaryTaskId": "task.av-question-answering",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "LTCI, Télécom Paris, Institut Polytechnique de Paris, France"
+      ],
+      "name": "Hugo Malard"
+    },
+    {
+      "affiliations": [
+        "LTCI, Télécom Paris, Institut Polytechnique de Paris, France"
+      ],
+      "name": "Michel Olvera"
+    },
+    {
+      "affiliations": [
+        "Adobe Research, USA"
+      ],
+      "name": "Prem Seetharaman"
+    },
+    {
+      "affiliations": [
+        "NVIDIA, France"
+      ],
+      "name": "Slim Essid"
+    },
+    {
+      "affiliations": [
+        "LTCI, Télécom Paris, Institut Polytechnique de Paris, France"
+      ],
+      "name": "Gaël Richard"
+    },
+    {
+      "affiliations": [
+        "New York University, USA"
+      ],
+      "name": "Juan Pablo Bello"
+    },
+    {
+      "affiliations": [
+        "Inria at Université Grenoble Alpes, CNRS, LJK, France"
+      ],
+      "name": "Stéphane Lathuilière"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用模态顺序干预、逐层表示相似度和注意力敲除定位编码、混合、读取三个深度区间，并据此构造无训练剪枝策略，在多项视听基准上以约一半预填充算力保留接近稠密模型的准确率。",
+  "originalTitle": "Encode, Mix, then Read: An Adapted Token-Pruning Strategy for Encoder-Free Omnimodal LLMs",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33695v1.pdf",
+  "readerTitle": "无编码器全模态模型如何按信息流剪枝视听词元",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

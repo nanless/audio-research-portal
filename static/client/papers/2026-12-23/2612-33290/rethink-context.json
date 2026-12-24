@@ -1,0 +1,97 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33290v1",
+  "abstract": "Adolescent depression is a major public-health concern, yet timely screening remains difficult to provide at scale. In China, school-based studies have reported substantial rates of depressive symptoms, making accessible assessment particularly important. Speech-based screening offers an opportunity to examine both what adolescents say and how they say it. We investigate whether combining Mental-Perceiver with Qwen improves adolescent depression screening. Using the depression subset of MMPsy, we evaluate Mental-Perceiver ensembles at the participant level, compare their predictions with few-shot and fine-tuned versions of Qwen, and combine the two using a small score-level classifier. On 425 held-out participants, the audio-text Mental-Perceiver model obtains average precision (AP) of .57, a fine-tuned LLM obtains .63, and their fusion reaches .69. Paired tests previously reported for this configuration found AP improvements over both components. Fixed-recall analysis further shows that acoustic evidence is most useful at particular operating points. These results support combining complementary predictions for questionnaire-based screening, rather than treating either model as a clinical diagnostic system.",
+  "abstractSha256": "1b1f829dcde9d4c7c880bf9492aa56b3419d7fa6212013abd2eec06c2ffb8785",
+  "arxivId": "2612.33290",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33290v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "模型融合",
+    "primaryTask": "会话抑郁风险筛查",
+    "rankBucket": "后50%",
+    "score": 5.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.conversational-depression-screening",
+          "label": "会话抑郁风险筛查"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-combination",
+          "label": "模型融合"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.llm",
+          "label": "大语言模型"
+        },
+        {
+          "facet": "application",
+          "id": "application.mental-health",
+          "label": "精神健康筛查"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型融合",
+      "primaryMethodId": "method.model-combination",
+      "primaryTask": "会话抑郁风险筛查",
+      "primaryTaskId": "task.conversational-depression-screening",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Guangdong Shuye Intelligent Technology Co., Ltd."
+      ],
+      "name": "Yuan Zhou"
+    },
+    {
+      "affiliations": [
+        "University of Toronto"
+      ],
+      "name": "Changsong Liu"
+    },
+    {
+      "affiliations": [
+        "International Department, Affiliated High School of South China Normal University"
+      ],
+      "name": "Jinhan Zou"
+    },
+    {
+      "affiliations": [
+        "Guangdong Shuye Intelligent Technology Co., Ltd."
+      ],
+      "name": "Minggui Huang"
+    },
+    {
+      "affiliations": [
+        "Guangdong University of Technology"
+      ],
+      "name": "Jinghui Qin"
+    },
+    {
+      "affiliations": [
+        "Ningbo Institute of Digital Twin, Eastern Institute of Technology, Ningbo, China"
+      ],
+      "name": "Rumin Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文在 425 名留出参与者上表明，融合音频与文本 Mental-Perceiver 和仅读转录的 Qwen 监督微调严重程度分，可把平均精确率从两个分量的 0.57 和 0.63 提到 0.69，但最高 AP 是 0.70 的文本分支融合，且收益受召回要求、并列分数、转介代价和外部验证不足限制。",
+  "originalTitle": "Fusing Audio-Text Models with Large Language Models for Multimodal Depression Screening",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33290v1.pdf",
+  "readerTitle": "语音与文本模型融合用于青少年抑郁筛查的参与者级证据",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

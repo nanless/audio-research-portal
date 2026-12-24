@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.34518v1",
+  "abstract": "Human-robot interaction research relies largely on subjective and behavioral measures, which capture cognitive state coarsely and intermittently. Predictive neuroscience offers a complementary perspective through brain encoding models that predict continuous patterns of neural activity from multimodal interaction. We adapt a TRIBE-based multimodal whole-brain encoding model to HRI and evaluate it across two conversational fMRI datasets with 70 participants. Both use the Furhat robot platform but differ in interaction design: one uses pre-scripted utterances, synthetic speech, and minimal robot movement, while the other uses virtual-reality teleoperation with natural speech and spontaneous facial and head movement. We test whether encoding models transfer between human-human (HH) and human-robot (HR) conversation, which multimodal input differences are associated with transfer, and how well models generalize across corpora. Transfer is asymmetric in the corpus with larger HH-HR differences in its multimodal dynamics: HH-trained models transfer to HR better than the reverse. No significant transfer cost is observed in the corpus with smaller HH-HR differences. Partner video differs most between HH and HR input dynamics and shows the strongest participant-level association with transfer cost, though this association is correlational and does not survive correction across input channels. In the brain, the HH-HR condition difference is focal and predominantly visual, whereas applying a robot-trained model to human conversation reduces prediction across all cortical networks. Across datasets, a corpus mismatch costs more than a partner mismatch, while joint training does not reduce prediction accuracy. These findings suggest that transfer between HH and HR conversation may depend on the multimodal dynamics and broader context of the interaction, rather than on partner category alone.",
+  "abstractSha256": "57338d6a358a6e517c1e1448a919d45f1fe86cb3ef95344f1f2b72e097fdff83",
+  "arxivId": "2612.34518",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.34518v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "刺激到脑响应预测",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.brain-response-encoding",
+          "label": "刺激到脑响应预测"
+        },
+        {
+          "facet": "method",
+          "id": "method.transfer",
+          "label": "迁移学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.neural",
+          "label": "脑信号"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "迁移学习",
+      "primaryMethodId": "method.transfer",
+      "primaryTask": "刺激到脑响应预测",
+      "primaryTaskId": "task.brain-response-encoding",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "KTH Royal Institute of Technology, Stockholm, Sweden"
+      ],
+      "name": "Ricardo Santana"
+    },
+    {
+      "affiliations": [
+        "KTH Royal Institute of Technology, Stockholm, Sweden"
+      ],
+      "name": "Ekaterina Torubarova"
+    },
+    {
+      "affiliations": [
+        "Stockholm University, Stockholm, Sweden"
+      ],
+      "name": "Julia Uddén"
+    },
+    {
+      "affiliations": [
+        "KTH Royal Institute of Technology, Stockholm, Sweden"
+      ],
+      "name": "Andre Pereira"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "冻结多模态编码器、时间编码器与按参与者区分的读出组成共享模型，可预测人与人（HH）和人与机器人（HR）对话中的血氧水平依赖（BOLD）响应；在伙伴差异较大的语料中，由机器人训练后在 HH 测试的损失大于由 HH 训练后在 HR 测试，伙伴差异主要落在视觉动态，跨语料差异的代价高于伙伴失配，但合并训练没有证明稳定的输入驱动增益，也缺少实时部署与跨任务外推证据。",
+  "originalTitle": "Can Human-Human and Human-Robot Conversation Share a Brain Encoding Model?",
+  "pdfUrl": "https://arxiv.org/pdf/2612.34518v1.pdf",
+  "readerTitle": "人与人对话和人与机器人对话能否共享同一个全脑编码模型",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

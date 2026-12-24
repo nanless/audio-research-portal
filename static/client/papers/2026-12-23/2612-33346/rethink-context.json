@@ -1,0 +1,87 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33346v1",
+  "abstract": "Depression recognition models are often developed independently across heterogeneous scenarios due to privacy and data-use restrictions, leaving potentially complementary expertise isolated within individual models. We investigate a reciprocal model collaboration setting, where each participant contributes a specialized model and, in return, gains access to collective expertise to enhance its existing capabilities and support additional modalities, without revisiting source data or requiring further source-side training. However, directly merging heterogeneous experts can introduce destructive parameter interference, undermining the mutual benefits of collaboration. To address this challenge, we propose CASA (Conflict-Aware Sharing and Adaptation), a target-oriented framework that balances collective knowledge sharing with individual expertise preservation. CASA regulates the strength and scope of knowledge sharing through factor-specific conflict calibration and selective rank-channel fusion, reuses modality-specific projectors, and adapts the merged model using unlabeled target inputs. Experiments on AVEC 2014, EATD, and D-Vlog show that CASA improves or preserves performance across all 12 native-modality configurations, increasing mean Macro-F1 from 59.75% to 63.19%, while five representative merging baselines degrade average performance. Across 18 modality-expansion configurations, CASA achieves 67.17% mean Macro-F1, approaching that of dedicated supervised models (68.36%) without additional target-side supervision. These results highlight the potential of reciprocal model collaboration to turn isolated expertise into shared capabilities while preserving individual strengths.",
+  "abstractSha256": "df7eca2650102b58a267241810a8572a1d0d791d8e1ecc447add90bb971410aa",
+  "arxivId": "2612.33346",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33346v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型融合",
+    "primaryTask": "会话抑郁风险筛查",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.conversational-depression-screening",
+          "label": "会话抑郁风险筛查"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-combination",
+          "label": "模型融合"
+        },
+        {
+          "facet": "method",
+          "id": "method.test-time-adaptation",
+          "label": "测试时自适应"
+        },
+        {
+          "facet": "application",
+          "id": "application.mental-health",
+          "label": "精神健康筛查"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型融合",
+      "primaryMethodId": "method.model-combination",
+      "primaryTask": "会话抑郁风险筛查",
+      "primaryTaskId": "task.conversational-depression-screening",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "South China University of Technology, Guangzhou, 510641, China",
+        "Pengcheng Laboratory, Shenzhen, 518055, China"
+      ],
+      "name": "Jiuyi Chen"
+    },
+    {
+      "affiliations": [
+        "South China University of Technology, Guangzhou, 510641, China",
+        "Pengcheng Laboratory, Shenzhen, 518055, China"
+      ],
+      "name": "Mingkui Tan"
+    },
+    {
+      "affiliations": [
+        "Pengcheng Laboratory, Shenzhen, 518055, China"
+      ],
+      "name": "Hongyang Yu"
+    },
+    {
+      "affiliations": [
+        "Shenzhen MSU-BIT University, Shenzhen, 518172,China"
+      ],
+      "name": "Runhao Zeng"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "独立训练的文本、文本—语音和视频抑郁识别专家受隐私与源数据不可访问限制时，CASA 通过按低秩适配（LoRA）A/B 因子校准共享强度、只融合低冲突秩通道，并用无标签目标流调整融合系数与 RMSNorm 缩放，把 12 个原生配置的平均 Macro-F1 从 0.5975 提到 0.6319，在 18 个模态扩展配置上以 0.6717 接近有监督参照的 0.6836，但收益依赖共享骨干、冻结投影器与目标侧输入分布。",
+  "originalTitle": "Beyond Isolated Models: Conflict-Aware Knowledge Reuse for Multimodal Depression Recognition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33346v1.pdf",
+  "readerTitle": "多模态抑郁识别中的冲突感知模型复用",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

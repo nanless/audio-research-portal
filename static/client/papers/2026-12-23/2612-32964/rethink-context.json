@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.32964v1",
+  "abstract": "Face-voice association decides whether a face image and a voice recording belong to the same person. We study this task with 70 English training identities and a test language, Bangla, that is never heard in training. Our system keeps 28 pretrained face and voice encoders frozen and learns only linear two-tower maps on top of them. Encoders that retain attributes shared by faces and voices outperform identity encoders, and the number of distinct training identities is the main source of gain from external data. On the Face-voice Association across LAnguages and Gender (FLAG) 2027 benchmark, the system reaches a mean equal error rate of 19.69%, compared with 35.32% for the official baseline.",
+  "abstractSha256": "40b3174267f5b522285ba866bb56193f18972948edd99ecad9c72df26f9afb3f",
+  "arxivId": "2612.32964",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.32964v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "参数高效微调",
+    "primaryTask": "人脸与声音身份关联",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.face-voice-association",
+          "label": "人脸与声音身份关联"
+        },
+        {
+          "facet": "method",
+          "id": "method.peft",
+          "label": "参数高效微调"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-ensemble",
+          "label": "模型集成"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.cross-lingual",
+          "label": "跨语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "参数高效微调",
+      "primaryMethodId": "method.peft",
+      "primaryTask": "人脸与声音身份关联",
+      "primaryTaskId": "task.face-voice-association",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Kapardi Mallampalli"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Vardhini Padmanabhan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Raghu Sesha Iyengar"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在 70 个英语身份上冻结 28 个编码器并只训练逐头线性映射，可把 FLAG 2027 四格宏平均 EER 从官方基线的 35.32% 降到 19.69%，但孟加拉语未入训、测试身份不同且在线时延未测，不能外推为语言无关或低成本部署。",
+  "originalTitle": "Zero-Shot Cross-Lingual Face-Voice Association from Few Training Identities",
+  "pdfUrl": "https://arxiv.org/pdf/2612.32964v1.pdf",
+  "readerTitle": "冻结编码器与少样本线性头实现跨语言人脸—语音关联",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

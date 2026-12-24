@@ -1,0 +1,149 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33900v1",
+  "abstract": "Recent generative audio models have made it increasingly feasible to modify audio through natural-language instructions, yet reliable general-purpose audio editing across speech, music, environmental sound, and their mixtures remains an open problem. On the public MMAE benchmark, early editing systems achieve below 5% Exact Match Rate (EMR), exposing a wide gap between generating plausible audio and faithfully executing complex instructions while preserving unedited content. To address this bottleneck, we organized the ICASSP 2027 Audio Editing Challenge across two complementary tracks: Track 1: Single Model Track, benchmarking intrinsic end-to-end editing capability on single-complexity tasks, and Track 2: Agent Track, evaluating autonomous multi-tool orchestration, planning, and iterative self-correction across all complexity levels. Evaluated on two unreleased, human-verified 500-item MMAE blind test sets, the challenge attracted 112 registered teams from 17 countries and regions, with 16 teams in Track 1 and 32 in Track 2 completing blind evaluation. Top systems substantially outperformed the official baselines, raising blind-test EMR from 7.00% to 21.67% in Track 1 and from 8.60% to 31.40% in Track 2.",
+  "abstractSha256": "68770d2747399039b8058849b32aba0a813dd01974f4e2ec236119609b23a744",
+  "arxivId": "2612.33900",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33900v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "音频编辑",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-editing",
+          "label": "音频编辑"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "音频编辑",
+      "primaryTaskId": "task.audio-editing",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Zhikang Niu"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University",
+        "Beijing Institute for General Artificial Intelligence"
+      ],
+      "name": "Wenming Tu"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University",
+        "Nanyang Technological University"
+      ],
+      "name": "Ziyang Ma"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Ruiyang Xu"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Hankun Wang"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Bohan Li"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Ruiqi Yan"
+    },
+    {
+      "affiliations": [
+        "Beijing Institute for General Artificial Intelligence"
+      ],
+      "name": "Zilong Zheng"
+    },
+    {
+      "affiliations": [
+        "Ant Group"
+      ],
+      "name": "Chunxiang Jin"
+    },
+    {
+      "affiliations": [
+        "Ant Group"
+      ],
+      "name": "Pengcheng Zhu"
+    },
+    {
+      "affiliations": [
+        "National Taiwan University"
+      ],
+      "name": "Hung-yi Lee"
+    },
+    {
+      "affiliations": [
+        "Microsoft Corporation"
+      ],
+      "name": "Jinyu Li"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University"
+      ],
+      "name": "Carlos Busso"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Kai Yu"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "name": "Eng Siong Chng"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Xie Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该挑战把通用音频编辑分成单模型端到端与智能体多工具编排两个赛道，用严格按样本合并的完全匹配率检验系统能否既执行编辑又保留无关属性；盲测显示后训练与编排都能提高完整命中，但测试分布、缺失统计和未量化成本限制了因果外推。",
+  "originalTitle": "The ICASSP 2027 Audio Editing Challenge: An Overview",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33900v1.pdf",
+  "readerTitle": "从生成合理音频到完成编辑指令：ICASSP 2027 音频编辑挑战解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

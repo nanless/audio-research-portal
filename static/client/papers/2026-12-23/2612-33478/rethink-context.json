@@ -1,0 +1,67 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33478v1",
+  "abstract": "Always-on audio devices that feed an AI memory capture mostly silence, noise, music and speech that no recogniser can transcribe. The usual on-device filter is a voice activity detector (VAD), which asks whether someone is speaking. We ask instead whether the speech is clear enough to be worth keeping, and answer with Wren, a five-class depthwise-separable CNN with 22,149 parameters (44.5 KB as int8), trained on synthetic mixtures that are labelled automatically with a reference-based intelligibility score. The metric is the share of audio that must be kept, with a fixed +/-5 s context window, to retain a given share of the characters that a strong recogniser transcribes confidently. On 63.3 hours of continuous recordings from a watch-form-factor ESP32-S3 device lying on a desk, Wren keeps 17.0% of the audio to retain 95% of those characters and Silero VAD, which has 11 times as many learned parameters, keeps 17.6%; the difference is within sampling uncertainty. Without the window Silero needs less audio (14.4% against 16.6% at the same target) unless the Wren score is averaged over three seconds (14.4%). In 3.1 hours on one wearer's wrist both need far more (37.2% and 43.5%), and the data are too few to rank them. On the AISHELL-4 far-field meeting test set Wren is worse than Silero. On the device, Wren takes about 0.16 s per second of audio over 90.8 logged hours, and its logged scores reproduce the offline keep fractions to within 0.3 points. Recording with the radio off lengthens the battery runtime of the watch by a factor of 1.6 to 1.7, which bounds what a gate can save on this hardware by suppressing transmission.",
+  "abstractSha256": "1aa4bcbfd9373424849546943eccc8deede753ca89fa495ca97bdc460b49ce11",
+  "arxivId": "2612.33478",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33478v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "CNN",
+    "primaryTask": "语音可懂度评估",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.intelligibility",
+          "label": "语音可懂度评估"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "method",
+          "id": "method.cnn",
+          "label": "CNN"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.on-device",
+          "label": "端侧运行"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "CNN",
+      "primaryMethodId": "method.cnn",
+      "primaryTask": "语音可懂度评估",
+      "primaryTaskId": "task.intelligibility",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Nanjing Embodied Era Technology Co., Ltd."
+      ],
+      "name": "Jian Tian"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "一个 22k 参数的五类卷积门控在桌面长时录音上以 ±5 s 保留窗达到与约 11 倍可学习参数的 Silero VAD 相当的 95% 保字音频比例，但依赖上下文窗、需要阈值校准，并在远场会议与低置信文本上暴露边界。",
+  "originalTitle": "Wren: A 22k-Parameter Intelligibility Gate for Always-On Wearable Audio on a Microcontroller",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33478v1.pdf",
+  "readerTitle": "22k 参数可懂度门控如何在微控制器上筛选值得转写的语音",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

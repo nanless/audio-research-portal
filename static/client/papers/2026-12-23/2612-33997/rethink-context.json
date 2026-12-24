@@ -1,0 +1,131 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33997v1",
+  "abstract": "Large language model (LLM) agents can substantially support collaborative work by assisting with coding, document editing, and content creation. However, when teams discuss changes around shared artifacts, users must still consolidate their evolving decisions into explicit instructions before delegating edits to agents, adding effort and delaying execution. This raises a key question: can agents infer and implement a group's final decisions directly from audio-visual discussions into workspace edits? To explore it, we introduce \\textbf{Omni-CoWork}, a benchmark for translating collaborative audio-visual discussions into verifiable workspace edits. It contains 124 tasks with human-recorded views and 1,213 synthetic tasks, with executable checks assessing both required changes and preservation constraints. Across seven agents, task success reaches at most 4.0\\% and 24.3\\% on the two splits, respectively, whereas substantial gains with gold instructions point to intent understanding as a major bottleneck. Investigating this bottleneck, we find that richer audio-visual descriptions alone remain insufficient: task success improves when agents ground discussion references in artifacts and revisit evidence during execution. These findings highlight the need for \\emph{grounded collective reasoning}: recovering final collective decisions, grounding them in artifacts, and verifying their realization as the workspace evolves. We translate these requirements into an Omni-CoWork skill that yields consistent gains on two agents but leaves most tasks unsolved, underscoring the need for more effective methods to bridge the gap to reliable practical use.",
+  "abstractSha256": "6894a921a63e1b888993a29d8f69c827b07ff29b67a6d9f1fba1c21a41e95dde",
+  "arxivId": "2612.33997",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33997v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "口语理解",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.spoken-understanding",
+          "label": "口语理解"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "task",
+          "id": "task.av-understanding",
+          "label": "音视频理解"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "口语理解",
+      "primaryTaskId": "task.spoken-understanding",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University",
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Hongcheng Liu"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group",
+        "Tsinghua University"
+      ],
+      "name": "Donghua Cai"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group",
+        "University of Science and Technology of China"
+      ],
+      "name": "Yuxin Liu"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Yunfei Chu"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Xun Gong"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group",
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Yiheng Chen"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Yuhao Wang"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Yusheng Liao"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Qize Yang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub, Alibaba Group"
+      ],
+      "name": "Jin Xu"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Yu Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文以 Omni-CoWork 基准检验智能体能否从多人音视频讨论恢复集体决策并落实为可校验工作区修改，并显示意图理解、跨模态落位与执行验证共同限制任务成功率。",
+  "originalTitle": "Omni-CoWork: From Collaborative Audio-Visual Discussions to Workspace Edits",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33997v1.pdf",
+  "readerTitle": "Omni-CoWork：从多人音视频讨论到可校验工作区修改",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

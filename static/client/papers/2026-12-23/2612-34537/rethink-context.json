@@ -1,0 +1,67 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.34537v1",
+  "abstract": "Can the same family of models learn new words from five examples each, decode movement from neural spikes and recognize actions from event cameras? We test ClockRace on three NeuroBench tasks and two event-camera benchmarks. The models learn which earlier events matter and how far back to look. We train a separate model for each task. On NeuroBench keyword learning, a frozen network adds 100 spoken keywords from ten previously unseen languages with five examples per word. Its session-average accuracy over three seeds is 94.18%, compared with 89.27% for the strongest published result (M5) as of 30 November 2026. On NeuroBench primate reaching, three models trained within each session decode fingertip velocity every 4 ms. Their six-session test R^2 is 0.7139, compared with 0.698 for the strongest causal, validation-selected result (bigRSNN) as of 30 November 2026. On NeuroBench Mackey-Glass forecasting, our ensemble has a mean error (sMAPE) of 11.59 over 30 windows. A Gaussian kernel model reported on 15 December 2026 has lower error in every window, averaging 2.93. On THU-EACT-50-CHL, the model classifies clips of 50 actions by four unseen people with 76.53% accuracy, compared with 73.85% for the strongest published result trained on the same data (CGSSN) as of 30 November 2026. On DVS128 Gesture the same construction, trained separately, achieves 96.64%, behind 13 published results from 96.87% to 99.92%. We report memory use, operation counts and earlier use of the test sets.",
+  "abstractSha256": "aae26d19849c87c10f5196aa28ef179f6e780565ac36f0c549a76b7c1e641508",
+  "arxivId": "2612.34537",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.34537v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音频分类",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "task",
+          "id": "task.video-action-recognition",
+          "label": "视频动作识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-ensemble",
+          "label": "模型集成"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.neural",
+          "label": "脑信号"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "音频分类",
+      "primaryTaskId": "task.audio-classification",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Hypersleep (hypersleep.ai)"
+      ],
+      "name": "Tero Keski-Valkama"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用头级别可学习滞后时钟的因果竞速层分别训练五个任务的模型，在冻结关键词增量、灵长类到达集成和 THU-EACT-50-CHL 上领先，但在 Mackey-Glass 与 DVS128 Gesture 上落后，并伴随竞速算术和多次测试读取的解释成本。",
+  "originalTitle": "ClockRace on NeuroBench and Event Cameras: Race Levels with Learned Lag Clocks",
+  "pdfUrl": "https://arxiv.org/pdf/2612.34537v1.pdf",
+  "readerTitle": "ClockRace 的可学习滞后竞速层：语音关键词增量与多类事件时序解码",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

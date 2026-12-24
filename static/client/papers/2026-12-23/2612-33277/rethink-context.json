@@ -1,0 +1,75 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33277v1",
+  "abstract": "Personal photographs are not only records of past experiences but objects people repeatedly revisit, discuss, and reinterpret. As AI assistants bring conversation and generative editing together around these photographs, we ask how the two become connected in everyday remembering and what remains after the interaction ends. We developed Memologue, a phone-based application combining real-time voice conversation and participant-authorised photo editing, and deployed it with 12 adults for seven days, followed by reflection interviews two weeks later. Conversation and editing were selectively connected: discussion sometimes informed visual changes, and generated versions could prompt further reflection. Yet version preference, later association, and source attribution did not always align. Even rejected edits could remain part of what the original photograph later brought back, while generated details could remain prominent despite being recognised as AI-produced. We derive implications for supporting reversible exploration and evaluating conversational GenAI photo editing for remembering beyond image retention.",
+  "abstractSha256": "d18a2d8a15d14b5e8eaa98d84c13bb37befee15c94ad8ec1a0916744e0615c99",
+  "arxivId": "2612.33277",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33277v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "用户研究",
+    "primaryTask": "语音交互",
+    "rankBucket": "后50%",
+    "score": 5.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-interaction",
+          "label": "语音交互"
+        },
+        {
+          "facet": "method",
+          "id": "method.user-study",
+          "label": "用户研究"
+        },
+        {
+          "facet": "method",
+          "id": "method.case-study",
+          "label": "案例研究与实践报告"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "用户研究",
+      "primaryMethodId": "method.user-study",
+      "primaryTask": "语音交互",
+      "primaryTaskId": "task.speech-interaction",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science, University of Technology Sydney, Sydney, NSW, Australia"
+      ],
+      "name": "Yufeng Wu"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, University of Technology Sydney, Sydney, New South Wales, Australia, Quality and Usability Lab, Technische Universität Berlin, Berlin, Germany"
+      ],
+      "name": "Qing Li"
+    },
+    {
+      "affiliations": [
+        "Materialising Memories & Visualisation Institute, University of Technology Sydney, Sydney, NSW, Australia"
+      ],
+      "name": "Elise van den Hoven"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, University of Technology Sydney, Sydney, Australia"
+      ],
+      "name": "A. Baki Kocaballi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "这篇人机交互实地研究以 12 位成人、58 个照片会话考察实时语音对话与授权式生成修图如何进入个人照片回忆，发现会话与修改只选择性相连，而版本偏好、最先想到的版本、来源识别与两周后的联想彼此分离；但样本小、无对照，模型和行为资料也不足以支持直接复现，不能外推为记忆准确性或音频信号结论。",
+  "originalTitle": "Edited, Rejected, Remembered: Conversation and Photo Editing with Generative AI in Everyday Remembering",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33277v1.pdf",
+  "readerTitle": "语音对话、授权修图与个人照片的后续回忆",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

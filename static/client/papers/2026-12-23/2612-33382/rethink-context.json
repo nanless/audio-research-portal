@@ -1,0 +1,100 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33382v1",
+  "abstract": "Speech large language models (Speech LLMs) may learn to overcome acoustic noise. However, when multiple speakers speak at the same time, the models face a different challenge because each voice in the crosstalk carries valid linguistic content. In such a case, the models are expected to attend to only one voice, just as humans do. Existing techniques typically reconstruct the target waveform before speech encoding, potentially introducing artifacts and losing useful information. We argue that target-speaker selection should instead occur during speech encoding. We propose a target-speaker-aware speech encoder (TS-Encoder). A reference utterance identifies the target speaker, and gated conditioning guides the encoder to represent that speaker's words directly from the mixture without waveform reconstruction. By aligning mixture hidden states with clean-target states from the original encoder, TS-Encoder learns target representations for the existing frozen language backend. On Libri2Mix, TS-Encoder achieves 10.67% target-speaker word error rate (WER), compared with 12.53% for a waveform-extraction cascade, while largely retaining the base model's single-speaker performance. It also improves exact match from 60.60% to 70.08% on target-aware spoken question answering. On REAL-T English, it generalizes to real meeting and dinner recordings, outperforming the compared extraction cascades and target-speaker recognition systems. These results establish representation-level target focusing as an effective interface for target-aware Speech LLMs.",
+  "abstractSha256": "e91aafbcd1c497bbf794ba525a5307188027c9f3eca806ff4ff6f34237c2e093",
+  "arxivId": "2612.33382",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33382v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "目标说话人提取",
+    "rankBucket": "前25%",
+    "score": 7.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.target-speaker",
+          "label": "目标说话人提取"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-question-answering",
+          "label": "音频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "目标说话人提取",
+      "primaryTaskId": "task.target-speaker",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Electronic Science and Engineering, Xiamen University, Xiamen 361100, China",
+        "Shenzhen Loop Area Institute, Shenzhen 518048, China"
+      ],
+      "name": "Duojia Li"
+    },
+    {
+      "affiliations": [
+        "School of Intelligence Science and Technology, Nanjing University, Suzhou 215163, China",
+        "Shenzhen Loop Area Institute, Shenzhen 518048, China"
+      ],
+      "name": "Shuai Wang"
+    },
+    {
+      "affiliations": [
+        "School of Data Science, The Chinese University of Hong Kong, Shenzhen, Shenzhen 518172, China"
+      ],
+      "name": "Ke Zhang"
+    },
+    {
+      "affiliations": [
+        "School of Informatics, Xiamen University, Xiamen 361005, China"
+      ],
+      "name": "Qingyang Hong"
+    },
+    {
+      "affiliations": [
+        "School of Electronic Science and Engineering, Xiamen University, Xiamen 361100, China"
+      ],
+      "name": "Lin Li"
+    },
+    {
+      "affiliations": [
+        "School of Artificial Intelligence, The Chinese University of Hong Kong, Shenzhen, Shenzhen 518172, China",
+        "Shenzhen Loop Area Institute, Shenzhen 518048, China"
+      ],
+      "name": "Haizhou Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对重叠语音中语音大语言模型必须按独立参考只听一位说话人、而先提取波形可能带来伪影且与识别目标不一致的问题，TS-Encoder 在编码器多处用参考门控选择目标说话人，并把混合状态与干净目标教师状态对齐；它在 Libri2Mix 得到 10.67% 目标词错误率、在 REAL-T 得到 65.36% 平均词错误率，并把 TA-SQA Control 的直接问答精确匹配率提高到 70.08%，但依赖独立参考、英语配对数据与每次请求的额外编码计算。",
+  "originalTitle": "TS-Encoder: Target-Speaker-Aware Speech Encoding for Speech LLMs in Overlapping Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33382v1.pdf",
+  "readerTitle": "TS-Encoder：在重叠语音编码中按参考确定目标说话人",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

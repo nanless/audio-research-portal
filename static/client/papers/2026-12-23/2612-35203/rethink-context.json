@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.35203v1",
+  "abstract": "This paper proposes a novel approach of concept-based explainability for auditory artificial intelligence systems.Unlike conventional methods, our approach provides human-interpretable explanations by identifying explicit voice attributes that are both intuitive prosodic cues and also visually apparent in spectrograms. We demonstrate that our approach achieves definitive results. This interpretable framework offers actionable insights into model-latent decision making processes and can be extended to various speech processing tasks, help debug the system, enhancing transparency and fostering trust in automated systems.",
+  "abstractSha256": "fca318afe9bb2330fb10d0473bd4166bd19f45e3fb464be85c1a5f4aff74f42b",
+  "arxivId": "2612.35203",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.35203v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "概念激活向量分析",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "后50%",
+    "score": 5.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.emotion-recognition",
+          "label": "语音情感识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.concept-activation-analysis",
+          "label": "概念激活向量分析"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.interpretability",
+          "label": "可解释性"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "概念激活向量分析",
+      "primaryMethodId": "method.concept-activation-analysis",
+      "primaryTask": "语音情感识别",
+      "primaryTaskId": "task.emotion-recognition",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Eran Kaufman"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Leead Gotlieb"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Riva Shalom"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用 12 个梅尔频谱几何概念和 TCAV 解释语音情绪分类，并以删除—插入检验证明概念子空间有信息，但逐概念排序不优于打乱且只解释不足一成决策间隔。",
+  "originalTitle": "Utilizing Explainable AI Concepts for Audio Emotion detection",
+  "pdfUrl": "https://arxiv.org/pdf/2612.35203v1.pdf",
+  "readerTitle": "可听声学概念与语音情绪解释：从梅尔频谱到删除—插入检验",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

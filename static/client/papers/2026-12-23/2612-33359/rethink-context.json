@@ -1,0 +1,104 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33359v1",
+  "abstract": "Audio-Visual Segmentation (AVS) aims to identify and delineate sounding objects in video frames according to the input audio. Although DINOv3 provides strong dense visual representations, directly adapting it with pixel-level segmentation supervision leaves its features weakly conditioned on sound and learns audio-visual correspondence only indirectly. We propose DINOv3.AVS, a progressive framework for adapting DINOv3 to AVS. First, we introduce a Modality-Customized Mixture-of-Experts (MCMoE) adapter that separates visual prior preservation, audio conditioning, and cross-modal interaction into visual, audio, and synergistic expert pathways. Their complementary outputs convert the original audio-agnostic DINOv3 visual features into audio-conditioned multimodal representations. Second, we design an Align-then-Adapt (ATA) strategy to decouple object-level correspondence learning from pixel-level segmentation adaptation. Its foreground alignment stage explicitly aligns sounding-region representations with matched audio using foreground contrastive and audio-conditioned margin objectives, followed by segmentation-oriented adaptation under dense AVS supervision. Extensive experiments on the AVSBench and VPO datasets show that our DINOv3.AVS achieves state-of-the-art performance.",
+  "abstractSha256": "14bd2075052e6c0619795e401b6edf48bbc0b9883085a08b3bd6cabbf456159d",
+  "arxivId": "2612.33359",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33359v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "混合专家模型",
+    "primaryTask": "音视频发声对象分割",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-sounding-object-segmentation",
+          "label": "音视频发声对象分割"
+        },
+        {
+          "facet": "method",
+          "id": "method.moe",
+          "label": "混合专家模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.adapter",
+          "label": "Adapter"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "混合专家模型",
+      "primaryMethodId": "method.moe",
+      "primaryTask": "音视频发声对象分割",
+      "primaryTaskId": "task.av-sounding-object-segmentation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Hefei University of Technology"
+      ],
+      "name": "Miao Zhang"
+    },
+    {
+      "affiliations": [
+        "Hefei University of Technology"
+      ],
+      "name": "Tianrui Hui"
+    },
+    {
+      "affiliations": [
+        "Hefei University of Technology"
+      ],
+      "name": "Shaofei Huang"
+    },
+    {
+      "affiliations": [
+        "Hefei University of Technology"
+      ],
+      "name": "Yaxiong Wang"
+    },
+    {
+      "affiliations": [
+        "Hefei University of Technology"
+      ],
+      "name": "Shengeng Tang"
+    },
+    {
+      "affiliations": [
+        "Hefei University of Technology"
+      ],
+      "name": "Lechao Cheng"
+    },
+    {
+      "affiliations": [
+        "Hefei University of Technology"
+      ],
+      "name": "Nan Pu"
+    },
+    {
+      "affiliations": [
+        "Hefei University of Technology"
+      ],
+      "name": "Zhun Zhong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "冻结的 DINOv3 视觉先验需先经模态定制专家注入音频条件、再用发声前景对齐与像素分割解耦，才能在 AVSBench 与 VPO 的所报指标上取得提升，但信号规格、实时成本和统计稳健性仍未给出。",
+  "originalTitle": "DINOv3.AVS: Aligning then Adapting DINOv3 with Modality-Customized Experts for Audio-Visual Segmentation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33359v1.pdf",
+  "readerTitle": "DINOv3.AVS：先对齐发声前景，再适配密集掩膜分割",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

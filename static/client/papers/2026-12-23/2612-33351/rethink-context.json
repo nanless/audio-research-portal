@@ -1,0 +1,104 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33351v1",
+  "abstract": "Omni-models can receive harmful requests through different modalities and their combinations. Yet safety monitors that detect such requests from internal representations often generalize poorly beyond the modalities on which they are trained. With $n$ modalities, a request can appear in up to $2^n-1$ nonempty modality configurations, making exhaustive safety supervision and continual updating costly. This raises a central question: Can we achieve effective cross-modal safety monitoring in a data-efficient way? We study this question by formulating three supervision regimes, which compare monitors trained with safety data from one individual modality ($O(1)$), every individual modality ($O(n)$), and every nonempty modality configuration ($O(2^n)$). Instantiating with text, image, and audio modalities, we evaluate all three regimes on two datasets across five omni-models. The performance differences between successive regimes define the modality gap and the combination gap. Empirically, the modality gap is generally larger, while much of the combination gap can be recovered with a simple strategy that retains $O(n)$ safety supervision. To reduce the modality gap, we learn a modality-shared, safety-informed subspace while keeping $O(1)$ safety supervision. Our method improves mean AUC by $3.2$ and $3.9$ points on the two datasets, closing 57.1% and 68.4% of the modality gap, respectively. Initialized only once, the learned subspace can be reused across new safety datasets, with strong performance in cross-dataset generalization and continual monitor updating.",
+  "abstractSha256": "0aa2158a0445c0a7bf378ed4fc36af00c361df2703c6a34d53f8bc875b783588",
+  "arxivId": "2612.33351",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33351v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音频分类",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.security",
+          "label": "音频安全"
+        },
+        {
+          "facet": "application",
+          "id": "application.moderation",
+          "label": "内容审核"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "音频分类",
+      "primaryTaskId": "task.audio-classification",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Oxford"
+      ],
+      "name": "Yupeng Chen"
+    },
+    {
+      "affiliations": [
+        "Durham University"
+      ],
+      "name": "Sike Xiang"
+    },
+    {
+      "affiliations": [
+        "University of Bath",
+        "University of Oxford"
+      ],
+      "name": "Jialin Yu"
+    },
+    {
+      "affiliations": [
+        "University of Oxford"
+      ],
+      "name": "Kevin Qinghong Lin"
+    },
+    {
+      "affiliations": [
+        "University of Oxford"
+      ],
+      "name": "Junchi Yu"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Baoyuan Wu"
+    },
+    {
+      "affiliations": [
+        "University of Oxford"
+      ],
+      "name": "Adel Bibi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在文本、图像、音频共七种非空配置中，仅用文本安全监督训练轻量探针，并通过一次学习的模态共享、安全信息子空间投影，可在五个全模态模型的平均 AUC 上相对原始常数覆盖提升 3.2 和 3.9 点；代价是仍依赖一次性通用多模态数据，且真实图像等模态内偏移与复杂语义改写尚未覆盖。",
+  "originalTitle": "Monitor More, Supervise Less: Cross-Modal Safety Monitoring for Omni-Models",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33351v1.pdf",
+  "readerTitle": "文本监督如何跨模态泛化：全模态安全监控的组合覆盖与共享子空间",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

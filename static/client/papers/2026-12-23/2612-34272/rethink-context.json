@@ -1,0 +1,99 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.34272v1",
+  "abstract": "Fine-grained speech-text alignment, such as understanding subtle shifts in speaking rate or vocal delivery, requires audio-text models to assign high similarity to accurate descriptions, while distinguishing them from inaccurate ones. We introduce Structured Local Supervision (SLS), a framework that adapts pretrained audio-text models using structured captions with SigLIP and supervised contrastive learning. Accurate captions encourage invariance to paraphrasing and partial descriptions, while inaccurate captions define targeted attribute contrasts and guide in-batch audio-negative mining. Across three backbone families, SLS improves speech retrieval, classification, and fine-grained ranking over the pretrained checkpoints. Compared with standard SigLIP fine-tuning, structured captions account for most of the ranking gains but reduce speech retrieval accuracy. Adding bidirectional local supervision further improves classification across all three backbones. In a listening study, the adapted encoders correlate more closely with human ratings of text-to-speech instruction adherence than their pretrained counterparts, without training on these ratings.",
+  "abstractSha256": "fd89061bc37e00ce64945d495ce57d0e1653b1aa08d49cd00c97870dfab8c1e5",
+  "arxivId": "2612.34272",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.34272v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "音频检索",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-retrieval",
+          "label": "音频检索"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-attributes",
+          "label": "语音属性识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对比学习",
+      "primaryMethodId": "method.contrastive",
+      "primaryTask": "音频检索",
+      "primaryTaskId": "task.audio-retrieval",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "MIT CSAIL"
+      ],
+      "name": "Heng-Jui Chang"
+    },
+    {
+      "affiliations": [
+        "MIT CSAIL"
+      ],
+      "name": "Kai-Wei Chang"
+    },
+    {
+      "affiliations": [
+        "MIT CSAIL"
+      ],
+      "name": "Alexander H. Liu"
+    },
+    {
+      "affiliations": [
+        "Amazon"
+      ],
+      "name": "Saurabhchand Bhati"
+    },
+    {
+      "affiliations": [
+        "Amazon"
+      ],
+      "name": "Mrudula Athi"
+    },
+    {
+      "affiliations": [
+        "Amazon"
+      ],
+      "name": "Anton Ratnarajah"
+    },
+    {
+      "affiliations": [
+        "Amazon"
+      ],
+      "name": "Amit Chhetri"
+    },
+    {
+      "affiliations": [
+        "MIT CSAIL"
+      ],
+      "name": "James Glass"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "SLS 复用准确描述与单属性矛盾描述，在 SigLIP 对应学习之外加入双向监督对比学习和批内音频负例挖掘，能增强语音检索、分类、排序及指令遵循评分，但会牺牲部分检索召回并受整段录音级表示的限制。",
+  "originalTitle": "SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment",
+  "pdfUrl": "https://arxiv.org/pdf/2612.34272v1.pdf",
+  "readerTitle": "SLS：用结构化局部监督细对齐语音与文本",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

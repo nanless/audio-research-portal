@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.34637v1",
+  "abstract": "Guitar effects shape the sound of electric guitars and have played an important role in many genres of popular music. Automatically replicating such effects from reference audio could support creative music production. This work proposes hyper-networks for blind cloning of guitar effects from a reference guitar recording. The method extracts effect embeddings from a reference recording and uses them to steer neural audio-effect generators. The model components are trained jointly end-to-end without pretraining. The approach was tested with three guitar effects, namely Reverb, Delay and Distortion, and evaluated using several state-of-the-art metrics across multiple datasets as well as self-recorded guitar samples. Objective evaluations showed a superiority of hyper-conditioning over feature-wise linear modulation (FiLM).   A listening test with 10 subjects showed no significant difference between the hyper-cloned guitar effects and the reference effects with a mean rating of 92.4 for the ground-truth reference effect, 91.9 for an effect-specific static neural generator, 90.3 for the hyper-conditioned and 87.5 for the FiLM-conditioned generator.",
+  "abstractSha256": "cc93816d04acebe015f266b98bd408201e37c126d0280c2ce889740e249e26c3",
+  "arxivId": "2612.34637",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.34637v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "端到端学习",
+    "primaryTask": "音乐后期制作",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-post-production",
+          "label": "音乐后期制作"
+        },
+        {
+          "facet": "method",
+          "id": "method.end-to-end-learning",
+          "label": "端到端学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.cnn",
+          "label": "CNN"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "端到端学习",
+      "primaryMethodId": "method.end-to-end-learning",
+      "primaryTask": "音乐后期制作",
+      "primaryTaskId": "task.music-post-production",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Reemt Hinrichs"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Lando Jesse"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Alexander Lange"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Jörn Ostermann"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用 ResNet-18 从 4 s 湿参考提取 40 维效果嵌入，再由单层超网络生成整个 TCN 的 28,098 个参数，在无预训练条件下把效果迁移到新干声；客观误差多优于 FiLM，但人工听测仅在反馈延迟上显著更好，且受静态效果、单一实现与未报告实时开销限制。",
+  "originalTitle": "Pretraining-free End-to-End Blind Guitar Effect Cloning via Hyper-Networks",
+  "pdfUrl": "https://arxiv.org/pdf/2612.34637v1.pdf",
+  "readerTitle": "无预训练超网络如何从湿参考克隆静态电吉他效果",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,62 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.35213v1",
+  "abstract": "We present UniRL, a unified programming model and distributed runtime for reinforcement learning across single-stage and composed multimodal generative workflows. UniRL organizes trajectories into stage layers that record decoded outputs, conditioning inputs, rewards, and modality-specific replay states, while tracking parent--child lineage across stages for reward propagation and group-relative credit assignment; explicit stage contracts decouple model adapters from RL algorithms and training stacks for reuse across compatible architectures. Evaluating UniRL across language reasoning, image generation and editing, audio--video diffusion, and composed autoregressive-to-diffusion pipelines demonstrates three unified capabilities. First, under shared execution roles and stage contracts, UniRL improves autoregressive math reasoning via divergence-regularized RL, raises held-out text-to-image preference and compositional alignment, and reuses a single FlowGRPO stack across high-resolution image and joint audio--video models. Second, in composed prompt-rewrite-to-image RL behind a frozen rewriter, lineage-based root and rewrite credit groupings both substantially improve original-prompt preference over the base model and reproduce the group advantages of an explicit ID join without manual table joins. Finally, in distributed execution, reference transport eliminates coordinator payload serialization and colocated memory duplication with millisecond-scale overhead, while microbatched scoring accelerates image-editing rollouts with remote vision--language judges. On native colocated diffusion benchmarks, UniRL further achieves $1.71\\times$ the throughput of VeRL-Omni.",
+  "abstractSha256": "ebf67ab1397a1c932e0f90df104872c0e023e216a4549ec280b7baf2e6bdea47",
+  "arxivId": "2612.35213",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.35213v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "分布式并行训练",
+    "primaryTask": "分布式模型训练优化",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.distributed-model-training",
+          "label": "分布式模型训练优化"
+        },
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.distributed-parallel-training",
+          "label": "分布式并行训练"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "分布式并行训练",
+      "primaryMethodId": "method.distributed-parallel-training",
+      "primaryTask": "分布式模型训练优化",
+      "primaryTaskId": "task.distributed-model-training",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "UniRL Team"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "UniRL 用阶段分层轨迹、血缘分组和分布式执行角色统一自回归与扩散模型的强化学习训练，但现有证据支持的是可复用系统与配方相关收益，并不证明联合多阶段优化或音频听感提升。",
+  "originalTitle": "UniRL: A Unified Framework for Generative Reinforcement Learning",
+  "pdfUrl": "https://arxiv.org/pdf/2612.35213v1.pdf",
+  "readerTitle": "UniRL 如何统一自回归与扩散生成的强化学习训练",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

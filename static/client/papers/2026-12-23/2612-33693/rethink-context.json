@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33693v1",
+  "abstract": "This article addresses the issue of mapping the detection space of recording devices in natural environments in the context of passive acoustic monitoring of birds. The proposed method is based on the principle of reciprocity and on the numerical simulation of sound propagation. To illustrate its implementation in a concrete scenario and show how to use the proposed approach, it is applied to the acoustic monitoring of a bird species (the Rock Ptarmigan) in the French Alps during the breeding season. The results show that the proposed approach is effective for studying the variability in the detection space of autonomous recording units as a function of environmental parameters and background noise. Knowing the extent of the detection space also permits to normalize the quantitative data computed from audio recordings and can lead to more consistent indices.",
+  "abstractSha256": "88ff566c43775505fa025cdee7bf927a2a9a1c7cd303fadea408e08aaea40350",
+  "arxivId": "2612.33693",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33693v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "声传播场预测",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.acoustic-propagation-prediction",
+          "label": "声传播场预测"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "application",
+          "id": "application.bioacoustics",
+          "label": "生物声学监测"
+        },
+        {
+          "facet": "scientific_topic",
+          "id": "scientific_topic.physical-acoustics",
+          "label": "物理声学与声信号机理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "声传播场预测",
+      "primaryTaskId": "task.acoustic-propagation-prediction",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Arthur Guibard"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Sébastien Ollivier"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Didier Dragna"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Jérémy Rouch"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Frédéric Sèbe"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在复杂山地，作者用满足风场反转条件的互易广角抛物方程，把逐点声源仿真压缩为从录音设备发起的单次传播计算，再结合实测背景噪声与检测算法阈值估算探测空间，并用鸣声活动量除以探测面积减轻可探测性变化带来的误读，但该结论依赖鸟密度与鸣唱活动同质等假设，且只在少数录音点上验证。",
+  "originalTitle": "Estimating detection spaces using reciprocity for passive acoustic monitoring of birds in mountainous terrains",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33693v1.pdf",
+  "readerTitle": "用互易传播估计山地鸟类被动声学监测的探测空间",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

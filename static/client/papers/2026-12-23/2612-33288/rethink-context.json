@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33288v1",
+  "abstract": "High performance on respiratory sound benchmarks may reflect demographic and recording-device patterns rather than clinically useful acoustic discrimination. We present and retrospectively audit Convolutional Sequential Boosting (ConvSeqBoost), a two-stage framework for binary diagnosis-label prediction on ICBHI 2017. A compact CNN-LSTM processes log-Mel spectrograms, and an AdaBoost meta-classifier combines its unhealthy-class probability with patient and recording metadata. We compare this framework with acoustic-only and metadata-only models and simple demographic rules. The evaluation includes 6,898 respiratory cycles from 126 patients, with 78 training and 48 test patients in a modified patient-disjoint partition. Whole-dataset preprocessing choices limit interpretation as a fully isolated assessment of generalization. The full model, metadata-only model and age rule each achieve 96.92% pooled-cycle binary balanced accuracy; the full-model patient-clustered 95% confidence interval is 93.8-99.1%. Patient-level balanced accuracy is 89.71%, with 27 of 34 diseased patients and all 14 healthy patients classified correctly. All seven diseased children younger than five with upper respiratory tract infection or bronchiolitis are missed. In a single-device pediatric subset of 21 patients, the CNN-LSTM acoustic probability yields an AUC of 0.531 across cycles and 0.469 after patient-level aggregation. Held-out-device sensitivity is 46.9-50.6%, with no healthy cases available to estimate specificity. These findings show how high pooled-cycle performance can coexist with subgroup failures. The evaluated acoustic fusion does not improve the reported balanced accuracy over metadata alone, supporting the use of simple-rule baselines and patient-level reporting when interpreting this diagnosis-label task.",
+  "abstractSha256": "3090ccbc9798be3931c0fda8fede6b6a7ac9679d3a22b7eeb12211ef2213bf33",
+  "arxivId": "2612.33288",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33288v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "集成学习",
+    "primaryTask": "音频分类",
+    "rankBucket": "后50%",
+    "score": 5.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "method",
+          "id": "method.ensemble-learning",
+          "label": "集成学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.cnn",
+          "label": "CNN"
+        },
+        {
+          "facet": "method",
+          "id": "method.rnn",
+          "label": "RNN"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "集成学习",
+      "primaryMethodId": "method.ensemble-learning",
+      "primaryTask": "音频分类",
+      "primaryTaskId": "task.audio-classification",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Indian Institute of Technology Kharagpur (IIT Kharagpur), Kharagpur, West Bengal, India"
+      ],
+      "name": "Jatin Gupta"
+    },
+    {
+      "affiliations": [
+        "International Institute of Information Technology Naya Raipur (IIIT-NR), Naya Raipur, Chhattisgarh, India"
+      ],
+      "name": "Santosh Kumar"
+    },
+    {
+      "affiliations": [
+        "Sharda University, Greater Noida, Uttar Pradesh, India"
+      ],
+      "name": "Ali Imam Abidi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在患者隔离的 ICBHI 2017 二分类任务上，两级 CNN–LSTM 与 AdaBoost 融合达到的合并周期平衡准确率可由元数据或年龄规则复现，且掩盖了儿科患者漏诊与设备外推失效。",
+  "originalTitle": "ConvSeqBoost: A CNN-LSTM-AdaBoost Framework for Binary Respiratory Diagnosis-Label Prediction and Shortcut Auditing on ICBHI 2017",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33288v1.pdf",
+  "readerTitle": "呼吸声诊断的两级融合与年龄、设备捷径审计",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

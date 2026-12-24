@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.34545v1",
+  "abstract": "The temporal consistency between audio and video is of utmost concern for understanding the lip movements and the corresponding speech content. Learning this temporal relationship between the video and audio can be used for classification, detection, or generation purposes. So, identifying if both the modalities are temporally consistent or not i.e., synchronization detection of modalities, is a very crucial problem that can be used to solve various downstream tasks. In this work, we are learning the temporal correlation/mapping between a speaker's speech and the sequence of lip movement in an unconstrained and large vocabulary to identify if both are synchronized. We model the frame sequence using an encoder network and use cross-attention between the frame sequences and audio to learn the embeddings jointly. We learn temporal synchronization using supervised contrastive learning with a hard negative sampling strategy for differentiating the embedding of two modalities with different alignments while improving the similarity for temporally aligned ones. We have trained our model on the LRS2 and a dataset of singing voices to evaluate synchronization tasks in an unconstrained natural setting. Extensive evaluation using qualitative metrics shows that our method outperforms on Acappella dataset by a good margin of more than 1.5% and 0.5% on LRS2 across a frame count of 5 with the state-of-the-art model.",
+  "abstractSha256": "2443fbc594d34a581b3995db87b8cbdf2a42187f73747bf534a0204d03cc8c32",
+  "arxivId": "2612.34545",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.34545v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "音画同步",
+    "rankBucket": "后50%",
+    "score": 5.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-synchronization",
+          "label": "音画同步"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对比学习",
+      "primaryMethodId": "method.contrastive",
+      "primaryTask": "音画同步",
+      "primaryTaskId": "task.av-synchronization",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "R&D Centre, Hitachi India Pvt Ltd, Bangalore, India"
+      ],
+      "name": "Munender Varshney"
+    },
+    {
+      "affiliations": [
+        "R&D Centre, Hitachi India Pvt Ltd, Bangalore, India"
+      ],
+      "name": "Mayurakshi Mukherji"
+    },
+    {
+      "affiliations": [
+        "R&D Centre, Hitachi India Pvt Ltd, Bangalore, India"
+      ],
+      "name": "Senthil Raja G"
+    },
+    {
+      "affiliations": [
+        "R&D Centre, Hitachi India Pvt Ltd, Bangalore, India"
+      ],
+      "name": "Ananth Ganesh"
+    },
+    {
+      "affiliations": [
+        "R&D Centre, Hitachi India Pvt Ltd, Bangalore, India"
+      ],
+      "name": "Kingshuk Banerjee"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文把监督对比损失与部分重叠难负样本加入 VocaLiST 的双向交叉注意判别，在 LRS2 与 Acappella 的展示窗口上提高口型语音同步准确率，但增益随窗口变长而缩小，演唱结果仍依赖 ±5 帧宽容差，且缺方差、训练成本和部署时延证据。",
+  "originalTitle": "Lip and speech synchronization using supervised contrastive learning and cross-modal attention",
+  "pdfUrl": "https://arxiv.org/pdf/2612.34545v1.pdf",
+  "readerTitle": "口型与语音同步中的监督对比和跨模态注意",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

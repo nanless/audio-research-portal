@@ -1,0 +1,67 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33975v1",
+  "abstract": "As AI-generated music becomes more prevalent, detectors become more necessary for platforms to label it. These detectors have large ethical implications, as every false positive accuses a human musician of using AI. We explore what causes detectors to flag human music. We tested 21 detector models on human-made music, changing one property of a recording at a time and keeping the music the same. We found that the length or the format of a file changed the flag rate of 13 models by more than 10 points. Models that pad short inputs with zeros flagged 63% to 97% of 30 s human excerpts, compared to 2% to 31% when the excerpt was repeated. In benchmarks where short songs are AI-generated and human songs are long, padding inflates the reported detection rates. We conclude that detection can depend on the file itself, raising concerns about how detectors are benchmarked and deployed.",
+  "abstractSha256": "92ee269057c095cd342adc06a2836c96ffbb8d1569c8cc1a278d46f5e3308cf3",
+  "arxivId": "2612.33975",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33975v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音频深度伪造检测",
+    "rankBucket": "前50%",
+    "score": 7.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-deepfake",
+          "label": "音频深度伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "音频深度伪造检测",
+      "primaryTaskId": "task.audio-deepfake",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Chicago"
+      ],
+      "name": "Runbao Du"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该审计固定音乐内容、只改变文件长度与格式，发现 21 个模型中 13 个的标记率变化超过 10 个百分点，并把 SONICS 短歌基准中的补零和格式线索与真实生成识别分开；代价是结论只说明原判定不可靠，不能给出公平判决，并受保守标签、批次和未测组合限制。",
+  "originalTitle": "File Invariance: A False-Positive Audit of AI-Music Detectors",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33975v1.pdf",
+  "readerTitle": "文件不变性审计：AI 音乐检测器为何误标人类音乐",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

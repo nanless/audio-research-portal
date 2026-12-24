@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.35302v1",
+  "abstract": "Multimodal time-series contrastive learning is a promising approach for learning features that track health states across subjects from unlabeled continuous wearable recordings. Many clinical states of interest are defined by their temporal patterns that recur across subjects, or \\emph{shared dynamics}. However, existing methods are trained with an unstructured view-matching task that can be solved without modeling these dynamics. As a result, these methods may fail to distinguish closely related states that differ in how they evolve and rely on subject-specific features that transfer poorly. To address this gap, we introduce pretraining with SALSA (Selecting from A Library of Systems Across subjects), a structured contrastive learning task that explicitly models dynamical features shared across subjects. We show that SALSA pretraining improves class separability and label efficiency over existing methods, and that encouraging shared dynamics improves transfer to unseen subjects. SALSA embeddings also transfer to clinical seizure detection, detecting 95\\% of tonic-clonic seizures with 12$\\times$ fewer false alarms than comparably sensitive baselines in a simulated online evaluation.",
+  "abstractSha256": "8ba9c83dfdae9866ba73eec21ce68b93e38a91b1f803e12a4206aa0443bf5802",
+  "arxivId": "2612.35302",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.35302v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "健康时序表示学习",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.health-timeseries-representation",
+          "label": "健康时序表示学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.biosignal",
+          "label": "生理信号"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对比学习",
+      "primaryMethodId": "method.contrastive",
+      "primaryTask": "健康时序表示学习",
+      "primaryTaskId": "task.health-timeseries-representation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yenho Chen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Maxwell A. Xu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Christopher Rozell"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "SALSA 把多模态健康时序的对比学习从同窗视图匹配改为从共享动力学库选择并向前预测潜在轨迹，以受试者先验鼓励跨人复用；它在冻结表示与模拟在线发作检测上显示收益，但代价是更重的结构化目标、受试者先验的权衡以及尚未披露的部署细节。",
+  "originalTitle": "Learning Self-Supervised Multimodal Health Time Series Representations by Selecting from a Library of Shared Dynamical Systems",
+  "pdfUrl": "https://arxiv.org/pdf/2612.35302v1.pdf",
+  "readerTitle": "共享动力学如何改善跨受试者多模态健康时序表示",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

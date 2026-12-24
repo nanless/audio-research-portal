@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.35317v1",
+  "abstract": "Retrieval-augmented generation (RAG) extends the factual reach of speech language models (SpeechLLMs). Recent speech RAG systems search while the user is speaking but always wait for the result, adding latency even when the model could answer correctly from parametric knowledge. We propose SPAR, a framework that fine-tunes a streaming SpeechLLM for selective and proactive RAG. While the user is speaking, the model initiates retrieval as soon as the partial question is specific enough (proactive). It then drafts an answer and judges whether it can be trusted, waiting for the retrieved passages only when its own knowledge falls short (selective). On two spoken QA datasets, SPAR matches the accuracy of streaming baselines that always retrieve, proactively or at the end of the question, while answering 19-34% of questions without waiting for retrieval. With 3 s of added search latency, it lowers mean time to first token by up to 1.15 s.",
+  "abstractSha256": "5be8a824109f49c5abed773863934cbe102b9b1f248040fe3e0c66af5d64a61f",
+  "arxivId": "2612.35317",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.35317v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "检索增强",
+    "primaryTask": "音频问答",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-question-answering",
+          "label": "音频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.retrieval-augmented",
+          "label": "检索增强"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "检索增强",
+      "primaryMethodId": "method.retrieval-augmented",
+      "primaryTask": "音频问答",
+      "primaryTaskId": "task.audio-question-answering",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Deepgram"
+      ],
+      "name": "Mahmoud Al Ismail"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Yangyang R. Xia"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "SPAR 让流式语音大语言模型在用户仍在说话时提前触发查询、起草答案并判断草案能否信任，只在自身知识不足时等待检索，从而以保留的选择性换取更低的首词元时延。",
+  "originalTitle": "SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs",
+  "pdfUrl": "https://arxiv.org/pdf/2612.35317v1.pdf",
+  "readerTitle": "SPAR：在流式语音问答中提前检索并选择性等待",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

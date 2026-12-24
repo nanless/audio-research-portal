@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33701v1",
+  "abstract": "Speech reveals not only linguistic content and speaker identity, but also static traits such as age presentation, gender presentation, pitch, and voice quality, which can support profiling or unwanted inference. Although speaker anonymization aims to reduce such risks, most systems modify the speaker representation as a single identity variable, offering limited control over which traits are changed, preserved, or traded off against utility. To address this problem, we propose RAFT-Edit, a rectified-flow editor for controllable static-trait manipulation in normalized speaker-embedding space. Because paired recordings with controlled single-trait changes are unavailable, RAFT-Edit learns from real source-target transport pairs in embedding space using weakly supervised relative attribute rankers. By editing only the speaker embedding during resynthesis, RAFT-Edit provides a controllable tool for privacy-aware speech synthesis and studying how individual static-trait changes affect linkability and intelligibility in edited speech. Experiments show that requested trait changes are reflected consistently in synthesized speech and that, under a fixed-ASV evaluation with original enrollment and edited trials, single-axis trait edits can increase original-edited EER while preserving ASR intelligibility.",
+  "abstractSha256": "5b79fe8077f2652d7a7716e4a77690d44f723beaaf7a66b3c44867ae8f79efe6",
+  "arxivId": "2612.33701",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33701v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "语音转换",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.voice-conversion",
+          "label": "语音转换"
+        },
+        {
+          "facet": "task",
+          "id": "task.anonymization",
+          "label": "说话人匿名化"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.weak-supervised",
+          "label": "弱监督学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "语音转换",
+      "primaryTaskId": "task.voice-conversion",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Waris Quamer"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Mu-Ruei Tseng"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Ghady Nasrallah"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Ricardo Gutierrez-Osuna"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "RAFT-Edit 在归一化说话人嵌入球面上以相对属性位移和真实源—目标嵌入对训练编辑器，单轴编辑可提高原始注册—编辑试音的 EER 且基本保持 WER，但依赖伪标签与 HNR 代理，并伴随小幅 UTMOS 预测质量下降。",
+  "originalTitle": "RAFT-Edit: Relative-Attribute Rectified Flow for Static Speaker Trait Editing",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33701v1.pdf",
+  "readerTitle": "RAFT-Edit 如何用相对属性流编辑静态说话人特质",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

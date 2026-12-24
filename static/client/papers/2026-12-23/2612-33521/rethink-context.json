@@ -1,0 +1,109 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33521v1",
+  "abstract": "We study open-ended social response generation: given an unpublished video, synthesizing a comment section that reflects its audience's reactions. The central challenge is perspective discovery. Viewers do not merely take different stances on a shared question, but often interpret the same video as different questions. Depending on which details they attend to, how they appraise underlying intentions, and which evaluative principles they invoke, viewers form distinct social interpretations before expressing specific judgments. However, directly generating reactions from video content leaves these diverse perspectives implicit, making it difficult to ensure that they are adequately represented. To address this, we propose Kaleido, a training-free framework that makes these perspectives explicit through a video-grounded perspective map before generating individual comments. From the video alone, an agent drafts what viewers may focus on, then iteratively expands this list with key points of independently sampled base-model comments, forming a perspective map. This map then guides comment generation and ranking, with writing conditioned on real comments retrieved from other videos to capture authentic audience language. We also construct OpenSocial-Bench, 1,000 videos from TikTok, Instagram, and YouTube paired with 179K real comments, and evaluate a simulated comment section against real comments in semantic similarity, coverage of real points, style, and grounding in the video. Kaleido lets an open 12B model generate the most faithful comment sections, ahead of frontier closed-source models and existing audience-agent systems.",
+  "abstractSha256": "882ba744cfa2c468e16d14e9a7a471e8b274c785197d17d8e909eb0f03ec237f",
+  "arxivId": "2612.33521",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33521v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "生成模型",
+    "primaryTask": "视频社会状态推理",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-social-reasoning",
+          "label": "视频社会状态推理"
+        },
+        {
+          "facet": "method",
+          "id": "method.generative",
+          "label": "生成模型"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.llm",
+          "label": "大语言模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "生成模型",
+      "primaryMethodId": "method.generative",
+      "primaryTask": "视频社会状态推理",
+      "primaryTaskId": "task.video-social-reasoning",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Massachusetts at Amherst"
+      ],
+      "name": "Ruiqi Yang"
+    },
+    {
+      "affiliations": [
+        "University of Massachusetts at Amherst"
+      ],
+      "name": "Qinhong Zhou"
+    },
+    {
+      "affiliations": [
+        "University of Massachusetts at Amherst"
+      ],
+      "name": "Fnu Mayank"
+    },
+    {
+      "affiliations": [
+        "Phillips Academy Andover"
+      ],
+      "name": "Xing Jing"
+    },
+    {
+      "affiliations": [
+        "University of Massachusetts at Amherst"
+      ],
+      "name": "Jiaben Chen"
+    },
+    {
+      "affiliations": [
+        "University of Massachusetts at Amherst"
+      ],
+      "name": "Zeyuan Yang"
+    },
+    {
+      "affiliations": [
+        "University of Pennsylvania"
+      ],
+      "name": "Jianbo Shi"
+    },
+    {
+      "affiliations": [
+        "University of Massachusetts at Amherst"
+      ],
+      "name": "Chuang Gan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把同一视频会被观众读成不同问题这一事实显式化为带计数与份额的视角图，再以真实历史评论作写作示例，并通过模拟发帖、点赞与排序生成评论区；在 OpenSocial-Bench 上，它让 Gemma-4-12B 在真实感与视频关联上超过更强模型及受众智能体，但覆盖度仍逊于 GPT-5，并依赖大量推理调用，代码与数据公开状态也未确认。",
+  "originalTitle": "Hearing the Crowd Before It Speaks: Open-Ended Social Response Generation from Videos",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33521v1.pdf",
+  "readerTitle": "先发现受众视角，再模拟评论区：视频开放式社会反应生成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

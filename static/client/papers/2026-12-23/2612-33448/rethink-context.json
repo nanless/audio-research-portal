@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33448v1",
+  "abstract": "Audio watermarking has emerged as an important approach for content provenance, yet existing audio watermarking methods typically rely on method-specific detectors and therefore assume that the watermarking algorithm is known in advance. Identifying the watermarking method itself when this information is unavailable remains largely unexplored. In this work, we propose GeneralMark, a generalized framework for audio watermark recognition and attribution. GeneralMark jointly exploits waveform representations and watermark-sensitive spectral residuals, together with residual-guided layer selection and gated fusion, to capture discriminative watermark characteristics. Experiments demonstrate strong cross-dataset generalization, achieving 98.41\\% accuracy on the unseen LJSpeech dataset, with the full model outperforming all ablated configurations. Furthermore, we extend GeneralMark with continual learning to accommodate newly introduced watermarking methods and evaluate knowledge retention. These results demonstrate the effectiveness and extensibility of GeneralMark for generalized audio watermark attribution.",
+  "abstractSha256": "714014f52eafdd422589ceb8af34ad861b73cea634b0541bfc6d869a65570c44",
+  "arxivId": "2612.33448",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33448v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音频水印",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.watermarking",
+          "label": "音频水印"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.continual",
+          "label": "持续学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "音频水印",
+      "primaryTaskId": "task.watermarking",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Information Technology, Monash University Malaysia, Selangor, Malaysia"
+      ],
+      "name": "Zi Qian Yong"
+    },
+    {
+      "affiliations": [
+        "School of Information Technology, Monash University Malaysia, Selangor, Malaysia"
+      ],
+      "name": "Hwa Hui Tew"
+    },
+    {
+      "affiliations": [
+        "School of Information Technology, Monash University Malaysia, Selangor, Malaysia"
+      ],
+      "name": "Shu-Min Leong"
+    },
+    {
+      "affiliations": [
+        "Idiap Research Institute, Martigny, Switzerland"
+      ],
+      "name": "Ajinkya Kulkarni"
+    },
+    {
+      "affiliations": [
+        "School of Information Technology, Monash University Malaysia, Selangor, Malaysia"
+      ],
+      "name": "Fuad Noman"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "GeneralMark 通过多分辨率谱残差引导 XLS-R 的时变层权重并以门控融合两路特征，在同一五类任务上改善跨数据集水印检测与方法归因，但持续学习仍会受新增方法和数据集影响。",
+  "originalTitle": "GeneralMark: Residual-Guided Temporal Representation Learning for Generalized Audio Watermark Attribution",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33448v1.pdf",
+  "readerTitle": "残差引导的时序表征学习如何识别音频水印及其方法来源",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

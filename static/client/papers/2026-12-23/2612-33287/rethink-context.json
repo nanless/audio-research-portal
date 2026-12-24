@@ -1,0 +1,69 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.33287v1",
+  "abstract": "Weakly-supervised video highlight detection (WSVHD) aims to localize highlight moments using only video-level labels. While Multimodal Large Language Models (MLLMs) possess strong reasoning capabilities, adapting them to WSVHD remains underexplored and is severely bottlenecked by sparse supervision and complex topic semantics. Conventional supervised fine-tuning (SFT) struggles under this signal scarcity, whereas semi-supervised approaches are constrained by static unlabeled datasets and laborious manual curation that stall rapid model iteration. To address this problem, we introduce a novel generative-adversarial post-training framework that drives MLLM performance improvement for WSVHD without human-curated unlabeled data. Rather than relying on isolated multiple instance learning, we introduce a generative model that co-evolves with the MLLM using an efficient video synthesis tool. Through parameter updates guided by Group Relative Policy Optimization (GRPO), the generative model moves beyond a static data generator and synthesizes realistic, topic-relevant training video clips to increase the MLLM's discriminative capability for WSVHD. Extensive experiments demonstrate that our co-evolutionary paradigm consistently outperforms standard supervised fine-tuning and classical semi-supervised learning, establishing new state-of-the-art performance for WSVHD across three public benchmarks. Code will be made publicly available.",
+  "abstractSha256": "b6971196039968065c4e91ecec5def1d57838a97aaa31fb28c36eb5becdc2dfd",
+  "arxivId": "2612.33287",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.33287v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "强化学习",
+    "primaryTask": "视频摘要与片段选择",
+    "rankBucket": "前50%",
+    "score": 6.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-summarization",
+          "label": "视频摘要与片段选择"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "强化学习",
+      "primaryMethodId": "method.reinforcement",
+      "primaryTask": "视频摘要与片段选择",
+      "primaryTaskId": "task.video-summarization",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "ByteDance"
+      ],
+      "name": "Shichao Li"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Xinyu Li"
+    },
+    {
+      "affiliations": [
+        "Hunan University"
+      ],
+      "name": "Jinghang Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对只有视频级标签的亮点检测，论文以冻结多模态编码器、分数加权多实例判别器和导演模型—生成器—判别模型交替更新补充段级监督，在 TVSum、YouTube Highlights 与 MoSu 上报告平均增益，但合成片段静音、编码器冻结且公开资源与实时部署证据不足。",
+  "originalTitle": "Generative Co-Evolution: Rethinking Weakly-Supervised Video Highlight Detection in the MLLM Era",
+  "pdfUrl": "https://arxiv.org/pdf/2612.33287v1.pdf",
+  "readerTitle": "生成式共进化如何为弱监督视频亮点检测补充训练信号",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

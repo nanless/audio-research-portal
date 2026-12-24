@@ -1,0 +1,100 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.34832v1",
+  "abstract": "Homogenization and knowledge collapse persist in large language models even when answers are valid and distinct. A model can write seven different valid melodies yet skip low notes human tunes repeat, or pass Python tests with one dynamic-programming template, missing variants and closed forms. Binary verifiable rewards lock this in by scoring passes alike, leaving zero contrast when all pass. Even adding a Kullback-Leibler (KL) penalty to binary training yields mostly surface diversity, lifting per-prompt melody uniqueness from 49.0% to 98.2% while pitch coverage across six folk traditions at equal sampling budgets moves only 0.47 percentage points (pp). To break this lock-in, we introduce Group Unbalanced Optimal Transport (GroupOT), a post-training reward for verifiable tasks scoring passes against human references without strategy labels or imitation. GroupOT shifts reward from crowded defaults to rarer human patterns, keeping mean valid reward fixed. Over matched-KL binary training, it lifts folk pitch coverage by 6.30 pp, and on 120 held-out Python problems boosts structural coverage of human solutions from 19.1% to 27.1% and even Pass@1 by 4.86 pp. General language and coding accuracy hold, and blind listening confirms higher overall melodic variety. Countering knowledge collapse requires anchoring rewards to human references beyond surface uniqueness.",
+  "abstractSha256": "bcc5bac92051d335f60d87c9f788ba54afc4bae66dcefdbf73c8bde491b46111",
+  "arxivId": "2612.34832",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.34832v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "符号音乐生成",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.symbolic-music",
+          "label": "符号音乐生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.verifiable-reward-rl",
+          "label": "可验证奖励强化学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "可验证奖励强化学习",
+      "primaryMethodId": "method.verifiable-reward-rl",
+      "primaryTask": "符号音乐生成",
+      "primaryTaskId": "task.symbolic-music",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Frontier Institute of Science and Technology, Xi’an Jiaotong University, Xi’an, China",
+        "Interdisciplinary Research Center of Frontier Science and Technology, Xi’an Jiaotong University, Xi’an, China"
+      ],
+      "name": "Ziyue Kang"
+    },
+    {
+      "affiliations": [
+        "Frontier Institute of Science and Technology, Xi’an Jiaotong University, Xi’an, China",
+        "Interdisciplinary Research Center of Frontier Science and Technology, Xi’an Jiaotong University, Xi’an, China",
+        "MOE KLINNS Lab, Faculty of Electronic and Information Engineering, Xi’an Jiaotong University, Xi’an, China"
+      ],
+      "name": "Nan Nan"
+    },
+    {
+      "affiliations": [
+        "MOE KLINNS Lab, Faculty of Electronic and Information Engineering, Xi’an Jiaotong University, Xi’an, China"
+      ],
+      "name": "Tianle Song"
+    },
+    {
+      "affiliations": [
+        "Central Conservatory of Music, Beijing, China"
+      ],
+      "name": "Xuzheng He"
+    },
+    {
+      "affiliations": [
+        "Frontier Institute of Science and Technology, Xi’an Jiaotong University, Xi’an, China",
+        "Interdisciplinary Research Center of Frontier Science and Technology, Xi’an Jiaotong University, Xi’an, China",
+        "MOE KLINNS Lab, Faculty of Electronic and Information Engineering, Xi’an Jiaotong University, Xi’an, China",
+        "Center for Intelligent and Networked Systems, Tsinghua University, Beijing, China"
+      ],
+      "name": "Xiaohong Guan"
+    },
+    {
+      "affiliations": [
+        "Frontier Institute of Science and Technology, Xi’an Jiaotong University, Xi’an, China",
+        "Interdisciplinary Research Center of Frontier Science and Technology, Xi’an Jiaotong University, Xi’an, China",
+        "MOE KLINNS Lab, Faculty of Electronic and Information Engineering, Xi’an Jiaotong University, Xi’an, China"
+      ],
+      "name": "Chenhao Lin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文说明二值可验证奖励和 KL 约束即使让输出彼此不同也会保留模式收窄，提出用无标注人类参考对通过与历史作非平衡最优传输并在合法通过内中心化信用，在符号民歌和中等规模 Python 题上恢复部分人类结构覆盖，但代价是人工听感中的填充争议、表示选择依赖与有限的可部署边界。",
+  "originalTitle": "Homogenization Without Repetition in Verifiable LLM Post-Training",
+  "pdfUrl": "https://arxiv.org/pdf/2612.34832v1.pdf",
+  "readerTitle": "可验证后训练为何同质化：GroupOT 与人类支持覆盖",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

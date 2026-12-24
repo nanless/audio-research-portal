@@ -1,0 +1,108 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.34078v1",
+  "abstract": "We present DragAV, a motion-control framework for joint audio-video generation. Existing motion conditions are aligned only with the video tokens, so in a joint model the audio is constrained only indirectly and its sound timing is often inconsistent with the specified motion. DragAV instead provides each modality with motion signals aligned with its own tokens. For the video, motion memory tokens compress the trajectory condition into a small set of tokens, and a trajectory-anchored correspondence loss aligns internal attention with the trajectories. For the audio, kinematics tokens encode the trajectories at the audio frame rate and are visible only to the audio. Since no public data pairs trajectories with motion-induced audio, we construct DragAV-500K, an open dataset of 500K clips with captions and dense point trajectories, built by screening real videos for motion-produced sounds and generating more clips from real frames. We also introduce DragAV-Bench, a benchmark of 1,000 clips across 200 categories of sounding objects, which measures whether the video follows the trajectories and, without reference audio, whether the sounds follow the motion. Extensive experiments show that DragAV generates video and audio consistent with the specified motion and outperforms existing methods.",
+  "abstractSha256": "9c5eccf1d5360743809679959f0826c5f4d8ded824bc8b30ca7d332c889aa9ed",
+  "arxivId": "2612.34078",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.34078v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前25%",
+    "score": 7.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University",
+        "Shanghai Innovation Institute"
+      ],
+      "name": "Guangzhao Li"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University",
+        "Shanghai Innovation Institute"
+      ],
+      "name": "Jiaming Wang"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Huayu Zheng"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Qingyan Wei"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Xiufeng Song"
+    },
+    {
+      "affiliations": [
+        "Hong Kong Polytechnic University"
+      ],
+      "name": "Yunan Ding"
+    },
+    {
+      "affiliations": [
+        "Shanghai Innovation Institute",
+        "Xi’an Jiaotong University"
+      ],
+      "name": "Chaoyang Zhang"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University",
+        "Shanghai Innovation Institute"
+      ],
+      "name": "Xiaohong Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "DragAV 将点轨迹分别压成视频运动记忆标记和按 40 Hz 对齐的音频运动学标记，并用注意力对应损失与运动致声数据训练，在自建基准上同时降低运动与声音时点误差，但受固定短时长画幅、不含语音及非等算力比较限制。",
+  "originalTitle": "DragAV: Motion-Controllable Joint Audio-Video Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.34078v1.pdf",
+  "readerTitle": "DragAV：用点轨迹同时约束视频运动与声音时点",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
