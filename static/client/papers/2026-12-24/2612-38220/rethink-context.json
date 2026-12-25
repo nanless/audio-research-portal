@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.38220v1",
+  "abstract": "With the rapid growth of online multimedia platforms and immersive media applications, Audio-Visual Quality Assessment (AVQA) has become increasingly important for optimizing user Quality of Experience (QoE). However, existing AVQA datasets are limited in content diversity and source coverage, while current AVQA methods often rely on pixel-based visual features with insufficient semantic representations. To address these limitations, we introduce XGC-AVQA, to our knowledge the first mixed-source AVQA dataset spanning Professionally Generated Content (PGC), User-Generated Content (UGC), and AI-Generated Content (AIGC). XGC-AVQA contains 85 source sequences and 1,020 distorted samples with audio, video, and overall quality annotations. We also establish systematic benchmarks using handcrafted and deep learning methods. Furthermore, we propose XGCAVNet, a semantic-prior-based AVQA model built upon pretrained CLIP and CLAP encoders. A lightweight perceptual residual calibration module supplements the pretrained semantic features with distortion-sensitive cues, while a two-stage optimization strategy learns stable quality mappings without updating the pretrained encoders. Experiments on XGC-AVQA and two existing AVQA datasets demonstrate state-of-the-art performance and strong cross-dataset generalization. The dataset and code will be made publicly available at https://github.com/Handvery/XGC-AVQA",
+  "abstractSha256": "8c0b7891ca398e2394717b2dbf4524775c8d9ff25d43e454063a94378a616afc",
+  "arxivId": "2612.38220",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.38220v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "视听联合质量评估",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-quality-assessment",
+          "label": "视听联合质量评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "视听联合质量评估",
+      "primaryTaskId": "task.av-quality-assessment",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electronic Engineering, Tsinghua University, and Beijing National Research Center for Information Science and Technology (BNRist), and the State Key Laboratory of Space Network and Communications, Beijing, 100084, China"
+      ],
+      "name": "Chenyang Zhang"
+    },
+    {
+      "affiliations": [
+        "Department of Electronic Engineering, Tsinghua University, and Beijing National Research Center for Information Science and Technology (BNRist), and the State Key Laboratory of Space Network and Communications, Beijing, 100084, China"
+      ],
+      "name": "Kaixuan Tian"
+    },
+    {
+      "affiliations": [
+        "Department of Electronic Engineering, Tsinghua University, and Beijing National Research Center for Information Science and Technology (BNRist), and the State Key Laboratory of Space Network and Communications, Beijing, 100084, China"
+      ],
+      "name": "Yiping Duan"
+    },
+    {
+      "affiliations": [
+        "Department of Electronic Engineering, Tsinghua University, and Beijing National Research Center for Information Science and Technology (BNRist), and the State Key Laboratory of Space Network and Communications, Beijing, 100084, China",
+        "School of Computer Science and Technology, Xinjiang University, Xinjiang, 830046, China"
+      ],
+      "name": "Xiaoming Tao"
+    },
+    {
+      "affiliations": [
+        "Department of Computing, The Hong Kong Polytechnic University, Hong Kong, China"
+      ],
+      "name": "Chang Wen Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用覆盖 PGC、UGC 与 AIGC 的 XGC-AVQA 和冻结 CLIP/CLAP 加 PRCM 的 XGCAVNet，报告了三个数据库上的领先相关性；其收益依赖以压缩失真为主的 6 s 片段、内容级划分和有限跨库条件，实时性、同步失真与统计显著性仍未被证明。",
+  "originalTitle": "XGC-AVQA: A Mixed-Source Benchmark and Semantic-Prior-Based Modeling for No-Reference Audio-Visual Quality Assessment",
+  "pdfUrl": "https://arxiv.org/pdf/2612.38220v1.pdf",
+  "readerTitle": "混合来源视听质量评估如何融合语义先验与失真残差",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

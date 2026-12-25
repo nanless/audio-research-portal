@@ -1,0 +1,193 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.38095v1",
+  "abstract": "Recognizing human actions does not necessarily reveal their intentions, consequences, or how people respond to mistakes. We introduce BEYOND, a multimodal dataset connecting seven layers of human interaction understanding beyond action recognition: intention evidence, motor activity, physical interaction, object-state change, procedural outcome, feedback, and correction. BEYOND contains 86 two-person sessions (13.84 interaction hours; 67.2 view-hours), with synchronized egocentric and exocentric video, audio, gaze, motion, and wrist neuromuscular signals, alongside 31,126 audited annotations across eight label types. We introduce BEYOND-MISTAKE to evaluate mistake anticipation, early detection, first-response identification, and correction completion. On history-matched questions, humans achieve 78.2% balanced accuracy near annotated onset, while 12 evaluated models show limited detection accuracy despite modest confidence ranking signals; anticipation remains near chance. Adding per-person voice activity improves first-response identification by 17.8 balanced-accuracy points on held-out sessions.",
+  "abstractSha256": "7f11e74732b4fb8b9caba5bfd8d9c8be12be73c00f09ac6cc387505b2045c146",
+  "arxivId": "2612.38095",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.38095v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "音视频问答",
+      "primaryTaskId": "task.av-question-answering",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Bishoy Galoaa"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Oliver Fritsche"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Shahid Kamal"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Shayda Moezzi"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Angshuman Basu"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Dhairya Bhatia"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Jack Gladowsky"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Darshan Kedari"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Avika Khemuka"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Aidan Syrgak Uulu"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Jacob Berman"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Jackson Connolly"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Ayeisha Mae Gener"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Noah Goodman"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Rishil Patel"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Kurosh Kavoosi"
+    },
+    {
+      "affiliations": [
+        "Lexington High School"
+      ],
+      "name": "Nyasa Luharuka"
+    },
+    {
+      "affiliations": [
+        "Shrewsbury High School"
+      ],
+      "name": "Arin Shinde"
+    },
+    {
+      "affiliations": [
+        "Qualcomm"
+      ],
+      "name": "Shuangjun Liu"
+    },
+    {
+      "affiliations": [
+        "Amazon"
+      ],
+      "name": "Ameya Patil"
+    },
+    {
+      "affiliations": [
+        "Qualcomm"
+      ],
+      "name": "Shuai Zhang"
+    },
+    {
+      "affiliations": [
+        "Northeastern University"
+      ],
+      "name": "Sarah Ostadabbas"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "BEYOND 把意图、动作、物体状态、反馈和纠正同步标在两人会话中，并用历史匹配、观测截止与留出会话表明：人类在标注起点附近明显高于机遇，零样本模型检测和预期接近随机，事后回应识别较强，但受音频、视角、可见时机和标注成本的限制。",
+  "originalTitle": "BEYOND: A Dataset for Seven Layers of Human Interaction Understanding beyond Action Recognition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.38095v1.pdf",
+  "readerTitle": "七层人类交互理解与 BEYOND-MISTAKE 的多模态证据和基准",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

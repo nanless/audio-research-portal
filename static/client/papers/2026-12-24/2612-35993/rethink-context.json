@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.35993v1",
+  "abstract": "Open zero-shot text-to-speech systems expose their sampling temperature as one argument of the inference call, yet anti-spoofing corpora mostly draw their spoofs at the published default. We build GenVariSpoof, 178,495 spoofed and 34,502 bonafide clips from ten zero-shot voice-cloning systems in four families, three bonafide sources and eight temperatures per system, with seeds shared across temperatures. Temperature changes more than fine texture: at low temperature, flow-matching systems turn a noise prompt into a stationary drone and move the cloned voice away from its target, and a higher temperature carries more of an in-the-wild prompt's channel into autoregressive outputs. Run end to end, four published detectors see their equal error rate on audible E2-TTS speech rise from between 12.2 and 25.5 percent at the default to between 62.1 and 88.4 percent at temperature 0.01, and a detector head trained on one speaker's spoofs transfers to that speaker's in-the-wild deepfakes worse the colder its training spoofs: 13.5 percent equal error rate when trained at temperature 0.3 against 9.6 percent on all temperatures mixed.",
+  "abstractSha256": "331bd9c58f90e091898f2be30401397ccc5b4645d8e5a375de33d4b09ffbf65a",
+  "arxivId": "2612.35993",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.35993v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, University of Michigan"
+      ],
+      "name": "Surya Subramani"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, University of Michigan"
+      ],
+      "name": "Jaskirat Singh Sudan"
+    },
+    {
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, University of Michigan"
+      ],
+      "name": "Hafiz Malik"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "GenVariSpoof 在固定提示、文本与随机种子时只改变十种零样本克隆系统的采样温度，显示低温会让流匹配系统长鸣并使四个检测器在 E2-TTS 上明显失效、较高或混合温度训练又有利于同一说话人的跨域迁移，但结论仅由两位说话人和有限温度网格支持，且没有人工听测或实时部署证据。",
+  "originalTitle": "One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection",
+  "pdfUrl": "https://arxiv.org/pdf/2612.35993v1.pdf",
+  "readerTitle": "采样温度如何改变零样本语音克隆与伪造检测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

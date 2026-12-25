@@ -1,0 +1,67 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.37232v1",
+  "abstract": "A streaming robot-use agent moves while its large language model (LLM) is still deciding what to do. Because of model latency, the motion comes before the answer and uses up the robot's ability to carry the answer out. We ask which future requests stay within its power. Under a fixed reporting protocol, the sets of requests that one policy can keep achievable, the robot's physical choices, determine the best guaranteed success for every prior over requests. They shrink in two ways. Each command shared before a report makes more pairs of requests incompatible, whatever the motion. The motion itself takes single requests out of reach. For independently bounded axes, one separation law gives the exact condition for both. On seven simulated arms, one motion serves two requests in 92.5% of cases on one side of the predicted boundary and in 2.4% on the other. Once a request is named, the outcome follows its margin, the reach left to spare when the report arrives. The sign of the margin classifies 98.9% of outcomes across five controllers on a Panda arm, and a rule that maximizes margin closes the gap between two planners that predict the same success. The law also forecasts when preserving choices begins to pay on an actuator with hidden lag and backlash. With a full-duplex model that hears a correction while it speaks, the resulting controller keeps the final request reachable 0.78 s longer than following the latest command. Finally, hearing a correction early differs from having to act on it early. In a catching task, turning 10 ms later raises success by 12.34 points, mostly because the arm then clears a falling parcel. An instruction is worth what the robot's motion has left it able to change.",
+  "abstractSha256": "3666a043fbca5701cb234a7d114510163d57aca33fab647b8a47f225724b1b6f",
+  "arxivId": "2612.37232",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.37232v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "形式化分析",
+    "primaryTask": "机器人技能学习与适配",
+    "rankBucket": "前50%",
+    "score": 7.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.robot-skill-learning-adaptation",
+          "label": "机器人技能学习与适配"
+        },
+        {
+          "facet": "method",
+          "id": "method.formal-analysis",
+          "label": "形式化分析"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.online-inference",
+          "label": "在线推理"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "形式化分析",
+      "primaryMethodId": "method.formal-analysis",
+      "primaryTask": "机器人技能学习与适配",
+      "primaryTaskId": "task.robot-skill-learning-adaptation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Ruotong Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "流式机器人代理的成败取决于回答到达前机械臂还能共同完成哪些请求；StreamingRUA 以测量控制权限、成对分离律、最大权重无冲突集合和中心投影守住这些选择，但成立依赖独立轴、扰动界、可测权限与可区分报告。",
+  "originalTitle": "StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents",
+  "pdfUrl": "https://arxiv.org/pdf/2612.37232v1.pdf",
+  "readerTitle": "流式机器人代理如何在回答前守住可完成目标",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

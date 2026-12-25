@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.37037v1",
+  "abstract": "Music reaches listeners through production, re-recording and distribution stages, and degradations accumulate along the way, several at once and in order. SonicMaster, the prior model for joint mastering and restoration, is trained mostly on single degradations and never on more than three, so it can succeed by correcting each artifact in isolation. We instead train on degradation chains of one to eight degradations (mean 4.8, against 1.6) from 24 types, most of them drawn from six production scenarios, plus pass-through pairs that teach the model when to leave well-mastered music unchanged. On these chains we train PRISM, an instruction-conditioned rectified flow from degraded to reference-master latents. Matching a reference alone does not ensure high production quality, so we refine it through a single offline round of preference optimization, ranking the model's own samples by predicted production quality (PQ) and mel-SSIM to the reference. On held-out chains, PRISM improves mel-SSIM by +0.112 versus +0.002 and better preserves already-mastered inputs (0.98 vs. 0.82). Across 574 real low-production-quality releases it raises predicted PQ from 5.36 to 5.87, improving 79.3% of tracks, against +0.09 for SonicMaster and +0.32 for the same architecture trained further on its original corpus. Ablations show that a model trained on the prior corpus barely improves on our chains, and that our advantage holds at every chain depth tested (one to five).",
+  "abstractSha256": "d008fa5577240b7a30bad737767bdc10e74b0a88446e48dc3a5cdd01be7fc035",
+  "arxivId": "2612.37037",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.37037v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "偏好优化",
+    "primaryTask": "音乐后期制作",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-post-production",
+          "label": "音乐后期制作"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-restoration",
+          "label": "音频修复"
+        },
+        {
+          "facet": "method",
+          "id": "method.preference-optimization",
+          "label": "偏好优化"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.augmentation",
+          "label": "数据增强"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "偏好优化",
+      "primaryMethodId": "method.preference-optimization",
+      "primaryTask": "音乐后期制作",
+      "primaryTaskId": "task.music-post-production",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Venice, Italy"
+      ],
+      "name": "Ambuj Mehrish"
+    },
+    {
+      "affiliations": [
+        "Singapore University of Technology and Design, Singapore"
+      ],
+      "name": "Abhinaba Roy"
+    },
+    {
+      "affiliations": [
+        "Singapore University of Technology and Design, Singapore"
+      ],
+      "name": "Dorien Herremans"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "PRISM 用有序长退化链、直通对与一次性离线偏好优化，把退化音乐潜表示输送到参考母带，在合成链和预测质量上明显获益，但真实音频的听感优势仍受预测器、响度与听测规模限制。",
+  "originalTitle": "Preference-Optimised Music Mastering under Degradation Chains",
+  "pdfUrl": "https://arxiv.org/pdf/2612.37037v1.pdf",
+  "readerTitle": "退化链上的偏好优化音乐母带与修复",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,103 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.37440v1",
+  "abstract": "Many pretrained vision transformers produce representations that can be decoded into structured outputs through their task-specific heads. For example, VGGT maps a shared representation to depth maps, camera poses, and 3D point maps. We show that these representations can themselves be generated directly, turning a pretrained transformer into a generative model whose existing frozen heads decode the generated samples. We introduce MIRAGE (Multi-modal Implicit Representation Aligned GEneration), which learns a compact latent representation of pretrained ViT features using a hybrid spherical VAE, and generates these latents with a geometry-aware diffusion transformer trained using manifold rectified flow. Self-representation alignment (self-REPA) aligns intermediate diffusion features with the target ViT to improve generation quality. For long sequences, temporal compression and per-frame flow times allow the same model to generate clips in parallel or roll forward beyond its training window. We evaluate MIRAGE on four geometric encoders. Compared with diffusion directly in the features of PAGE-4D, Depth Anything V2, and DUSt3R, MIRAGE achieves depth-FVD within 1-6% of the baselines using latents that are 16-64x smaller, while sampling 2x faster with 4-13x less peak memory beyond model weights. It also achieves lower depth-gradient divergences, indicating better preservation of local geometric structure. Controlled ablations show that combining spherical directions with log-normal radii improves depth-FVD over Gaussian and direction-only latents of comparable reconstruction quality. We also demonstrate applicability to DINOv2 features decoded to RGB and to audio. MIRAGE thus turns pretrained transformers with task heads into generative models of their own task-aware representations, covering multiple output modalities without modeling each one separately.",
+  "abstractSha256": "ca490c7830d24f15b00a3b77bbddcca2f0411cb10548f6aa9ffbf04b2c46c01a",
+  "arxivId": "2612.37440",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.37440v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "视频生成",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-generation",
+          "label": "视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.vae",
+          "label": "变分自编码器"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "视频生成",
+      "primaryTaskId": "task.video-generation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "EPFL"
+      ],
+      "name": "Andrew Bond"
+    },
+    {
+      "affiliations": [
+        "Koç University"
+      ],
+      "name": "Hakan Çapuk"
+    },
+    {
+      "affiliations": [
+        "Koç University"
+      ],
+      "name": "Riad Shahbazov"
+    },
+    {
+      "affiliations": [
+        "Koç University"
+      ],
+      "name": "Sinemis Toktas"
+    },
+    {
+      "affiliations": [
+        "Koç University"
+      ],
+      "name": "Ilkin Umut Melanlioglu"
+    },
+    {
+      "affiliations": [
+        "Hacettepe University"
+      ],
+      "name": "Erkut Erdem"
+    },
+    {
+      "affiliations": [
+        "Koç University"
+      ],
+      "name": "Aykut Erdem"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "MIRAGE 通过冻结预训练编码器与任务头，在压缩的球面乘积潜空间中用流匹配生成任务感知特征，以较小潜变量和采样代价复用多模态输出，但质量受变分自编码器与任务头上限、长序列尺度漂移和有限音频证据约束。",
+  "originalTitle": "MIRAGE: Generative Modeling Beyond Pixels with Any Pretrained Vision Transformers",
+  "pdfUrl": "https://arxiv.org/pdf/2612.37440v1.pdf",
+  "readerTitle": "MIRAGE：在预训练标记器的任务感知特征空间中生成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

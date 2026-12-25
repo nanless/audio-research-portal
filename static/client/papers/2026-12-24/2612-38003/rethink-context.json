@@ -1,0 +1,109 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.38003v1",
+  "abstract": "Spatial hearing enables embodied agents to recognize what is sounding, localize where sounds come from, and associate sources across viewpoints. However, acquiring realistic, spatially synchronized audio--visual data at scale remains challenging. Real-world collection is costly, while acoustic simulators face a fidelity--speed trade-off: geometric methods neglect low-frequency wave physics, whereas hybrid wave--geometric solvers are prohibitively slow for large-scale generation. In this paper, we introduce PhysHear, centered on PhysHear-Sim, a hybrid acoustic simulator that accelerates wave simulation via spatial-basis propagation and doorway coupling, integrating with Isaac Sim to generate synchronized audio, visual, and pose data. Building on this, PhysHear-Bench spans two tracks: multi-source perception with paired FOA audio and $360^\\circ$ views, and multi-speaker perception. We further introduce PhysHear-Omni, which augments an omni-modal backbone with an FOA encoder and audio-visual alignment on synthetic data. Experiments show that existing models still struggle with spatial grounding and relational reasoning, whereas PhysHear-Omni improves performance on both tracks. The project page and code are available at https://physhear.github.io.",
+  "abstractSha256": "5ab130ab33c9db7f90d627a311511708009437db522f3b809e14c312bfe46508",
+  "arxivId": "2612.38003",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.38003v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "联合声音事件检测定位",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.seld",
+          "label": "联合声音事件检测定位"
+        },
+        {
+          "facet": "task",
+          "id": "task.multi-talker-asr",
+          "label": "多说话人语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "联合声音事件检测定位",
+      "primaryTaskId": "task.seld",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Zhiqi Ai"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Han Cheng"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Xi Xuan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Shiyi Mu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Jun Jiang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Xu Shen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yongjin Zhou"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Shugong Xu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "PhysHear 以可复用房间基底的混合声学仿真、环境声与语音空间听觉基准及带 FOA 编码器的全向问答模型，把声源类别与方向绑定；多源类别–方向 F1 达 72.95%，按方向指定目标说话人时 WER 降至 24.33%，代价是物理假设、真实数据覆盖与部署时延仍未充分验证。",
+  "originalTitle": "Learning Embodied Spatial Hearing in Physically Faithful Acoustic Worlds",
+  "pdfUrl": "https://arxiv.org/pdf/2612.38003v1.pdf",
+  "readerTitle": "PhysHear：低频声场仿真、空间听觉基准与全向问答",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

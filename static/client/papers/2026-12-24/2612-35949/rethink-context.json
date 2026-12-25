@@ -1,0 +1,97 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.35949v1",
+  "abstract": "Continuous-strength instruction editing lets users specify what to change and by how much. Such methods provide this control for images, but remain underdeveloped for music because they require source-target examples or morph paths for supervision, which are hard to obtain. Image-based Kontinuous Kontext derives such trajectories from FreeMorph outputs, but requires post-filtering since interpolating zero-noise latents is non-smooth. We find image-based methods transfer poorly to music: they act like a volume slider and ignore musical traits like tempo and beat alignment. We therefore identify music morphing, not editor fine-tuning, as the upstream bottleneck. We introduce MusicMorpher, a music morphing method that generates instruction-conditioned morph paths between a source and target. We do so by learning a per-song style token, applying it via modulation rather than attention, and interpolating it continuously. At inference, we tempo- and beat-align songs before style-token computation to prevent rhythmic discontinuities. We compare MusicMorpher against SDEdit, RF-Inversion, FreeMorph, FlowMorph and MorphFader on morph quality and smoothness, introducing trajectory-level measures absent from prior single-sample metrics. Results show our method produces higher-quality, smoother morphs, and, without supervised instruct-edit training, extends to continuous-strength semantic edits reaching quality-alignment trade-offs beyond baseline sweeps; our analyses explain prior methods' inconsistent results. Examples at https://music-morpher.github.io/",
+  "abstractSha256": "c0ae702ba1682ad40c9067b965a19c5e92d7839d64c962ecd9f9b961fd29f31a",
+  "arxivId": "2612.35949",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.35949v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音频编辑",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-editing",
+          "label": "音频编辑"
+        },
+        {
+          "facet": "task",
+          "id": "task.music-generation",
+          "label": "音乐生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "音频编辑",
+      "primaryTaskId": "task.audio-editing",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Illinois Urbana-Champaign"
+      ],
+      "name": "Jay Mahajan"
+    },
+    {
+      "affiliations": [
+        "Adobe"
+      ],
+      "name": "Dongjun Kim"
+    },
+    {
+      "affiliations": [
+        "Adobe"
+      ],
+      "name": "Ge Zhu"
+    },
+    {
+      "affiliations": [
+        "Adobe"
+      ],
+      "name": "Juan-Pablo Caceres"
+    },
+    {
+      "affiliations": [
+        "University of Illinois Urbana-Champaign"
+      ],
+      "name": "Alex Schwing"
+    },
+    {
+      "affiliations": [
+        "Adobe"
+      ],
+      "name": "Nicholas J. Bryan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "MusicMorpher 先把端点对齐到共同的速度与节拍，再分别插值全局风格令牌和保留结构的高噪潜变量，由冻结流模型去噪得到连续变形路径；它在作者构造的评测、路径平滑度指标与有限人工听测中占优，但依赖不可公开的内部数据与模型，且实时部署和外部泛化尚未验证。",
+  "originalTitle": "MusicMorpher: Music Morphing via Style Tokens",
+  "pdfUrl": "https://arxiv.org/pdf/2612.35949v1.pdf",
+  "readerTitle": "MusicMorpher：用风格令牌与结构潜变量生成音乐变形路径",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

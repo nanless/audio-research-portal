@@ -1,0 +1,97 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.37696v1",
+  "abstract": "Speaker Anonymization (SA) and Voice Conversion (VC) are closely related forms of speaker-identity manipulation with distinct goals: SA makes speech unlinkable to the source speaker, whereas VC converts speech toward a target identity. This distinction matters in practice: although many SA methods are developed by adapting VC systems, a VC model with strong target-speaker similarity can still preserve source-speaker cues and thus provide weak anonymization under attack. To suppress such cues, SA often relies on strong identity-disrupting operations, which may remove linguistic information and overfit models to training languages. Recent work further transfers such anonymization-based mechanisms to VC for reducing source-speaker leakage. However, we find that naively incorporating anonymization into VC introduces a similar overfitting to training languages. These observations reveal a fundamental tension: effective speaker-identity suppression is needed to reduce leakage, yet existing ways of imposing it can compromise generalization to unseen languages. To address this tension, we propose LAST (Language-Agnostic Speaker Transformation), which reformulates SA and VC as a self-supervised speaker-transformation problem. LAST incorporates source-dissimilar transformations into a self-supervised reconstruction objective, encouraging the model to manipulate speaker identity without entangling speaker transformation with language-specific patterns. This formulation exploits the complementary roles of SA and VC, reducing source-speaker leakage while preserving intelligibility on languages absent from training. Experiments across multiple generative paradigms and self-supervised speech representations show that LAST improves both VC and SA while maintaining strong generalization to unseen languages.",
+  "abstractSha256": "73c664d59d4db1ae53c8c35ecaa7849f89a47e8d5b8dc7f4308a7ab6943a0616",
+  "arxivId": "2612.37696",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.37696v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "语音转换",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.voice-conversion",
+          "label": "语音转换"
+        },
+        {
+          "facet": "task",
+          "id": "task.anonymization",
+          "label": "说话人匿名化"
+        },
+        {
+          "facet": "method",
+          "id": "method.self-supervised",
+          "label": "自监督学习"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.cross-lingual",
+          "label": "跨语言"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "自监督学习",
+      "primaryMethodId": "method.self-supervised",
+      "primaryTask": "语音转换",
+      "primaryTaskId": "task.voice-conversion",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Yudong Li"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Junwen Qiu"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Yingda Shen"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Transsion Holdings Co., Ltd."
+      ],
+      "name": "Ruixiang Hang"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Transsion Holdings Co., Ltd."
+      ],
+      "name": "Ruihai Jing"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Zhizheng Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "LAST 把源说话人嵌入反射后的语音再恢复原句作为自监督目标，在英语训练、多语未见条件下同时压低源说话人泄漏并保持可懂度，但中文自然度、情绪保持和流式部署仍未解决。",
+  "originalTitle": "LAST: Towards Unifying Voice Conversion and Speaker Anonymization Across Languages",
+  "pdfUrl": "https://arxiv.org/pdf/2612.37696v1.pdf",
+  "readerTitle": "LAST：以源相异重构统一跨语言语音转换与说话人匿名",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,115 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.36346v1",
+  "abstract": "Streaming audio-visual generation requires sound events to align with their corresponding visual causes. In rigid-body scenes, sound timing is strictly governed by physical contact, making it highly sensitive to subtle motion errors. Under autoregressive chunk-wise rollout, these errors accumulate across transitions and manifest as delayed, missing, or spurious audio events. We formalize this failure mode as contact-phase drift, which compounds over long horizons where contact timing degrades substantially faster than perceptual quality. To address this challenge, we present Tora-live, a state-grounded framework for streaming audio-visual generation in contact-dominated rigid-body scenes. Tora-live augments a few-step chunk-causal generator with a compact contact-aware hybrid state that combines dominant-object kinematics with explicit contact-phase variables. This state is maintained online through lightweight state propagation, contact-phase construction, and closed-loop correction from generated video, conditioning both modalities simultaneously through current-state modulation and short-term state-history attention. We further introduce a contact-focused rollout optimization objective that encourages generated audio onsets to align with scheduled contacts while suppressing missed and spurious responses. To evaluate this setting, we build ContactBench, a benchmark for contact-dominated audio-visual generation with contact-centric alignment metrics. Experiments show that Tora-live improves contact timing, audio-visual alignment, and long-horizon robustness over strong streaming baselines while maintaining competitive perceptual quality, with gains that increase consistently with rollout length.",
+  "abstractSha256": "4d9ac8e5de62cc4404c0a96ac96bbb7a5ea58ce74f02181837c5997a4e188173",
+  "arxivId": "2612.36346",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.36346v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.verifiable-reward-rl",
+          "label": "可验证奖励强化学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "可验证奖励强化学习",
+      "primaryMethodId": "method.verifiable-reward-rl",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Alibaba Cloud Computing"
+      ],
+      "name": "Zhenghao Zhang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Cloud Computing"
+      ],
+      "name": "Litao Li"
+    },
+    {
+      "affiliations": [
+        "Alibaba Cloud Computing"
+      ],
+      "name": "Tianyi Zeng"
+    },
+    {
+      "affiliations": [
+        "Alibaba Cloud Computing"
+      ],
+      "name": "Junchao Liao"
+    },
+    {
+      "affiliations": [
+        "Alibaba Cloud Computing"
+      ],
+      "name": "Zhichao Wei"
+    },
+    {
+      "affiliations": [
+        "Alibaba Cloud Computing"
+      ],
+      "name": "Ziying Zhang"
+    },
+    {
+      "affiliations": [
+        "Institute of Software Chinese Academy of Sciences"
+      ],
+      "name": "Wenwen Qiang"
+    },
+    {
+      "affiliations": [
+        "Fudan University"
+      ],
+      "name": "Siyu Zhu"
+    },
+    {
+      "affiliations": [
+        "Alibaba Cloud Computing"
+      ],
+      "name": "Long Qin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "流式刚性物体场景的主要失效是接触相位漂移，Tora-live 用紧凑混合状态、闭环修正和接触聚焦优化显著改善长时程接触时序，但多跳接触、严格物理守恒、实时性与公开复现仍受边界约束。",
+  "originalTitle": "Sound Follows Contact: Streaming Audio-Visual Generation with Contact-Aware State Grounding",
+  "pdfUrl": "https://arxiv.org/pdf/2612.36346v1.pdf",
+  "readerTitle": "接触先于声音：流式音视频生成中的状态锚定",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

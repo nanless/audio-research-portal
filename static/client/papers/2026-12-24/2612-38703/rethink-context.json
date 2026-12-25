@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.38703v1",
+  "abstract": "Speaker-attributed automatic speech recognition (SA-ASR) on continuous audio must answer \"who spoke what and when\" as the audio arrives: transcribing overlapping speech, attributing every word to a speaker, and keeping those speaker labels consistent over recordings with no fixed end, all at low latency. Most existing SA-ASR systems assume offline processing of short, pre-segmented audio, and streaming systems either do not scale to long recordings or sacrifice accuracy. We present SPARC, an end-to-end streaming SA-ASR framework that consumes audio in fixed chunks whose length exposes a controllable accuracy-latency trade-off. A sliding context window with online enrollment keeps speaker labels consistent over recordings of arbitrary length, using no external speaker model, clustering, or offline reconciliation. We train it on a large-scale synthetic multi-speaker corpus with multi-task training, and refine it with direct preference optimization on its own continuous-inference outputs. On full-length AMI recordings, SPARC at low latency more than halves the cpWER of the previous end-to-end streaming system (31.9% on IHM-Mix, 44.7% on SDM), and it sets a new short-form state of the art on utterance-group AMI: 12.3% and 17.9%.",
+  "abstractSha256": "88cc0de48e1f92e9216edac7524423ce0a480ddece47a5d6a9c271f1a7f02c4c",
+  "arxivId": "2612.38703",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.38703v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "端到端学习",
+    "primaryTask": "多说话人语音识别",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.multi-talker-asr",
+          "label": "多说话人语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.end-to-end-learning",
+          "label": "端到端学习"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.multitask",
+          "label": "多任务学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.preference-optimization",
+          "label": "偏好优化"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "端到端学习",
+      "primaryMethodId": "method.end-to-end-learning",
+      "primaryTask": "多说话人语音识别",
+      "primaryTaskId": "task.multi-talker-asr",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Amazon AGI"
+      ],
+      "name": "Abhinav Jain"
+    },
+    {
+      "affiliations": [
+        "Amazon AGI"
+      ],
+      "name": "Soumyajit Mitra"
+    },
+    {
+      "affiliations": [
+        "Amazon AGI"
+      ],
+      "name": "Prabhat Pandey"
+    },
+    {
+      "affiliations": [
+        "Amazon AGI"
+      ],
+      "name": "Mohamed Rizwan Khan"
+    },
+    {
+      "affiliations": [
+        "Amazon AGI"
+      ],
+      "name": "K V Vijay Girish"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "SPARC 把说话人标签、词与时间边界串成单一词元流，以分块编码、滑动上下文、由自身输出构造的在线登记和多任务加偏好优化，在低延迟下明显改善全录音说话人归属识别，但长式误差、登记质量与分块延迟仍限制结论。",
+  "originalTitle": "End-to-end Streaming Speaker-Attributed ASR for Continuous Audio",
+  "pdfUrl": "https://arxiv.org/pdf/2612.38703v1.pdf",
+  "readerTitle": "连续音频的端到端流式说话人归属识别",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

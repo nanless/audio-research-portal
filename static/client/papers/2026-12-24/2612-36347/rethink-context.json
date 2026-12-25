@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.36347v1",
+  "abstract": "As voice agents and call center analytics become widespread, it is increasingly important to assess how automatic speech recognition (ASR) systems perform on customer calls. Widely used benchmarks are of limited value for this purpose: a system that achieves a low error rate on clean recordings may perform considerably worse on telephone calls, which are noisy and spontaneous. For Turkish, this gap is difficult to measure, as open conversational telephone data is scarce. We introduce \\textbf{ThinkVoice-Santral}, an evaluation set for Turkish call center speech recognition. It comprises 2.45 hours of manually verified customer speech in 1,759 segments from 104 role-played calls to voice agents over a telephone line, made by 10 speakers and covering eight customer service scenarios in four domains. The calls were recorded under a standard and a challenging condition, the latter including colloquial speech, background noise, spelling and e-mail dictation, and each segment is tagged according to whether it contains a number, a spelled word or an e-mail address. An evaluation of seven commercial ASR systems and Whisper large-v3 shows that error rates are 2.7 to 4.6 times higher in the challenging condition and that the most accurate system differs between the two conditions. The dataset and the evaluation code are publicly available at https://huggingface.co/datasets/ThinkVoiceAI/ThinkVoice-Santral.",
+  "abstractSha256": "cea11d757b58beb4fe574db702801f0464d392a01c7e27a78f8d8538167bfa8b",
+  "arxivId": "2612.36347",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.36347v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Bilal Emir Uçar"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Mert Sefa Yavuz"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Nur Hazal Çufalcı"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Büşra Hadimlioğlu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yavuz Kömeçoğlu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "ThinkVoice-Santral 以 104 通角色扮演电话的 2.45 小时土耳其语客服语音建立评测集，显示 7 个商业系统与 Whisper large-v3 的困难条件 WER 为标准条件的 2.7 至 4.6 倍且首位系统改变，但领域与条件混杂、说话人仅 10 名，结果不能单独归因或外推真实客服。",
+  "originalTitle": "ThinkVoice-Santral: A Turkish Call Center ASR Evaluation Set",
+  "pdfUrl": "https://arxiv.org/pdf/2612.36347v1.pdf",
+  "readerTitle": "土耳其电话客服语音识别评测集能揭示哪些被总体错误率掩盖的失败",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

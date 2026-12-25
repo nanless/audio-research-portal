@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.36931v1",
+  "abstract": "Automated speaking assessment (ASA) systems often pool acoustic sequences into compact summaries, but pooling methods have rarely been systematically compared. We compare five operators: mean pooling (M), mean and standard deviation pooling (M-SD), learned-query attention pooling, classification token pooling (CLS), and a hybrid combining CLS with M-SD (CLS-M-SD). We evaluate each over ten random seeds using a content-acoustic scorer (CASA) on English Speak & Improve (S&I) 2025 and acoustic-only scorers on English OpenEnded and the Finnish DigiTala corpus.   On S&I, CLS-M-SD achieves a mean test root mean squared error of 0.363 without handcrafted features, matching the original CASA with these features over the same ten seeds. On OpenEnded, it achieves the best mean fluency correlation while remaining competitive on accuracy and prosody; on Finnish, it remains among the strongest operators. These results support combining learned and statistical summaries as a robust choice for ASA.",
+  "abstractSha256": "1c05d8b8df777b166b12eee8aa7809965608f6cc7038f84a8e84a37b5c67ae22",
+  "arxivId": "2612.36931",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.36931v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-attributes",
+          "label": "语音属性识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.comparison",
+          "label": "模型比较"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "语音属性识别",
+      "primaryTaskId": "task.speech-attributes",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Aalto University, Finland"
+      ],
+      "name": "Nhan Phan"
+    },
+    {
+      "affiliations": [
+        "Aalto University, Finland"
+      ],
+      "name": "Mikko Kurimo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在固定声学编码与上下文聚合的前提下比较五种回答级汇总算子，CLS-M-SD 在三类二语口语评测中多数取得第一梯队均值，并在不使用手工特征时追平原始 CASA，但多数收益较小且受 10 个随机种子、有限语料与两套架构约束。",
+  "originalTitle": "Mean, Attention, Classification Token, or Statistics? Comparing Acoustic Pooling for Automated Speaking Assessment",
+  "pdfUrl": "https://arxiv.org/pdf/2612.36931v1.pdf",
+  "readerTitle": "声学池化如何支撑口语自动评分：均值、注意力、分类标记与标准差的比较",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

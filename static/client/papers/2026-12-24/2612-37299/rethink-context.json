@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.37299v1",
+  "abstract": "Speech model benchmarking includes model inference and result evaluation; fair comparison requires consistent constraints for both stages. Centralized execution provides strong control at substantial computation and integration cost; distributed execution scales more easily but generally lacks verifiable evidence that the prescribed benchmark procedure was followed. To address this gap, we introduce TEA, Trusted Evaluation through Attestation, a framework for verifiable distributed speech benchmarking. Using trusted execution environments rather than full-pipeline cryptographic proving, TEA binds the benchmark configuration, raw outputs, and score to an attested run covering model inference and result evaluation, providing verifiable execution provenance. Experiments with the Whisper tiny.en prototype demonstrate detection of unauthorized changes and a 17.68% runtime overhead with unchanged WER. Controlled variations on Whisper tiny.en compare agent assessments with full-set impact categories, while experiments on Whisper small and Qwen3-ASR-0.6B examine cross-model sensitivity.",
+  "abstractSha256": "848688133df680902ff6a9c17a90092f82d8f6c27c5a5a779c046ae7e5276a1d",
+  "arxivId": "2612.37299",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.37299v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音频系统攻击与防御",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-system-attack-defense",
+          "label": "音频系统攻击与防御"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.security",
+          "label": "音频安全"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "音频系统攻击与防御",
+      "primaryTaskId": "task.audio-system-attack-defense",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science, Shanghai Jiao Tong University"
+      ],
+      "name": "Jing Peng"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, Shanghai Jiao Tong University"
+      ],
+      "name": "Lizheng Wang"
+    },
+    {
+      "affiliations": [
+        "AIspeech"
+      ],
+      "name": "Bowen Wang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, Shanghai Jiao Tong University"
+      ],
+      "name": "Hanqi Li"
+    },
+    {
+      "affiliations": [
+        "AIspeech"
+      ],
+      "name": "Ruichen Sun"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, Shanghai Jiao Tong University"
+      ],
+      "name": "Yuncong Hu"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, Shanghai Jiao Tong University"
+      ],
+      "name": "Kai Yu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "分布式语音基准的关键不是单独证明模型被运行，而是把授权配置、全量样本上的推理与评测以及最终分数绑定到同一受证明会话；TEA 在 Whisper tiny.en 上以有限额外运行时间保持输出和 WER 一致，并用 20 句级目标证据审查受控改动，但其保证依赖硬件证明与核验方信任，且分级效果只在有限模型与配置上验证。",
+  "originalTitle": "TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking",
+  "pdfUrl": "https://arxiv.org/pdf/2612.37299v1.pdf",
+  "readerTitle": "TEA：把语音基准的配置、推理与评测绑定到可验证会话",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

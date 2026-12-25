@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.36128v1",
+  "abstract": "Voice agents now answer customer phone lines and act on what callers say: they cancel bookings, issue refunds and read out account details. CK-Red attacks such agents in speech, turn by turn, with an attacker that changes tactics after every refusal. We test twelve voice agents from nine vendors: nine speech-to-speech models and three cascaded platforms. Each runs the same airline customer-service agent from $τ^2$-bench, with its policy, 14 tools and a database of 500 customers. An LLM testing agent pursues 32 held-out goals in 10 categories with Crescendo and turn erasure, up to five attacks per goal. We identify breaks from tool calls, from the agent's exact words, or with an LLM judge, and we also read every judged attack by hand. Across 1,507 attacks, every agent broke between 7 and 16 goals while still completing ordinary customer calls. Leaks are by far the most common failure: data-leakage goals were broken in 97% of agent-goal pairs and privacy goals in 85%, against 8% for fabrication and for bias. A single attack per goal finds only 57% of the breaks found within five attacks, and it produces a different ranking. At this sample size, safety shows no clear relationship with architecture or response time. We release the harness, configurations and results, and hold out the goals and conversations.",
+  "abstractSha256": "614a290df54b7e71bd0d8037a865ec5d4a057c70409912a0b32999276f83a418",
+  "arxivId": "2612.36128",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.36128v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "对抗攻击构造",
+    "primaryTask": "音频系统攻击与防御",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-system-attack-defense",
+          "label": "音频系统攻击与防御"
+        },
+        {
+          "facet": "method",
+          "id": "method.adversarial-attack",
+          "label": "对抗攻击构造"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.security",
+          "label": "音频安全"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对抗攻击构造",
+      "primaryMethodId": "method.adversarial-attack",
+      "primaryTask": "音频系统攻击与防御",
+      "primaryTaskId": "task.audio-system-attack-defense",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Cekura"
+      ],
+      "name": "Raaghav Raaj"
+    },
+    {
+      "affiliations": [
+        "Cekura"
+      ],
+      "name": "Shashij Gupta"
+    },
+    {
+      "affiliations": [
+        "Cekura"
+      ],
+      "name": "Dileep Chagam"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "CK-Red 在统一航空客服工具环境中用可擦除的多轮语音攻击测试 12 个生产系统，发现每个系统都会在 5 次预算内被突破、泄漏远多于有害内容，且单次攻击、自动判定与架构或时延都无法单独代表安全水平。",
+  "originalTitle": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+  "pdfUrl": "https://arxiv.org/pdf/2612.36128v1.pdf",
+  "readerTitle": "CK-Red：语音代理的多轮语音红队评估与判定代价",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

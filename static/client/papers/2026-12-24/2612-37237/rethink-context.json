@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.37237v1",
+  "abstract": "The strongest AI models today use paradigms which result in optimized performances for a narrow scope, which hinders the potential of real world robotic applications, but real brains can achieve a wider scope of tasks with biological architectures. We explore if this concept of emergent biological capabilities is what allows an architecture to improve generalization and at what scale can we expect hints of emergence. We built a learner from the parts of a simple nervous system with a focus on the hearing and vision architecture of primitive species, simulated as a simple static robot head, born with movements initially uncalibrated and living in a simulated room where three targets walk and talk. After one hour of life or more, it accurately follows whoever is talking by coordinating hearing and vision with a gaze on target of 0.39 whereas a typical controller in similar settings would hold a steady 0.45 and an RL PPO agent scores 0.41. The main gain for a small performance decay in perfect settings can be seen in sense sabotage experiments: if vision is removed suddenly performance does not drop and if audio channels are swapped the performance recovers within two hours in ten lives out of ten, versus PPO that recovers within 12 hours and only half of the time (a classic controller would not recover at all). We also observed that this ability to adapt tracking is present at a scale of 244+ units similar to C. elegans (302), thus making it possible to scale complexity systematically according to generalization capabilities of bigger species as a feature moving forward.",
+  "abstractSha256": "d2e92c84fd6fdda5de9ef09b96e589104f99b3b033cbfc10017874037b94277f",
+  "arxivId": "2612.37237",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.37237v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "声源定位",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.localization",
+          "label": "声源定位"
+        },
+        {
+          "facet": "task",
+          "id": "task.source-tracking",
+          "label": "声源追踪"
+        },
+        {
+          "facet": "method",
+          "id": "method.self-supervised",
+          "label": "自监督学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "自监督学习",
+      "primaryMethodId": "method.self-supervised",
+      "primaryTask": "声源定位",
+      "primaryTaskId": "task.localization",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Kristofher Sergio Muñoz Rojas"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Sergio Francisco Aguilera Marinovic"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Enrique Antonio Lorca Ponce"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "这篇论文用 244 个单元的模拟头展示无显式方向标签的视听联合校准，能在麦克风反接后恢复，但稳态分数略逊经典控制器、会覆盖旧校准，且目前只在仿真中验证。",
+  "originalTitle": "Exploring Simple Emergent Intelligence through Organic Learning",
+  "pdfUrl": "https://arxiv.org/pdf/2612.37237v1.pdf",
+  "readerTitle": "模拟头如何靠视听经验校准声源方向",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

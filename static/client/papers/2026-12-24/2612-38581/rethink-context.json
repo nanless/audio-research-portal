@@ -1,0 +1,115 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.38581v1",
+  "abstract": "Reinforcement learning (RL) post-training can effectively align text-to-speech with human preferences, yet extending it to speech expressiveness leaves two open questions: can we automatically construct expressiveness preferences to augment human annotations, thereby training a reliable judge, and can we deploy such a judge as a reward model to guide RL post-training? To answer both questions, we introduce \\textbf{ExpCritic}, a human-aligned expressiveness judge trained via \\textbf{bidirectional synthetic preference augmentation}. We first design a bidirectional synthesis pipeline that resynthesizes flat utterances into expressive ones and vice versa while preserving text and timbre, forming clean contrastive pairs without extra labeling. Augmenting human annotations with these synthetic pairs, we fine-tune an audio large language model via pairwise modeling, reaching 82.25\\% AUC (+7.14\\% over the best baseline) on \\textsc{ExpCritic-Eval} and generalizing well across related perceptual tasks. Finally, deploying ExpCritic as a reward model for GRPO in CosyVoice 3 yields 59.2\\%--76.5\\% human expressiveness win rates on SeedTTS-Eval while keeping content accuracy and speaker timbre comparable. Our code, checkpoints, and demo are available at https://github.com/QwenAudio/FunResearch/tree/main/ExpCritic",
+  "abstractSha256": "2ffd4fb91d980b212ea33d28c98cb4d91903323d87bc228a289c4e6aa64548ba",
+  "arxivId": "2612.38581",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.38581v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "数据增强",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-attributes",
+          "label": "语音属性识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.augmentation",
+          "label": "数据增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据增强",
+      "primaryMethodId": "method.augmentation",
+      "primaryTask": "语音属性识别",
+      "primaryTaskId": "task.speech-attributes",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University"
+      ],
+      "name": "Runchuan Ye"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Foundry, Alibaba Group"
+      ],
+      "name": "Weiqin Li"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Foundry, Alibaba Group"
+      ],
+      "name": "Haoxu Wang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Foundry, Alibaba Group"
+      ],
+      "name": "Bajian Xiang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Foundry, Alibaba Group"
+      ],
+      "name": "Jiawei Jin"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Foundry, Alibaba Group"
+      ],
+      "name": "Cheng Wen"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Foundry, Alibaba Group"
+      ],
+      "name": "Han Zhao"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Foundry, Alibaba Group"
+      ],
+      "name": "Xiangang Li"
+    },
+    {
+      "affiliations": [
+        "Shenzhen International Graduate School, Tsinghua University"
+      ],
+      "name": "Zhiyong Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "面对表现力主观、人工偏好昂贵且通用评分器难当奖励的问题，ExpCritic 用同内容同音色的双向合成偏好补充人工成对监督，在留出基准的受试者工作特征曲线下面积（AUC）达到 82.25%，接入 CosyVoice 3 的组相对策略优化（GRPO）后取得 59.2%–76.5% 的人工表现力胜率，但收益受固定合成流程、话语级标量判断和中英数据前提约束，并伴随常规说话人相似度下降与合成数据过量退化。",
+  "originalTitle": "ExpCritic: A Human-Aligned Judge Model for Speech Expressiveness via Bidirectional Synthetic Preference Augmentation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.38581v1.pdf",
+  "readerTitle": "ExpCritic：用双向合成偏好与组相对策略优化提升语音表现力评判与合成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

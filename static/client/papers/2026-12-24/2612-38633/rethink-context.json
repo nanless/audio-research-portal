@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.38633v1",
+  "abstract": "Across generative modalities, a foundational question is re-emerging: must generative models rely on lossy tokenizers and separate decoders, or can they operate directly in raw signal space? While pixel-space vision models (e.g., JiT, PixelDiT) show that large-patch x-prediction with hierarchical refinement eliminates VAEs, zero-shot TTS still relies heavily on discrete codecs, continuous codec latents, or mel-spectrograms with external vocoders. First-generation raw-waveform TTS models such as WavTTS (160 samples at 16 kHz) and BareWave (768 samples at 24 kHz) use from-scratch non-autoregressive DiTs that require upfront duration estimates, lack KV-caching, and are incompatible with causal autoregressive multimodal LLMs. We present VOX, a single-stage framework enabling a pretrained text LLM (Qwen3-4B) to speak directly in raw 24 kHz waveforms at a 1,024-sample patch scale (24 Hz), with no discrete audio vocabulary, duration predictor, or standalone vocoder. VOX unifies inter-chunk causal autoregression (KV-cache across 2-second chunks and dynamic stopping) with intra-chunk bidirectional x-prediction flow matching. To overcome the Three Walls of large-patch raw-waveform LMs (the semantic-phase gap, frequency-resolution bottleneck, and speaker-context entanglement), VOX introduces time-frequency decoupling: (1) a dual-resolution hierarchy (24 Hz Semantic Backbone to 96 Hz Harmonic Refiner) separates semantic planning from fine harmonic synthesis; and (2) Acoustic Grounding with early-time WavLM REPA anchors phonetic formation, while late-time speaker supervision and decoupled speaker conditioning preserve speaker identity without compromising intelligibility or fidelity. Trained on 100K hours of Emilia speech, VOX achieves 2.59% WER, 0.66 SIM-O, and 3.89 UTMOS at 32 NFE on Seed-TTS-Eval (EN) in 24 kHz raw waveform space, establishing the first AR Waveform Space benchmark.",
+  "abstractSha256": "570e8646756c2ad380fb4c859f7a79d95ec99ccb1fb26a1fb4e6cdfd04b78243",
+  "arxivId": "2612.38633",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.38633v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "task",
+          "id": "task.voice-cloning",
+          "label": "语音克隆"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.autoregressive",
+          "label": "自回归模型"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Albert Du"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yanqing Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "VOX 用块间因果自回归、块内流匹配和 24 至 96 Hz 波形细化，把预训练 Qwen3-4B 变成无神经编解码器与声码器的零样本波形生成器，在 Seed-TTS-Eval 英文集取得 2.59% WER、0.66 SIM-O 与 3.89 UTMOS，但以 4B 规模、每块 32 NFE、两秒块内前瞻和仅限自动代理指标的证据为代价。",
+  "originalTitle": "VOX: Language Models Speak in Waveforms",
+  "pdfUrl": "https://arxiv.org/pdf/2612.38633v1.pdf",
+  "readerTitle": "VOX 如何让预训练语言模型直接在 24 kHz 波形上说话",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

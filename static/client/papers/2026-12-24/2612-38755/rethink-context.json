@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.38755v1",
+  "abstract": "Real-time zero-shot text-to-speech must preserve the voice of an unseen speaker while delivering audio fast enough for continuous playback. We present LeanTTS, a 58M-parameter model for streaming English and Mandarin synthesis. LeanTTS uses chunkwise flow matching to generate acoustic latents conditioned on the target text, a short reference recording, and previously generated chunks. Each completed chunk is decoded and released immediately. With eight sampling steps per chunk and reference audio registered in advance, LeanTTS achieves a real-time factor of 0.669, below all four compact baselines. On both language subsets of Seed-TTS, it achieves higher speaker similarity than all four compact baselines, with an English word error rate of 2.86% and a Mandarin character error rate of 2.74%. Four-step distribution matching distillation further reduces the real-time factor by 59% and the median time to first audio by 268 ms, with a modest decrease in synthesis quality. Demo page: https://11jo17e.github.io/LeanTTS-demo-page/",
+  "abstractSha256": "0fe79e9fe30b99e7d218b163b71ec5ad000685b137be23dbfc24748a657c6fbe",
+  "arxivId": "2612.38755",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.38755v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.consistency-distillation",
+          "label": "一致性模型与少步蒸馏"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.zero-shot",
+          "label": "零样本"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Key Laboratory of Speech Acoustics and Content Understanding, Institute of Acoustics, Chinese Academy of Sciences, China"
+      ],
+      "name": "Xin Jin"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Speech Acoustics and Content Understanding, Institute of Acoustics, Chinese Academy of Sciences, China"
+      ],
+      "name": "Biao Liu"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Speech Acoustics and Content Understanding, Institute of Acoustics, Chinese Academy of Sciences, China"
+      ],
+      "name": "Haoyuan Xie"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Speech Acoustics and Content Understanding, Institute of Acoustics, Chinese Academy of Sciences, China"
+      ],
+      "name": "Zengqiang Shang"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Speech Acoustics and Content Understanding, Institute of Acoustics, Chinese Academy of Sciences, China"
+      ],
+      "name": "Pengyuan Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "LeanTTS 用分块因果流匹配、独立参考引导与两阶段少步蒸馏，在 CPU 上以低于 1 的流式实时因子换取领先的说话人相似度，同时承担转写误差、长语音音色衰减和参考注册成本。",
+  "originalTitle": "LeanTTS: Compact Zero-Shot Text-to-Speech for Real-Time Streaming",
+  "pdfUrl": "https://arxiv.org/pdf/2612.38755v1.pdf",
+  "readerTitle": "LeanTTS 如何在 CPU 上兼顾流式首音延迟与零样本音色保持",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

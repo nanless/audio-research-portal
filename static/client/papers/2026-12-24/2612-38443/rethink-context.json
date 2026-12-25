@@ -1,0 +1,87 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.38443v1",
+  "abstract": "Implicit Neural Representations (INRs) learn underlying continuous target functions from discrete observations, but full-coordinate training is typically time-intensive. To this end, we introduce Sampling by Target-Neighborhood Sensitivity (STaNS), a lightweight strategy that dynamically samples an informative coordinate subset for accelerated INR training. Our key insight is simple: we view each observed coordinate as a target-neighborhood (TaN) representative of the underlying continuous target function. To characterize the local informativeness of a representative, we define TaN mismatch as the discrepancy between the current INR prediction anchored at that coordinate and target values at locally offset coordinates. We then define TaN sensitivity as the worst first-order growth of this mismatch as the offset becomes infinitesimal, capturing how rapidly the anchored prediction loses consistency with the local target behavior. During INR training, STaNS dynamically updates coordinate-wise \\emph{TaN scores} derived from the closed-form TaN sensitivity for probabilistic sampling, prioritizing informative coordinates to accelerate training. Validated across audio, image, shape, and neural radiance field (NeRF) reconstruction tasks, STaNS establishes state-of-the-art INR acceleration, reducing time-to-quality by up to $23.41\\%$ over existing samplers and delivering up to $3.74\\times$ speedup over full-coordinate training.",
+  "abstractSha256": "4b002d89e1f3c402b4fc1669f5cc26936b54d580c42696918f67d4b10b09fb1a",
+  "arxivId": "2612.38443",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.38443v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "音频特征提取",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-feature-extraction",
+          "label": "音频特征提取"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "音频特征提取",
+      "primaryTaskId": "task.audio-feature-extraction",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The University of Hong Kong"
+      ],
+      "name": "Wei Zuo"
+    },
+    {
+      "affiliations": [
+        "The University of Hong Kong"
+      ],
+      "name": "Bingyang Cheng"
+    },
+    {
+      "affiliations": [
+        "The University of Hong Kong"
+      ],
+      "name": "Chen Zhang"
+    },
+    {
+      "affiliations": [
+        "The University of Hong Kong"
+      ],
+      "name": "Zhongtao Chen"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences"
+      ],
+      "name": "Shuai Wang"
+    },
+    {
+      "affiliations": [
+        "The University of Hong Kong"
+      ],
+      "name": "Yik-Chung Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "STaNS 试图解决 INR 全坐标拟合慢、现有采样器只看残差或固定频率线索的问题，做法是把静态目标局部雅可比与动态残差的方向投影结合为坐标分数并按概率抽样；最强证据是在 LibriSpeech 音频 5 s 时把 SI-SNR 提到 7.927 dB、PSNR 提到 40.13 dB，较最强采样基线分别高 1.968 dB 和 1.28 dB，代价是额外的预计算与动态刷新开销，且固定迭代 PESQ、较小采样比例和训练后期收益有限。",
+  "originalTitle": "Sampling by Target-Neighborhood Sensitivity for Accelerated Implicit Neural Representations",
+  "pdfUrl": "https://arxiv.org/pdf/2612.38443v1.pdf",
+  "readerTitle": "语音与音频视角下的 STaNS：用目标邻域灵敏度加速 INR 拟合",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

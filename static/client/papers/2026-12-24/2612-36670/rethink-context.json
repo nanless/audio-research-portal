@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.36670v1",
+  "abstract": "Current speech synthesis methods create highly realistic speech, with some of the solutions offering generation of the emotionally expressive utterances. Such synthetic speech poses a challenge for speech-based intelligent user interfaces (IUIs), which increasingly rely on paralinguistic cues, including emotional state, to adapt their responses and interaction strategies. If these cues are artificially generated or manipulated, downstream IUI components may operate on misleading information. The detection of emotionally expressive speech deepfakes remains underexplored. In this work, we present a study of emotional variability in speech deepfake detection and propose a lightweight fusion architecture that integrates self-supervised learning speech representations with emotion-focused embeddings. Our method performs a single training stage and optimizes only a~fusion layer and a classification head on top of frozen encoders.   On EmoSpoof-TTS, we achieve Equal Error Rate (EER) of 8.27% using simple concatenation-based fusion. On EmoFake co-attention fusion reduces EER to 1.59% (En->En), 0.53% (Zh->Zh), 2.52% (Zh->En), and 1.20% (En->Zh), demonstrating strong in-domain and cross-lingual robustness, outperforming prior state-of-the-art methods (Zh->Zh) by 47.77% relative EER reduction. These results highlight emotion-aware fusion as an effective and scalable approach to emotive DFD, providing an authenticity layer for speech-based IUI systems.",
+  "abstractSha256": "c8d04ca1c2f994750ff5c2bab5ccfad519518cc4dd5f41b408a13566aec1ef06",
+  "arxivId": "2612.36670",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.36670v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "模型融合",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-combination",
+          "label": "模型融合"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.cross-lingual",
+          "label": "跨语言"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型融合",
+      "primaryMethodId": "method.model-combination",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Wroclaw University of Science and Technology, Wroclaw, Poland"
+      ],
+      "name": "Magdalena Gołębiowska"
+    },
+    {
+      "affiliations": [
+        "Wroclaw University of Science and Technology, Wroclaw, Poland, Resemble AI, Mountain View, California, USA"
+      ],
+      "name": "Piotr Kawa"
+    },
+    {
+      "affiliations": [
+        "POLITEHNICA Bucharest, Bucharest, Romania"
+      ],
+      "name": "Horia Cucu"
+    },
+    {
+      "affiliations": [
+        "Fraunhofer AISEC, Munich, Germany, Resemble AI, Mountain View, California, USA"
+      ],
+      "name": "Nicolas Müller"
+    },
+    {
+      "affiliations": [
+        "Wroclaw University of Science and Technology, Wroclaw, Poland"
+      ],
+      "name": "Piotr Syga"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "冻结的语音伪造编码器与情绪编码器经轻量融合和单阶段训练，能在两套情绪伪造数据上以很少可训练参数取得有条件的 EER 改善，但绝对优势受数据集、融合方式和推理前端成本限制。",
+  "originalTitle": "Right Tool for the Right Task: Detecting Emotive Deepfakes using Emotive Features",
+  "pdfUrl": "https://arxiv.org/pdf/2612.36670v1.pdf",
+  "readerTitle": "情绪深度伪造检测的双编码器融合及其代价",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

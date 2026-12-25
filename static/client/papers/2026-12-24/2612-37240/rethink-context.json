@@ -1,0 +1,157 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.37240v1",
+  "abstract": "Real-world multi-party speech transcription requires jointly determining who spoke, what was said, and when across natural conversations with frequent speaker turns, heavy overlapping speech, and varying durations. We present dots$.$scribe, a unified end-to-end bilingual (English and Chinese) speaker-attributed ASR (SA-ASR) model fine-tuned from Qwen3-Omni-30B-A3B-Instruct, coupling a 0.65B audio tower with a 30B-parameter (3B active) Mixture-of-Experts (MoE) language model. Primarily targeting 2-8 speaker conversations, dots$.$scribe processes recordings in a single inference pass without sliding windows and extrapolates to 12+ speakers and an estimated 25-30 minutes within its 64K token context. We introduce interleaved decimal timestamps for accurate temporal grounding without vocabulary expansion, and post-train the MoE language model with GSPO-token stabilized by Rollout Routing Replay (R3) and truncated importance correction (IcePOP). To expose overlap avoidance in evaluation, we pair standard transcription and diarization metrics with frame-level overlap F1 (ovF1) and Sustained Overlap Recall at 0.6 s (SOR@0.6s). Evaluated single-pass on the official blind CHiME-8 NOTSOFAR-1 single-channel test set, dots$.$scribe reaches 23.25% tcpWER@5s and 5.43% DER@0.25s. Across six standardized bilingual meeting splits covering short (<=60 s) and long (~10 min) sessions on AMI, AliMeeting, and AISHELL-4, it achieves state-of-the-art joint transcription and diarization accuracy over open-weight and proprietary baselines. On a human-annotated out-of-domain test set spanning 18 conversational scenarios, it achieves the lowest diarization error and lowest English cpWER. Across every evaluated suite, dots$.$scribe obtains the highest suite-level ovF1 and overlap recall, demonstrating reliable resolution of heavy overlapping speech.",
+  "abstractSha256": "44f3629a196c1c2f542115c9f6ec116a29033dcbf1bf9a38637f7a4a0f4211c3",
+  "arxivId": "2612.37240",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.37240v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "多说话人语音识别",
+    "rankBucket": "前25%",
+    "score": 7.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.multi-talker-asr",
+          "label": "多说话人语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.overlapped-speech-recognition",
+          "label": "重叠语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.diarization",
+          "label": "说话人分离标注"
+        },
+        {
+          "facet": "method",
+          "id": "method.verifiable-reward-rl",
+          "label": "可验证奖励强化学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "可验证奖励强化学习",
+      "primaryMethodId": "method.verifiable-reward-rl",
+      "primaryTask": "多说话人语音识别",
+      "primaryTaskId": "task.multi-talker-asr",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yufeng Ma"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Jing Peng"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Junfeng Tian"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Da Zheng"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Bohan Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Hankun Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Shi Lian"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Changtao Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Chiyang Zeng"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yun Xing"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yun Tian"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "La Mi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Hongye Luan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Colin Zhang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Shuai Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Kai Yu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "dots.scribe 把 0.65B 音频塔与 30B 总参数、3B 激活的混合专家语言模型接成单次全上下文识别器，借助每 2 秒插入的十进制时间锚点、双轨合成数据和带重叠覆盖奖励的 GSPO-token 后训练，将多人重叠对话直接写成含说话人、起止秒数和文本的 JSON；其收益是长会话时间漂移与持续重叠召回同时改善，代价是 64K 上下文下的分钟级上限、离线非流式约束以及开放域中更高的说话人混淆。",
+  "originalTitle": "dots.scribe Technical Report",
+  "pdfUrl": "https://arxiv.org/pdf/2612.37240v1.pdf",
+  "readerTitle": "dots.scribe：用单次全上下文把多人语音转成带说话人与时间的结构化文本",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

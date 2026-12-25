@@ -1,0 +1,169 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.35768v1",
+  "abstract": "Interactive avatars must generate video continuously while accepting speech and action instructions during an ongoing session. Joi 1 is a real-time audiovisual interaction system built around Joi-Avatar-1.0 and Joi-interaction. Joi-Avatar-1.0 converts a bidirectional video generator into a causal streaming model that responds to newly arrived instructions. It combines Rolling Prompt Anchoring (RPA) for improved temporal instruction following with Audio Lookahead Attention (ALA) for speech synchronization. Its optimized distillation, super-resolution, and quantization pipeline supports single-GPU deployment on an RTX 4090 and reaches 35.13 FPS at 720p on one H800. Joi-interaction continuously listens, manages full-duplex turn-taking, and coordinates spoken responses with visual actions as a conversation unfolds. Together, the two components enable responsive, controllable, and long-running avatar interaction under practical latency and compute constraints.",
+  "abstractSha256": "00b1a5a901eedd5f98149bb8a965f97803ba3740eb4c8a8af17248f60b4f8ed4",
+  "arxivId": "2612.35768",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.35768v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "知识蒸馏",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.talking-portrait",
+          "label": "语音驱动人像视频生成"
+        },
+        {
+          "facet": "task",
+          "id": "task.full-duplex",
+          "label": "全双工语音交互"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.quantization",
+          "label": "模型量化"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "知识蒸馏",
+      "primaryMethodId": "method.distillation",
+      "primaryTask": "语音驱动人像视频生成",
+      "primaryTaskId": "task.talking-portrait",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Zhengjia Li"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Mingjun Zhao"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Xiaopeng Sun"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Siqi Chen"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Jie Yang"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Haolan Chen"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Yanyifan Wang"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Zhehao Fan"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Jia He"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Xiangheng He"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Junjie Zhang"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Wenbin Liu"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Jinbo Huang"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Peng Cao"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Jian Tang"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Jiang Bian"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Zang Li"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Yu Xu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "Joi 1 通过分块因果视频生成、局部动作计时、语音前瞻、少步蒸馏压缩与三分支全双工交互，把连续监听、回复语音和可见动作接入实时数字人；内部身份保持、局部计时与调度效率有明确证据，但图像质量、跨环境跟随、完整端到端时延和可复现资源仍有明显边界。",
+  "originalTitle": "Joi 1: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence",
+  "pdfUrl": "https://arxiv.org/pdf/2612.35768v1.pdf",
+  "readerTitle": "实时全双工数字人如何协调语音、动作与视频流",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,109 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.36501v1",
+  "abstract": "A talking face generator can reproduce the distribution of smiles while assigning the broadest smiles to the wrong people. We introduce Speaker-Emotion Profile Alignment (SEPA), a slope measuring how strongly a speaker's characteristic deviations in facial movement across emotions recur in new utterances. We decompose the slope into relative magnitude and directional correspondence. Across seven model families and 4,416 benchmark videos, all six configurations tested on both MEAD and CREMA-D fall below held-out recordings on both datasets. In a controlled comparison with 40 CREMA-D speakers, assigning PC-Talk expression strengths to their intended speakers improves SEPA by 0.028 over permuting the same strengths (95% paired interval 0.004-0.058). Raising strength uniformly also improves SEPA over the default. The two interventions yield similar directional estimates despite different amounts of repeatable variation. Distinguishing these effects requires controlling who receives each command.",
+  "abstractSha256": "4ca5aeea4ff74ac53c21173c751ac3f49fd0caee12fe632750cdf4178b10452f",
+  "arxivId": "2612.36501",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.36501v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.talking-portrait",
+          "label": "语音驱动人像视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.comparison",
+          "label": "模型比较"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "语音驱动人像视频生成",
+      "primaryTaskId": "task.talking-portrait",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Hao Yang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Wei Zheng"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Kailei Chen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Qun Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Dianhui Chu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Zhiying Tu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yanyan Zhao"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Bing Qin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "SEPA 把说话人乘情绪轮廓拆成方向对应与相对能量，主基准显示现有生成器在表情类别和外观改善的同时仍普遍抹平或错配个人模式，而匹配参考、统一增强与更强个人化都只在特定口径下带来有限收益。",
+  "originalTitle": "Does Everyone Smile the Same? Measuring Speaker-Emotion Interactions in Talking Face Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.36501v1.pdf",
+  "readerTitle": "说话人—情绪交互如何被测量：说话人脸生成的 SEPA 诊断",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

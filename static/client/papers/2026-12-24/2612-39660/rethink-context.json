@@ -1,0 +1,133 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.39660v1",
+  "abstract": "Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV through a structured speaker world model, where frozen self-supervised speech observations are mapped to speaker-, content-, and environment-oriented latent states whose temporal evolution is explicitly predicted. To promote factor selectivity without directly supervising latent semantics, we introduce a controlled-pair objective that varies speaker, linguistic content, or acoustic condition while holding the other factors fixed. A layer-wise analysis of WavLM-large first reveals substantial variation in speaker discriminability, with layer 2 yielding 4.04% EER compared with 13.50% at the final layer. Post-hoc probes show particularly strong speaker separation: the speaker state achieves 99.9% speaker-probe accuracy with nearly zero probe-accessible phonetic and environment information, while content and environment remain partially entangled. Controlled-pair regularization reduces LibriSpeech EER from 1.18% to 0.55%. Moreover, the learned speaker-state prediction residual transfers to zero-shot speaker change detection (SCD), achieving 0.451 F1 on the AMI test set with a 0.5 s collar, compared with 0.340 for a matched embedding-based signal. These results show that structured predictive modeling with controlled factor variation can expose differentiated latent structure, improve speaker verification, and provide reusable speaker dynamics.",
+  "abstractSha256": "60d25eccb0f26574e813bfde8295c6427aa6cd95692ce9a540d0b3db51786a5a",
+  "arxivId": "2612.39660",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.39660v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "状态空间模型",
+    "primaryTask": "说话人验证",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speaker-verification",
+          "label": "说话人验证"
+        },
+        {
+          "facet": "method",
+          "id": "method.state-space",
+          "label": "状态空间模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.regularization",
+          "label": "正则化"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.interpretability",
+          "label": "可解释性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "状态空间模型",
+      "primaryMethodId": "method.state-space",
+      "primaryTask": "说话人验证",
+      "primaryTaskId": "task.speaker-verification",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Meta, USA"
+      ],
+      "name": "Yang Liu"
+    },
+    {
+      "affiliations": [
+        "Meta, USA"
+      ],
+      "name": "Florian Pinel"
+    },
+    {
+      "affiliations": [
+        "Meta, USA"
+      ],
+      "name": "Li Wan"
+    },
+    {
+      "affiliations": [
+        "Meta, USA"
+      ],
+      "name": "Ming Sun"
+    },
+    {
+      "affiliations": [
+        "Meta, USA"
+      ],
+      "name": "Ankur Bansal"
+    },
+    {
+      "affiliations": [
+        "Meta, USA"
+      ],
+      "name": "Surya Appini"
+    },
+    {
+      "affiliations": [
+        "Meta, USA"
+      ],
+      "name": "Yiteng Huang"
+    },
+    {
+      "affiliations": [
+        "Meta, USA"
+      ],
+      "name": "Yong Xu"
+    },
+    {
+      "affiliations": [
+        "Meta, USA"
+      ],
+      "name": "Yangyang Shi"
+    },
+    {
+      "affiliations": [
+        "Meta, USA"
+      ],
+      "name": "Saurabh Adya"
+    },
+    {
+      "affiliations": [
+        "Meta, USA"
+      ],
+      "name": "Florian Metze"
+    },
+    {
+      "affiliations": [
+        "Meta, USA"
+      ],
+      "name": "Ahmed Aly"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把冻结 WavLM-large 的层编号 2 逐帧表示送入三路循环状态，以重建、一步预测、受控配对和说话人判别联合训练，并用事后探针、等错误率对比与 AMI 说话人变化检测检验因素选择性和动态复用，但完全解耦、统计显著性与实际部署成本仍未被证明。",
+  "originalTitle": "Interpretable Speaker Verification via a Structured Speaker World Model",
+  "pdfUrl": "https://arxiv.org/pdf/2612.39660v1.pdf",
+  "readerTitle": "结构化说话人世界模型怎样关联验证、探针与变化检测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

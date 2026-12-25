@@ -1,0 +1,145 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.38166v1",
+  "abstract": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score. Rather than replaying more generic data, PCR selects replay data that makes the model listen: within the same compute budget, it replaces part of the replay with stress items whose answer depends on the emphasis. AF-JEV improves same-text stress pairs by +5.2 points over matched replay with no detectable penalty to other skills. Extended to 53 tasks, it matches or outperforms AudioJev, Qwen-Audio-Jev, and Optio-Audio-Jev on all directly comparable benchmark configurations. Experiments on Qwen2-Audio further confirm that PCR is model-agnostic. What is replayed, not only how much, decides whether a JEV model keeps listening.",
+  "abstractSha256": "69ef9098199e441b82a9eedeb7c8b3f260886edfc26c97e5c84d0c21eda115e0",
+  "arxivId": "2612.38166",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.38166v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "持续学习",
+    "primaryTask": "音频理解",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-understanding",
+          "label": "音频理解"
+        },
+        {
+          "facet": "method",
+          "id": "method.continual",
+          "label": "持续学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.adapter",
+          "label": "Adapter"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.audio-language",
+          "label": "音频大模型"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "持续学习",
+      "primaryMethodId": "method.continual",
+      "primaryTask": "音频理解",
+      "primaryTaskId": "task.audio-understanding",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Yang Liu"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Yifeng Fan"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Li Wan"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Yiteng Huang"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Florian Pinel"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Yong Xu"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Jinxi Guo"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Surya Appini"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Ankur Bansal"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Yangyang Shi"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Saurabh Adya"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Ming Sun"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Florian Metze"
+    },
+    {
+      "affiliations": [
+        "Meta"
+      ],
+      "name": "Ahmed Aly"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在冻结音频主干上用任务路由的秩 8 适配器扩展技能时，无回放会损害模型对韵律线索的依赖；用等量重音对比集合替换回放能够恢复同文重音判断，而代价主要是数据构造、训练算力和仍偏高的推理硬件门槛。",
+  "originalTitle": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+  "pdfUrl": "https://arxiv.org/pdf/2612.38166v1.pdf",
+  "readerTitle": "冻结音频模型如何保留聆听并扩展快速判决技能",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

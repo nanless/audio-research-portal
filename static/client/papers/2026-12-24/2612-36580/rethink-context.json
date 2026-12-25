@@ -1,0 +1,103 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.36580v1",
+  "abstract": "Omni-modal large language models (OmniLLMs) suffer from high inference costs due to dense audio-visual token redundancy. Existing token compression methods often discard reasoning-critical evidence, as sparse final-answer rewards fail to supervise intermediate thinking processes. We propose \\textbf{OmniZPD}, an efficient compression framework integrating policy optimization and self-distillation. OmniZPD features a unified, ratio-conditioned selector that jointly evaluates audio-visual token importance based on queries, compression budgets, and local cross-modal contexts. Keeping the backbone frozen, we optimize the selector using a bounded reward that combines task correctness with self-distillation feedback, enforcing consistent reasoning predictions between full and compressed inputs. At inference, a single trained selector deterministically prunes tokens and flexibly adapts to varying retention budgets without retraining. Experiments across multiple omni-modal reasoning benchmarks show that OmniZPD significantly outperforms existing baselines, achieving a 2.79x prefill speedup while retaining 91.8\\% of the full-input accuracy with merely 20\\% of audio-visual tokens.",
+  "abstractSha256": "2562c047d1c4fc82813626d9bb72bbf1f1f0959d8218729c7b2ed1372abc7b7b",
+  "arxivId": "2612.36580",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.36580v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "强化学习",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.compression",
+          "label": "模型压缩"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.omni-multimodal",
+          "label": "全模态模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "强化学习",
+      "primaryMethodId": "method.reinforcement",
+      "primaryTask": "音视频问答",
+      "primaryTaskId": "task.av-question-answering",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "HIT"
+      ],
+      "name": "Naiming Liu"
+    },
+    {
+      "affiliations": [
+        "CASIA"
+      ],
+      "name": "Zhiheng Wu"
+    },
+    {
+      "affiliations": [
+        "CASIA"
+      ],
+      "name": "Weixiang Xu"
+    },
+    {
+      "affiliations": [
+        "CASIA"
+      ],
+      "name": "Tong Wang"
+    },
+    {
+      "affiliations": [
+        "HKUST"
+      ],
+      "name": "Bowen Liu"
+    },
+    {
+      "affiliations": [
+        "THU"
+      ],
+      "name": "Pengpeng Shao"
+    },
+    {
+      "affiliations": [
+        "HIT"
+      ],
+      "name": "Ying Ma"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "OmniZPD 在冻结多模态骨干模型的前提下，用统一选择器按保留率选取音频与视频词元，并通过答案、置信度与自蒸馏奖励学习选择策略；它能在小预算下保留较多证据，但跨骨干仍需重新训练，若干调度与统计细节未披露。",
+  "originalTitle": "OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning",
+  "pdfUrl": "https://arxiv.org/pdf/2612.36580v1.pdf",
+  "readerTitle": "多模态推理中的音频与视频词元压缩",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

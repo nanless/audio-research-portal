@@ -1,0 +1,112 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.36760v1",
+  "abstract": "Customer-service TTS requires natural, speaker-consistent speech, role-appropriate styles, controllable non-verbal events, and realistic dialogue delivery. However, conventional perceptual-quality and speaker-similarity metrics do not directly measure these behaviors. We present FineCtrl-TTS, a model-agnostic framework that combines utterance-level style and pace instructions with token-aligned non-verbal tags. We further construct FineCustomer, comprising 3,135 structured training pairs and 1,000 held-out evaluation items, and introduce ContextualHL, an auditable evaluation protocol that separately assesses style adherence, non-verbal event realization, and dialogue delivery. Our evaluation reveals fine-grained behavioral differences that are not adequately captured by the dimensions and protocols commonly used in prior TTS studies and benchmarks. Fine-tuning experiments on CosyVoice3 show ContextualHL average score boosts from 0.54 to 0.78 and from 0.43 to 0.74 on our FineCustomer-RealWorld and FineCustomer-SeedBench respectively, while conventional scores remain nearly unchanged. Ablations and human evaluation support the effectiveness of our fine-grained control design. Audio samples are available at https://anonymous.4open.science/r/FineCtrl-TTS.",
+  "abstractSha256": "692124a85f01165f279ea86b6b8875102b48d0e8e81d64ed9a9bef357c8a4e47",
+  "arxivId": "2612.36760",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.36760v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "韵律与风格控制",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.prosody-style-control",
+          "label": "韵律与风格控制"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "韵律与风格控制",
+      "primaryTaskId": "task.prosody-style-control",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Alibaba Group, China"
+      ],
+      "name": "Yueyi Chen"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group, China"
+      ],
+      "name": "Xitong Chen"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group, China",
+        "Renmin University of China, China"
+      ],
+      "name": "Yichen Xu"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group, China",
+        "Tsinghua University, China"
+      ],
+      "name": "Kai Chang"
+    },
+    {
+      "affiliations": [
+        "Alibaba-NTU Global e-Sustainability CorpLab, Nanyang Technological University, Singapore"
+      ],
+      "name": "Yizhou Peng"
+    },
+    {
+      "affiliations": [
+        "Alibaba-NTU Global e-Sustainability CorpLab, Nanyang Technological University, Singapore"
+      ],
+      "name": "Changsong Liu"
+    },
+    {
+      "affiliations": [
+        "Alibaba-NTU Global e-Sustainability CorpLab, Nanyang Technological University, Singapore"
+      ],
+      "name": "Eng Siong Chng"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group, China"
+      ],
+      "name": "Chenyang Lyu"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group, China"
+      ],
+      "name": "Yuejiao Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "客服语音合成必须同时约束全局风格与局部非语言事件；FineCtrl-TTS 以受控数据标注和 ContextualHL 分项评测表明训练监督比单纯推理指令更关键，但代价是每说话人微调、评测依赖多模态评审，而且统计与部署证据仍有限。",
+  "originalTitle": "FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis",
+  "pdfUrl": "https://arxiv.org/pdf/2612.36760v1.pdf",
+  "readerTitle": "客服语音合成如何同时控制全局风格与局部事件",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

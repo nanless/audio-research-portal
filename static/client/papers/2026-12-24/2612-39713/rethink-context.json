@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.39713v1",
+  "abstract": "Unified multimodal LLMs share backbone weights across vision, audio, and text while exhibiting separated modality gradient subspaces. Yet orthogonal projection onto calibrated subspaces frequently fails to prevent held-out forgetting, and switching optimizers shifts cross-modal KL divergence by orders of magnitude at matched displacement. We present a local diagnostic framework and empirical mechanism audit centered on the Effective Interference Operator K_{X->Y} = F_Y^{1/2} C_X F_Y^{1/2}, coupling protected curvature F_Y with the optimizer's update second moment C_X = E[dd^T]. Using two analytical tools--a fixed-rank optimal map with an exact four-term non-negative error decomposition, and a first-order identity (d R_diag / dq = 2 Cov_{p_q}(a_i, log sigma_i)) for continuous spectral flattening from Momentum SGD (q=1) to exact Polar-SVD (q=0)--we audit four backbones (LLaVA-1.5-7B, Qwen2.5-Omni-3B/7B, Qwen2.5-VL-7B) in true FP32 with independent EMA-reset probes. Our audit reveals four concrete mechanisms: (i) rank-16 failure is driven >99% by subspace and mapping mismatch rather than rank truncation (<= 0.23%), while singular-C_X calibration yields training-identical maps (<10^{-15}) whose held-out risk flips from +27.9% to -2.3% (off-support non-identifiability); (ii) on natural updates, our diagonal score ranks risk well (0.833 stratified AUROC, CI [0.776,0.882]) yet misses 29/35 natural negatives via off-diagonal sign flips; (iii) practical 5-step Muon-NS5 exceeds Polar-SVD KL by 4.2x--9.7x at matched energy; and (iv) in 3-seed 3B/7B bidirectional sweeps, update-space Diag-Fisher cuts D_T^2-normalized KL (2.4x--6.7x vs. shuffled; 2.4x--3.0x vs. a layerwise rank-8 Adam-NSCL proxy on 3B EuroSAT, full-coordinate vs. rank-8) and improves discrete targets (27/36 vs. shuffled), whereas Muon+SpecTR lowers KL (1.1x--1.9x) without consistent discrete gains.",
+  "abstractSha256": "75e4a6d8a49787849babb8ffee497595cd0ef4c2e926471c5c417fabe34580ef",
+  "arxivId": "2612.39713",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.39713v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "形式化分析",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.formal-analysis",
+          "label": "形式化分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.continual",
+          "label": "持续学习"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.multimodal",
+          "label": "多模态模型"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.interpretability",
+          "label": "可解释性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "形式化分析",
+      "primaryMethodId": "method.formal-analysis",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Nolan Ho"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Menghan Zheng"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "统一多模态主干的后训练中，跨模态遗忘由受保护 Fisher 曲率与实际优化器更新二阶矩共同形成的有效干扰谱决定；局部诊断能解释秩 16 硬投影主要在子空间和映射失配处失败，但跨样本阈值、实际 Muon 近似、离散目标与训练开销仍有明确边界。",
+  "originalTitle": "The Geometry of Forgetting Depends on the Optimizer: Effective Interference Spectra in Multimodal LLM Post-Training",
+  "pdfUrl": "https://arxiv.org/pdf/2612.39713v1.pdf",
+  "readerTitle": "优化器如何塑造多模态后训练中的跨模态遗忘",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

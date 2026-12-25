@@ -1,0 +1,121 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.38528v1",
+  "abstract": "The 2026 edition of the VoicePrivacy Challenge evaluates voice anonymization while preserving linguistic content and emotion. The challenge comprises an English track and a new multilingual track covering English, French, German, and Spanish. We describe the tasks, evaluation protocol, baselines, and 23 systems submitted by 13 teams, and report the organizers' reproduced results under stronger, domain-aware speaker-verification attackers. Privacy and utility are evaluated through speaker verification, speech recognition, and speech emotion recognition. In both tracks, the submitted systems that cascade automatic speech recognition (ASR) and text-to-speech (TTS) modules achieve high privacy-protection performance in general, while their emotion-preservation performance varies substantially. A cross-language analysis of Track 2 demonstrated that English yields lower speaker-verification error rates than the others for most multilingual ASR+TTS systems, even though the result is confounded by differences in attacker training and evaluation data. A cross-emotion analysis showed that, for several submitted systems, the sad emotion is the most challenging to preserve in the anonymized utterances. Additional results also expose limitations of assessing privacy and emotion using separate corpora. These findings motivate future joint privacy-utility assessment with the same utterances and better-balanced attacker training resources across languages.",
+  "abstractSha256": "971e5e60a708060f6f771de8aa19c15c597a05db4e199e6854450ce8615af069",
+  "arxivId": "2612.38528",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.38528v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "说话人匿名化",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.anonymization",
+          "label": "说话人匿名化"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.privacy",
+          "label": "隐私保护"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "说话人匿名化",
+      "primaryTaskId": "task.anonymization",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Duke Kunshan University, China"
+      ],
+      "name": "Xiaoxiao Miao"
+    },
+    {
+      "affiliations": [
+        "Université de Lorraine, CNRS, Inria, LORIA, F-54000 Nancy, France"
+      ],
+      "name": "Natalia Tomashenko"
+    },
+    {
+      "affiliations": [
+        "National Institute of Informatics, Tokyo, Japan"
+      ],
+      "name": "Xin Wang"
+    },
+    {
+      "affiliations": [
+        "Audio Security and Privacy Group, EURECOM, France"
+      ],
+      "name": "Michele Panariello"
+    },
+    {
+      "affiliations": [
+        "Singapore Institute of Technology, Singapore"
+      ],
+      "name": "Ridwan Arefeen"
+    },
+    {
+      "affiliations": [
+        "Institute for Natural Language Processing, University of Stuttgart, Germany"
+      ],
+      "name": "Sarina Meyer"
+    },
+    {
+      "affiliations": [
+        "Université de Lorraine, CNRS, Inria, LORIA, F-54000 Nancy, France"
+      ],
+      "name": "Emmanuel Vincent"
+    },
+    {
+      "affiliations": [
+        "Audio Security and Privacy Group, EURECOM, France"
+      ],
+      "name": "Nicholas Evans"
+    },
+    {
+      "affiliations": [
+        "National Institute of Informatics, Tokyo, Japan"
+      ],
+      "name": "Junichi Yamagishi"
+    },
+    {
+      "affiliations": [
+        "Audio Security and Privacy Group, EURECOM, France"
+      ],
+      "name": "Massimiliano Todisco"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该挑战以半知情攻击者的 EER 与识别、情感效用共同检验英语和多语言语音匿名化，发现识别后合成级联总体隐私更强，但情感保持高度不均，且跨语料、攻击覆盖和部署条件限制了结论外推。",
+  "originalTitle": "The VoicePrivacy 2026 Challenge: Advancing Privacy and Utility in Multilingual Voice Anonymization",
+  "pdfUrl": "https://arxiv.org/pdf/2612.38528v1.pdf",
+  "readerTitle": "多语言语音匿名化的隐私与效用边界",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

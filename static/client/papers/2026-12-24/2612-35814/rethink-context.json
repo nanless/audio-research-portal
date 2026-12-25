@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.35814v1",
+  "abstract": "The Low-Resource Audio Codec (LRAC) Challenge studies speech codecs that operate under simultaneous constraints on bitrate, compute, and latency. This paper describes the official baseline systems for the second edition of the challenge, LRAC 2.0. Both tracks address transparent coding at 24 kHz; Track 2 adds a 1.5-million-parameter cap and a memory-bandwidth penalty. The systems adapt and extend VoCodec, one of the strongest entries in the first LRAC Challenge, by using a time-frequency encoder and decoder, bounded causal self-attention with rotary position embeddings, and a 24-layer DAC-style residual vector quantizer. We document the training data, architecture, losses, optimization, bitrate modes, resource accounting, checkpoint selection, and evaluation procedure. Extended analyses examine how the distribution of bitrate modes during training affects the balance between 1-kbps quality and higher-rate performance, how input level affects the codec transfer function and latent representation, and how successive RVQ operating points affect decoded audio. The recipes, analytical model-design sheets, and trained checkpoints are publicly available.",
+  "abstractSha256": "a76b9207c7a0af12d5232bf13ad09f4d00cdda94a2fce476e7dcf8f601a75b59",
+  "arxivId": "2612.35814",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.35814v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "神经编解码与离散单元",
+    "primaryTask": "语音编码",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-coding",
+          "label": "语音编码"
+        },
+        {
+          "facet": "method",
+          "id": "method.neural-codec",
+          "label": "神经编解码与离散单元"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.model-weights",
+          "label": "模型权重"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "神经编解码与离散单元",
+      "primaryMethodId": "method.neural-codec",
+      "primaryTask": "语音编码",
+      "primaryTaskId": "task.speech-coding",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Collaboration AI, Cisco Systems, Inc."
+      ],
+      "name": "Yusuf Ziya Isik"
+    },
+    {
+      "affiliations": [
+        "Collaboration AI, Cisco Systems, Inc."
+      ],
+      "name": "Rafał Łaganowski"
+    },
+    {
+      "affiliations": [
+        "Collaboration AI, Cisco Systems, Inc."
+      ],
+      "name": "Daniel Arismendi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "LRAC 2.0 观测到共享时频主干与四档嵌套 RVQ 能在 24 kHz、总延迟 ≤30 ms 和共同算力预算下把透明编码扩展到 24 kbps，较高码率收益稳定，但 1 kbps 弱项、单次运行权衡与 3 s 训练裁块限定了结论。",
+  "originalTitle": "Baseline Systems for the Second Low-Resource Audio Codec Challenge (LRAC 2.0)",
+  "pdfUrl": "https://arxiv.org/pdf/2612.35814v1.pdf",
+  "readerTitle": "低资源透明语音编码：嵌套残差向量量化如何连接码率、算力与延迟",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

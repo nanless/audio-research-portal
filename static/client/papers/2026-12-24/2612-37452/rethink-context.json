@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.37452v1",
+  "abstract": "Speech denoising is an active field of research with several data driven models being published in the recent years. Indeed, the field also has high commercial application as well with the increase in online communication in both professional and personal domains. Depending on the domain, the nature of the communication can be more emotive, with spontaneous shouts or laughter, or it could be more narrative as in a business meeting. While the state of the art in speech denoising has seen remarkable leaps in the last few years, the data used for training the models is usually narrative in nature and as such, one of the most common failing point of denoising systems is with spontaenous speech. A common issue is that the denoisers generally remove long bursts of shouting, laughter, singing among other non-speech vocal sounds. To alleviate this problem we propose to leverage an anonymous opt-in user data collection to finetune and train some of the state-of-the-art denosing models and demonstrate that domain specific anonymzed data can be used to improve the performance of generalized data driven models.",
+  "abstractSha256": "d2e88505514f1a098d93ea718652668c4fb65503af9090fc2e5a83ea99af58a7",
+  "arxivId": "2612.37452",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.37452v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "领域适应",
+    "primaryTask": "语音增强",
+    "rankBucket": "前50%",
+    "score": 6.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-enhancement",
+          "label": "语音增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.domain-adaptation",
+          "label": "领域适应"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.single-channel",
+          "label": "单通道"
+        },
+        {
+          "facet": "application",
+          "id": "application.games",
+          "label": "游戏音频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "领域适应",
+      "primaryMethodId": "method.domain-adaptation",
+      "primaryTask": "语音增强",
+      "primaryTaskId": "task.speech-enhancement",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Voicemod Inc., Spain"
+      ],
+      "name": "Pritish Chandna"
+    },
+    {
+      "affiliations": [
+        "Voicemod Inc., Spain"
+      ],
+      "name": "Jordi Janer"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "问题不是换更强网络，而是通用语料把自发喊笑当噪声；论文用 UDC 清洁、发声和真实噪声子集微调四类去噪器，在公共 YouTube 与真实 UDC 上同时改善质量代理和发声保留，但代价是目标更脏、背景抑制略弱、证据依赖神经代理且 UDC 不可公开复现。",
+  "originalTitle": "Leveraging Anonymized Domain Specific Data To Improve Denoising in Spontaneous Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2612.37452v1.pdf",
+  "readerTitle": "匿名游戏语音数据如何让去噪保留自发呼喊与笑声",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

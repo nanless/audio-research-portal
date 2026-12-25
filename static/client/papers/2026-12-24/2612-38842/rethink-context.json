@@ -1,0 +1,62 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.38842v1",
+  "abstract": "Reverse-engineering an unknown audio processor from active paired dry/wet recordings into standalone, real-time, editable digital signal processing (DSP) code couples discrete topology search with sensitive continuous parameters over non-differentiable execution. Fixed-rack optimizers tune only static chains, while multimodal LLMs (MLLMs) stall by listening alone (4.25 dB multi-resolution STFT after 9 rounds on a 4-task subset). We introduce a training-free bi-level neuro-symbolic framework for single-track effects and symbolic-to-audio synths: an outer LLM synthesizes signal graphs from task-agnostic probes and API lookup, while an inner compiled engine fits parameters via derivative-free search over a phase-tolerant spectral-modulation loss, returning residuals and bound flags. Across 228 InvAFx-12 runs (12 stereo effects, including pure-JS black boxes, on four disjoint songs), our method cuts GPT-6.3-Astra audio-only error by 44.0% (4.43 to 2.48 +/- 0.03 dB, p < 0.001), beats 540-eval fixed-rack CMA-ES (p = 0.027) and Coord+ES (p = 0.042) at RTF 0.047, cuts Best-of-3 std 5.0x, lets audio-blind DeepSeek-Flash beat native-audio MLLMs (p = 0.005), and transfers to polyphonic synths (InvSynth-4, 4.77 dB).",
+  "abstractSha256": "d92a30aacaab6313943f96a20c3278a1d215f380a8da3bfda626810c411bc567",
+  "arxivId": "2612.38842",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.38842v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "进化优化",
+    "primaryTask": "音频处理程序编译",
+    "rankBucket": "前50%",
+    "score": 7.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-software-compilation",
+          "label": "音频处理程序编译"
+        },
+        {
+          "facet": "method",
+          "id": "method.evolutionary-optimization",
+          "label": "进化优化"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "进化优化",
+      "primaryMethodId": "method.evolutionary-optimization",
+      "primaryTask": "音频处理程序编译",
+      "primaryTaskId": "task.audio-software-compilation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Hong Kong University of Science and Technology"
+      ],
+      "name": "Zhengyang Ma"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对未知立体声黑盒处理器的离散拓扑与有界连续参数无法联合求梯度的问题，InvDSP 以任务无关探针驱动外层大语言模型生成可编辑 Faust 图、内层单次编译无梯度搜索拟合参数，并用残差和边界饱和反馈修正；在 228 次真立体声效果运行中 MR-STFT 达到 2.48 ± 0.03 dB，但也暴露出六阶段重混响、低频振荡相位与立体声相关性约束的明确边界。",
+  "originalTitle": "From Audio to Editable Code: Bi-Level Neuro-Symbolic Synthesis of Audio DSP Programs",
+  "pdfUrl": "https://arxiv.org/pdf/2612.38842v1.pdf",
+  "readerTitle": "从成对干湿音频到可编辑数字信号处理程序",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

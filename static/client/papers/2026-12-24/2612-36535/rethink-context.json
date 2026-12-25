@@ -1,0 +1,97 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.36535v1",
+  "abstract": "This paper presents RAPM (Retrieval-Augmented Pragmatic Mapper), a non-parametric system for the Interspeech 2026 TOPI Challenge. We investigate whether retrieving cross-lingual exemplars from a datastore guides Speech-to-Speech Translation (S2ST) prosodic mapping more effectively than parametric models. Our best configuration retrieves neighbors in a 103-dim pragmatically-salient subspace, achieving 0.8331 cosine similarity on the blind test set ($\\pm 0.002$ over 10 runs), below the MLP baseline (0.8574). We report two statistically validated findings. First, retrieval in the full 1024-dim HuBERT space is significantly degraded by speaker identity interference on unseen speakers ($p < 0.05$); projecting queries into a curated subspace mitigates this effect. Second, the parametric fusion component yields negligible gains ($+0.0004 \\pm 0.002$) with only $\\sim 3$k training pairs, revealing a data-efficiency bottleneck in hybrid architectures at this scale.",
+  "abstractSha256": "8bf71b93b8b208f5e0d3360c0436372a139264ad8e8c0578dd2f9474fd9d9a2e",
+  "arxivId": "2612.36535",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.36535v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "检索增强",
+    "primaryTask": "语音到语音翻译",
+    "rankBucket": "后50%",
+    "score": 5.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-to-speech-translation",
+          "label": "语音到语音翻译"
+        },
+        {
+          "facet": "method",
+          "id": "method.retrieval-augmented",
+          "label": "检索增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-combination",
+          "label": "模型融合"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.cross-lingual",
+          "label": "跨语言"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.low-resource",
+          "label": "低资源"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "检索增强",
+      "primaryMethodId": "method.retrieval-augmented",
+      "primaryTask": "语音到语音翻译",
+      "primaryTaskId": "task.speech-to-speech-translation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Speech Acquisition and Intelligent Technology Laboratory (SAIT LAB), Beijing Language and Culture University, Beijing, China"
+      ],
+      "name": "Xiaoyang Luo"
+    },
+    {
+      "affiliations": [
+        "Speech Acquisition and Intelligent Technology Laboratory (SAIT LAB), Beijing Language and Culture University, Beijing, China"
+      ],
+      "name": "Siyuan Jiang"
+    },
+    {
+      "affiliations": [
+        "Speech Acquisition and Intelligent Technology Laboratory (SAIT LAB), Beijing Language and Culture University, Beijing, China"
+      ],
+      "name": "Shuya Yang"
+    },
+    {
+      "affiliations": [
+        "Speech Acquisition and Intelligent Technology Laboratory (SAIT LAB), Beijing Language and Culture University, Beijing, China"
+      ],
+      "name": "Dengfeng Ke"
+    },
+    {
+      "affiliations": [
+        "Speech Acquisition and Intelligent Technology Laboratory (SAIT LAB), Beijing Language and Culture University, Beijing, China"
+      ],
+      "name": "Yanlu Xie"
+    },
+    {
+      "affiliations": [
+        "Speech Acquisition and Intelligent Technology Laboratory (SAIT LAB), Beijing Language and Culture University, Beijing, China"
+      ],
+      "name": "Jinsong Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "RAPM 用 103 维语用子空间检索跨语言范例，并可选择地加残差融合；证据显示子空间能改善未见说话人的检索表现，但最佳系统仍低于 MLP 基线，融合收益受 2,893 对训练样本的规模瓶颈限制。",
+  "originalTitle": "RAPM: Retrieval-Augmented Pragmatic Mapper for Speech-to-Speech Translation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.36535v1.pdf",
+  "readerTitle": "低资源跨语言韵律映射中的检索先验与残差融合",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

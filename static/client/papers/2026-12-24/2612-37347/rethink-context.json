@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.37347v1",
+  "abstract": "Cross-corpus transfer is central to speech emotion recognition: models trained on a few corpora must handle speech from other recording conditions, speakers and languages. A common failure is that models assign most utterances to one class; we call this collapse. Two accounts exist: either the class priors changed, which label-shift correction addresses, or the feature statistics shifted, which normalisation addresses. We split the target-source feature-mean difference exactly into a class-proportion part and a class-average shift. On 306 source-target pairs from 18 corpora in 8 languages and 22 model configurations, collapse is carried by the class-average shift, not by the class proportions. Correcting the priors does not remove it, while subtracting the mean of unlabelled utterances raises UAR in every configuration and nearly removes collapse with linear heads (+0.054 to +0.097 UAR). Added to source data, the mean shift alone recreates most collapses with linear heads.",
+  "abstractSha256": "5519b059b28228d3c02ae6b0da08afe2d3d941b327e4d5e958522a55f5bd8de0",
+  "arxivId": "2612.37347",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.37347v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.emotion-recognition",
+          "label": "语音情感识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.cross-lingual",
+          "label": "跨语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "统计分析",
+      "primaryMethodId": "method.statistical-analysis",
+      "primaryTask": "语音情感识别",
+      "primaryTaskId": "task.emotion-recognition",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Engineering and Sciences, Tecnologico de Monterrey, Monterrey, NL, 64700, Mexico"
+      ],
+      "name": "Jie Dong"
+    },
+    {
+      "affiliations": [
+        "School of Engineering and Sciences, Tecnologico de Monterrey, Monterrey, NL, 64700, Mexico"
+      ],
+      "name": "Mahdi Zareei"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在 306 个源—目标语料对和 22 种模型配置上，预测崩塌主要由类别平均平移而非类别比例变化造成，用未标注目标语料估计均值并减去可显著缓解，但当目标类别确实失衡时会牺牲按样本加权的准确率。",
+  "originalTitle": "Cross-corpus prediction collapse in speech emotion recognition: a class-average shift, and what it implies for normalisation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.37347v1.pdf",
+  "readerTitle": "跨语料语音情绪识别中的预测崩塌：类别平均平移与均值减法",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.30173v1",
+  "abstract": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors. The environment continues to change while the robot deliberates, and people may interrupt or revise their requests during execution. The robot must maintain autonomy across successive interactions. We present AstraBrain-Agent, a real-time agentic robotics architecture with a fault-isolated, dual-rate runtime harness governed by five explicit invariants. System~1 handles live spoken interaction and safety stops, while System~2 manages the role asynchronously. The runtime combines bounded event-sourced memory, causal ownership of outputs to prevent stale decisions from taking effect, and declarative skills with enforced guardrails. Its design is independent of the skill executor and supports reuse across robot embodiments. It also allows for future extensions, including manipulation policies and gated self-improvement. We hold the foundation models fixed across comparisons to isolate the effects of the architecture. In extended on-robot runs, AstraBrain-Agent operates stably, with no observed increase in foreground interaction latency during concurrent reasoning. We also conduct controlled ablations of self-action provenance and task guidance. Finally, we present a reproducible evaluation protocol that keeps the environment active during deliberation and uses a minimal-pair benchmark for proactive social interaction.",
+  "abstractSha256": "a67ae52c636fd484a520c3df5bbcc3e1c6fa336fcfca658778814873f28ab969",
+  "arxivId": "2612.30173",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.30173v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "语音代理规划与工具使用",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.voice-agent-planning",
+          "label": "语音代理规划与工具使用"
+        },
+        {
+          "facet": "method",
+          "id": "method.rule-based",
+          "label": "规则与词典方法"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "规则与词典方法",
+      "primaryMethodId": "method.rule-based",
+      "primaryTask": "语音代理规划与工具使用",
+      "primaryTaskId": "task.voice-agent-planning",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Galbot"
+      ],
+      "name": "Wei Wang"
+    },
+    {
+      "affiliations": [
+        "Galbot"
+      ],
+      "name": "Xinchen Yu"
+    },
+    {
+      "affiliations": [
+        "Galbot"
+      ],
+      "name": "Junchen Zhu"
+    },
+    {
+      "affiliations": [
+        "Galbot"
+      ],
+      "name": "Chunze Lin"
+    },
+    {
+      "affiliations": [
+        "Galbot"
+      ],
+      "name": "Qing Luan"
+    },
+    {
+      "affiliations": [
+        "Galbot",
+        "Tsinghua University"
+      ],
+      "name": "Li Yi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "AstraBrain-Agent 用故障隔离的双速率运行时，把实时语音交互与长时站岗规划分开，并以事件快照、陈旧决策门控和可撤销语音租约维持有界状态；真实机器人回放和消融支持关键组件，但完整三轴对比、物理操作与多人说话人归属仍待验证。",
+  "originalTitle": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+  "pdfUrl": "https://arxiv.org/pdf/2612.30173v1.pdf",
+  "readerTitle": "实时语音交互与长时站岗如何共用机器人运行时",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

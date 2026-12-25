@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.38242v1",
+  "abstract": "3D piano hand motion generation is crucial for AI-based piano coaching, as it provides intuitive playing guidance through realistic visualization of hand gestures and finger movements. Recent audio-to-hand motion generation methods adopt diffusion-based architectures to synthesize piano hand motions conditioned on audio inputs. However, these diffusion-based methods lack temporal guidance, often producing implausible motions and exhibiting limited generalization to acoustically uncommon inputs. To tackle this challenge, we propose ReSpecMo, a novel retrieval-augmented audio-to-motion framework that integrates retrieval guidance to improve robustness and motion generalization. The framework comprises two key components: (1) Frame-level Spec-Motion Retrieval module that learns frame-level spectrogram and motion embedding space via frame-level contrastive learning, producing temporally aligned representations and enabling cross-modal retrieval between spectrograms and motion sequences, and (2) Retrieval Spec-Motion Guided Generation module that leverages the pre-trained retrieval module to construct a spectrogram-motion database, retrieves temporally aligned spec-motion features for a given audio input via spectrogram-to-motion retrieval, and integrates the retrieved features into the motion generator to provide relevant temporal guidance. Extensive experiments demonstrate that ReSpecMo consistently outperforms existing state-of-the-art methods across multiple evaluation metrics and achieves the best performance on uncommon audio inputs.",
+  "abstractSha256": "fca346d9c8f52f1bc6eb17222b10f5009c749cafda0df17d82e14741ddc15cf6",
+  "arxivId": "2612.38242",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.38242v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "检索增强",
+    "primaryTask": "音乐驱动演奏动作生成",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-driven-motion",
+          "label": "音乐驱动演奏动作生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.retrieval-augmented",
+          "label": "检索增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "检索增强",
+      "primaryMethodId": "method.retrieval-augmented",
+      "primaryTask": "音乐驱动演奏动作生成",
+      "primaryTaskId": "task.music-driven-motion",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Leicester, UK"
+      ],
+      "name": "Shiyao Wu"
+    },
+    {
+      "affiliations": [
+        "University of Leicester, UK"
+      ],
+      "name": "Zhisheng Han"
+    },
+    {
+      "affiliations": [
+        "University of Exeter, UK"
+      ],
+      "name": "John Panneerselvam"
+    },
+    {
+      "affiliations": [
+        "University of Liverpool, UK"
+      ],
+      "name": "Feixiang Zhou"
+    },
+    {
+      "affiliations": [
+        "Imperial College London, UK"
+      ],
+      "name": "Long Chen"
+    },
+    {
+      "affiliations": [
+        "University of Leicester, UK"
+      ],
+      "name": "Rajeev Raman"
+    },
+    {
+      "affiliations": [
+        "University of Leicester, UK"
+      ],
+      "name": "Zheheng Jiang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对扩散式音频到手部动作生成缺少细时间约束、稀有音频泛化弱的问题，ReSpecMo 用帧级频谱—动作检索提供时间先验，再经注意力融入单次前向生成器；实验在多个指标上报告了优势，但流式时延、冻结边界与若干关键维度未披露，模型参数和数据库成本也需分开评估。",
+  "originalTitle": "ReSpecMo: Retrieval Spec-Motion guided for Piano Hand Motion Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.38242v1.pdf",
+  "readerTitle": "用帧级频谱—动作检索引导钢琴手部动作生成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

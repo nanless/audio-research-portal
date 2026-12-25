@@ -1,0 +1,98 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.38800v1",
+  "abstract": "Open text-to-speech (TTS) models now accept Arabic dialect tags, but their output is still often hard to understand. We test a simple, data-light fix: the model reads dialect transcripts (text only), an off-the-shelf speech recognizer (ASR) keeps the best of four takes per sentence, and the model is fine-tuned on its own kept takes. We apply this to five dialects (Egyptian, Saudi, Gulf, Moroccan, Tunisian), two architectures (a masked discrete-token model and a flow-matching model), and to both a general multilingual base and dialect-specialized bases. Word error rate falls in every setting, significantly in 5 of 8, without hurting predicted quality or dialect identity, including on models already fine-tuned on dialect speech, and two recognizers not used in training confirm the drop in most settings. The verifier is also the limit: replacing it with a dialect-trained ASR, masking misrecognized words, or selecting takes with a phoneme recognizer does not help, and a controlled test shows that neither a phoneme recognizer nor a diacritizing ASR reliably hears word-initial vowels. Our results suggest that correct vowels have to come from real dialect speech in the base model rather than from ASR-filtered self-training.",
+  "abstractSha256": "d2e057f7e23bd58d5f69a9caf70bc5ff5855407afa72f705862c0f226e4a6849",
+  "arxivId": "2612.38800",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.38800v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "弱监督学习",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.weak-supervised",
+          "label": "弱监督学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.augmentation",
+          "label": "数据增强"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.low-resource",
+          "label": "低资源"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.accent-dialect",
+          "label": "口音与方言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "弱监督学习",
+      "primaryMethodId": "method.weak-supervised",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Bonn, Bonn, Germany"
+      ],
+      "name": "Zeyad Asayed"
+    },
+    {
+      "affiliations": [
+        "University of Bonn, Bonn, Germany",
+        "Lamarr-Institute for Machine Learning and Artificial Intelligence, Bonn, Germany",
+        "Fraunhofer IAIS, Sankt Augustin, Germany"
+      ],
+      "name": "Hossam Elsafty"
+    },
+    {
+      "affiliations": [
+        "University of Bonn, Bonn, Germany",
+        "Lamarr-Institute for Machine Learning and Artificial Intelligence, Bonn, Germany",
+        "Fraunhofer IAIS, Sankt Augustin, Germany"
+      ],
+      "name": "Farizeh Aldabbas"
+    },
+    {
+      "affiliations": [
+        "Lamarr-Institute for Machine Learning and Artificial Intelligence, Bonn, Germany",
+        "Fraunhofer IAIS, Sankt Augustin, Germany"
+      ],
+      "name": "David Berghaus"
+    },
+    {
+      "affiliations": [
+        "University of Bonn, Bonn, Germany",
+        "Lamarr-Institute for Machine Learning and Artificial Intelligence, Bonn, Germany",
+        "Fraunhofer IAIS, Sankt Augustin, Germany"
+      ],
+      "name": "Rafet Sifa"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "仅凭方言转写，用冻结的自动语音识别器按字符错误率阈值筛选固定数量的合成候选再微调，可在多种方言、生成架构和已方言微调基座上降低词错误率且未见代理质量或方言身份显著下降，但无法可靠校验短元音，也未证明人耳自然度或发音改善。",
+  "originalTitle": "Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot",
+  "pdfUrl": "https://arxiv.org/pdf/2612.38800v1.pdf",
+  "readerTitle": "只用转写的阿拉伯方言语音合成自训练：自动语音识别校验器能改善什么、看不见什么",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

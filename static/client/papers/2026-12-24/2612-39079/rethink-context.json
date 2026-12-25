@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.39079v1",
+  "abstract": "Multimodal multilingual Retrieval-Augmented Generation (MMRAG) seeks to retrieve relevant information across diverse modalities and languages. Most existing approaches rely on pairwise similarity and static memories, limiting their ability to capture higher-order relationships and adapt to evolving knowledge, especially for low-resource languages. To address these issues, we propose RMMMCHM, a causal hypergraph memory framework for self-evolving multimodal MMRAG. RM$^3$CHM captures higher-order relationships across entities, modalities, and languages. Experimental evaluation shows that RMMMCHM improves retrieval and generation performance compared to state-of-the-art baselines.",
+  "abstractSha256": "69db52a57e383892b432a8293453545dcd85d6e29cd6e4f096e3b8969d8142e9",
+  "arxivId": "2612.39079",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.39079v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "检索增强",
+    "primaryTask": "统一多模态检索",
+    "rankBucket": "后50%",
+    "score": 5.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.unified-multimodal-retrieval",
+          "label": "统一多模态检索"
+        },
+        {
+          "facet": "method",
+          "id": "method.retrieval-augmented",
+          "label": "检索增强"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.low-resource",
+          "label": "低资源"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.multimodal",
+          "label": "多模态模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "检索增强",
+      "primaryMethodId": "method.retrieval-augmented",
+      "primaryTask": "统一多模态检索",
+      "primaryTaskId": "task.unified-multimodal-retrieval",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Rinn Artificial Intelligence, Dublin City University, Dublin, Ireland"
+      ],
+      "name": "Tendai Mukande"
+    },
+    {
+      "affiliations": [
+        "Centre for Cyber-Physical Food, Energy and Water Systems, University of Johannesburg, Johannesburg, South Africa"
+      ],
+      "name": "Blessed Ziyambe"
+    },
+    {
+      "affiliations": [
+        "Department of ICT Services, Harare Institute of Technology, Harare, Zimbabwe"
+      ],
+      "name": "Ruvimbo Maud Munetsi"
+    },
+    {
+      "affiliations": [
+        "Rinn Artificial Intelligence, Dublin City University, Dublin, Ireland"
+      ],
+      "name": "Noel O'Connor"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以带证据要求和置信度的因果超图记忆识别关系缺口，并据此做不确定性驱动、按成本归一的多模态多语言递归检索；它在多个检索基准及证据扣留设定中取得较高召回、缺口缩减和 MRR，但代价是两个 32B 模型、更多迭代调用以及尚未披露的音频信号与硬件细节。",
+  "originalTitle": "Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG",
+  "pdfUrl": "https://arxiv.org/pdf/2612.39079v1.pdf",
+  "readerTitle": "缺口驱动的因果超图记忆如何组织多模态多语言检索",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

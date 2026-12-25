@@ -1,0 +1,128 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.38500v1",
+  "abstract": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain. To address this challenge, we introduce Imagining, a text-only method that trains omni models for streaming interaction. During training, the model is instructed to imagine a multimodal stream from successive chunks of text descriptions. Each chunk is paired with a target reply or a silence marker. At inference, this instruction is removed, and real video and audio are processed by the original encoders. We convert turn-based Qwen3-Omni into a SOIM by fine-tuning its language component with Imagining on 36,000 text-only dialogues. Our model outperforms four open-source SOIMs on five of six benchmarks.",
+  "abstractSha256": "8a3e35bdf35c8cc03f3695ffe8294f52b88a1ddbf81972a6ada6ffab4bcc015d",
+  "arxivId": "2612.38500",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.38500v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "SFT",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-understanding",
+          "label": "音视频理解"
+        },
+        {
+          "facet": "method",
+          "id": "method.sft",
+          "label": "SFT"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "SFT",
+      "primaryMethodId": "method.sft",
+      "primaryTask": "音视频理解",
+      "primaryTaskId": "task.av-understanding",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong",
+        "Alibaba Token Hub"
+      ],
+      "name": "Haolin He"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Zheqi Dai"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub"
+      ],
+      "name": "Yuan Feng"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub",
+        "Fudan University"
+      ],
+      "name": "Kexin Huang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub",
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Yudi Shi"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub",
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Qi Chen"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong",
+        "Alibaba Token Hub"
+      ],
+      "name": "Dongchao Yang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub"
+      ],
+      "name": "Ziyue Jiang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub"
+      ],
+      "name": "Qize Yang"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub"
+      ],
+      "name": "Hangrui Hu"
+    },
+    {
+      "affiliations": [
+        "Alibaba Token Hub"
+      ],
+      "name": "Yunfei Chu"
+    },
+    {
+      "affiliations": [
+        "The Chinese University of Hong Kong"
+      ],
+      "name": "Qiuqiang Kong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "面向按秒判停且多模态时序数据昂贵的流式交互，Imagining 只微调轮次式 Qwen3-Omni 的语言部件，用 36,000 条逐秒文本想象对话学习回答或沉默，在六项文本查询基准中五项领先，却在 OVBench 位列第三，且缺少真实多模态训练对照、时延与完整复现配置。",
+  "originalTitle": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+  "pdfUrl": "https://arxiv.org/pdf/2612.38500v1.pdf",
+  "readerTitle": "Imagining：用纯文本逐秒对话训练流式全能交互",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

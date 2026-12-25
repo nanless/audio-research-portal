@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.37858v1",
+  "abstract": "We introduce the SIMAP dataset, comprising 97,494 sample-based, MIDI-controlled instruments and labels, together with a Python synthesis interface for fast audio rendering. The instruments are sourced from the Musical Artifacts platform and processed through a series of filtering and deduplication steps. We provide train, validation, and test splits, along with three curated subsets covering General MIDI instruments, instruments with verified text labels, and world instruments, containing 4,212, 6,904, and 128 instruments, respectively. The synthesis interface supports SoundFont and SFZ formats and is efficient enough to render audio samples on-the-fly during model training.   To evaluate the audio distribution offered by SIMAP, we compare samples rendered from SIMAP with those from four well-known datasets: the RWC Instruments Database, NSynth, Synth1B1, and FSD50K. By evaluating the extent to which each dataset covers the others, we find that SIMAP ranks first in its coverage of NSynth, Synth1B1, and FSD50K, and second in its coverage of the RWC Instruments Database. We further demonstrate the use of SIMAP for training models that infer instrument identity from audio. Using the same training recipe and varying only the training dataset (SIMAP or NSynth), we evaluate the resulting models on unseen data from the RWC Instruments Database using a same-instrument retrieval task. The model trained on SIMAP achieves a mAP of 20.5%, compared with 15.4% for the model trained on NSynth, demonstrating the improved generalisation enabled by SIMAP.   By releasing this dataset, we hope to support not only audio machine learning but also the broader use of synthesised samples in research, such as listening studies in perceptual and cognitive experiments.",
+  "abstractSha256": "d26d48c9cd92b66d514f4cd342e7c7a9e1562bf786bb3c19365118b417bf10ae",
+  "arxivId": "2612.37858",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.37858v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音频检索",
+    "rankBucket": "前50%",
+    "score": 7.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-retrieval",
+          "label": "音频检索"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "method",
+          "id": "method.data-cleaning",
+          "label": "数据清洗"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "音频检索",
+      "primaryTaskId": "task.audio-retrieval",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Haokun Tian"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Stefan Lattner"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Charalampos Saitis"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "SIMAP 用 97,494 个可再分发的采样乐器和统一合成接口缓解音乐音频数据在真实性与规模之间的矛盾，在相同训练配方、未见 RWC 录音的总体同乐器检索中报告 20.5% 对 15.4% 的 mAP，代价是 MIDI 表达限制、标签与许可噪声以及较高的内存开销和评估不确定性。",
+  "originalTitle": "SIMAP: A Large-Scale Sample-Based Instrument Dataset",
+  "pdfUrl": "https://arxiv.org/pdf/2612.37858v1.pdf",
+  "readerTitle": "SIMAP：采样乐器如何变成可训练、可检索的音色资源",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

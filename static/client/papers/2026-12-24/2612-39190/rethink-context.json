@@ -1,0 +1,103 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.39190v1",
+  "abstract": "Cinematic reference-guided video generation synthesizes videos conditioned on reference images and audio under complex cinematic scenarios. A key challenge lies in establishing strong and persistent connections between references and generated content, particularly under large camera motions and frequent shot transitions. However, existing open-source methods primarily treat references as passive conditioning signals, making reference following unreliable. Explicitly supervising reference-to-generation correspondence for arbitrary objects remains difficult due to the lack of reliable and standardized identity measures. Our key insight is that human identity, characterized by highly discriminative facial features and supported by well-established recognition models, provides a reliable and measurable supervision signal for learning such correspondence. Building on this insight, we propose \\textbf{CineRef}, a unified framework that leverages human identity supervision to establish and maintain strong reference-to-generation connections throughout the generated video. This supervision enables robust reference following for human subjects. More importantly, the learned reference-to-generation correspondence can generalize beyond human identities to non-human objects. Extensive experiments demonstrate that CineRef achieves superior identity preservation under diverse camera motions and frequent shot transitions, while also generalizing to non-human objects.",
+  "abstractSha256": "053e2a3955ddf01d838fcebdf55cbd104b66ea10054743194211b9665a37f9d9",
+  "arxivId": "2612.39190",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.39190v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Qihang Zhou"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Chuming Lin"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Bin-Bin Gao"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Feifan Xu"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Xu Chen"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Junwei Zhu"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Chengjie Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "CineRef 以可测量的人脸身份作代理，在联合流匹配生成中显式建立并跨镜头维持参考对应，换来更高的面部身份保真、说话人绑定和非人外观迁移，但运动幅度、部分自然度指标及复杂多参考构图仍有代价。",
+  "originalTitle": "CineRef: Cinematic Reference-Guided Video Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.39190v1.pdf",
+  "readerTitle": "CineRef：用人脸身份监督建立可迁移的音视频参考跟随",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,67 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.38097v1",
+  "abstract": "Recent work in the field of HF speech communication has shown an autoencoder can replace many of the traditional signal processing elements with a neural network, resulting in high quality, robust speech that surpasses existing analog and digital radio systems over a range of signal to noise ratios (SNRs). The encoder takes a vocoder feature set (short term spectrum, pitch, voicing), and produces discrete time, but continuously valued quadrature amplitude modulation (QAM) symbols. We use orthogonal frequency division multiplexing (OFDM) to send and receive these symbols over high frequency (HF) radio channels. The decoder converts received QAM symbols to vocoder features suitable for synthesis. In this paper we present RADE V2, which extends this work by showing the classical digital signal processing (DSP) functions such as channel equalisation, frame synchronisation, and fine timing and frequency offset compensation can also be absorbed into the neural codec. No synchronisation symbols are inserted at design time, however analysis of the trained waveform shows evidence of emergent pilot-like symbols and their use as a phase reference. A new training method minimises the peak to average power ratio (PAPR) to just 3.5 dB, and the waveform has a spectrally pure signal in a remarkably narrow bandwidth of 820 Hz. The frame size is just 40 ms, giving low algorithmic delay. Over simulated and real world HF radio channels we have achieved output speech intelligibility that surpasses existing analog radio systems by 10 dB, and improves on our original neural codec (RADE V1) by 3 dB.",
+  "abstractSha256": "d15d8f4979ad49425fb1d6f14e6013d75e85234777708bf6480747ab1e720799",
+  "arxivId": "2612.38097",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.38097v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "端到端学习",
+    "primaryTask": "语音编码",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-coding",
+          "label": "语音编码"
+        },
+        {
+          "facet": "method",
+          "id": "method.end-to-end-learning",
+          "label": "端到端学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.cnn",
+          "label": "CNN"
+        },
+        {
+          "facet": "method",
+          "id": "method.rnn",
+          "label": "RNN"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "端到端学习",
+      "primaryMethodId": "method.end-to-end-learning",
+      "primaryTask": "语音编码",
+      "primaryTaskId": "task.speech-coding",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "David Rowe"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "RADE V2 以约 820 Hz 的占用带宽、40 ms 帧和约 3.5 dB 峰均比传输语音，在模拟信道中取得约 3 dB 的可懂度收益，但真实空口排序尚未把 V2 与 V1 的差距证成统计显著。",
+  "originalTitle": "A Narrowband, Low-Delay Radio Autoencoder for Speech over HF Radio with Emergent Pilots",
+  "pdfUrl": "https://arxiv.org/pdf/2612.38097v1.pdf",
+  "readerTitle": "窄带低时延高频无线语音自编码器如何用学习波形替代导频",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,101 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.36856v1",
+  "abstract": "Auditory attention decoding (AAD) from electroencephalography (EEG) remains challenging in open-world scenarios. The inherently low signal-to-noise ratio (SNR) of EEG signals, together with unpredictable distribution shifts induced by variations in acoustic conditions and subjects, severely degrades decoding performance in cross-trial and cross-subject settings. To address this challenge, we propose BottleFlow, a robust AAD framework built upon information condensation, designed to learn generalizable EEG representations by refining representation and enabling distribution-adaptive transformations. First, BottleFlow introduces a spatiotemporal bottleneck to suppress noise and obtain compact task-relevant representations. Second, BottleFlow further incorporates a feature-driven dynamic routing mechanism, which adaptively selects transformation paths according to the latent distributional characteristics of the input features, thereby improving the model's robustness to unknown distribution shifts. Experiments on a self-collected dataset (N = 31) and the public KUL dataset (N = 16) showed that BottleFlow achieved the highest accuracy across both datasets and evaluation settings, with particularly notable gains in the more challenging cross-subject setting, outperforming the previous state-of-the-art method by up to 5.69%. It also maintained superior performance on higher-noise EEG, demonstrating robustness to signal noise and non-stationary distribution shifts. These results highlight the robustness and generalizability of BottleFlow for EEG-based AAD under non-stationary signal variability, benefiting the development of practical neuro-steered hearing systems.",
+  "abstractSha256": "3ca62db9b6f194f44e0e6c187952d3594fdddddf04d7852f2cb7c34b24a87019",
+  "arxivId": "2612.36856",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.36856v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "混合专家模型",
+    "primaryTask": "言语神经解码",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.neural-speech-decoding",
+          "label": "言语神经解码"
+        },
+        {
+          "facet": "method",
+          "id": "method.moe",
+          "label": "混合专家模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.neural",
+          "label": "脑信号"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "混合专家模型",
+      "primaryMethodId": "method.moe",
+      "primaryTask": "言语神经解码",
+      "primaryTaskId": "task.neural-speech-decoding",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "National Clinical Research Center for Geriatrics, West China Hospital, Sichuan University, Chengdu, Sichuan 610017, China",
+        "Med-X Center for Manufacturing, Sichuan University, Chengdu, Sichuan 610017, China"
+      ],
+      "name": "Xue Yuan"
+    },
+    {
+      "affiliations": [
+        "School of Cyber Science and Engineering, Wuhan University, Wuhan 430070, China"
+      ],
+      "name": "Haoran Duan"
+    },
+    {
+      "affiliations": [
+        "National Clinical Research Center for Geriatrics, West China Hospital, Sichuan University, Chengdu, Sichuan 610017, China",
+        "Med-X Center for Manufacturing, Sichuan University, Chengdu, Sichuan 610017, China"
+      ],
+      "name": "Haijie Shang"
+    },
+    {
+      "affiliations": [
+        "Department of Otolaryngology, West China Hospital, Sichuan University, Chengdu, Sichuan 610017, China"
+      ],
+      "name": "Haotian Liu"
+    },
+    {
+      "affiliations": [
+        "National Clinical Research Center for Geriatrics, West China Hospital, Sichuan University, Chengdu, Sichuan 610017, China",
+        "Med-X Center for Manufacturing, Sichuan University, Chengdu, Sichuan 610017, China"
+      ],
+      "name": "Ning Jiang"
+    },
+    {
+      "affiliations": [
+        "National Clinical Research Center for Geriatrics, West China Hospital, Sichuan University, Chengdu, Sichuan 610017, China",
+        "Med-X Center for Manufacturing, Sichuan University, Chengdu, Sichuan 610017, China"
+      ],
+      "name": "Jiayuan He"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "BottleFlow 通过在 1 秒脑电窗内先做时空瓶颈压缩，再用特征驱动的稀疏专家路径适应不可预知的分布漂移，使跨试验段与跨被试的左右注意判别取得更高准确率，但结论仍受二分类任务、离线窗口、较大方差和未披露部署成本限制。",
+  "originalTitle": "Information-Condensed EEG Representations for Open-World Auditory Attention Decoding",
+  "pdfUrl": "https://arxiv.org/pdf/2612.36856v1.pdf",
+  "readerTitle": "压缩脑电信息并用稀疏路径适应分布漂移的听觉注意解码",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

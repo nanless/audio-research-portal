@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.38538v1",
+  "abstract": "End-to-end models that write speaker turns as text lead open benchmarks on meetings and podcasts, but are untested on telephone calls. We adapt MOSS-Transcribe-Diarize, a 0.9B model with a Whisper-Medium encoder and a Qwen3-0.6B language model, to diarization of call-centre audio. We swap in a Whisper large-v3 encoder by distilling the released model's audio tokens from telephone audio. We label real stereo calls by their channels, measured against hand-marked turns, and simulate telephone conversations of up to sixteen voices. On 58 hand-marked calls from a private call-centre dataset the adapted model has 10.39% diarization error rate, against 17.35% for the released model and 11.38% for DiariZen. The simulated conversations let it follow sixteen speakers and lower its error on real CallHome calls. Training on calls where every voice has its own channel costs the ability to separate voices that share one, and real meeting and broadcast speech restores most of it. The same data take NVIDIA's Nemotron-3-Diarization from 9.91% to 8.38% on the hand-marked calls. A larger encoder, a larger language model and longer training each buy less than better data. A second round labels every call by a vote of three detectors and trains on half of CallHome: 8.29% on the hand-marked calls, and 2.7 to 4.7 points off the held-out half of every CallHome language. A third trains on windows of up to 40 minutes, and checking speakers with speaker embeddings after decoding brings VoxConverse from 15.09% to 8.70%, level with DiariZen. A fourth round relabels meetings by their aligned words, as NVIDIA does: our Nemotron-3-Diarization fine-tune reaches 7.93% on the calls and gains on every CallHome language. Four hours of annotated podcasts take it on Malaysian meetings from 25.89% to 23.90%. Five models are released at https://huggingface.co/collections/Scicom-intl/speaker-diarization.",
+  "abstractSha256": "2fccae31e970ccac489a80817c1a6154fc7488ba150ec88489a6552d170f9b85",
+  "arxivId": "2612.38538",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.38538v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "领域适应",
+    "primaryTask": "说话人分离标注",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.diarization",
+          "label": "说话人分离标注"
+        },
+        {
+          "facet": "method",
+          "id": "method.domain-adaptation",
+          "label": "领域适应"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-combination",
+          "label": "模型融合"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.model-weights",
+          "label": "模型权重"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "领域适应",
+      "primaryMethodId": "method.domain-adaptation",
+      "primaryTask": "说话人分离标注",
+      "primaryTaskId": "task.diarization",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Scicom (MSC) Berhad, Malaysia"
+      ],
+      "name": "Tatiana Khaidukova"
+    },
+    {
+      "affiliations": [
+        "Scicom (MSC) Berhad, Malaysia"
+      ],
+      "name": "Husein Zolkepli"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "通话中的说话人分离只能在单声道推理时恢复谁在何时说话；本文用声道标签、编码器蒸馏、模拟多人、重标与检查点平均，把已发布文本式模型在 58 段手工呼叫上的误差从 17.35% 降到 8.24%，代价是标签约定、共享声道能力、长录音和若干受过测试集训练的基线限制了外推。",
+  "originalTitle": "Who Spoke When, Over the Phone",
+  "pdfUrl": "https://arxiv.org/pdf/2612.38538v1.pdf",
+  "readerTitle": "电话呼叫中的说话人分离：声道标签、编码器蒸馏与文本式轮次输出",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.38256v1",
+  "abstract": "Neural speech codecs typically allocate a uniform code budget across all frames. Adaptive frame-wise allocation can improve coding efficiency but often requires retraining or extra signaling. We introduce Agreeing on Allocation, an offline post-hoc method that distributes a fixed code budget across frames of an utterance in frozen codecs. Using the mandatory first-stage residual vector quantization (RVQ) codes as a shared prefix, the encoder and decoder independently recover the same budget-constrained stage assignment without frame-wise signaling. However, agreement alone does not ensure better reconstruction. We therefore add selective deployment, in which the encoder compares proposed and reference reconstructions at the same budget using fidelity and perceptual criteria and signals only an utterance-level choice. On held-out data, we report pointwise upper confidence bounds on unconditional cluster-level PESQ-drop risk relative to the reference, conservatively counting accepted clips with failed PESQ scoring as possible drops. Objective evaluations show codec-dependent quality gains at matched budgets, while a descriptive listening study evaluates ungated proposals rather than the deployed selective policy. Selective deployment reduces observed cluster-level PESQ-drop events relative to always deploying the proposal.",
+  "abstractSha256": "b04373b7a835cb9611a67ed605706d3aa8cc8fa180c469a1fc89b6617adf4024",
+  "arxivId": "2612.38256",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.38256v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "约束数值优化",
+    "primaryTask": "语音编码",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-coding",
+          "label": "语音编码"
+        },
+        {
+          "facet": "method",
+          "id": "method.constrained-numerical-optimization",
+          "label": "约束数值优化"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.offline-inference",
+          "label": "离线推理"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.open-source-tool",
+          "label": "开源工具"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "约束数值优化",
+      "primaryMethodId": "method.constrained-numerical-optimization",
+      "primaryTask": "语音编码",
+      "primaryTaskId": "task.speech-coding",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shanghai Longyuan Technology"
+      ],
+      "name": "Shuanglin Li"
+    },
+    {
+      "affiliations": [
+        "Xiangjiang Laboratory"
+      ],
+      "name": "Ruxiao Qian"
+    },
+    {
+      "affiliations": [
+        "Shanghai Longyuan Technology"
+      ],
+      "name": "Yibo Duan"
+    },
+    {
+      "affiliations": [
+        "Shanghai Longyuan Technology"
+      ],
+      "name": "Xuyang Xing"
+    },
+    {
+      "affiliations": [
+        "Shanghai Longyuan Technology"
+      ],
+      "name": "Sheng Zhao"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在冻结 RVQ 语音编解码器上，用必需的第 1 级码字作为两端共享前缀推导同一固定预算逐帧分配，并以整句级选择式回退约束质量掉落风险；它在多种工作点取得依赖编解码器的客观均值增益，但引入整句缓存和高接收端计算，且条件风险、人工偏好与流式部署仍未确立。",
+  "originalTitle": "Agreeing on Allocation: Shared-Prefix Selective Adaptation for Frozen Speech Codecs",
+  "pdfUrl": "https://arxiv.org/pdf/2612.38256v1.pdf",
+  "readerTitle": "冻结语音编解码器上的共享前缀分配与选择性部署",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
