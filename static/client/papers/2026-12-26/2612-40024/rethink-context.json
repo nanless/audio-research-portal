@@ -1,0 +1,68 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40024v1",
+  "abstract": "Methodology for the clustering of complex audio data from human speech to animal sounds to musical compositions has garnered much past research. This especially holds true within the framework of Bayesian hierarchical models. Nevertheless, clustering full musical compositions such as entire operas of audio data while adapting to composers, recording artifacts, and the ordered sequence that musical pieces are performed lacks its own methodology. This work proposes a mixture of hierarchical hidden Markov models designed to cluster at three levels simultaneously being, from highest to lowest, a mixture model of full operas composed of a piece-sequence modeled by an HMM where each piece is a sequence of clips modeled by a Topological HMM for functional data time series. This approach is designed to share information across operas where operas share the same piece types (e.g. instrumental, duet) and the same clip states corresponding to the instruments and vocal sounds present in each piece. This shared information allows for stronger fits to massive datasets. The shared state hidden Markov mixture is shown to be stable, able to recover parameters and latent variables, and efficiently fit to data via a structured variational inference algorithm. As a motivating idea, we cluster a self-constructed dataset comprised of 60 operas, 2317 individual pieces of music, split into 1,075,921 clips being log power spectral densities treated as random elements from an appropriately chosen Gaussian measure.",
+  "abstractSha256": "5af781ea90f963c2e8a5ba628bdf5a6560a16b757b2ac649baf0c5ff3635c1d8",
+  "arxivId": "2612.40024",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40024v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "聚类与类别匹配",
+    "primaryTask": "音乐分析",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-understanding",
+          "label": "音乐分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.clustering",
+          "label": "聚类与类别匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.state-space",
+          "label": "状态空间模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.unsupervised",
+          "label": "无监督学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "聚类与类别匹配",
+      "primaryMethodId": "method.clustering",
+      "primaryTask": "音乐分析",
+      "primaryTaskId": "task.music-understanding",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Mathematical and Statistical Sciences",
+        "University of Alberta, Edmonton, Canada"
+      ],
+      "name": "Adam B Kashlak"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把片段状态、作品类型和歌剧簇组织成共享参数的三级隐马尔可夫生成结构，在模拟中划出噪声与顶层样本量边界，并在 60 部真实歌剧的 1,075,921 个半秒片段上获得较稳定的歌剧簇与可解释的作品类型；代价是真实数据存在设定偏差、截断数饱和、外部音乐属性关联很弱且依赖多随机重启。",
+  "originalTitle": "Shared State Hierarchical Hidden Markov Mixtures for Clustering Full Opera Audio Data",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40024v1.pdf",
+  "readerTitle": "共享状态分层隐马尔可夫混合模型如何聚类整部歌剧音频",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

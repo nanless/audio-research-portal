@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.39974v1",
+  "abstract": "Recent speech LLMs can both listen and speak, typically by adapting a text LLM to speech representations. However, this adaptation demands substantial paired data and training compute, and often degrades the underlying text LLM's capabilities. We instead ask whether speech can be represented solely in plain text so that any frozen text LLM can process it directly. We propose SpeechReader, whose encoder describes an utterance's spectrogram in SpectroText, a plain-text sequence of phones annotated with their duration, pitch, loudness, and spectral shape in physical units. A decoder trained via reconstruction synthesizes speech from any SpectroText, preserving linguistic content, timing, and most acoustic properties. A frozen text LLM can then read, edit, and generate speech through SpectroText, guided by a syntax definition, and optionally few-shot examples or a learned skill. Evaluated across speech understanding, editing, and voice cloning, frontier text LLMs that have never heard audio perform strongly on most tasks even zero-shot, with few-shot prompting and learned skills yielding further gains. They achieve up to 83.7% accuracy on the speech questions of MMAU test-mini, outperforming every open speech LLM that we evaluate, and surpass the best closed-weight and open speech LLMs on compositional edits in SpeechEditBench by 6.9 and 10.4 points, while a learned skill reduces voice-cloning word error rate on Seed-TTS-eval from 28.6% to 5.4%. SpeechReader also unlocks new capabilities, such as multi-turn feedback speech editing. Finally, our analyses show that an LLM's acoustic-phonetic knowledge predicts its performance with SpectroText, suggesting that SpeechReader will naturally improve as text LLMs advance. The entire pipeline, from the SpectroText representation to the learned skills, remains human-readable and interpretable.",
+  "abstractSha256": "1ac484df6a7411b803bc1132219b12409fd76d60a1a5c18b35849889eb7e6a8a",
+  "arxivId": "2612.39974",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.39974v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "语音编辑",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-editing",
+          "label": "语音编辑"
+        },
+        {
+          "facet": "task",
+          "id": "task.voice-cloning",
+          "label": "语音克隆"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-question-answering",
+          "label": "音频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.zero-shot",
+          "label": "零样本"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "语音编辑",
+      "primaryTaskId": "task.speech-editing",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The University of Texas at Austin",
+        "FAIR, Meta Superintelligence Labs"
+      ],
+      "name": "Yi-Jen Shih"
+    },
+    {
+      "affiliations": [
+        "FAIR, Meta Superintelligence Labs"
+      ],
+      "name": "Haohe Liu"
+    },
+    {
+      "affiliations": [
+        "FAIR, Meta Superintelligence Labs"
+      ],
+      "name": "Puyuan Peng"
+    },
+    {
+      "affiliations": [
+        "The University of Texas at Austin"
+      ],
+      "name": "David Harwath"
+    },
+    {
+      "affiliations": [
+        "FAIR, Meta Superintelligence Labs"
+      ],
+      "name": "Abdelrahman Mohamed"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "SpeechReader 用固定声学测量把语音写成 SpectroText，只训练重建解码器，使冻结的文本大语言模型在理解、编辑与克隆上获得强结果，但受英语范围、非言语声缺失、说话人相似度与噪声建模限制。",
+  "originalTitle": "SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It",
+  "pdfUrl": "https://arxiv.org/pdf/2612.39974v1.pdf",
+  "readerTitle": "把语音写成可读文本：冻结文本大语言模型的理解与编辑",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

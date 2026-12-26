@@ -1,0 +1,67 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40251v1",
+  "abstract": "A real-time omni agent can listen, speak, watch a changing scene and act on it while a user is still talking. Its actions change what the user sees and what the user says next. We present IG, a closed-loop simulator that puts these events on a shared virtual clock. A small kernel delivers timestamped observations to each participant. Plugins define the participants, their behaviour and the world they share, from a service accessed through tools to a desktop, a phone, a simulated robot or a game. The clock separates the time a model takes to compute an action from the time that action takes in the interaction. This lets offline models generate full-duplex demonstrations in which a caller can interrupt speech or revise a request while an operation is pending. We describe the implementation and trace an OSWorld episode from a partial spoken request to a keyboard action, an interruption and a final state check. The resulting trajectory preserves the timing needed to construct training examples from what the agent could observe at each decision.",
+  "abstractSha256": "09e14280dafd968b038b651cdf1297ad2ba664341075a4447bb6140c4086dc7d",
+  "arxivId": "2612.40251",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40251v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "全双工语音交互",
+    "rankBucket": "后50%",
+    "score": 5.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.full-duplex",
+          "label": "全双工语音交互"
+        },
+        {
+          "facet": "method",
+          "id": "method.rule-based",
+          "label": "规则与词典方法"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.software",
+          "label": "软件工具"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "规则与词典方法",
+      "primaryMethodId": "method.rule-based",
+      "primaryTask": "全双工语音交互",
+      "primaryTaskId": "task.full-duplex",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yinhong Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文针对实时全模态智能体在用户仍说话时行动、且行动会反过来改变用户下一反应的问题，用共享虚拟时钟和可组合参与者把模型计算时间与交互时间分开，从闭环轨迹合成监督样本并估算部署窗口，并以天气打断对照和 OSWorld 两请求时序演示其可行性，但统一音频规格、量化评测、训练方法和可复现部署尚未得到验证。",
+  "originalTitle": "InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40251v1.pdf",
+  "readerTitle": "InteractionGym：共享虚拟时钟上的实时全模态闭环交互",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

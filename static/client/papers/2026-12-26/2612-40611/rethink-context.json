@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40611v1",
+  "abstract": "Alzheimer's disease (AD), a progressive neurodegenerative disorder exhibiting accelerating prevalence in aging societies, necessitates innovative early detection methods to enable timely clinical interventions. This study presents a novel framework leveraging Whisper---a state-of-the-art multilingual speech recognition model---for comprehensive AD detection through dual acoustic-linguistic analysis and systematic transfer learning optimization. To overcome Whisper's contextual fragmentation in segmented speech processing, we develop a Full-Transcript Prompting (FTP) strategy that establishes cross-segment contextual coherence using complete dialogue transcripts as semantic anchors. The framework introduces three key innovations: 1) Dual-mode feature extraction combining Whisper's acoustic embeddings with linguistically informed text analysis, 2) Architecture-preserving transfer learning that fully utilizes Whisper's pretrained parameters without structural modification, and 3) Multilingual extension through joint training and enhanced fine-tuning strategies. Our approach achieves relative performance improvements of 1.8%-11% across multiple parameter configurations, yielding benchmark results of 85.92\\% accuracy and 86.11% F1-score on the ADReSSo dataset. On the low-resource ADReSS-M dataset, the aggregated vote result is treated as the primary metric and achieves 60.87% accuracy, while the best-seed result reaches 67.39% accuracy.",
+  "abstractSha256": "342a989d4b13155e5a6923c8997d6c7b0bce51766a7691006c5d3850ccd45ca8",
+  "arxivId": "2612.40611",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40611v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "病理语音评估",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.pathological-speech",
+          "label": "病理语音评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.transfer",
+          "label": "迁移学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "application",
+          "id": "application.speech-biomarker",
+          "label": "语音生物标志物"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "迁移学习",
+      "primaryMethodId": "method.transfer",
+      "primaryTask": "病理语音评估",
+      "primaryTaskId": "task.pathological-speech",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Jinpeng Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Wei-Qiang Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用冻结 Whisper 编码器、可训练解码器和完整转写提示，把片段声学信息与跨片段语义合到同一标签生成过程，在 ADReSSo 上以跨种子投票取得 85.92% 准确率，但收益受模型规模、投票口径、种子方差及混合说话人转写限制。",
+  "originalTitle": "Detecting Alzheimer's Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40611v1.pdf",
+  "readerTitle": "Whisper 如何同时利用声学与语言线索检测阿尔茨海默病",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

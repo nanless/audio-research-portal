@@ -1,0 +1,97 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40137v1",
+  "abstract": "Children are increasingly exposed to conversational agents (CAs) in their everyday lives, from smart toys and voice assistants to social robots. These agents are often powered by AI models designed to support general-purpose conversational capabilities, such as responsiveness and rapid turn-taking, without explicit consideration of children's communicative and developmental needs. Although these models may improve the fluency of multi-turn conversations in child-agent interaction (CAI), conversational fluency alone does not guarantee a developmentally supportive conversational experience. Furthermore, evaluations centered on children's individual conversational behaviors (e.g., turn-taking count, accuracy) or the quality of agent-generated responses (e.g., appropriateness) may overlook the interactional dynamics through which such experiences emerge. To address this gap, we draw on Gibson's sociolinguistic theory of Conversational Agency to conceptualize children's exercise of agency through the constraints that emerge in CAI. We operationalize this conceptual model through observable conversational behaviors and conduct a comprehensive conversational analysis of a corpus of multi-turn child-robot conversations collected in an in-situ, longitudinal study. Our analysis reveals how agent behaviors may shape children's conversational participation roles, introduce friction in meaningful turn-taking, and render children's conversational contributions vulnerable to insufficient uptake. Drawing on these analytical insights, we propose design guidelines for developing agency-supportive conversational agents. Together, this work contributes a contextualized conceptual and analytical framework for examining children's conversational agency in CAI and advocates for conversational agency as a core design consideration in supporting children's communicative needs.",
+  "abstractSha256": "94a793fc8e36b0496acdf19ddf1b55979cb4dc8a61fc160abaf97091f7e03492",
+  "arxivId": "2612.40137",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40137v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "案例研究与实践报告",
+    "primaryTask": "语音交互",
+    "rankBucket": "后50%",
+    "score": 5.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-interaction",
+          "label": "语音交互"
+        },
+        {
+          "facet": "application",
+          "id": "application.education",
+          "label": "教育"
+        },
+        {
+          "facet": "method",
+          "id": "method.case-study",
+          "label": "案例研究与实践报告"
+        },
+        {
+          "facet": "method",
+          "id": "method.user-study",
+          "label": "用户研究"
+        },
+        {
+          "facet": "scientific_topic",
+          "id": "scientific_topic.pragmatics-discourse",
+          "label": "语用与话语"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "案例研究与实践报告",
+      "primaryMethodId": "method.case-study",
+      "primaryTask": "语音交互",
+      "primaryTaskId": "task.speech-interaction",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Massachusetts Institute of Technology, Cambridge, USA"
+      ],
+      "name": "Xiajie Zhang"
+    },
+    {
+      "affiliations": [
+        "New York University, New York City, USA"
+      ],
+      "name": "Safinah Ali"
+    },
+    {
+      "affiliations": [
+        "Georgia State University, Atlanta, USA"
+      ],
+      "name": "Dena Phillips Henry"
+    },
+    {
+      "affiliations": [
+        "Georgia State University, Atlanta, USA"
+      ],
+      "name": "Robin Morris"
+    },
+    {
+      "affiliations": [
+        "Massachusetts Institute of Technology, Cambridge, USA"
+      ],
+      "name": "Cynthia Breazeal"
+    },
+    {
+      "affiliations": [
+        "Massachusetts Institute of Technology, Cambridge, USA"
+      ],
+      "name": "Hae Won Park"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以幼儿园现场的多轮儿童—机器人对话为证据，把对话主体性操作化为参与、发起、修复和退出等可观察行为，并指出实时话轮的流畅性可能让儿童更多处在应答位置，真正关键的是代理能否有效承接儿童的贡献。",
+  "originalTitle": "Rethinking Conversational Child-Agent Interaction Through the Lens of Conversational Agency",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40137v1.pdf",
+  "readerTitle": "更流利的轮流不等于儿童主体性：幼儿园儿童—机器人对话观察",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40235v1",
+  "abstract": "Voice agents powered by Large Audio Language Models (LALMs) have shown strong capabilities in spoken interaction. However, existing benchmarks mainly treat audio as content to recognize, transcribe, or query, leaving underexplored whether agents can use the surrounding acoustic environment as context to adapt their behavior. We introduce AAC-Bench, a benchmark for evaluating Audio as Context: whether environmental audio appropriately shapes an agent's behavior, rather than serving as the prediction target itself. Even frontier models struggle: when context must be heard rather than read, AAC-F1 drops by 30% for MiMo-V2.6-Flash (from 79.7 to 55.6) and 45% for Gemini 3.8 Live (from 82.9 to 45.8). We identify two failure patterns. First, most models recognize key acoustic events less reliably when the user is speaking than when the sound occurs alone. Second, even when the event is recognized, models often fail to act on it, despite choosing correctly when the same scene is given as text. These results suggest that, for the strongest models, failures stem less from policy understanding than from how audio context is perceived and used, motivating more context-aware, proactive voice agents.",
+  "abstractSha256": "d8d5a90b51771be040ba82bd3d7876c35622b561b772ab219b2f9d1d987b8c2e",
+  "arxivId": "2612.40235",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40235v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音交互",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-interaction",
+          "label": "语音交互"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.offline-inference",
+          "label": "离线推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "语音交互",
+      "primaryTaskId": "task.speech-interaction",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "The Hieu Pham"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Phuc Huynh"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Long Quan Ton"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Duc Dung Nguyen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "AAC-Bench 把环境声作为是否以及如何调整语音助手策略的上下文，并通过对齐分轨、反事实样本与五种输入条件发现，强模型的主要缺口在读入背景音频证据上，但离线判分、合成声景和场景内相关变体限制了结论外推。",
+  "originalTitle": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40235v1.pdf",
+  "readerTitle": "环境声如何改变语音助手的应答策略：AAC-Bench 的任务、诊断与边界",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40385v1",
+  "abstract": "Cloned voices have been shown to be more intelligible in noise than their human originals, but evidence comes largely from a single proprietary commercial system. To assess the generalisability of this benefit, we compared four open-source voice-cloning systems across ten talkers and four noise levels. Within each system, we further contrasted zero-shot and speaker-specific fine-tuning to examine how adapting model parameters to individual talkers, potentially enabling closer reproduction of talker characteristics, affects speech-in-noise intelligibility.   Large-scale intelligibility evaluation using automatic speech recognition showed high correspondence with human-listener data. Cloned speech was generally more intelligible in noise than matched human originals, with larger gains for less intelligible talkers. Fun-CosyVoice3 showed the largest benefits under both cloning strategies (up to 16.2% and 11.9%, respectively). Compared with zero-shot, fine-tuning significantly improved intelligibility only for XTTS-v2 (up to 8.3%), pretrained on the smallest dataset, potentially through substantial gains in voice-cloning quality (speaker similarity and naturalness). For systems pretrained on substantially larger datasets, fine-tuning maintained or modestly improved already high zero-shot cloning quality, yet yielded little intelligibility change (F5-TTS) or significant reductions (Fish Audio and Fun-CosyVoice3, up to 3.3% and 4.6%, respectively), potentially attenuating cloning-related intelligibility benefits through closer reproduction of talker-specific characteristics. These findings highlight large-scale pretrained systems' potential for intelligibility-enhancing zero-shot cloning in personalised and assistive communication, whereas speaker-specific fine-tuning may be valuable for reproducing talker characteristics required in speech perception research and audiological assessment.",
+  "abstractSha256": "c98ea4c49690b6401ea2649caf310c1ed2bb3e789883cba5499b8cac2a91ae50",
+  "arxivId": "2612.40385",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40385v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音可懂度评估",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.intelligibility",
+          "label": "语音可懂度评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "task",
+          "id": "task.voice-cloning",
+          "label": "语音克隆"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.comparison",
+          "label": "模型比较"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "语音可懂度评估",
+      "primaryTaskId": "task.intelligibility",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yang Chao"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Han Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Patti Adank"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Josef Schlittenlacher"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在 10 位英国英语说话人与 4 档信噪比上，四套开源克隆系统的语音通常比匹配人类原声更易识别，但说话人特定微调只在 XTTS-v2 的 −6 dB 得到显著增益，在 Fun-CosyVoice3 与 Fish Audio 的若干低信噪比反而下降，且结论受 Whisper 代理与跨系统混杂限制。",
+  "originalTitle": "From Zero-Shot to Fine-Tuned: Speech-in-Noise Intelligibility Benefits Across Open-Source Voice-Cloning Systems",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40385v1.pdf",
+  "readerTitle": "噪声中克隆语音的可懂度：四套开源系统的零样本与说话人微调",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

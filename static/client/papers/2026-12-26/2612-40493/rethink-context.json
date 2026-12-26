@@ -1,0 +1,92 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40493v1",
+  "abstract": "Audio watermarking, now widely used to label and trace AI-generated speech, faces a threat that has gradually shifted from signal-level distortion to neural re-synthesis. To withstand re-synthesis, a growing number of schemes couple the watermark to the latent space of a neural audio codec, thereby exposing a more accessible attack direction. We propose LatentAttack, a watermark removal framework built on a neural audio codec. A generator trained on pairs of clean and watermarked speech produced with the watermark embedder predicts the watermark residual in the latent space of the codec, and the residual is subtracted before decoding. In a black-box setting without access to the detector, LatentAttack removes seven publicly released state-of-the-art watermarks while keeping speech quality and content preservation competitive with existing intentional removal attacks. We call on designers of future watermarks to include this attack in their security evaluation to ensure the reliability of their schemes in real-world deployment. Code and demos are available at https://latentattack.github.io/latentattack-demo/.",
+  "abstractSha256": "113ef5c908f5e2d4d33793f671c0309df75e354e2c26176a72355da3813bbcce",
+  "arxivId": "2612.40493",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40493v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "音频系统攻击与防御",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-system-attack-defense",
+          "label": "音频系统攻击与防御"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.security",
+          "label": "音频安全"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "音频系统攻击与防御",
+      "primaryTaskId": "task.audio-system-attack-defense",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Waseda University, Tokyo, Japan"
+      ],
+      "name": "Xincong Zhong"
+    },
+    {
+      "affiliations": [
+        "Waseda University, Tokyo, Japan"
+      ],
+      "name": "Shengyao Wang"
+    },
+    {
+      "affiliations": [
+        "University of Houston, Houston, TX, USA"
+      ],
+      "name": "Lingfeng Yao"
+    },
+    {
+      "affiliations": [
+        "Waseda University, Tokyo, Japan"
+      ],
+      "name": "Yihang Bao"
+    },
+    {
+      "affiliations": [
+        "University of Houston, Houston, TX, USA"
+      ],
+      "name": "Miao Pan"
+    },
+    {
+      "affiliations": [
+        "Waseda University, Tokyo, Japan"
+      ],
+      "name": "Jiang Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该文把音频水印移除改写为冻结神经音频编解码器潜空间中的残差回归，只借公开嵌入器构造配对而不查询检测器，在七种水印上取得较强移除效果，但依赖公开嵌入器，且对波形或时频水印主要只依靠编解码器往返。",
+  "originalTitle": "LatentAttack: A Black-Box Framework for Audio Watermark Removal in Neural Codec Latent Spaces",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40493v1.pdf",
+  "readerTitle": "潜空间残差预测如何移除神经音频水印",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

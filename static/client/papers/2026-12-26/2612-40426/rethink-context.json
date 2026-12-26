@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40426v1",
+  "abstract": "Speech Emotion Recognition (SER) enables empathetic and context-aware human-computer interaction, yet accurate recognition remains difficult because emotional expression is subtle and varies across speakers and recording conditions. This paper proposes the Transformer-Enhanced Quantum-Inspired Small-World Deep Echo State Network (TE-QSW-Deep-ESN). A Transformer encoder first converts Mel-Frequency Cepstral Coefficient (MFCC) sequences into context-aware embeddings that capture long-range temporal dependencies. These embeddings drive a multi-layer, quantum-inspired reservoir whose neurons are connected by a Newman-Watt-Strogatz (NWS) small-world topology. The reservoir is quantum-inspired in the sense that its neurons evolve as qubit-like complex amplitude states that are simulated on classical hardware; no quantum hardware is used and no quantum speed-up is claimed. Reservoir hyperparameters are tuned with Bayesian optimization, and data augmentation with the Synthetic Minority Over-sampling Technique (SMOTE) is used to counter class imbalance. On RAVDESS, Emo-DB, SAVEE and TESS, the model reaches weighted accuracies of 82.8%, 99.6%, 79.7% and 99.17%, respectively. Compared with the strongest previously reported reservoir-based result (Qubit SW Deep-ESN), this is an improvement of 0.06 to 4.25 percentage points in weighted accuracy, with the largest gains on the more difficult RAVDESS and SAVEE corpora and saturation on Emo-DB and TESS. We complement these results with cross-validated statistics, an extended ablation, a comparison of training objectives, a computational cost analysis, and robustness and cross-corpus experiments, and we discuss the limitations of the evaluation on small acted corpora.",
+  "abstractSha256": "ea14585b593eddff7c77ea7531cbc6ae719fe4daa3dbc2f8925e15ecc0fbe001",
+  "arxivId": "2612.40426",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40426v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "RNN",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "后50%",
+    "score": 5.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.emotion-recognition",
+          "label": "语音情感识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.rnn",
+          "label": "RNN"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "RNN",
+      "primaryMethodId": "method.rnn",
+      "primaryTask": "语音情感识别",
+      "primaryTaskId": "task.emotion-recognition",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Electrical Engineering and Computer Science, National University of Sciences and Technology, Islamabad, Pakistan"
+      ],
+      "name": "Hafiz Arslan Ramzan"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, Emerson University, Multan, Pakistan"
+      ],
+      "name": "Sadia Ramzan"
+    },
+    {
+      "affiliations": [
+        "Department of Software Engineering, University of Engineering and Technology, Taxila, Pakistan"
+      ],
+      "name": "Tehmina Kalsum"
+    },
+    {
+      "affiliations": [
+        "Department of Tourism and Hotel Business, Tashkent State University of Economics, Tashkent"
+      ],
+      "name": "Dekhkonov Burkhon"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该文用四层 Transformer 为固定的小世界量子启发库提供上下文嵌入，并以岭回归读出情感类别；跨验证中部分数据集的差异达到显著性，但部分报告口径、说话人依赖、跨语料协议和计算代价限制了结论外推。",
+  "originalTitle": "Transformer-Enhanced Quantum-Inspired Small-World Deep Echo State Network for Speech Emotion Recognition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40426v1.pdf",
+  "readerTitle": "语音情感识别中 Transformer 前端与量子启发小世界回声状态网络的结合",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

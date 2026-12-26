@@ -1,0 +1,112 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40556v1",
+  "abstract": "When a listener asks a question during a reply, a voice agent can stop immediately or finish its sentence first. Jev-Interaction lets designers change this policy without changing the reply generator. We replayed 48 English and Mandarin requests during fixed two-sentence replies. We counted a switch if, on both runs, one policy cut the first sentence short and the other played exactly that sentence. With a 3.2 s limit on voiced overlap, a controller that mapped speech functions to actions switched on 39 of 48 recordings, compared with 20 for the original four-action direct scorer. At the default 1.2 s limit, the mapped controller switched on just one. In a separate replay at 3.2 s, we matched the descriptions of user intent and used a three-action direct scorer without pooling stop scores. With 6.4-7.9 s left at user onset, the direct and mapped controllers switched on 42 and 41 recordings, respectively. With about 5 s left, the counts fell to 24 and 23. With about 3 s left, both fell to zero. Among sessions with a command to finish the first sentence, the share in which playback stopped at that boundary fell from 100% (166/166) to 61.9% (99/160) to 0% (0/100). The time left in the sentence limits how reliably the player can carry out a turn-taking decision.",
+  "abstractSha256": "ea2a23713fea2520f680f4fff17070d7b1403d6922063152e5b4322844ae5daf",
+  "arxivId": "2612.40556",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40556v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "轮次切换",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.turn-taking",
+          "label": "轮次切换"
+        },
+        {
+          "facet": "task",
+          "id": "task.full-duplex",
+          "label": "全双工语音交互"
+        },
+        {
+          "facet": "method",
+          "id": "method.rule-based",
+          "label": "规则与词典方法"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.open-source-tool",
+          "label": "开源工具"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "规则与词典方法",
+      "primaryMethodId": "method.rule-based",
+      "primaryTask": "轮次切换",
+      "primaryTaskId": "task.turn-taking",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "NativeBond Lab",
+        "Xidian University"
+      ],
+      "name": "Zipeng Wu"
+    },
+    {
+      "affiliations": [
+        "NativeBond Lab",
+        "Northwest A&F University"
+      ],
+      "name": "Qiujie Xue"
+    },
+    {
+      "affiliations": [
+        "NativeBond Lab",
+        "Fudan University"
+      ],
+      "name": "Xingyu Lin"
+    },
+    {
+      "affiliations": [
+        "NativeBond Lab"
+      ],
+      "name": "Yefei Mao"
+    },
+    {
+      "affiliations": [
+        "NativeBond Lab"
+      ],
+      "name": "Huiyuan Chen"
+    },
+    {
+      "affiliations": [
+        "NativeBond Lab"
+      ],
+      "name": "Hengjie Yang"
+    },
+    {
+      "affiliations": [
+        "NativeBond Lab"
+      ],
+      "name": "Qinfeng Gao"
+    },
+    {
+      "affiliations": [
+        "NativeBond Lab"
+      ],
+      "name": "Chuan Qin"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在同一批录音和固定两句回复上，把五类用户功能分数再映射成动作，在 3.2 s 重叠限制下把可重复的“策略 A 切句、策略 B 说完首句” 提高到 39/48，但强制停止、判断延迟和队列推进限制其生效，且匹配描述后并无稳定映射优势。",
+  "originalTitle": "Jev-Interaction: Configurable Turn-Taking in Full-Duplex Voice Dialogue",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40556v1.pdf",
+  "readerTitle": "可配置轮次切换如何改变全双工语音代理的实际播放波形",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40484v1",
+  "abstract": "In datasets for subjective tasks, disagreement between annotators is often accommodated by recording annotations from multiple annotators for each datapoint. However, it is more convenient to train and evaluate models against a scalar reference. In ordinal tasks, where outputs follow a monotonic order, the standard approach of computing the scalar reference as either the mean, median, or majority vote of the multiple annotations does not consider the differing bias between groups of annotators and assumes linearity of the output. This paper proposes to compute the scalar reference using a Rasch model. This expresses differing annotator bias, avoids linear assumptions, and allows control of the set of confounding variables that should influence the reference. Demonstrations on MSP-Podcast emotion recognition and speechocean762 spoken language assessment show how to use the Rasch model to compute a scalar reference, analyse confounders in the dataset, and compare multiple trained models.",
+  "abstractSha256": "349466cc16c23ab287f0781735936b920f834704c135ddc71ec1c0cdbee39271",
+  "arxivId": "2612.40484",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40484v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "心理测量",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "后50%",
+    "score": 5.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.emotion-recognition",
+          "label": "语音情感识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.pronunciation-assessment",
+          "label": "发音评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.psychometrics",
+          "label": "心理测量"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "心理测量",
+      "primaryMethodId": "method.psychometrics",
+      "primaryTask": "语音情感识别",
+      "primaryTaskId": "task.emotion-recognition",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute for Infocomm Research (I2R), A⋆STAR, Singapore"
+      ],
+      "name": "Jeremy H. M. Wong"
+    },
+    {
+      "affiliations": [
+        "Institute for Infocomm Research (I2R), A⋆STAR, Singapore"
+      ],
+      "name": "Nancy F. Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把多侧面 Rasch 模型用于主观有序语音标注，先显式估计标注者、说话人与情绪类别等侧面，再生成可控制混淆因素的标量参考用于训练评测、数据集诊断和任务模型偏差比较；其有效性依据是模型假设和相关性演示，而非可记录的真实客观真值。",
+  "originalTitle": "Obtaining objective labels and analysing annotator subjectivity by using a Rasch model for ordinal speech processing",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40484v1.pdf",
+  "readerTitle": "用 Rasch 模型构造有序语音主观标注的可控标量参考",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

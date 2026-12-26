@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40560v1",
+  "abstract": "Musical instrument practice is a common form of creative leisure and self-development, leading well-being. To enrich people's lives by supporting practice, this paper presents a fretting-position estimation method for online guitar videos, where inferring fingering without explicit tablature. The method localizes playing events via audio, constructs a geometric model of the fretboard region, extracts hand landmarks, and maps possible contact points to fret wires. To estimate the pressed fret, the system first evaluates a representative point for each finger to achieve optimal accuracy based on prior study. If this initial point fails to identify the fret, the system adaptively searches for alternative points based on the finger's position in previous frames. Finally, temporal smoothing and event-level fusion produce one stable fret estimate for each visible finger. In an evaluation on 43 annotated events with 146 finger instances, the proposed method achieved 0.918 accuracy, 0.993 coverage, 0.076 mean absolute fret error, and 0.744 event exact match. In conclusion, these results demonstrate that audio-guided localization, temporal fusion, and adaptive fallback stabilize fretting-position estimation.",
+  "abstractSha256": "1d47354f49f210f0d3bb891a14803f6296df756ee6f903638e5f4b0390e47b39",
+  "arxivId": "2612.40560",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40560v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "视觉音乐转录",
+    "rankBucket": "后50%",
+    "score": 5.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.visual-music-transcription",
+          "label": "视觉音乐转录"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.rule-based",
+          "label": "规则与词典方法"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "视觉音乐转录",
+      "primaryTaskId": "task.visual-music-transcription",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yuki Nakayama"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Hayato Tomisu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Tomoki Yosihisa"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Shota Morita"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Hiroyasu Matsushima"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对普通吉他演奏视频中相似手形难以判断品位的问题，本文用音频起始峰定位事件、视觉指板几何和手部关键点估计每指品位，并以固定先验优先、自适应回退和事件级时间融合稳定输出；在单一固定视角的 43 个事件、146 个手指实例上取得 0.918 准确率、0.993 覆盖率、0.076 平均绝对品位误差与 0.744 事件完全匹配率，但小样本、跨视角泛化和部署成本仍未验证。",
+  "originalTitle": "A Fretting Position Estimation System using Audio Guided Guitar Performance Video Analysis",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40560v1.pdf",
+  "readerTitle": "音频定位演奏事件与视觉几何共同估计吉他按弦品位",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

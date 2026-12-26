@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40256v1",
+  "abstract": "Multimodal emotion reasoning increasingly relies on textual chain-of-thought to interpret audiovisual cues, yet the lack of explicit spatiotemporal references makes the evidence difficult to verify or revisit. To address this challenge, we propose Thinking with Emotion Primitives, a new reasoning paradigm built on structured audiovisual evidence units, each coupling semantic descriptions with spatiotemporal grounding. This paradigm makes emotion evidence both verifiable and actionable. To support research in this setting, we construct MEG-Bench with 2,986 training samples and 309 test samples, all featuring expert-verified emotion primitive annotations. The dataset shows that emotion cues are distributed across time and space, highlighting the need for comprehensive evidence acquisition and integration. To this end, we introduce Emotion-o3 with an Exploration-Observation-Inference Chain-of-Thought (EOI-CoT), progressively transforming global audiovisual exploration into targeted evidence observation and holistic emotion reasoning. Emotion-o3 is initialized on the training split of MEG-Bench and further optimized on MER-Caption with GRPO. On MEG-Bench, Emotion-o3-7B demonstrates competitive performance against closed-source commercial MLLMs across temporal grounding, spatial grounding, and evidence faithfulness. It achieves the highest tIoU of 55.1% and sIoU of 36.0%, surpassing Gemini-3.8-Flash by 14.6 and 11.4 points, while attaining an average score of 81.43% across nine multimodal emotion recognition datasets in MER-UniBench.",
+  "abstractSha256": "83812e780e415d924022dbbb5d92721434e0addd0237b644ecfe468b0f11707a",
+  "arxivId": "2612.40256",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40256v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-understanding",
+          "label": "音视频理解"
+        },
+        {
+          "facet": "task",
+          "id": "task.multimodal-sentiment",
+          "label": "多模态情感极性分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "音视频理解",
+      "primaryTaskId": "task.av-understanding",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Science and Technology of China"
+      ],
+      "name": "Bowen Zeng"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China"
+      ],
+      "name": "Sitai Ye"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China"
+      ],
+      "name": "Peipei Song"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China"
+      ],
+      "name": "Beier Zhu"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China"
+      ],
+      "name": "Xun Yang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文把情绪判断拆成带时间区间、关键帧、边界框和声学区间的情绪原语，用探索—观察—推理链连接证据与标签，并通过监督微调与分组相对策略优化提升定位、忠实度和九数据集平均；收益依赖专家核验数据与整段输入流程，部署时延与部分训练设置仍有限，代码和模型权重目前尚未确认公开可用。",
+  "originalTitle": "Emotion-o3: Thinking with Emotion Primitives for Multimodal Emotion Reasoning",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40256v1.pdf",
+  "readerTitle": "用情绪原语把多模态情感推理落到可核验的时空证据",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

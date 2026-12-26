@@ -1,0 +1,109 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40640v1",
+  "abstract": "We present ACE Music v1 Flash, a text-to-song model that (1) stays small enough for consumer devices without giving up model depth, and (2) streams audio long before the full song is generated. To achieve (1), we use a looped Transformer that, given a user prompt, writes a song plan, an optional ABC score (melody and chords in text notation) and 25 Hz semantic music tokens. By reusing its eight middle layers, a Transformer with only 1.95B parameters executes 32 layers per token at its default depth, and training over a learned distribution of loop counts lets one checkpoint run at one, two or three loops. To our knowledge, this is the first looped Transformer for song generation. For (2), a flow-matching diffusion Transformer trained only on whole songs renders overlapping windows of the token stream as it arrives, and a speculative drafter shortens the wait for the first window. On WildSongBench, ACE Music v1 Flash outperforms the strongest open baseline in song quality, and it begins streaming audio within about seven seconds of a request on consumer hardware such as an RTX 3080 Ti or an M5 Max laptop. The code, the model weights and the demo are available at https://acemusic.ai/acemusic-v1-flash/.",
+  "abstractSha256": "0397d5437d47f4b6ba98ef98b8b1304f0c0a6ab1010a904b3bc9306f97b6504d",
+  "arxivId": "2612.40640",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40640v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "Transformer",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-generation",
+          "label": "音乐生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.long-audio",
+          "label": "长音频处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "Transformer",
+      "primaryMethodId": "method.transformer",
+      "primaryTask": "音乐生成",
+      "primaryTaskId": "task.music-generation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Junmin Gong"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Junyan Jiang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Shengyuan Xu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Sen Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yulin Song"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Wenxiao Zhao"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Jing Guo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Ruibin Yuan"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用共享中段的环状语言模型减少参数而不减少执行深度，用整曲训练的渲染器按重叠窗口流式接续，并通过令牌帧对齐与可选草稿器缩短首段音频等待；证据显示歌曲自动质量进入第一梯队、延迟显著下降，但部分制作质量指标落后，评测与消融仍有明显边界。",
+  "originalTitle": "ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40640v1.pdf",
+  "readerTitle": "ACE Music v1 Flash：共享循环层与无重训窗口渲染的整曲生成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

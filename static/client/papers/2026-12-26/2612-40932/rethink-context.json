@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40932v1",
+  "abstract": "Can a model answer spoken reasoning questions yet misunderstand \"What is your name?\" We adapted 14.95 million speech interface parameters on one RTX PRO 6000 Blackwell GPU, keeping a previously adapted Qwen4-35B-A3B frozen. SherryOmni 1.0 processes continuous speech without an intermediate transcript and voices only the visible answer. The BF16, FP8 and NVFP4 builds share the final acoustic checkpoint, transfer210 at step 1,000. At low reasoning effort the first BF16 run answered 938/1,000 BBH, 418/455 OpenBookQA and 234/300 MMSU development questions correctly in native vLLM-Omni. On 273 additional Spanish banking requests, it classified 262 correctly from speech and 263 from text. Before fusion, preserving text and audio order raised BBH from 771 to 933 correct with the same weights. In a separate matched comparison, NVFP4 reduced storage by 54.4% but scored 920/1,000 on BBH versus 937/1,000 for BF16. Short utterances remained difficult. Low effort improved two short probes but raised median text completion time from 183 to 580 ms. In three scripted browser turns, playback began 1.39 to 2.41 seconds after speech ended. On eight synthetic weather requests, function selection improved from four to eight correct, with seven exact city matches. These diagnostics do not establish broad gains.",
+  "abstractSha256": "bff1dd0e41fb586d66549eae5153b9ff8717110a9f3a3eeb395b765ccd253e74",
+  "arxivId": "2612.40932",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40932v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "参数高效微调",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-dialogue",
+          "label": "语音对话系统"
+        },
+        {
+          "facet": "method",
+          "id": "method.peft",
+          "label": "参数高效微调"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.quantization",
+          "label": "模型量化"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "参数高效微调",
+      "primaryMethodId": "method.peft",
+      "primaryTask": "语音对话系统",
+      "primaryTaskId": "task.speech-dialogue",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Valendra Tech S.L., Jerez de la Frontera, Cádiz, 11407, Spain"
+      ],
+      "name": "José Carlos García Ortega"
+    },
+    {
+      "affiliations": [
+        "Valendra Tech S.L., Jerez de la Frontera, Cádiz, 11407, Spain"
+      ],
+      "name": "Marta Barea-Sepúlveda"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "SherryOmni 1.0 用低秩注意力残差与门控投影把冻结的 Qwen4-35B-A3B 接到连续语音接口上，并通过直接语音问答、条件保留率、模板顺序、量化与中断重放等单卡诊断显示有限且依赖实验记录的收益，同时暴露短语音、真正全双工和独立验证的缺口。",
+  "originalTitle": "SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40932v1.pdf",
+  "readerTitle": "一张 GPU 上的连续语音对话适配与诊断",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

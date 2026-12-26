@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40726v1",
+  "abstract": "Emotion recognition models are typically developed and evaluated using speech recorded under controlled emotional conditions, yet they are increasingly applied in broader communicative contexts, where emotion-related cues may be subtle and not clearly aligned with discrete categories. This study investigates how emotion-related model outputs are distributed in German speech across different speaking tasks.   Using the Pertsch corpus, speech data from 30 native German speakers performing seven speaking tasks (formal and informal read speech, conversation, picture description, storytelling, and formal and informal voice messages) were analyzed with the nkululeko toolkit. Emotion-related scores were derived from acoustic and linguistic modalities. Acoustic scores were obtained from a model trained on acted emotional speech corpora, while linguistic scores were inferred using zero-shot text classification of automatic transcriptions. Rather than assigning discrete labels, model outputs were treated as probabilistic profiles.   The results show that modality is the strongest factor shaping these profiles. Linguistic models consistently produced higher emotion-to-neutral ratios than acoustic models, whereas acoustic models showed a strong tendency toward the neutral category. Task effects were comparatively weaker but varied across emotion categories. Significant modality-by-task interactions indicated that acoustic and linguistic representations responded differently to communicative context. Substantial speaker-level variability was also observed across emotion dimensions. These findings highlight systematic differences in how acoustic and linguistic models respond to task-based speech, while showing how communicative context and speaker-specific variation contribute to the structure of emotion-related model outputs.",
+  "abstractSha256": "6ba2e12f3a25523251a45ce6ef0f82703fc2ee1d0dab9b3309000929c56b9f36",
+  "arxivId": "2612.40726",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40726v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "后50%",
+    "score": 5.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.emotion-recognition",
+          "label": "语音情感识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.comparison",
+          "label": "模型比较"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "统计分析",
+      "primaryMethodId": "method.statistical-analysis",
+      "primaryTask": "语音情感识别",
+      "primaryTaskId": "task.emotion-recognition",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Neda Mousavi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Felix Burkhardt"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Björn Schuller"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文在 30 名德语母语者的 2,276 个任务化口语片段上，把声学模型与零样本文本模型输出的五类情绪概率视为可比较的画像，发现模态差异比说话任务更强，声学输出偏向中性而语言输出更分散，但语料没有真实情绪金标准，因此这些结果描述的是模型响应而非说话人的内心状态。",
+  "originalTitle": "Modeling Emotion in German Ordinary Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40726v1.pdf",
+  "readerTitle": "德语日常口语中声学与语言情绪模型的分歧",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

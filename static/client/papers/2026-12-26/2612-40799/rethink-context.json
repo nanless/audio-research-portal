@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40799v1",
+  "abstract": "Full-duplex speech models listen while they speak, but building one for a new language has so far required thousands of hours of natively recorded two-channel conversation. We show that speaker-separated web audio can serve as the main training source instead. Our curation pipeline turns Creative Commons-licensed YouTube recordings into 16,503 hours of speaker-separated, word-aligned Hindi dialogue in 477,387 clips. On this corpus we train Manushya-7B, a 7.7 billion-parameter Moshi-based model with a 32,000-token Hindi vocabulary, pretrained for one epoch (about 6.7 billion supervised tokens) and finetuned on 150 hours of native two-channel IndicVoices conversation, in about 600 H200 GPU-hours on a single node. In a paired comparison under identical inputs, decoding and streaming harness with Human-1, the public Hindi model trained on about 26,000 hours of native recordings, Manushya-7B lets the user keep the floor in 95.0\\% of backchannel tests against 55.0% (exact McNemar p = 0.00014). It also scores higher on pause handling and on judged reply quality in scripted Hindi service calls. We release the model weights, SAIL, a 1,000-hour subset of the training corpus, and the curation pipeline.",
+  "abstractSha256": "94d809e8f3117206ddf5e14b0abba949b09bf595ce1b99caebfcfacda2d99941",
+  "arxivId": "2612.40799",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40799v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "全双工语音交互",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.full-duplex",
+          "label": "全双工语音交互"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.speech-to-speech-llm",
+          "label": "端到端语音对话大模型"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "全双工语音交互",
+      "primaryTaskId": "task.full-duplex",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Lingo Research Group, IIT Gandhinagar"
+      ],
+      "name": "Indrayudh Mandal"
+    },
+    {
+      "affiliations": [
+        "Lingo Research Group, IIT Gandhinagar"
+      ],
+      "name": "Vandan Raval"
+    },
+    {
+      "affiliations": [
+        "Lingo Research Group, IIT Gandhinagar"
+      ],
+      "name": "Mayank Singh"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以说话人分离的 16,503.4 小时网页印地语对话为主要预训练来源，配合 149.8 小时原生双声道对话微调全双工 Moshi 模型，在同输入配对比中获得清晰的用户留轮优势，代价是网页抓取许可与分离伪影、服务电话质量证据偏弱且仍需原生数据与更大评测。",
+  "originalTitle": "Manushya-7B: Full-Duplex Spoken Dialogue in Hindi",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40799v1.pdf",
+  "readerTitle": "网页分离对话如何支撑印地语全双工语音模型",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

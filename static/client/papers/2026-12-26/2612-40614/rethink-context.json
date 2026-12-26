@@ -1,0 +1,128 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40614v1",
+  "abstract": "As service robots gain wider use as home companions and guides, natural human-robot interaction places greater demands on their multimodal perception. However, in real-world interactions, changes in the relative positions of humans and robots, overlapping speech, the robot's own acoustic echoes and motion noise, and visual occlusion pose significant challenges for multi-speaker speech recognition. Few existing corpora capture the combined effects of these factors. To address this gap, we introduce RoboHEARD, a multi-speaker audio-visual speech recognition dataset for real-world service robot scenarios. Using a six-microphone array and six cameras mounted on a physical robot, we collected 62.75 hours of multimodal Mandarin data involving 91 participants across 314 sessions in two scenarios: home companionship and navigation and shopping assistance. The dataset provides speaker identities, utterance-level start and end timestamps, and transcripts. We further establish a unified evaluation protocol and baseline systems for both offline and streaming settings to jointly assess recognition accuracy, speaker attribution, and real-time responsiveness.",
+  "abstractSha256": "799a8f13e6c5ee61c357299f4fdb50b4c49f9281081e960c84d087224a4c70ec",
+  "arxivId": "2612.40614",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40614v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "音视频语音识别",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-asr",
+          "label": "音视频语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.multi-talker-asr",
+          "label": "多说话人语音识别"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "音视频语音识别",
+      "primaryTaskId": "task.av-asr",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Artificial Intelligence, Wuhan University, Wuhan, China"
+      ],
+      "name": "Wang Xiang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, Wuhan University, Wuhan, China"
+      ],
+      "name": "Fei Su"
+    },
+    {
+      "affiliations": [
+        "School of Cyber Science and Engineering, Wuhan University, Wuhan, China"
+      ],
+      "name": "Peijun Yang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science, Wuhan University, Wuhan, China"
+      ],
+      "name": "Dong Liu"
+    },
+    {
+      "affiliations": [
+        "X Square Robot, Shenzhen, China"
+      ],
+      "name": "Guoqing Wang"
+    },
+    {
+      "affiliations": [
+        "X Square Robot, Shenzhen, China"
+      ],
+      "name": "Youde Liu"
+    },
+    {
+      "affiliations": [
+        "Beijing AISHELL Technology Co., Ltd., Beijing, China"
+      ],
+      "name": "Hui Bu"
+    },
+    {
+      "affiliations": [
+        "X Square Robot, Shenzhen, China"
+      ],
+      "name": "Xiaoyi Qin"
+    },
+    {
+      "affiliations": [
+        "X Square Robot, Shenzhen, China"
+      ],
+      "name": "Ruyi Gan"
+    },
+    {
+      "affiliations": [
+        "X Square Robot, Shenzhen, China"
+      ],
+      "name": "Hao Wang"
+    },
+    {
+      "affiliations": [
+        "School of Artificial Intelligence, The Chinese University of Hong Kong, Shenzhen, China",
+        "School of Artificial Intelligence, Wuhan University, Wuhan, China"
+      ],
+      "name": "Ming Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "RoboHEARD 用移动服务机器人的六麦克风与六路相机采集 62.75 小时多人交互语料，提供说话人、时间戳、转写标注及离线和流式音频基线；它揭示了真实人机重叠的识别难度与延迟代价，但相机尚未进入基线评测，离线与流式的差距也不能只归于未来上下文。",
+  "originalTitle": "RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40614v1.pdf",
+  "readerTitle": "RoboHEARD：移动服务机器人多说话人视听语音识别数据集与音频基线",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

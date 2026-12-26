@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.40546v1",
+  "abstract": "Clinical speech corpora rarely include more than a few dozen speakers, so automatic assessment of speech sound disorders depends on what a model brings from pretraining. Prior comparisons change the classifier, data split or label together with the representation. We hold all three fixed on 16,214 items from 52 Korean speakers tested with the Urimal Test of Articulation and Phonology (U-TAP), change only the representation, and detect high-error productions (item-level PCC <= 50). The pretraining objective, more than the input representation, shapes performance. A mel-spectrogram network trained from scratch and an AudioSet spectrogram transformer reach AUC 0.76-0.79, self-supervised encoders 0.87-0.90 even from their best layer, and speech-recognition encoders 0.94-0.96. In three matched pairs, Korean speech-recognition training of the same self-supervised checkpoint raises best-layer AUC by 0.05-0.07. The ranking holds within each hospital, within each speaker, on held-out participants, after fine-tuning and with 5 to 41 training participants. Target identity alone reaches 0.73 and the audio adds 0.22; on targets withheld from training, AUC falls to 0.71-0.79 with the same ranking. On participants unseen by both systems, a small classifier on a frozen speech-recognition encoder reaches numerically higher AUC than a clinically fine-tuned Jamo-level recognizer (0.86-0.89 vs. 0.82), significantly so for one encoder. Grad-CAM evidence that the spectrogram network attends to aspiration noise disappears with out-of-fold models and occlusion.",
+  "abstractSha256": "012b70e7697de8f24860e1ab48411ec797802968e8848bbae355b3dbf266afc5",
+  "arxivId": "2612.40546",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.40546v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "病理语音评估",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.pathological-speech",
+          "label": "病理语音评估"
+        },
+        {
+          "facet": "task",
+          "id": "task.pronunciation-assessment",
+          "label": "发音评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.transfer",
+          "label": "迁移学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.comparison",
+          "label": "模型比较"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "迁移学习",
+      "primaryMethodId": "method.transfer",
+      "primaryTask": "病理语音评估",
+      "primaryTaskId": "task.pathological-speech",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Aditi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yeoreum Jung"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在 52 名韩语构音障碍说话人的 16,214 个有效条目上固定标签、参与者分组划分和分类器后只比较表示，语音识别预训练编码器的 AUC 达到 0.94–0.96，但跨院迁移、未见目标词和折外显著图复检显示了收益的边界与代价。",
+  "originalTitle": "Pretraining Objective, Not Input Representation, Shapes Item-Level Severity Classification of Korean Articulation Disorders from Few Speakers",
+  "pdfUrl": "https://arxiv.org/pdf/2612.40546v1.pdf",
+  "readerTitle": "韩语构音障碍逐项严重度分类中的预训练目标与层位置",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
