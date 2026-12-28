@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.35524v1",
+  "abstract": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms; they verify on the bytes how a file is decoded and read its content from coarse to fine. Its Mind layer solves each question along independent trajectories and, wherever these disagree, measures the files again. We score perception and answers separately on ten backbones, three GPT models and seven open-weight models from 9B to 552B parameters. Over a tools-only agent, Omni-Agent improves perception on hard tasks by 10.1 points and overall answer accuracy by 8.8 points on average, with gains on every backbone. With GPT-6.2-sol it reaches 98.1% perception accuracy and surpasses Claude Code with Claude Opus 5 by 12.5 points on hard tasks.",
+  "abstractSha256": "a8a114b98578b1bc5b211f150530ce71061b1f4565ccfa3b673c15158afe0a0e",
+  "arxivId": "2612.35524",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.35524v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "工具增强与约束解码",
+    "primaryTask": "通用多模态问答",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.generic-multimodal-qa",
+          "label": "通用多模态问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.tool-augmentation",
+          "label": "工具增强与约束解码"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.open-source-tool",
+          "label": "开源工具"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "工具增强与约束解码",
+      "primaryMethodId": "method.tool-augmentation",
+      "primaryTask": "通用多模态问答",
+      "primaryTaskId": "task.generic-multimodal-qa",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Oxford"
+      ],
+      "name": "Hao Fei"
+    },
+    {
+      "affiliations": [
+        "National University of Singapore"
+      ],
+      "name": "Mingyang Hao"
+    },
+    {
+      "affiliations": [
+        "National University of Singapore"
+      ],
+      "name": "Tianjie Ju"
+    },
+    {
+      "affiliations": [
+        "National University of Singapore"
+      ],
+      "name": "Bobo Li"
+    },
+    {
+      "affiliations": [
+        "University of Oxford"
+      ],
+      "name": "Shengqiong Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文提出无需训练基座模型的 Omni-Agent，以面向 11 种数据形式的 Sense 测量任意文件和以分歧触发重测的 Mind 复核结论，在 150 个测试任务与 10 个基座上提升了困难内容感知与答案准确率，但词元开销、离线评测范围和音频细粒度能力仍有明确边界。",
+  "originalTitle": "Omni-Agent: Harnessing Agents for Any Modality",
+  "pdfUrl": "https://arxiv.org/pdf/2612.35524v1.pdf",
+  "readerTitle": "从任意文件到可核验感知：Omni-Agent 的跨模态测量与复核",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
