@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.41938v1",
+  "abstract": "Electrocardiography (ECG) and phonocardiography (PCG) provide complementary insights into cardiac electromechanical coupling; however, the acquisition of high-fidelity, synchronized multimodal datasets is often constrained by the susceptibility of PCG to sensor placement variability and environmental artifacts. To address this scarcity of data, we propose a generative framework for synthesizing PCG waveforms conditioned on ECG signals. The architecture employs a variational autoencoder (VAE) to compress PCG into a latent temporal space and a deterministic convolutional encoder to embed ECG, whereas a diffusion transformer (DiT) models the velocity field of the compressed PCG via rectified flow matching (RFM). The ECG embedding conditions the DiT through adaptive layer normalization (AdaLN), and classifier-free guidance (CFG) combines the ECG-conditioned and unconditional velocity predictions during sampling. We evaluated the proposed model on the EPHNOGRAM dataset using subject-independent development cross-validation with a fixed independent test cohort. Among six architectural configurations, the optimal model achieves a spectral coherence of 0.2236, an envelope Pearson correlation of 0.3086, and a waveform SNR of -0.610 dB, outperforming previously reported LSTM results in coherence and correlation, but not in SNR. However, the absolute values remain modest, and further validation on downstream tasks is needed to establish the clinical usefulness of the generated signals. From an explainability perspective, attribution analyses show that model sensitivity is concentrated on the dominant waveform complexes, with secondary contributions in lower-amplitude regions. These results support latent DiT-AdaLN-RFM as a promising framework for generating PCG from ECG.",
+  "abstractSha256": "1549c380e51c96ad1feac4dea7112f8c5bba7c9be584e1b1b5df3aada9aff176",
+  "arxivId": "2612.41938",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.41938v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "生理波形跨模态转换",
+    "rankBucket": "后50%",
+    "score": 5.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.physiological-waveform-translation",
+          "label": "生理波形跨模态转换"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        },
+        {
+          "facet": "method",
+          "id": "method.vae",
+          "label": "变分自编码器"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.biosignal",
+          "label": "生理信号"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "生理波形跨模态转换",
+      "primaryTaskId": "task.physiological-waveform-translation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "CEIEC, Universidad Francisco de Vitoria"
+      ],
+      "name": "Mahmoud Fakhry"
+    },
+    {
+      "affiliations": [
+        "CEIEC, Universidad Francisco de Vitoria"
+      ],
+      "name": "Mario Martínez Vitutia"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用冻结变分自编码器把 5 s 心音压到潜空间，以心电条件化的自适应层归一化 DiT 学习整流流速度，并在受试者独立协议下得到高于文献长短期记忆参考值的包络相关和谱相干数值；但两者口径不同、波形信噪比更低且绝对指标有限，临床价值尚未验证。",
+  "originalTitle": "Generating PCG from ECG Using a Diffusion Transformer Trained via Latent Flow Matching",
+  "pdfUrl": "https://arxiv.org/pdf/2612.41938v1.pdf",
+  "readerTitle": "从心电生成心音的潜空间整流流：流程、证据与边界",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

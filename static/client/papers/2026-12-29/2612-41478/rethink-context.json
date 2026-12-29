@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.41478v1",
+  "abstract": "Automatic speech recognition (ASR) works better for some speakers than for others, yet evaluations often pool non-native English speakers into one group or focus on a single accent. We investigate accent bias in English ASR across South and Southeast Asia. We evaluate and compare four systems, two open-source (Vosk and Meta) and two closed-source (Apple and Wispr), on 326 speakers reading the same passage, comprising 236 non-native speakers from seven countries spanning 24 first languages and 90 native speakers. We examine accuracy across countries, native varieties, speaker backgrounds, language resources, model scale, and post-processing, alongside transcript-level error mechanisms. Highest- and lowest-scoring countries differ by 7 to 21 percentage points, and even choosing each speaker's best system leaves 26% to 38% of Bangladeshi, Thai, and Cambodian speakers below 90% accuracy. First-language text resources fail to predict which groups fare worst, whereas most excess misses are near-miss word substitutions on consonants absent from speakers' first languages. A single non-native average therefore conceals the speakers whom ASR serves worst, motivating disaggregated evaluation across speaker groups.",
+  "abstractSha256": "f16e3b20fe44c935d46d334233d484a2dbfcbbb1d724d30adcb288038b69e06a",
+  "arxivId": "2612.41478",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.41478v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.fairness",
+          "label": "公平性"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.accent-dialect",
+          "label": "口音与方言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "统计分析",
+      "primaryMethodId": "method.statistical-analysis",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Thomas Jefferson High School for Science and Technology"
+      ],
+      "name": "Hasini Jasthi"
+    },
+    {
+      "affiliations": [
+        "George Mason University"
+      ],
+      "name": "Chahat Raj"
+    },
+    {
+      "affiliations": [
+        "George Mason University"
+      ],
+      "name": "Anjishnu Mukherjee"
+    },
+    {
+      "affiliations": [
+        "George Mason University"
+      ],
+      "name": "Ziwei Zhu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "同一段 69 词朗读在四个识别系统上显示出显著国家与母语差异，区域均值、系统切换和模型扩参在缩小部分均值的同时仍留下低尾，受限辅音的近词替换与不均匀后处理构成主要代价。",
+  "originalTitle": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers",
+  "pdfUrl": "https://arxiv.org/pdf/2612.41478v1.pdf",
+  "readerTitle": "固定朗读下南亚与东南亚英语口音的四系统偏差评测",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

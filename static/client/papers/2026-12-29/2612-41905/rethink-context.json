@@ -1,0 +1,97 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.41905v1",
+  "abstract": "Multi-talker automatic speech recognition (MT-ASR) is a key frontend for conversation analysis. Among end-to-end MT-ASR paradigms, Hypothesis Clustering and Merging (HCM) has empirically outperformed permutation-invariant training and serialized output training, by decoding an overcomplete set of speaker-conditioned hypotheses and merging them via clustering. However, its reliance on a large number of separate decoding passes makes inference costly. Naively reducing those passes degrades accuracy, because independent top-$k$ sampling of hypothesis initiators cannot promote speaker diversity. To address this, we propose HCM with Sequential Speaker Enumeration (HCM-SSE), a training-free re-ranking method that combines the decoder's speaker posterior with a diversity term over precomputed $k$-means speaker-embedding centroids. This probability calibration guides each newly selected speaker candidate to be distinct from those already chosen. On LibriMix with a fine-tuned Whisper medium, HCM-SSE improved the accuracy-efficiency tradeoff of MT-ASR. Under the condition of only four decoding passes, HCM-SSE reduced WER from $34.9\\%$ to $30.8\\%$ on the noisy three-speaker-mix subset. Further analysis validated HCM-SSE's robust improvement on MT-ASR across Whisper sizes and real-world AMI meeting corpus.",
+  "abstractSha256": "36af775831ab569e2e2a553c725f193379e315a8ee31b87e1ce118e2de5350d0",
+  "arxivId": "2612.41905",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.41905v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "聚类与类别匹配",
+    "primaryTask": "多说话人语音识别",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.multi-talker-asr",
+          "label": "多说话人语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.speaker-counting",
+          "label": "说话人计数"
+        },
+        {
+          "facet": "method",
+          "id": "method.clustering",
+          "label": "聚类与类别匹配"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.single-channel",
+          "label": "单通道"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "聚类与类别匹配",
+      "primaryMethodId": "method.clustering",
+      "primaryTask": "多说话人语音识别",
+      "primaryTaskId": "task.multi-talker-asr",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Sony Group Corporation, Japan"
+      ],
+      "name": "Osamu Take"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation, Japan"
+      ],
+      "name": "Yosuke Kashiwagi"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation, Japan"
+      ],
+      "name": "Alkis Koudounas"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation, Japan"
+      ],
+      "name": "Emiru Tsunoo"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University, USA"
+      ],
+      "name": "Sichen Jin"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University, USA"
+      ],
+      "name": "Shinji Watanabe"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对假设聚类与合并需要多次说话人条件解码的问题，HCM-SSE 在不重训模型的推理阶段用候选池、说话人质心多样性和顺序无放回选择重排候选；在 LibriMix 噪声三说话人混合子集上，4 个候选时把 HCM 的 WER 从 34.9% 降到 30.8%，并相对 20 候选配置约快 4.8 倍，但收益依赖子集与候选数，三说话人 WER 仍未超过单趟 SOT。",
+  "originalTitle": "Diversity-aware Sequential Speaker Enumeration for Efficient Hypothesis Clustering and Merging in Multi-talker ASR",
+  "pdfUrl": "https://arxiv.org/pdf/2612.41905v1.pdf",
+  "readerTitle": "多说话人语音识别中的多样性感知顺序说话人枚举",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

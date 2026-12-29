@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.41899v1",
+  "abstract": "People sense the atmosphere of a time and place from its landscape, weather, time of day, and season and imagine music that fits it. However, current maps mostly hold static attributes, making it difficult to quantify the dynamically changing atmosphere and link it to music. We propose Geo-Scenic Affect Coding, a music recommendation method that estimates the atmosphere of a scene from location and time alone through five maps: 1) constructing a scene of landscape, weather, time of day, and season from a landscape map and weather data; 2) placing the scene on the pleasure-arousal plane based on the affective quality of places; 3) computing the strengths of Hevner's eight adjective clusters placed on the same plane; 4) generating a target point in a space of Hevner's musical elements; and 5) selecting the song closest to the target point among songs represented by audio-extracted musical elements. In a 12-participant evaluation, songs selected by the method were judged to fit more often than those from the reversed scene direction (61% vs. 29%), indicating that the estimated direction agrees with human judgments, whereas the difference from random selection (51%) was not significant; improving song selection remains future work.",
+  "abstractSha256": "6679eeecf928657d80114da39d5278886a1c9414cf1b5d0e0454f5eb86e74ea7",
+  "arxivId": "2612.41899",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.41899v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "音乐推荐",
+    "rankBucket": "后50%",
+    "score": 5.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-recommendation",
+          "label": "音乐推荐"
+        },
+        {
+          "facet": "method",
+          "id": "method.rule-based",
+          "label": "规则与词典方法"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "规则与词典方法",
+      "primaryMethodId": "method.rule-based",
+      "primaryTask": "音乐推荐",
+      "primaryTaskId": "task.music-recommendation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Faculty of Data Science, Musashino University, Tokyo, Japan"
+      ],
+      "name": "Riku Hayashi"
+    },
+    {
+      "affiliations": [
+        "Faculty of Data Science, Musashino University, Tokyo, Japan"
+      ],
+      "name": "Asako Uraki"
+    },
+    {
+      "affiliations": [
+        "Faculty of Data Science, Musashino University, Tokyo, Japan"
+      ],
+      "name": "Yusuke Takahashi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该方法用五个无需训练的映射把地点与时刻变成愉悦—唤醒平面上的场景方向，再经 Hevner 八类簇和四类音乐元素目标在歌曲池中检索最近邻；12 人听测显示所提歌曲优于反向场景条件（61% 对 29%），但未显著优于随机选择（51%），且受参与者规模、歌曲重复与短播放时长制约。",
+  "originalTitle": "Geo-Scenic Affect Coding: A Music Recommendation Method That Estimates the Atmosphere of a Scene from Location and Time",
+  "pdfUrl": "https://arxiv.org/pdf/2612.41899v1.pdf",
+  "readerTitle": "从地点与时刻估计场景氛围并检索最近邻歌曲",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

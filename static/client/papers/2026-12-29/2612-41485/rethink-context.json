@@ -1,0 +1,67 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.41485v1",
+  "abstract": "Talking to a computer is most useful when the computer can also do the work, and when both sides can speak at any time. Stoop is a macOS assistant that listens while it speaks and acts. It leaves reasoning to an existing agent, GitHub Copilot CLI, and runs speech recognition, speech synthesis, screen reading and safety checks on the Mac. This report describes three parts of its design: a rule for when an answer may still be withdrawn as the user keeps talking; a way to read and operate applications as text, with several operations in one model call and pictures where text is missing; and a local boundary that replaces personal data and traces where each outgoing text came from. On 80 held-out OSWorld tasks ported to macOS, Stoop solved 65% (95% interval 54-75%). The median task took 35 s and the mean cost was 7.6 Copilot AI credits, or $0.076, as recorded; a fifth of the model calls have no token record, and an estimate that fills them in gives 10.9 credits. An operation sent together with others took 2.9 times less time and cost 4.6 times less than one sent alone. We compare the design, and the price of a minute of use, with what OpenAI has published about Skydive.",
+  "abstractSha256": "89ec924972418e133ba3fe354924184405d3c36e007b38505b75cad54efec0a7",
+  "arxivId": "2612.41485",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.41485v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "全双工语音交互",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.full-duplex",
+          "label": "全双工语音交互"
+        },
+        {
+          "facet": "task",
+          "id": "task.voice-agent-planning",
+          "label": "语音代理规划与工具使用"
+        },
+        {
+          "facet": "method",
+          "id": "method.rule-based",
+          "label": "规则与词典方法"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.privacy",
+          "label": "隐私保护"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "规则与词典方法",
+      "primaryMethodId": "method.rule-based",
+      "primaryTask": "全双工语音交互",
+      "primaryTaskId": "task.full-duplex",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Huamin Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "Stoop 在 Mac 本地加入全双工回合裁决、屏幕文本化和信任边界，在不修改 GitHub Copilot CLI 的前提下，以 80 项留出 OSWorld 任务报告 65% 成功率、35 s 中位任务时延和 7.60 aiu 记录均值，但跨应用覆盖、缺失词元记录与图片依赖限制了结论外推。",
+  "originalTitle": "Stoop: A Full-Duplex Voice Assistant that Operates a Mac through an Existing Agent",
+  "pdfUrl": "https://arxiv.org/pdf/2612.41485v1.pdf",
+  "readerTitle": "通过现有代理操作 Mac 的全双工语音助手",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,103 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.41906v1",
+  "abstract": "Real-world multi-talker automatic speech recognition (MT-ASR) remains an open challenge. Hypothesis clustering and merging (HCM) has shown strong promise for MT-ASR for simulated mixtures, but prior work has not adapted HCM to real-world speech mixtures due to the requirement of unmixed single-speaker sources during training. Furthermore, training on multiple real-world corpora is necessary to cover a wide range of speakers and acoustic environments. However, differences in recording conditions, conversation scenarios, and transcription annotation granularity can induce dataset-specific biases. Therefore, we propose the extension of HCM with metadata token prefixing (MTP), which prepends a categorical token encoding the data source to the output sequence. This explicit modeling is designed to improve real-world MT-ASR by mitigating biases from dataset-specific differences, such as recording environments and enrollment extraction protocols. At the same time, it maintains output flexibility across transcription standards, such as whether to include fillers. Under the NOTSOFAR-1 challenge text-normalization setup, proposed HCM-MTP achieves relative word error rate reductions of 25.8\\% on AMI, 21.6\\% on NOTSOFAR-1, and 14.3\\% on ICSI compared with baseline HCM. Additional evaluations with different text normalization schemes suggest that HCM-MTP improvements also hold for transcription faithful to the requirements of various downstream applications. These include linguistic analysis of meeting contents and general conversation analysis.",
+  "abstractSha256": "53ffb1a5023980f2c37a8f9027de125593727df5aa474c6b2ebb2472eaf18e8e",
+  "arxivId": "2612.41906",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.41906v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "聚类与类别匹配",
+    "primaryTask": "多说话人语音识别",
+    "rankBucket": "前50%",
+    "score": 6.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.multi-talker-asr",
+          "label": "多说话人语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.clustering",
+          "label": "聚类与类别匹配"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "application",
+          "id": "application.meeting",
+          "label": "会议转录"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.single-channel",
+          "label": "单通道"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "聚类与类别匹配",
+      "primaryMethodId": "method.clustering",
+      "primaryTask": "多说话人语音识别",
+      "primaryTaskId": "task.multi-talker-asr",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Sony Group Corporation Tokyo, Japan"
+      ],
+      "name": "Osamu Take"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation Tokyo, Japan"
+      ],
+      "name": "Yosuke Kashiwagi"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation Tokyo, Japan"
+      ],
+      "name": "Hayato Futami"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation Tokyo, Japan"
+      ],
+      "name": "Alkis Koudounas"
+    },
+    {
+      "affiliations": [
+        "Sony Group Corporation Tokyo, Japan"
+      ],
+      "name": "Emiru Tsunoo"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University, Pittsburgh, USA"
+      ],
+      "name": "Siddhant Arora"
+    },
+    {
+      "affiliations": [
+        "Carnegie Mellon University, Pittsburgh, USA"
+      ],
+      "name": "Shinji Watanabe"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在真实会议多说话人转写中，HCM-MTP 通过在目标与推理序列前置数据集和麦克风条件词元，缓解多来源语料偏差，使 AMI、NOTSOFAR-1 与域外 ICSI 的总体 WER 相对 HCM 分别下降 25.8%、21.6% 和 14.3%，但代价是单人条件可能退化、元数据预测误差未核验且离线多假设解码开销较高。",
+  "originalTitle": "Hypothesis Clustering and Merging with Metadata Token for Recognizing Real Multi-talker Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2612.41906v1.pdf",
+  "readerTitle": "真实多说话人会议转写中 HCM-MTP 的元数据条件与合并机制",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
