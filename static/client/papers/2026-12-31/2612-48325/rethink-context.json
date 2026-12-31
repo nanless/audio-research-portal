@@ -1,0 +1,105 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.48325v1",
+  "abstract": "Audio-visual Omnimodal Large Language Models (Omni-LLMs) pair linear acoustic streams with capped visual frame budgets. This tokenization asymmetry reverses modality dominance across clip duration. Dense visual patches dilute sparse speech cues in short clips, whereas linear audio streams overwhelm fixed visual frames in long videos. Existing training-free methods either evict key-value (KV) states permanently, run costly multi-pass decoding, or amplify only one modality. We introduce ProCal-Omni, a zero-tuning, single-pass, zero-KV-eviction controller anchored at audio-visual token parity. It unites early global-layer minority logit calibration via Prefix-Split attention and fused Triton decoding with pure-CPU matched-budget frame reallocation on short clips. Across Dense, Hybrid, and Sparse MoE backbones and four public benchmarks, ProCal-Omni delivers consistent bidirectional accuracy gains on starved regimes, stays neutral on balanced workloads, and preserves shared-prefix KV reuse. Leaving prefix KV bit-identical with zero extra persistent KV VRAM, it caps GPU prefill overhead under 1.1% and brings 30-min fused decoding within 2.0%.",
+  "abstractSha256": "93009c29c5723a0844e94b3118f750485eeaf2e732e25fdaa113cdb95c10957b",
+  "arxivId": "2612.48325",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.48325v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.omni-multimodal",
+          "label": "全模态模型"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.long-audio",
+          "label": "长音频处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "音视频问答",
+      "primaryTaskId": "task.av-question-answering",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tsinghua University",
+        "Wuhan University of Technology"
+      ],
+      "name": "Zhiruo Zhou"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Zelin Li"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University",
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Xiwen Chen"
+    },
+    {
+      "affiliations": [
+        "Harbin Institute of Technology, Shenzhen"
+      ],
+      "name": "Yinghao Wang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Kangkang Dong"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Xiaojun Zhu"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Houde Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文表明，音视频词元数随片长反向变化会在早期全局注意力中形成可计算配额偏差，以词元数一比例锚定地放大少数模态并匹配视觉帧预算，可在冻结权重、保留前缀键值缓存的单遍推理中改善双端问答，同时对平衡样本、固定时间网格和额外融合内核提出明确适用范围。",
+  "originalTitle": "ProCal-Omni: Zero-Eviction Calibration for Duration-Driven Modality Starvation in Audio-Visual LLMs",
+  "pdfUrl": "https://arxiv.org/pdf/2612.48325v1.pdf",
+  "readerTitle": "ProCal-Omni：音视频时长失衡下的单遍双向校准",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

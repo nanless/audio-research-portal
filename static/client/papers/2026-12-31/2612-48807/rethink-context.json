@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.48807v1",
+  "abstract": "Full-duplex spoken dialogue models enable natural, real-time interaction but still struggle with complex reasoning tasks. Looped language models offer a promising way to deepen latent reasoning through repeated computation over shared layers. However, applying them to real-time spoken dialogue introduces substantial latency. We observe that the latency cost of additional loops is asymmetric between listening and speaking. While incoming audio embeddings can be processed in parallel within each chunk, autoregressive decoding incurs the cost of every loop for each generated token. Yet simply reducing loop depth during speaking leads to a severe loss of reasoning accuracy. Motivated by this observation, we propose DuplexLoop, an asymmetric loop folding framework that preserves deep iterative reasoning during listening while accelerating autoregressive decoding. DuplexLoop introduces Fold-LoRA to compress multi-loop computation into fewer speaking passes while reusing deep audio key-value states, and fused replay to restore full-depth dialogue history across turns. Across 1.4B and 2.6B backbones, single-loop and two-loop folding accelerate per-token decoding by approximately $4\\times$ and $2\\times$, respectively, while maintaining turn-taking behavior close to that of native four-loop inference. Single-loop folding more than halves the chunk-arrival time to first audio and keeps in-domain reasoning accuracy within 4.4 percentage points of native four-loop inference, whereas two-loop folding narrows this gap to within 0.4 percentage points. Under tight latency budgets, single-loop folding even outperforms four-loop inference on Spoken GSM8K.",
+  "abstractSha256": "8892d57353e974e71afe614eb19bc82389f5ce83c365245d9b7532416c94e4e5",
+  "arxivId": "2612.48807",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.48807v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "LoRA",
+    "primaryTask": "全双工语音交互",
+    "rankBucket": "前25%",
+    "score": 7.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.full-duplex",
+          "label": "全双工语音交互"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-reasoning",
+          "label": "音频推理"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "LoRA",
+      "primaryMethodId": "method.lora",
+      "primaryTask": "全双工语音交互",
+      "primaryTaskId": "task.full-duplex",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "City University of Hong Kong"
+      ],
+      "name": "Shuxin Zhuang"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Wenpeng Zhang"
+    },
+    {
+      "affiliations": [
+        "Jilin University"
+      ],
+      "name": "Changyi Ma"
+    },
+    {
+      "affiliations": [
+        "Hong Kong University of Science and Technology"
+      ],
+      "name": "Runsheng Yu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "DuplexLoop 针对全双工语音中聆听并行、说话串行的环路成本不对称，保留四环深听与首词元，用 Fold-LoRA 把后续生成压成一至两环，并以融合回放修补跨轮键值状态；受控实验显示单环约 4 倍逐词元加速、双环把域内推理与四环的差距压到 0.4 个百分点以内，代价包括固定 1.0 s 分块的响应底座、部分规模与指标回退，以及尚未验证的泛化和人工听感。",
+  "originalTitle": "Listen Deep, Speak Fast: Folding Looped Language Models for Full-Duplex Spoken Dialogue",
+  "pdfUrl": "https://arxiv.org/pdf/2612.48807v1.pdf",
+  "readerTitle": "深听与折叠快说：DuplexLoop 如何支撑全双工语音推理",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

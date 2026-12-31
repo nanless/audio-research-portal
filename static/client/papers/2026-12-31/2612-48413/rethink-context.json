@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.48413v1",
+  "abstract": "Audio language models (ALMs) increasingly support language tutoring, yet they can give conflicting feedback even when they faithfully transcribe the same learner error. We introduce ParleFix, a spoken French benchmark comprising 476 learner recordings and 1,100 synthetic recordings across six error categories. Evaluating seven ALMs across two interaction formats, we uncover a discrepancy between conventional evaluation metrics and successful correction. All seven models improve their reference edit matching rates under joint processing, yet two repair fewer sentences. To explain this discrepancy, we propose Verdict-Span-Replacement (VSR), a framework that decomposes corrective feedback into error detection, span selection, and replacement generation. Our causal interventions reveal that increasing a model's tendency to report errors does not necessarily improve correction, whereas expanding the selected span increases repair success by a factor of 3.4 on a targeted set of failed edits. Building on these insights, we develop ReEdit, a selective revision strategy that improves sentence repair without increasing false alarms in our controlled evaluation. Our findings provide a framework for diagnosing and improving the reliability of ALMs in language tutoring.",
+  "abstractSha256": "a58258327dd9881a02c61dee754e21af65d1b8366ae60bb7a1f3c68b3f951ea6",
+  "arxivId": "2612.48413",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.48413v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-attributes",
+          "label": "语音属性识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "method",
+          "id": "method.activation-intervention",
+          "label": "激活因果干预"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "语音属性识别",
+      "primaryTaskId": "task.speech-attributes",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute of Cultural and Creative Industry, Shanghai Jiao Tong University"
+      ],
+      "name": "Yanzhang Wang"
+    },
+    {
+      "affiliations": [
+        "Mohamed bin Zayed University of Artificial Intelligence"
+      ],
+      "name": "Junchi Yao"
+    },
+    {
+      "affiliations": [
+        "Institute of Cultural and Creative Industry, Shanghai Jiao Tong University"
+      ],
+      "name": "Yi Xu"
+    },
+    {
+      "affiliations": [
+        "Mohamed bin Zayed University of Artificial Intelligence"
+      ],
+      "name": "Lijie Hu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该文用配对口语纠错基准与判定—跨度—替换分解表明，联合请求虽提高精确编辑命中，却不必然增加句子修复，选择性修订可增修复而不增误报。",
+  "originalTitle": "Same Transcript, Different Feedback: How Audio Language Models Correct Learners' Spoken French",
+  "pdfUrl": "https://arxiv.org/pdf/2612.48413v1.pdf",
+  "readerTitle": "同一转写为何给出不同反馈：音频语言模型口语纠错的配对评测与选择性修订",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

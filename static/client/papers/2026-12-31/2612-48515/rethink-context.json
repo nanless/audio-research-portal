@@ -1,0 +1,163 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.48515v1",
+  "abstract": "In this report, we introduce GroovaMusic, an end-to-end music generation agent comprising two components: Composer and Producer. Composer, an automated inference harness, converts multimodal user requests into model-specific style prompts and structured lyrics, and optionally generates, verifies, and corrects ABC scores for melodic refinement. Producer is an autoregressive text-to-music model that uses continuous music representations to avoid quantization-induced loss of fine-grained acoustic details. Autoregression can promote long-term musical coherence and naturally support streaming inference, potentially reducing time to first audio. However, predicting continuous representations autoregressively can lead to error accumulation, progressively degrading generation quality and even causing collapse in the latter half of a piece. This issue is particularly acute in music generation, as models must capture complex acoustic structures and long-range dependencies across multiple timescales. To address this challenge, we combine a semantically rich music representation, supervision and perturbation techniques during pre-training, ABC-based chain-of-thought reasoning, and multiple rounds of reinforcement learning. Experiments demonstrate that these strategies improve optimization stability and mitigate generation collapse. GroovaMusic also achieves strong performance on several objective metrics and receives favorable subjective ratings from our in-house experts.",
+  "abstractSha256": "1a51be6de078335e5130cc50b511bad4f218eaf4d90851ba078517c89abf3763",
+  "arxivId": "2612.48515",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.48515v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "自回归模型",
+    "primaryTask": "音乐生成",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.music-generation",
+          "label": "音乐生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.autoregressive",
+          "label": "自回归模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "自回归模型",
+      "primaryMethodId": "method.autoregressive",
+      "primaryTask": "音乐生成",
+      "primaryTaskId": "task.music-generation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Zhiyu Cui"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Guobin Ma"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Yiyuan Peng"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Ruian Tie"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Lifang Wang"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Xinda Wu"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Haoyu Wang"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Fangqing Teng"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Huan Wang"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Guochen Yu"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Yuan Zhou"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Jinjie Gu"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Wei Cai"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Xie Chen"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Shuai Wang"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Lei Xie"
+    },
+    {
+      "affiliations": [
+        "Groova Team, Ant Group"
+      ],
+      "name": "Pengcheng Zhu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "GroovaMusic 以 Composer 整理并校验风格、歌词与可选 ABC 乐谱，再由 Producer 在 25 Hz 连续潜空间分块自回归生成 48 kHz 歌曲；自动指标领先多数基线并接近商业系统，但主观平均分仅列第三，且语言、器乐与部署证据仍有限。",
+  "originalTitle": "GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations",
+  "pdfUrl": "https://arxiv.org/pdf/2612.48515v1.pdf",
+  "readerTitle": "GroovaMusic 如何用连续表示、历史加噪与符号规划稳定长歌生成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

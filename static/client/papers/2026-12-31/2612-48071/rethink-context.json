@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.48071v1",
+  "abstract": "In prefix-conditioned CTC (CTC-Cond) speculative ASR, right after a target correction, base CTC-Cond's next-round position-1 hit rate drops below 60%, discarding entire blocks. We pair rolling CTC-Cond dynamic top-64 acoustic shortlists with a 3.32M-param token-history reranker in CUDA Graphs. On TEST_MEETING 2k, paired audits show our reranker lifts post-correction position-1 accuracy by +16.5 to +20.1 pp (>90% of net fixes), and position-1-only reranking retains 92.2% of net time savings. On adapted AliMeeting/ASCEND, reranking gains +0.28 pp (0.969x) with confidence/position features alone (C=0), vs. +6.86/+7.44 pp (1.064x/1.076x) for C=1/4. On held-out test sets (B=8), same-checkpoint ON vs. OFF gives 1.092x (+0.004 pp CER; DEV+test 1.086x, 3.698x vs. AR) on WenetSpeech and 1.082x (-0.18 pp MER; DEV+test 1.081x, 2.695x vs. AR) on AliMeeting/ASCEND, with no consistent speedup on English BPE (0.973x-1.010x).",
+  "abstractSha256": "0ba50b275ad35c5bea6f112354b9cdffa772d27801bcf45de5eb31b2c83232b6",
+  "arxivId": "2612.48071",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.48071v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "Adapter",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.adapter",
+          "label": "Adapter"
+        },
+        {
+          "facet": "method",
+          "id": "method.ctc",
+          "label": "CTC"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.offline-inference",
+          "label": "离线推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "Adapter",
+      "primaryMethodId": "method.adapter",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tianjin University, China"
+      ],
+      "name": "Yifan Li"
+    },
+    {
+      "affiliations": [
+        "Banma Network Technology Co., Ltd., China"
+      ],
+      "name": "Qiang Li"
+    },
+    {
+      "affiliations": [
+        "Tianjin University, China"
+      ],
+      "name": "Jianguo Wei"
+    },
+    {
+      "affiliations": [
+        "Tianjin University, China"
+      ],
+      "name": "Wenhuan Lu"
+    },
+    {
+      "affiliations": [
+        "Tianjin University, China"
+      ],
+      "name": "Xianghu Yue"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用滚动 CTC-Cond 前 64 声学候选短名单和 3.32M 参数上下文重排器，在共享 KV 缓存与 CUDA 图下提高草稿接受率，但主要收益来自离线批量推理，部分切分仍存在 CER/MER 与加速之间的权衡。",
+  "originalTitle": "Prefix-Conditioned Acoustic Shortlist Reranking for Speculative ASR",
+  "pdfUrl": "https://arxiv.org/pdf/2612.48071v1.pdf",
+  "readerTitle": "前缀条件声学短名单重排如何加速推测式语音识别",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

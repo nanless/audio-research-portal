@@ -1,0 +1,121 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.47762v1",
+  "abstract": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for offline generation and a 5B model for real-time streaming. Our training pipeline combines curated data, progressive fine-tuning, and preference optimization to improve visual fidelity and motion quality before distillation. For streaming generation, Diffusion Forcing adaptation followed by Rolling Forcing distillation enables few-step generation with self-generated history. In addition, hardware-specific training and inference optimizations on Huawei Ascend accelerators further reduce resource requirements. On a single Ascend 910B4, DofiAvatar-5B generates 832x480 video at 24 FPS with a real-time factor of 0.85 and an estimated cost of $0.005 per generated video minute. This cost is 6-34 times lower than those of the evaluated real-time configurations. Automatic and human evaluations on public and in-house datasets demonstrate strong visual quality, natural motion, and instruction following.",
+  "abstractSha256": "ed8e13191d36132be45a349095ec88ceedc11753b24b7917332a13e672f3515b",
+  "arxivId": "2612.47762",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.47762v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "音频驱动视频生成",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-driven-video",
+          "label": "音频驱动视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.preference-optimization",
+          "label": "偏好优化"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "扩散模型",
+      "primaryMethodId": "method.diffusion",
+      "primaryTask": "音频驱动视频生成",
+      "primaryTaskId": "task.audio-driven-video",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Xulu Zhang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yuanhang Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Taiheng Zhang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Shujie Luo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Huaxin Zhang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yizhen Shao"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Min Chen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Longtao Wang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Junze Yu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Han Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对扩散数字人质量高但实时生成昂贵的问题，DofiAvatar 以冻结多模态编码器、可训练视频扩散变压器、分阶段质量训练与流式蒸馏，在单块 Ascend 910B4 上以 0.85 的实时因子（RTF）生成 832×480、24 FPS 视频，并把估计成本压到每生成视频分钟 0.005 美元；这一证据同时受专用硬件、内部语料和未报告置信区间的限制。",
+  "originalTitle": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.47762v1.pdf",
+  "readerTitle": "DofiAvatar：用多模态条件与流式蒸馏降低实时数字人成本",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

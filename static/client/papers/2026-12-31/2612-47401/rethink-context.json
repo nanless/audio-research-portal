@@ -1,0 +1,97 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.47401v1",
+  "abstract": "Long-term embodied agents operation requires a persistent memory they can update in real time and query for reasoning. Scaling this memory to a deployed system however, remains challenging due to finite storage, increasing multimodal context, and latency constraints. Thus we ask, what makes a useful memory representation for embodied agents? Recent work has proposed many ways to represent memory, yet their evaluations are primarily focused on one or two metrics, and often in a full-context non-streaming manner, making it difficult to compare. Instead, we implement a systematic evaluation protocol across existing representation paradigms by defining a set of necessary key performance indicators and corresponding probes. We organize existing streaming audiovisual memory methods into a taxonomy of implicit, raw, structured, and hybrid paradigms, and select representative state-of-the-art methods per category. Then, we measure memory fidelity in terms of accuracy, retention, reinforcement, and plasticity, as well as efficiency-related indicators such as storage, read and write latency. Applying this evaluation protocol, we find clear tradeoffs between fidelity and efficiency across different representations and identify gaps in the state of the art. Finally, we target the best holistic method to identify its memory retention bottlenecks and design an extension which improves retention while maintaining efficient operation.",
+  "abstractSha256": "9946ad26a0f59e54aa0d8575014690660d0735185fe44f036499ce6b07586870",
+  "arxivId": "2612.47401",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.47401v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.long-context",
+          "label": "长上下文"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "音视频问答",
+      "primaryTaskId": "task.av-question-answering",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Haochen Zhang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Sachit Mahajan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Omid Alizadeh"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Richard Kim"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yonatan Bisk"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Luca Carlone"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "本文统一比较四类流式视听记忆在准确率、保持、更新可塑性、强化、存储和读写时延上的取舍，并用写入淘汰、读取选择与低秩适配提升隐式记忆的保持与部分准确率，但实时读取问题尚未解决。",
+  "originalTitle": "A Systematic Study of Long-Context Streaming Audiovisual Memory Representations for Embodied Agents",
+  "pdfUrl": "https://arxiv.org/pdf/2612.47401v1.pdf",
+  "readerTitle": "长时流式视听记忆的表征取舍与保持改进",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

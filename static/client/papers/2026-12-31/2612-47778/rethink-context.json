@@ -1,0 +1,81 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.47778v1",
+  "abstract": "Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality. Existing approaches either design fast ODE solvers or rely on auxiliary trained networks for post-hoc refinement. We show that even with optimized ODE solvers, few-step generation deviates systematically from many-step runs in two distributional ways: (i) a loss of power across frequency bands and (ii) a mean shift in a feature space. Because both are distribution-level properties, they cannot be precisely measured or corrected along a single sampling trajectory: the large per-sample variance masks the overall mean shift and distorts frequency measurements. To address this issue, we propose ENCORE, a training-free, post-hoc correction that reuses the differences between denoising outputs at consecutive steps, which the sampler otherwise discards, and thus requires no additional network evaluation. In a spectral-then-mean (S2M) pipeline, ENCORE first compensates for the per-band power loss via magnitude scaling and then realigns the sample centroid in a pre-trained feature space by ridge regression over these differences. Because it operates after sampling, ENCORE is plug-and-play and yields further gains on top of sampler-level optimizations. Evaluations across pixel-space, image latent, and audio latent diffusion models demonstrate that ENCORE improves sample quality with negligible overhead. Code is available at https://github.com/jinwoo0302/ENCORE.",
+  "abstractSha256": "184be78cc496b55172a9dd761e41eeb60878c11e678e70bb1c081b1bea6bc2fc",
+  "arxivId": "2612.47778",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.47778v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "音频生成",
+    "rankBucket": "前25%",
+    "score": 7.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-generation",
+          "label": "音频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "扩散模型",
+      "primaryMethodId": "method.diffusion",
+      "primaryTask": "音频生成",
+      "primaryTaskId": "task.audio-generation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence Semiconductor Engineering, Hanyang University"
+      ],
+      "name": "Jinwoo Jung"
+    },
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence Application, Hanyang University"
+      ],
+      "name": "DongHoon Lim"
+    },
+    {
+      "affiliations": [
+        "Department of Artificial Intelligence Semiconductor Engineering, Hanyang University",
+        "Department of Artificial Intelligence Application, Hanyang University"
+      ],
+      "name": "Joon-Hyuk Chang"
+    },
+    {
+      "affiliations": [
+        "University of California, Berkeley"
+      ],
+      "name": "Defang Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "ENCORE 在不更新生成网络、不增加网络评估次数的前提下，复用采样末端的去噪输出差分，通过频带功率缩放与特征均值岭回归减轻少步扩散采样的集合偏差。",
+  "originalTitle": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
+  "pdfUrl": "https://arxiv.org/pdf/2612.47778v1.pdf",
+  "readerTitle": "ENCORE 的免训练少步扩散终端校正：从频带功率到特征均值",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

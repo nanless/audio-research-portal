@@ -1,0 +1,109 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.47419v1",
+  "abstract": "This work introduces the first event-based visual microphone method trained on real-world data. Specifically, an event camera observes defocused laser speckle reflected from a chip bag placed near a loudspeaker, and a network maps the event stream to a log-mel spectrogram. Prior work relies on hand-derived models or simulation-based training, which cannot capture the idiosyncratic responses of real-world objects to sound. We overcome this challenge by training on microsecond-synchronized events and audio. Compared to prior work, our method's performance significantly exceeds SOTA methods qualitatively and quantitatively. This is because training accounts for an object's real-world frequency response, allowing the network to learn priors useful at inference. Audio samples are available online. Our results demonstrate a clear advantage to using experimental data in the visual microphone problem.",
+  "abstractSha256": "1408685ab5878b5c80a55b67eba51bf57638b0db6066e6bf9f7a954e0cd32d72",
+  "arxivId": "2612.47419",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.47419v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "视频到声音生成",
+    "rankBucket": "前50%",
+    "score": 6.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-to-audio",
+          "label": "视频到声音生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.offline-inference",
+          "label": "离线推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "视频到声音生成",
+      "primaryTaskId": "task.video-to-audio",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Maryland, College Park"
+      ],
+      "name": "Yianni Karabatis"
+    },
+    {
+      "affiliations": [
+        "University of Maryland, College Park"
+      ],
+      "name": "Levi Burner"
+    },
+    {
+      "affiliations": [
+        "University of Maryland, College Park"
+      ],
+      "name": "Eadom Dessalene"
+    },
+    {
+      "affiliations": [
+        "University of Maryland, College Park"
+      ],
+      "name": "Matthew Nolan"
+    },
+    {
+      "affiliations": [
+        "University of Maryland, College Park"
+      ],
+      "name": "Christopher A. Metzler"
+    },
+    {
+      "affiliations": [
+        "University of Maryland, College Park"
+      ],
+      "name": "Cornelia Fermüller"
+    },
+    {
+      "affiliations": [
+        "University of Maryland, College Park"
+      ],
+      "name": "Ramani Duraiswami"
+    },
+    {
+      "affiliations": [
+        "University of Maryland, College Park"
+      ],
+      "name": "Yiannis Aloimonos"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在固定光路下用微秒对齐的真实事件流训练网络预测对数梅尔谱，可明显优于所复现的基线，但离声码器上限、跨环境泛化与流式部署仍有距离。",
+  "originalTitle": "EvSpeech: Learning to Reconstruct Speech with an Event Camera",
+  "pdfUrl": "https://arxiv.org/pdf/2612.47419v1.pdf",
+  "readerTitle": "EvSpeech：用事件相机和散焦激光散斑重建语音",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

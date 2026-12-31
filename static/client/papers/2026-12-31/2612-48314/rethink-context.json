@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.48314v1",
+  "abstract": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. Its declarative layer specifies facts, entities, relations and timed events, which its realization layer renders in each modality through code. We build a training-free system that decompiles inputs into the program, compiles it into omni-modal outputs and revises it across turns with one pretrained multimodal model. Experiments show that UniPR matches systems with dedicated generative models in semantic quality, achieves stronger synergy than existing unified models and preserves content across modalities, turns, inputs and time. Overall, executable programs serve as a unified representation for omni-modality and make multimodal generation transparent, controllable and editable. The project website is https://Omni-Galaxies.github.io/UniPR",
+  "abstractSha256": "5233373dbd2556f075f980d3142c3ea8cd76f9ac6808c4a1516ac04daf84995a",
+  "arxivId": "2612.48314",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.48314v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "编译与语义保持变换",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-generation",
+          "label": "音频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.compiler-design",
+          "label": "编译与语义保持变换"
+        },
+        {
+          "facet": "method",
+          "id": "method.tool-augmentation",
+          "label": "工具增强与约束解码"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "编译与语义保持变换",
+      "primaryMethodId": "method.compiler-design",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yanlin Li"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Hongzhan Lin"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Meng Luo"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Mong-Li Lee"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Wynne Hsu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "UniPR 用一份可由预训练多模态模型读写与修补的可执行程序统一声明内容和模态实现，从而在无需任务训练的情况下提高跨模态一致性并保持音频事件时序，代价是依赖外部渲染合成工具、受上游理解错误影响且缺少听感与实时性证据。",
+  "originalTitle": "Compiling Omni-Modality via Unified Programmatic Representation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.48314v1.pdf",
+  "readerTitle": "统一程序表示如何让多模态理解与生成共享音频事件",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

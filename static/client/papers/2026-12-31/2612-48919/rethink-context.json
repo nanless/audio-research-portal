@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.48919v1",
+  "abstract": "Wearable and immersive audio systems increasingly rely on multiple microphones to capture and reproduce realistic acoustic scenes, for natural listening experiences in communication, augmented reality, and virtual reality. In such applications, speech enhancement must suppress interfering speakers while retaining the spatial information required for accurate spatial reproduction. This becomes particularly challenging in low-SNR, multi-speaker conditions, where audio-only enhancement methods struggle. Audio-visual speech enhancement (AVSE) provides complementary information, as visual speech cues remain robust to acoustic interference. However, existing approaches are not designed to preserve spatial cues at the output. We propose the Spatial Audio-Visual Speech Enhancement Network (SAVSEN), a multi-channel framework for wearable microphone arrays that combines spectral features, inter-channel phase differences, and target-speaker visual features to reconstruct target speech across all microphone channels. The method is evaluated on the seven-microphone MAVe database under reverberant multi-speaker conditions from -10 dB to 5 dB SNR, at microphone and binaural outputs. SAVSEN consistently improves speech enhancement performance across SNR levels. At -10 dB SNR, SAVSEN improves SI-SDR by approximately 10.0 dB over the noisy input and by 2.3 dB over the audio-only baseline. Spatial cues are also improved relative to the noisy input, with interaural level difference (ILD) and interaural coherence errors reduced across all SNR levels. An ablation study examines SAVSEN's architectural choices and their effects on enhancement performance and spatial-cue preservation while a separate target-direction analysis demonstrates robustness to directional mismatch. These findings demonstrate the effectiveness of audio-visual processing for spatial speech enhancement with wearable arrays.",
+  "abstractSha256": "a0a939ed2f30ecbd411dc5fbbb5347c61279f90da360b93c121c0fc402810c6f",
+  "arxivId": "2612.48919",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.48919v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "目标说话人提取",
+    "rankBucket": "前50%",
+    "score": 6.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.target-speaker",
+          "label": "目标说话人提取"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-enhancement",
+          "label": "语音增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.microphone-array",
+          "label": "麦克风阵列"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "目标说话人提取",
+      "primaryTaskId": "task.target-speaker",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Electrical and Computer Engineering, Ben-Gurion University of the Negev, Israel"
+      ],
+      "name": "Danielle Yaffe"
+    },
+    {
+      "affiliations": [
+        "Electronic Systems of Medical Engineering, Technische Universität Berlin, Germany"
+      ],
+      "name": "Ferdinand Campe"
+    },
+    {
+      "affiliations": [
+        "Electronic Systems of Medical Engineering, Technische Universität Berlin, Germany"
+      ],
+      "name": "Dorothea Kolossa"
+    },
+    {
+      "affiliations": [
+        "School of Electrical and Computer Engineering, Ben-Gurion University of the Negev, Israel"
+      ],
+      "name": "Boaz Rafaely"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "针对可穿戴七麦克风阵列在低信噪比多说话人条件下的空间语音增强，SAVSEN 把选定通道的复数频谱、全阵列通道间相位差和目标说话人的唇面视觉特征在瓶颈融合，逐通道预测复掩码后再做双耳渲染；在 MAVe 的 −10 dB 至 5 dB 条件下，它提高 SI-SDR、STOI 与 PESQ 并降低 ILD、IC 误差，但并非所有指标都高于 VisualVoice，也没有证明实时部署、人工听感或跨几何条件的普遍优势。",
+  "originalTitle": "SAVSEN: Multi-channel Audio-Visual Speech Enhancement for Spatial Audio with Wearable Arrays",
+  "pdfUrl": "https://arxiv.org/pdf/2612.48919v1.pdf",
+  "readerTitle": "可穿戴麦克风阵列的视听语音增强与空间线索保真",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

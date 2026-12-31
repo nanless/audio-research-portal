@@ -1,0 +1,110 @@
+{
+  "absUrl": "https://arxiv.org/abs/2606.31093v3",
+  "abstract": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private state-compute coupling, struggling with dynamic orchestration (e.g., inter-stage cycles) while coupling model code to orchestration glue, state movement, and deployment topology. We present Omni-Flow, a decoupled multimodal inference framework separating orchestration, state, and computation into three framework-owned planes. Control Flow orchestrates and routes via a statically declared, dynamically driven workflow graph supporting branching and inter-stage cycles; Data Flow extracts KV caches, intermediate tensors, and weights from engine-private GPU memory for unified management across single-GPU sharing and cross-node heterogeneous resharding; and Compute Flow hierarchically reuses mature LLM engines, consolidates shared codec and diffusion runtimes, and isolates model-specific operators. Model authors provide only a declarative workflow graph, per-role compute hooks, and deployment config; Omni-Flow has onboarded 20 public models with zero core model-specific branches. Evaluation shows cross-process decoupling and global KV management retain 97.3%-99.8% of native SGLang throughput, while cross-node heterogeneous resharding achieves 5.0x-11.4x native bandwidth including packing overhead and up to 1.95x faster TTFT. End-to-end on Qwen3-Omni, Omni-Flow improves closed-loop speech throughput by 22.1% over SGLang-Omni (with equivalent streaming operators), raising uncached image+text throughput by 43.6% and cutting TTFA tail latency by 38.2%; on BAGEL, it lifts concurrent understanding throughput by 14.2% over vLLM-Omni, while same-GPU weight sharing frees 25.4 GiB of GPU memory and cuts long-context TTFT tail latency by 30.8%.",
+  "abstractSha256": "f6b482d11caca4af4df0f49ee6ac0c4553b83839d3ea4b48bff6bcde0f8c481c",
+  "arxivId": "2606.31093",
+  "arxivVersion": 3,
+  "arxivVersionedId": "2606.31093v3",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "模型融合",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前25%",
+    "score": 8.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.model-combination",
+          "label": "模型融合"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.open-source-tool",
+          "label": "开源工具"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型融合",
+      "primaryMethodId": "method.model-combination",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Meituan, Beijing, China"
+      ],
+      "name": "Bin Xiao"
+    },
+    {
+      "affiliations": [
+        "Meituan, Beijing, China",
+        "Peking University, Beijing, China"
+      ],
+      "name": "Jingfu Dong"
+    },
+    {
+      "affiliations": [
+        "Meituan, Beijing, China"
+      ],
+      "name": "Changran Wang"
+    },
+    {
+      "affiliations": [
+        "Meituan, Beijing, China"
+      ],
+      "name": "Yitian Chen"
+    },
+    {
+      "affiliations": [
+        "Meituan, Beijing, China"
+      ],
+      "name": "Xiaoyu Zhao"
+    },
+    {
+      "affiliations": [
+        "Meituan, Beijing, China"
+      ],
+      "name": "Yuqi Peng"
+    },
+    {
+      "affiliations": [
+        "Meituan, Beijing, China"
+      ],
+      "name": "Jianping Lin"
+    },
+    {
+      "affiliations": [
+        "Meituan, Beijing, China"
+      ],
+      "name": "Yuchen Xie"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "Omni-Flow 用控制、数据、计算三平面把复合多模态编排、全局状态与成熟引擎复用分开，在 BAGEL 和 Qwen3-Omni 上取得吞吐与尾延迟收益，代价集中在超轻单请求、同卡计算隔离和硬件适配范围。",
+  "originalTitle": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+  "pdfUrl": "https://arxiv.org/pdf/2606.31093v3.pdf",
+  "readerTitle": "Omni-Flow：三角色平面的复合多模态推理框架",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

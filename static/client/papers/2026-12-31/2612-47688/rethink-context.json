@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.47688v1",
+  "abstract": "Speech deepfake detectors trained on a limited range of spoofing attacks often generalize poorly to unseen corpora, because speaker, content, and channel variations dominate raw self-supervised learning (SSL) representations. To address this problem, this paper proposes VocAxis, a lightweight detection framework built on a frozen SSL encoder that isolates neural vocoding cues in a whitened representation space. Specifically, we first whiten the layerwise representations using bona fide reference utterances from four corpora to equalize normal speech variability. At each layer, we then estimate a vocoder axis as the dominant direction of the paired differences between whitened reference utterances and their copies resynthesized by two neural vocoders, without using existing spoofing datasets or target-domain labels. Based on these fixed axes, we derive a training-free axis score (zero trainable parameters) by averaging standardized axial projections across layers, and formulate VocAxis as a linear classifier (24,601 trainable parameters for XLS-R 300M) combining weighted axial projections with a single learned direction in the orthogonal residual subspace. Experimental results across seven out-of-domain test sets demonstrate that the training-free score alone achieves a mean equal error rate (EER) of 10.50%, surpassing the best of seven released ASVspoof 2019 LA systems (13.36%). VocAxis further lowers the mean EER to 7.95%, versus 13.99%-15.31% for three detectors fine-tuned on the same data, and retains 8.96% under leave-one-corpus-out evaluation. Finally, channel analysis confirms that narrowband transmission and lossy compression shift bona fide speech along the vocoder axes, and that RawBoost mitigates the resulting false alarms without updating the encoder.",
+  "abstractSha256": "86aade6b1aeb2b9a1080d68d39900577c41a9e5a24bb29dfcc7ffc5b28682b02",
+  "arxivId": "2612.47688",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.47688v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "前25%",
+    "score": 7.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "表示探测",
+      "primaryMethodId": "method.representation-probing",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Electrical and Information Engineering, Wuhan Institute of Technology, Wuhan 430205, China"
+      ],
+      "name": "Ruikang Zhan"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Wuhan Institute of Technology, Wuhan 430205, China"
+      ],
+      "name": "Yuanjun Zhao"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Wuhan Institute of Technology, Wuhan 430205, China"
+      ],
+      "name": "Pengcheng Gong"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Engineering, Wuhan Institute of Technology, Wuhan 430205, China"
+      ],
+      "name": "Yuntao Wu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "以四语料真实语音白化冻结自监督编码器，用成对声码器重合成差估计固定声码器轴，再用轴向投影与正交残差的两路线性头，把域外七集平均等错误率（EER）降至 7.95%；代价是窄带电话、短语音与参考语料依赖，且数据集尚未确认公开可用。",
+  "originalTitle": "VocAxis: A Vocoder Axis for Speech Deepfake Detection Using Whitened Representations from Frozen Self-Supervised Encoders",
+  "pdfUrl": "https://arxiv.org/pdf/2612.47688v1.pdf",
+  "readerTitle": "冻结自监督表示的声码器轴：面向跨语料语音深度伪造检测的白化与轻量分类",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

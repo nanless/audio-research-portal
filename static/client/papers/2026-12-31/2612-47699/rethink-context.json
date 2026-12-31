@@ -1,0 +1,115 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.47699v1",
+  "abstract": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. Fifteen overview tables list 287 resource entries, counting a resource once in each category where it appears. A caption may identify a sound without locating its source. A simulator can check a spatial answer against saved state without showing that a physical robot can execute the action. The comparison traces which recordings and annotations pass between datasets: new labels do not remove overlap with a test recording, and common tools do not imply shared audio. These distinctions guide the choice of evaluation splits, the interpretation of redistribution terms and comparisons of training exposure across recordings and trajectories.",
+  "abstractSha256": "34d3eadf8a6d9e86906071783ce908195c6a586a5f60ece41d313711a814a969",
+  "arxivId": "2612.47699",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.47699v1",
+  "assessment": {
+    "documentType": "综述",
+    "primaryMethod": "文献综述方法",
+    "primaryTask": "音频理解",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-understanding",
+          "label": "音频理解"
+        },
+        {
+          "facet": "method",
+          "id": "method.literature-review",
+          "label": "文献综述方法"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.language-resource-coverage",
+          "label": "语言技术资源覆盖与适用性"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.pretraining",
+          "label": "预训练"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "文献综述方法",
+      "primaryMethodId": "method.literature-review",
+      "primaryTask": "音频理解",
+      "primaryTaskId": "task.audio-understanding",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Di Yin"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Junru Lu"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Xinyi Dai"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Lingfeng Qiao"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Yunjia Xi"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Qinglong Zhang"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Yun Liu"
+    },
+    {
+      "affiliations": [
+        "Tencent"
+      ],
+      "name": "Haoyu Cao"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Zhijun Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "这篇综述不提出统一模型，而是从样本保留什么、模型预测什么、目标如何核验三条线索，说明录音、标注、切分与复用如何决定预训练和中训练数据的价值。",
+  "originalTitle": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+  "pdfUrl": "https://arxiv.org/pdf/2612.47699v1.pdf",
+  "readerTitle": "多模态数据地基：语音、音频与具身样本如何形成可训练监督",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
