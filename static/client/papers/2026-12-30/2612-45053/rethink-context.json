@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.45053v1",
+  "abstract": "In few-shot singing voice conversion, how much does matching voices add to the benefit of starting from a model trained on another singer? We studied 137 target singers using RVC v2. With 30 seconds of target vocals, adaptation from the closest available donor outscored generic initialization on SingMOS-Pro for 87 of 96 bank singers. It surpassed 200 epochs of training on the target's full collection for only 22. To isolate the effect of pairing, we adapted each of six eligible donors to each of 24 targets. Relative to generic initialization, the expected gain was 0.110 points under uniform sampling and 0.119 when donors were weighted by how often retrieval selected them. With those frequencies fixed, assigning each target its closest donor changed mean SingMOS-Pro by less than 0.001 points (descriptive 95% interval -0.034 to 0.036) but increased mean similarity on the retrieval encoder. Among 75 bank singers outside this experiment, a speech-trained PESQ estimator favored generic adaptation over full training for 67 singers, compared with four for SingMOS-Pro. For 41 singers outside the bank, we used the closest voice to identify a donor group. After five updates, the group's best model on development recordings outscored the closest voice by 0.216 SingMOS-Pro points on average.",
+  "abstractSha256": "96a41f4a0e92f08401cfedd6c75a93298c78b10bf384b003c74ac8a54f4b384d",
+  "arxivId": "2612.45053",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.45053v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "语音转换",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.voice-conversion",
+          "label": "语音转换"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "method",
+          "id": "method.transfer",
+          "label": "迁移学习"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.comparison",
+          "label": "模型比较"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.few-shot",
+          "label": "少样本"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "统计分析",
+      "primaryMethodId": "method.statistical-analysis",
+      "primaryTask": "语音转换",
+      "primaryTaskId": "task.voice-conversion",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Shinan Liu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Xing Wan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Ruibing Huang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Tianyu Ni"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Qing Ling"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "把目标 30 秒适配的收益拆成供体初始化、固定频次配对、生成器主体和早期选择后，最近供体能明显超过通用起始却多数仍落后完整训练，而自动质量指标之间的分歧限制了结论。",
+  "originalTitle": "Separating Singer Initialization from Voice Matching in Few-Shot Singing Voice Conversion",
+  "pdfUrl": "https://arxiv.org/pdf/2612.45053v1.pdf",
+  "readerTitle": "少样本歌声转换中起始模型与声线配对如何分开",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

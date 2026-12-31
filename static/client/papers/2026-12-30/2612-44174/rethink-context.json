@@ -1,0 +1,62 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.44174v1",
+  "abstract": "The speech recognizer Whisper checks for repetition by compressing each proposed transcript. If the text shrinks enough, Whisper can discard it and try again. Swapping two equally frequent letters can reverse that decision even when every repetition stays in place. We give each distinct character a number in order of first appearance and compress the numbers. Both texts now give the same score. We also check each half to catch short loops. We tested both checks on read speech in 17 languages. In both runs we kept Whisper from feeding earlier words into later predictions. Changing the check reduced decoding attempts from 682 to 488 and mean character error rate from 30.60% to 27.33%. Six languages improved, eight tied and three worsened. We could predict all eight ties from a single run. In those languages the checks agreed on every attempt, even those Whisper discarded.",
+  "abstractSha256": "11d362a3f87083339ea1cbdfb522634262ffd70ca649d9086022cc3af738100b",
+  "arxivId": "2612.44174",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.44174v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "规则与词典方法",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.rule-based",
+          "label": "规则与词典方法"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.long-audio",
+          "label": "长音频处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "规则与词典方法",
+      "primaryMethodId": "method.rule-based",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Xinyi Shi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "把候选文本按 Unicode 码点首次出现顺序编号为单字节序号，再对全文及两半做 zlib 压缩并以严格大于 2.4 触发重试，可在不改 Whisper 权重的情况下改善部分语言的字符错误率，但收益高度集中于泰米尔语和泰语，平均区间、时间戳推进和真实重复召回都限制了普适结论。",
+  "originalTitle": "Bytes Are Not Loops: Detecting Repetition in Whisper by Compressing Character Patterns",
+  "pdfUrl": "https://arxiv.org/pdf/2612.44174v1.pdf",
+  "readerTitle": "Whisper 按首次出现序号重检重复：收益、时间代价与适用边界",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,103 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.45239v1",
+  "abstract": "Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech, vision, and planning models fragments shared context and compounds noisy transcription errors, whereas running every layer on every frame is too slow and grows key-value (KV) caches linearly. Unifying continuous monitoring, native speech interruption, and bounded memory inside one model causes three failures: unstable speech training from mismatched modality scales, incomplete KV caches when early exit skips upper layers, and falsely claiming unspoken words were said. We introduce OmniRUA, a unified hybrid vision-language model combining a vocabulary-anchored speech bridge with token-gated adapters that preserve non-audio outputs, mid-depth early exit with asynchronous KV backfill, and O(1) tiered memory with interruption rollback. Across 12 unseen bilingual audio tests, OmniRUA-27B beats external ASR pipelines by +13.7 to +27.5 points on noisy 10 dB English commands with 100% Xiangqi recall and zero false stops. Asynchronous backfill speeds up 8K-token foreground prefill by 3.8-5.8x on B200, while single-GPU OmniRUA-9B monitors at 27-35 Hz on one RTX 5090, issues an arm-halt command in 57-85 ms, and reaches 86.7%-100.0% success (167/180 trials) across six live 1.0x tabletop tasks.",
+  "abstractSha256": "7588e0dc97b898217bdada0e80f56104d0c9cfcb0b6980f2039395e8b01b4aeb",
+  "arxivId": "2612.45239",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.45239v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "动态计算与早退",
+    "primaryTask": "机器人技能学习与适配",
+    "rankBucket": "前25%",
+    "score": 7.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.robot-skill-learning-adaptation",
+          "label": "机器人技能学习与适配"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.dynamic-computation",
+          "label": "动态计算与早退"
+        },
+        {
+          "facet": "method",
+          "id": "method.ctc",
+          "label": "CTC"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "动态计算与早退",
+      "primaryMethodId": "method.dynamic-computation",
+      "primaryTask": "机器人技能学习与适配",
+      "primaryTaskId": "task.robot-skill-learning-adaptation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yixiang Zhu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Chenxi Xu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Jiangtao Xu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yonghan Jiang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Ruilong Wu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yusong Hu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Xinyu Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "OmniRUA 在冻结混合视觉语言骨干上加入词表锚定语音桥接、音频门控低秩适配、中段早退、异步键值回填和分层缓存，使单张 RTX 5090 能连续执行视觉、原生语音打断与有界记忆，并在 10 dB 英语机器人指令上达到 99.85% 内容词 F1 与零视觉误检；代价是干净转写仍逊于专用识别，低比特量化和单卡算力还会造成动作缺失或复杂任务落后。",
+  "originalTitle": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+  "pdfUrl": "https://arxiv.org/pdf/2612.45239v1.pdf",
+  "readerTitle": "OmniRUA 如何用 16 kHz 原生语音与有界记忆实现单卡全双工机器人控制",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

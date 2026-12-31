@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.44715v1",
+  "abstract": "Can a multimodal agent read a handwritten word when neither the pen tip nor the writing is visible? To answer this question, we introduce PEN-EVAL, a benchmark in which agents infer English words from videos showing only the upper part of a pen and part of the writer's hand. The benchmark comprises 100 recordings of words ranging from 2 to 15 letters and spanning three capitalization patterns. Of the five models we evaluated as agents, only GPT-6.3 Astra recovered any complete words. In a paired evaluation with the clips in shuffled order, it reproduced both spelling and capitalization for 84\\% of words in the audio condition and 93\\% in the silent condition. Intermediate outputs show that the agent tracked the position and angle of the pen barrel to estimate the motion of the hidden tip. It then used stroke geometry, letter shapes, and English spelling patterns to infer the word. PEN-EVAL offers a way to study how multimodal agents reason about motion when key parts of an action are out of view.",
+  "abstractSha256": "37a6f113953e8d746dc3a9b169493d09209c1547b38280f9ff206f465640bddb",
+  "arxivId": "2612.44715",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.44715v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "基准设计",
+    "primaryTask": "通用多模态问答",
+    "rankBucket": "后50%",
+    "score": 5.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.generic-multimodal-qa",
+          "label": "通用多模态问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.benchmark-design",
+          "label": "基准设计"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.comparison",
+          "label": "模型比较"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "基准设计",
+      "primaryMethodId": "method.benchmark-design",
+      "primaryTask": "通用多模态问答",
+      "primaryTaskId": "task.generic-multimodal-qa",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Shiwei Chen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Fangfang Lu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Dandan Zhu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Kaiwei Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "PEN-EVAL 用 100 段配对音频与无声书写视频检验多模态智能体的笔杆轨迹推理；GPT-6.3 Astra 在无声条件总体更高，但收益集中于短词和首字母大写，并受单一书写者与不设统一推理预算的限制。",
+  "originalTitle": "PEN-EVAL: A Pen-Trajectory Reasoning Benchmark for Multimodal Agents",
+  "pdfUrl": "https://arxiv.org/pdf/2612.44715v1.pdf",
+  "readerTitle": "遮挡笔尖与字迹时智能体如何从笔杆运动推断单词",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.42954v1",
+  "abstract": "Streaming target speaker extraction (TSE) isolates an enrolled speaker causally from overlapping speech and background noise. While generative models improve perceptual quality over discriminative extractors, existing streaming codec language models often degrade in intelligibility and recognition accuracy on short chunks, whereas flow-based extractors remain limited to offline processing. We propose StreamFlowTSE, a streaming rectified-flow framework that directly refines buffered complex mixture chunks into target speech. To sustain acoustic continuity and speaker consistency across chunk boundaries, StreamFlowTSE conditions on bounded causal histories and introduces a role-aware identity adaptation module that dynamically refines speaker conditioning using past extracted speech and the remaining mixture residual. A two-stage training strategy bridges the gap between clean training context and imperfect streaming histories while aligning perceptual quality, fidelity, and speaker identity. Experiments on clean and noisy Libri2Mix across chunk latencies from 64 to 1,024 ms, as well as zero-shot out-of-domain VCTK2Mix, show that StreamFlowTSE consistently outperforms chunk-matched streaming baselines in waveform fidelity, perceptual quality, and recognition while maintaining strong intelligibility and speaker consistency and running faster than real time.",
+  "abstractSha256": "ab4d53c090d6956b494e9ba047a5b8a46505b4f40c08b6e6be1348c49bd8b0e1",
+  "arxivId": "2612.42954",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.42954v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "目标说话人提取",
+    "rankBucket": "前50%",
+    "score": 7.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.target-speaker",
+          "label": "目标说话人提取"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "目标说话人提取",
+      "primaryTaskId": "task.target-speaker",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Chinese University of Hong Kong, Shenzhen, China, and Shenzhen Loop Area Institute, China"
+      ],
+      "name": "Jinming Zhang"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Wei Rao"
+    },
+    {
+      "affiliations": [
+        "Nanyang Technological University, Singapore"
+      ],
+      "name": "Eng Siong Chng"
+    },
+    {
+      "affiliations": [
+        "Chinese University of Hong Kong, Shenzhen, China, and Shenzhen Loop Area Institute, China"
+      ],
+      "name": "Haizhou Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该文把因果分块目标说话人提取写成复数频谱上的整流流，并用有界双历史与角色感知身份条件缓解短块漂移；在 16 kHz Libri2Mix 与零样本 VCTK2Mix 上改善保真、感知代理分和识别，但依赖两阶段重训，缺少人工听测，且未覆盖真实混响或多干扰场景。",
+  "originalTitle": "StreamFlowTSE: Flow-Based Streaming Target Speaker Extraction with Role-Aware History Conditioning",
+  "pdfUrl": "https://arxiv.org/pdf/2612.42954v1.pdf",
+  "readerTitle": "流式目标说话人提取如何在短块内稳定声学连续性与说话人身份",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

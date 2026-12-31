@@ -1,0 +1,153 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.46430v1",
+  "abstract": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce. To bridge this gap, we introduce VisualFD, a scalable framework for synthesizing audio-visual full-duplex dialogue from real-world videos. We curate videos suitable for sustained interaction from 1.7 million source videos and leverage 620K user personas to construct role-specific hierarchical visual contexts. Streaming Causal Vision-Speech Rollout then combines these contexts with synthesized speech timing to synchronize dialogue with the unfolding video, grounding each participant's decisions in what they have seen and heard so far. The resulting VisualFD-27k comprises 27.3K hours of full-duplex interaction across nearly 600K dialogues grounded in 300K real-world videos, with balanced coverage of Chinese and English. Beyond scale, VisualFD-27k captures how visual events reshape ongoing dialogue through interruptions and mid-utterance self-revisions. These behaviors occur in 80.8% of dialogues, with 95.5% of interruptions visually grounded. To evaluate this capability, we introduce VisualFD-Bench, a benchmark for visually grounded full-duplex interaction, and fine-tune MiniCPM-o 4.5 on VisualFD-27k. On our benchmark, the fine-tuned model better tracks evolving user intent (70% to 81%), alongside improved real-time self-revision capabilities, with gains in both success rate (8.16% to 15.31%) and revision quality (1.94 to 2.21). Beyond our benchmark, the model demonstrates strong cross-task generalization, improving accuracy across all four streaming video benchmarks (gains of 16.89% on OVO-Bench) and raising the overall score for speech-only full-duplex interaction on HumDial-FDBench by an average of 11.00 points across both languages.",
+  "abstractSha256": "f4ff97e4fd42d5ec2e7885363d5eedd36d492a99cdebc970738fd71e40ade80e",
+  "arxivId": "2612.46430",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.46430v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "数据集构建",
+    "primaryTask": "全双工语音交互",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.full-duplex",
+          "label": "全双工语音交互"
+        },
+        {
+          "facet": "task",
+          "id": "task.av-interaction",
+          "label": "音视频交互"
+        },
+        {
+          "facet": "method",
+          "id": "method.dataset-curation",
+          "label": "数据集构建"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据集构建",
+      "primaryMethodId": "method.dataset-curation",
+      "primaryTask": "全双工语音交互",
+      "primaryTaskId": "task.full-duplex",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shenzhen Loop Area Institute",
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Kuang Wang"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Loop Area Institute",
+        "Harbin Institute of Technology, Shenzhen"
+      ],
+      "name": "Yunxin Li"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Loop Area Institute"
+      ],
+      "name": "Zhaokai Sun"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Loop Area Institute",
+        "Harbin Institute of Technology, Shenzhen"
+      ],
+      "name": "Zhenyu Liu"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Loop Area Institute"
+      ],
+      "name": "Yitian Rong"
+    },
+    {
+      "affiliations": [
+        "Harbin Institute of Technology, Shenzhen"
+      ],
+      "name": "Longteng Zhao"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Loop Area Institute"
+      ],
+      "name": "Taihua Chen"
+    },
+    {
+      "affiliations": [
+        "Harbin Institute of Technology, Shenzhen"
+      ],
+      "name": "Xuanyu Zhang"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Loop Area Institute",
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Yunrong Ma"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Loop Area Institute",
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Shuhan Zhang"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Loop Area Institute"
+      ],
+      "name": "Zhengjun Yue"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Loop Area Institute",
+        "Harbin Institute of Technology, Shenzhen"
+      ],
+      "name": "Baotian Hu"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Loop Area Institute",
+        "Harbin Institute of Technology, Shenzhen"
+      ],
+      "name": "Min Zhang"
+    },
+    {
+      "affiliations": [
+        "Shenzhen Loop Area Institute",
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "name": "Haizhou Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用流式因果视觉—语音推演合成 27,318.16 小时中英双轨对话数据，并在 MiniCPM-o 4.5 上验证打断、意图跟踪与视觉触发自修订的收益，但收益伴随响应延迟和部分纯语音指标退化。",
+  "originalTitle": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+  "pdfUrl": "https://arxiv.org/pdf/2612.46430v1.pdf",
+  "readerTitle": "让语音与画面同一时间轴：VISUAL-FD 的流式全双工对话数据与微调",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

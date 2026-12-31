@@ -1,0 +1,67 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.45261v1",
+  "abstract": "FlaxSpeaker (v0.9.0) is an open-source speaker verification and diarization framework in JAX and Flax unifying multi-corpus and overlap-subtracted diarization audio ingestion, seven padding-mask-invariant sequence backbones, ten temporal pooling heads, ten metric and angular-margin training objectives, four trial scorers, multi-device jax.pmap training, end-to-end spectral speaker diarization, zero-config bundled score calibration, pure-builtin FP32/INT8 TFLite (single- and multi-window), and true dynamic-length zero-JAX ONNX deployment. To serve clean read speech, in-the-wild interviews, multi-genre Chinese, 8 kHz telephone calls, and multi-party meetings from unified encoders, we introduce SimAM-ERes2Conformer (pairing a 2-D multi-scale time-frequency CNN stem with global Conformer blocks and utterance-conditioned attentive pooling) alongside Hybrid-PFAS and two-phase Classifier-Aligned Continual Adaptation.",
+  "abstractSha256": "bb03f8aab851b8f1712b6e94f63787c8a80d1d93d44ad37bee119fb012a624bf",
+  "arxivId": "2612.45261",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.45261v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "信号处理",
+    "primaryTask": "说话人验证",
+    "rankBucket": "前25%",
+    "score": 7.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speaker-verification",
+          "label": "说话人验证"
+        },
+        {
+          "facet": "task",
+          "id": "task.diarization",
+          "label": "说话人分离标注"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.open-source-tool",
+          "label": "开源工具"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.model-weights",
+          "label": "模型权重"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "说话人验证",
+      "primaryTaskId": "task.speaker-verification",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Quan Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "FlaxSpeaker 以统一 JAX/Flax 流程、多域 SimAM-ERes2Conformer、受控消融和端侧导出争取跨域精度，同时暴露校准、窗口和随机种子带来的代价。",
+  "originalTitle": "FlaxSpeaker: An Open-Source Speaker Verification Framework in JAX and Flax",
+  "pdfUrl": "https://arxiv.org/pdf/2612.45261v1.pdf",
+  "readerTitle": "FlaxSpeaker：多域说话人验证与说话人分离的统一复现",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

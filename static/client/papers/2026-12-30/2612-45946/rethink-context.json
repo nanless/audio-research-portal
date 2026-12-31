@@ -1,0 +1,86 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.45946v1",
+  "abstract": "Head-mounted displays (HMDs) continuously sense users' gaze, head, hands, and surroundings, yet object-centric interaction in Mixed Reality (MR) still largely relies on object-anchored GUIs and voice commands. We propose EmbleMR, a gaze-gesture multimodal interaction technique that uses gaze to select a target object and hand gestures to specify an action. Through a gesture elicitation study, we derived a user-defined gesture vocabulary for 11 referents and then implemented an open-source pipeline on Android XR that supports a selected, representative set of seven of them. In a user study comparing EmbleMR with UI and voice-based baselines, EmbleMR was the fastest overall and was never significantly slower than UI. Subjective user experience diverged by action: gestures were favored for tasks including follow-up manipulation or multiple targets; UI for simple single-step tasks; Voice+Gaze for open-ended queries. We use these quantitative and qualitative results to derive design guidelines for object-centric interaction in MR.",
+  "abstractSha256": "a0cc2f41701d0dbfcd2874f01709bbfac13a6339254196118e2c02feeac0fd75",
+  "arxivId": "2612.45946",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.45946v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "用户研究",
+    "primaryTask": "视觉手势识别",
+    "rankBucket": "前50%",
+    "score": 6.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.visual-gesture-recognition",
+          "label": "视觉手势识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.user-study",
+          "label": "用户研究"
+        },
+        {
+          "facet": "method",
+          "id": "method.subjective-evaluation",
+          "label": "主观评测"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.open-source-tool",
+          "label": "开源工具"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "用户研究",
+      "primaryMethodId": "method.user-study",
+      "primaryTask": "视觉手势识别",
+      "primaryTaskId": "task.visual-gesture-recognition",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "KAIST, Deajeon, Republic of Korea"
+      ],
+      "name": "Gangtae Park"
+    },
+    {
+      "affiliations": [
+        "KAIST, Deajeon, Republic of Korea"
+      ],
+      "name": "Juyoung Lee"
+    },
+    {
+      "affiliations": [
+        "KAIST, Deajeon, Republic of Korea"
+      ],
+      "name": "Hyunyoung Han"
+    },
+    {
+      "affiliations": [
+        "KAIST, Deajeon, Republic of Korea"
+      ],
+      "name": "Jieun Han"
+    },
+    {
+      "affiliations": [
+        "KAIST, Deajeon, Republic of Korea"
+      ],
+      "name": "Ian Oakley"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该文让注视选择真实物体、让手势指定动作，在 12 人受试内实验中取得总体最快的交互时间，但开放询问仍更适合语音，且语音路径的目标选错、心理负荷、外部计算端与受控场景限制了结论外推。",
+  "originalTitle": "EmbleMR: Gaze-Gesture Multimodal Interaction with Real-World Objects in Mixed Reality",
+  "pdfUrl": "https://arxiv.org/pdf/2612.45946v1.pdf",
+  "readerTitle": "注视选物、手势定事：混合现实中面向实物操作的多模态交互",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

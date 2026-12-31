@@ -1,0 +1,109 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.42384v1",
+  "abstract": "Audio models on phones and wearables can detect social interactions, but cannot discern their quality. Negative interactions can undermine wellbeing, lead people to avoid future interactions, and identify moments when support could help. We ask whether a smartwatch can sense negative interactions using the first in-the-wild dataset pairing smartwatch audio with self-report ratings from 38 participants across 120 combined days (total=1,241 interactions). Results indicate negative interactions are characterized by greater acoustic and contextual variability over time. Off-the-shelf sound and emotion models miss these characteristics, one even calling most negative windows happy. In contrast, our custom model uses acoustic and contextual features to distinguish negative experiences better than the baselines. These results establish the feasibility of sensing subjective social experience and open a path toward systems that could provide timely, lightweight support. We release data, models, and code to study not just when social interactions happen, but how people experience them.",
+  "abstractSha256": "951401c628ec2bfffb6e0f74606641fce7ddfac232922240e38fd504b256a8ce",
+  "arxivId": "2612.42384",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.42384v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "迁移学习",
+    "primaryTask": "音频分类",
+    "rankBucket": "前50%",
+    "score": 6.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "method",
+          "id": "method.transfer",
+          "label": "迁移学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.model-weights",
+          "label": "模型权重"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "迁移学习",
+      "primaryMethodId": "method.transfer",
+      "primaryTask": "音频分类",
+      "primaryTaskId": "task.audio-classification",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Virginia, USA"
+      ],
+      "name": "Md Sabbir Ahmed"
+    },
+    {
+      "affiliations": [
+        "University of Virginia, USA"
+      ],
+      "name": "Indrajeet Ghosh"
+    },
+    {
+      "affiliations": [
+        "University of Virginia, USA"
+      ],
+      "name": "Kaitlyn Dorothy Petz"
+    },
+    {
+      "affiliations": [
+        "University of Virginia, USA"
+      ],
+      "name": "Alejandro Vistorte Salgado"
+    },
+    {
+      "affiliations": [
+        "University of Virginia, USA"
+      ],
+      "name": "Noah French"
+    },
+    {
+      "affiliations": [
+        "University of Virginia, USA"
+      ],
+      "name": "Bethany A. Teachman"
+    },
+    {
+      "affiliations": [
+        "University of Virginia, USA"
+      ],
+      "name": "Subigya K Nepal"
+    },
+    {
+      "affiliations": [
+        "University of Virginia, USA"
+      ],
+      "name": "Laura E. Barnes"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "QualSense 用手表对数梅尔谱的时序子窗口与 YAMNet 声学上下文，在留一参与者验证中以 66.60% 平衡准确率区分负向与非负向互动窗口，优于仅用谱图和语音情绪概率基线，但效应小、完整模型依赖 YAMNet 计算，尚不能单独触发支持。",
+  "originalTitle": "QualSense: From Detecting Social Interactions to Sensing Social Experience Quality with Smartwatch Audio",
+  "pdfUrl": "https://arxiv.org/pdf/2612.42384v1.pdf",
+  "readerTitle": "QualSense：用智能手表音频从互动检测走向体验质量感知",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

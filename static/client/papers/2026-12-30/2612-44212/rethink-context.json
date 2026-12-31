@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.44212v1",
+  "abstract": "Ultrasonic Mid-Air Haptics (UMH) provide non-contact tactile sensations, enabling immersive interactions without restricting user movement. Still, conventional UMH systems rely on additional external optical sensing devices for hand localization, which introduces system complexity and raises privacy concerns. We propose UltraHapSense, a novel system that enables simultaneous mid-air haptic feedback and hand localization using a single ultrasonic transducer array and four microphones. To achieve this, we combine haptic feedback and acoustic sensing signals into a single envelope via amplitude modulation, enabling simultaneous haptic rendering and hand localization while suppressing harmonic distortion. Additionally, we propose Haptic-Aware Data Augmentation, which introduces structured noise to the input data based on physical interference patterns to improve robustness to haptic signal-induced acoustic interference. We employ a FiLM-conditioned CNN-BiLSTM model that incorporates haptic focal point information, along with a 2-stage estimation strategy that first estimates wrist position and then joint positions. We conduct experiments to evaluate generalization and robustness under diverse conditions. The results show that UltraHapSense achieves accurate hand localization with an average error of 14.73 mm, while generating haptic feedback at 133.93 dB SPL, demonstrating the feasibility of re-purposing a UMH transducer array for both haptic rendering and acoustic sensing without relying on external optical sensing devices.",
+  "abstractSha256": "7282288cb8db869bf4772a4ec3cd10e21d683a072e0dede306c09008b822a4cb",
+  "arxivId": "2612.44212",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.44212v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "数据增强",
+    "primaryTask": "声源定位",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.localization",
+          "label": "声源定位"
+        },
+        {
+          "facet": "method",
+          "id": "method.augmentation",
+          "label": "数据增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.cnn",
+          "label": "CNN"
+        },
+        {
+          "facet": "method",
+          "id": "method.rnn",
+          "label": "RNN"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据增强",
+      "primaryMethodId": "method.augmentation",
+      "primaryTask": "声源定位",
+      "primaryTaskId": "task.localization",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "KAIST, Daejeon, Republic of Korea"
+      ],
+      "name": "Changhyeon Park"
+    },
+    {
+      "affiliations": [
+        "KAIST, Daejeon, Republic of Korea"
+      ],
+      "name": "Jiwan Kim"
+    },
+    {
+      "affiliations": [
+        "KAIST, Daejeon, Republic of Korea"
+      ],
+      "name": "Ian Oakley"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Cheng Zhang"
+    },
+    {
+      "affiliations": [
+        "KAIST, Daejeon, Republic of Korea"
+      ],
+      "name": "Sang Ho Yoon"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "UltraHapSense 用单一 40 kHz 超声阵列同时发射 200 Hz 触觉调制与 16–19 kHz 调频连续波，借四只麦克风、触觉感知数据增强、焦点条件调节和两阶段网络在 500 ms 窗口内估计腕部与 5 个掌指关节，在会话内中心触觉下取得 14.73 mm 的 MAE 与 30.62 mm 的 MPJPE，代价是未见手势和旋转泛化有限、500 ms 窗口损害主观时序评分且会增加约 11 dB 可听声级。",
+  "originalTitle": "UltraHapSense: Simultaneous Ultrasonic Mid-Air Haptics and Hand Localization with Ultrasonic Transducer Array",
+  "pdfUrl": "https://arxiv.org/pdf/2612.44212v1.pdf",
+  "readerTitle": "UltraHapSense 如何让触觉阵列兼做手掌定位",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

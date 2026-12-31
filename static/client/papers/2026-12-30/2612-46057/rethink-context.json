@@ -1,0 +1,123 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.46057v1",
+  "abstract": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remains underexplored. We introduce NEO-Omni, a native omni-modal model that enables cross-modal interactions to emerge directly from audio, visual, and textual tokens within a unified encoder-free backbone. We further interleave audio and video tokens in temporal order and extend Native RoPE to align them on a shared timeline. With an estimated 81B additional training tokens, NEO-Omni develops auditory perception from scratch through a progressive training recipe, advancing from speech-text alignment to general audio understanding and audio-visual reasoning. We evaluate NEO-Omni at two scales, 2B and 9B, across diverse multimodal tasks. NEO-Omni-9B outperforms the encoder-free Gemma 4 12B Unified on all 10 audio and audio-video understanding benchmarks by an average of 9.58 points. Even the compact NEO-Omni-2B surpasses it on 8 of 10 benchmarks, including all 6 audio-video benchmarks. NEO-Omni-9B also remains competitive with similarly sized encoder-based dense models, highlighting the potential of native omni-modal modeling.",
+  "abstractSha256": "9245dc28dadc7f93c3898eda3a28eea1aac070702f2f3e9d98ae2e74ccc9c354",
+  "arxivId": "2612.46057",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.46057v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "音视频理解",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-understanding",
+          "label": "音视频理解"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-understanding",
+          "label": "音频理解"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.end-to-end",
+          "label": "端到端"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "音视频理解",
+      "primaryTaskId": "task.av-understanding",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "USTC",
+        "SenseTime Research"
+      ],
+      "name": "Ningning Wang"
+    },
+    {
+      "affiliations": [
+        "USTC",
+        "SenseTime Research"
+      ],
+      "name": "Zhiyuan Han"
+    },
+    {
+      "affiliations": [
+        "SenseTime Research"
+      ],
+      "name": "Wenwen Tong"
+    },
+    {
+      "affiliations": [
+        "SenseTime Research"
+      ],
+      "name": "Hewei Guo"
+    },
+    {
+      "affiliations": [
+        "NTU"
+      ],
+      "name": "Haiwen Diao"
+    },
+    {
+      "affiliations": [
+        "SenseTime Research"
+      ],
+      "name": "Jiahao Wang"
+    },
+    {
+      "affiliations": [
+        "SenseTime Research"
+      ],
+      "name": "Lewei Lu"
+    },
+    {
+      "affiliations": [
+        "NTU"
+      ],
+      "name": "Ziwei Liu"
+    },
+    {
+      "affiliations": [
+        "USTC"
+      ],
+      "name": "Beier Zhu"
+    },
+    {
+      "affiliations": [
+        "USTC"
+      ],
+      "name": "Xun Yang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "NEO-Omni 用轻量模态嵌入、统一骨干与共享时间轴，在约 80,810,000,000 个额外词元的三阶段训练后，在多项音频与音视频理解基准上追近模块化模型，但语音识别、视觉文本迁移和部署时延仍有明确边界。",
+  "originalTitle": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+  "pdfUrl": "https://arxiv.org/pdf/2612.46057v1.pdf",
+  "readerTitle": "无独立编码器的全模态模型如何共同学习语音、视频与文本",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

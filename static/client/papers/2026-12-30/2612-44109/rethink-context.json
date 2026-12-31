@@ -1,0 +1,67 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.44109v1",
+  "abstract": "Hearing aids and hear-through earbuds must enhance speech within a few milliseconds, yet the frame-based enhancers we compare run at 20ms or more. With one window for analysis and synthesis, a shorter delay means coarser frequency resolution. We present ASPEN, a family of enhancers built on weighted overlap-add with asymmetric windows, in which a long analysis window fixes the frequency resolution and the synthesis window alone sets the latency. One front end serves separately trained models at 0, 3.875 and 7.875ms, with a 15.875ms model as an upper reference. Every latency is verified by perturbing future input and requiring bit-exact earlier output, a test we also apply to published baselines. On VoiceBank-DEMAND a 1.40M parameter model at 7.875ms leads both 32ms baselines on every metric, though three longer latency streaming baselines keep a PESQ lead. At an equal training budget a 438k model at 3.875ms scores above a 0ms model 20 times its size. Out of domain, an 8.85M model at 7.875ms leads every baseline on PESQ-WB and SI-SDR on DNS2020 without reverberation, and on SI-SDR on EARS-WHAM. In fixed point, two band-shared models at 7.875ms complete each frame within its period on an Alif Ensemble E8 microcontroller.",
+  "abstractSha256": "bafc53c33fca1df93fe0375b71d9d113a3d74f5f84909ab58afe6eef22789fa5",
+  "arxivId": "2612.44109",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.44109v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "信号处理",
+    "primaryTask": "语音增强",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-enhancement",
+          "label": "语音增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "method",
+          "id": "method.state-space",
+          "label": "状态空间模型"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.on-device",
+          "label": "端侧运行"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.real-time",
+          "label": "实时处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "语音增强",
+      "primaryTaskId": "task.speech-enhancement",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Analog Devices, Inc."
+      ],
+      "name": "Adam S. Rowell"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "ASPEN 用长分析窗保持频率分辨率、短合成窗单独定义 0 至 15.875 ms 延迟，并以扰动未来输入的测试核验延迟；1.40 M 模型在 7.875 ms 下超过两个 32 ms 基线的全部指标，但更长延迟系统仍在 PESQ 上领先，参数量、跨帧状态、权重复用、定点误差和片上内存共同构成部署代价。",
+  "originalTitle": "ASPEN: Verified-Latency Speech Enhancement from Zero to Eight Milliseconds",
+  "pdfUrl": "https://arxiv.org/pdf/2612.44109v1.pdf",
+  "readerTitle": "非对称重叠相加如何把语音增强延迟压到数毫秒",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.45065v1",
+  "abstract": "Large pretrained models have been posited to construct a universal representation of concepts, akin to a map: an idea that several analyses support; brain models, still in a low-data regime, are far from the same feat. Nevertheless, just as a country, a language or a dish has its place on the world map, so does the stimulus that elicits a brain state on the map of concepts. In this work, we ask if the similarity between brain activity and the inner representations of pretrained models is enough to identify the stimuli underpinning brain states. Inspired by the Platonic Representation Hypothesis, we introduce EIDOS: a brain decoder that cross-modally links representations in a closed form, leveraging concept similarity with pretrained models. EIDOS reaches about 80 % top-10 accuracy at identifying heard speech segments from fMRI on two datasets, against the current best of 43 %; it also outperforms the best published method at matching fMRI and silent video in both directions on a standard benchmark, and matches the best published speech decoder with a fraction of its training data. These gains are in line with the Platonic Representation Hypothesis and suggest that pretrained encoders, with a universal map of concepts ready to use, can advance machine learning for brain science without waiting for brain datasets of comparable scale.",
+  "abstractSha256": "4c3c0f2cf8aa279856fcd9cdd6992d0267d277d53cdc45a59969435f66226228",
+  "arxivId": "2612.45065",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.45065v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "统计分析",
+    "primaryTask": "言语神经解码",
+    "rankBucket": "前25%",
+    "score": 7.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.neural-speech-decoding",
+          "label": "言语神经解码"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.neural",
+          "label": "脑信号"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "统计分析",
+      "primaryMethodId": "method.statistical-analysis",
+      "primaryTask": "言语神经解码",
+      "primaryTaskId": "task.neural-speech-decoding",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Giovanni Marraffini"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Victoria Shevchenko"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Trinidad Borrell"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Demian Wassermann"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "EIDOS 以冻结的语音与语言模型构造共享相似度，通过正则化典型相关闭式对齐每位受试者的 fMRI；它凭候选检索在两个语音数据集达到约 80% 的前 10 命中率和明显的数据效率，但依赖离线五帧窗口、按人拟合与小时级配对扫描，不能据此声称实时流式或开放读心。",
+  "originalTitle": "Platonic Retrieval: Decoding Speech and Video From fMRI Through the Shared Similarity Structure of Pretrained Encoders",
+  "pdfUrl": "https://arxiv.org/pdf/2612.45065v1.pdf",
+  "readerTitle": "用共享相似度从 fMRI 检索语音、电影与静默视频：EIDOS 的闭式路线",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

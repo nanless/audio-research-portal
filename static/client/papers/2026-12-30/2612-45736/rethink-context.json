@@ -1,0 +1,103 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.45736v1",
+  "abstract": "Bilingual singing voice conversion (SVC) must disentangle phonetic content, melody, and speaker identity under extreme vocal prosody. However, semantic-led representations lose acoustic continuity across pitch-shifted sustained vowels, full-residual audio codecs leak source timbre within local segments, and diffusion-based SVC models typically rely on full-utterance context rather than unified streaming. We present TideSVC, a single-checkpoint Mandarin-English SVC model supporting both offline synthesis and bounded-context streaming. Guided by codec subspace probing, TideSVC restricts source inputs to content codebooks with multilingual phonetic and identity supervision, and introduces Relative Pitch-Aware Neighborhood Interaction to preserve cross-pitch continuity under a shared offline-streaming window mask. Reference-relative alignment and deterministic denoiser weight fusion further balance identity, pitch accuracy, and naturalness at zero inference cost. Across bilingual benchmarks, cross-register and pitch-shift stress audits, and a 16-listener blind study, TideSVC achieves top objective similarity and pitch fidelity, cuts local timbre leakage, and ranks first in human naturalness, while its streaming mode reaches 0.035 RTF, 10.1 ms compute TTFB, and 0.68 GiB VRAM on RTX 4090. Code: https://github.com/ABLingss/TideSvc; demos: https://ablingss.github.io/TideSvc-Demo/.",
+  "abstractSha256": "b06d181a7f7ab0d760ad9b7bfef58c2b1865c2060d82d1629f1d83939ae47e1c",
+  "arxivId": "2612.45736",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.45736v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "语音转换",
+    "rankBucket": "前25%",
+    "score": 7.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.voice-conversion",
+          "label": "语音转换"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.reinforcement",
+          "label": "强化学习"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "扩散模型",
+      "primaryMethodId": "method.diffusion",
+      "primaryTask": "语音转换",
+      "primaryTaskId": "task.voice-conversion",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Electronic Science and Technology of China"
+      ],
+      "name": "Yingzhe Ma"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Yuzhe Liang"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Qixi Zheng"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Haina Zhu"
+    },
+    {
+      "affiliations": [
+        "University of Electronic Science and Technology of China"
+      ],
+      "name": "Kangwen Zhou"
+    },
+    {
+      "affiliations": [
+        "Alibaba Group"
+      ],
+      "name": "Jianwei Yu"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Xie Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "TideSVC 把源端接口收缩到内容码本并用相对音高邻域交互弥补跨音高连续性，在双语歌声转换的音色泄漏、音高稳健性与人耳自然度上给出优于近邻基线的证据，同时保留内容纯化、语种外推、单种子消融与实时运行条件上的明确代价。",
+  "originalTitle": "TideSVC: Disentangled Bilingual Singing Voice Conversion with Pitch-Aware Interaction and Unified Streaming",
+  "pdfUrl": "https://arxiv.org/pdf/2612.45736v1.pdf",
+  "readerTitle": "TideSVC：内容纯化、相对音高邻域交互与统一流式歌声转换",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

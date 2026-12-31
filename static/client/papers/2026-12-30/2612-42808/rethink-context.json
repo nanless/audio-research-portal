@@ -1,0 +1,112 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.42808v1",
+  "abstract": "How predictable is self-reported personality from observable behavior without explicitly asking people to evaluate their own traits? We introduce CampusTraits-2K, a multimodal dataset of 2,140 participants, predominantly undergraduates. Each participant completes three tasks -- Trait-Contrasting Video Viewing (Module 1), Open-Ended Self-Reflection (Module 2), and Ambiguous Image Interpretation (Module 3) -- using shared stimuli or prompts that enable within-cohort comparisons. The dataset links over 900 hours of webcam recordings, including 21,400 spoken responses, to Big Five Inventory-2 self-reports covering five domains and 15 facets. Our participant-disjoint benchmark uses over 700 hours of active recordings and compares unimodal and multimodal representations and fusion architectures. Across the two spoken tasks, transcripts are the strongest unimodal input, and adding audio to text and video gives the largest gain for Extraversion. Video-viewing reactions are weakly predictive. Across eight methods, Self-Reflection is more predictive on average, Image Interpretation better predicts Openness in seven methods, and combining both tasks improves mean correlation over either alone. Symmetric Multimodal Cross-Attention achieves a mean Pearson correlation of 0.298 across the five domains; retrospective trait-wise oracle selection on the test set yields 0.352. These results highlight elicitation design in computational personality assessment. We plan to release facial features and code at https://github.com/MSA-LMC/CampusTraits-2K.",
+  "abstractSha256": "013ec9eef23258193f6cd963405260809477c152e3cf982d76d20018edfba931",
+  "arxivId": "2612.42808",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.42808v1",
+  "assessment": {
+    "documentType": "数据集与基准",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "语音属性识别",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-attributes",
+          "label": "语音属性识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "语音属性识别",
+      "primaryTaskId": "task.speech-attributes",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "School of Computer Science and Information Engineering, Hefei University of Technology, Hefei, 230601, China"
+      ],
+      "name": "Jia Li"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Information Engineering, Hefei University of Technology, Hefei, 230601, China"
+      ],
+      "name": "Xinyu Li"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Information Engineering, Hefei University of Technology, Hefei, 230601, China"
+      ],
+      "name": "Junhao Li"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Information Engineering, Hefei University of Technology, Hefei, 230601, China"
+      ],
+      "name": "Wei Wang"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Information Engineering, Hefei University of Technology, Hefei, 230601, China"
+      ],
+      "name": "Zhenzhen Hu"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory of Opto-Electronic Information Acquisition and Protection Technology, School of Electronic Information Engineering, Anhui University, Hefei, China"
+      ],
+      "name": "Yan Zhang"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Intelligent Information Processing, Institute of Computing Technology, Chinese Academy of Sciences, Beijing, 100190, China",
+        "University of Chinese Academy of Sciences, Beijing, 100049, China"
+      ],
+      "name": "Shiguang Shan"
+    },
+    {
+      "affiliations": [
+        "College of Computing and Data Science, Nanyang Technological University, Singapore",
+        "MIT Media Lab, Cambridge, MA, USA"
+      ],
+      "name": "Erik Cambria"
+    },
+    {
+      "affiliations": [
+        "School of Computer Science and Information Engineering, Hefei University of Technology, Hefei, 230601, China"
+      ],
+      "name": "Meng Wang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在严格控制参与者不重叠并统一诱发任务、冻结编码器和划分的基准上，两项口语任务的跨任务合并比任何单项更稳定，对称跨模态注意力在匹配特征中一致性最好，但被动观看和响应视频增量有限，事后 Oracle 与元数据高分也不能当作可部署的个体判断能力。",
+  "originalTitle": "When Can You Read Me? Predicting Self-Reported Personality from Multimodal Cues Across Elicitation Tasks",
+  "pdfUrl": "https://arxiv.org/pdf/2612.42808v1.pdf",
+  "readerTitle": "行为诱发与多模态融合如何预测自报人格",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

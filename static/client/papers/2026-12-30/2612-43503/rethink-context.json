@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.43503v1",
+  "abstract": "Audio Large Language Models (Audio-LLMs) increasingly explain their speech-emotion predictions by citing vocal delivery such as tone or pitch. A fluent prosodic rationale, however, does not guarantee that prosody drove the prediction. We find that, in the models we audit, hearing emotional delivery, responding when its pitch and energy are flattened, and reporting it are different things. Our matched audit compares text-only input, original audio, prosody-preserving resynthesis, and pitch- and energy-flattened resynthesis, with controls for resynthesis artifacts and label order. First, apparent reliance depends on these controls. Without them, all five main-audit models measured on CREMA-D appear to rely on pitch and energy. With them, only Kimi-Audio shows a reliable effect on both IEMOCAP and CREMA-D. Second, recognizing emotion in the voice does not imply responding to its pitch and energy. The Qwen models reach 0.78-0.92 same-text accuracy on RAVDESS yet barely respond to flattening. Third, explanations and measured sensitivity diverge in both directions. On 32-47% of utterances, the Qwen models cite vocal delivery where flattening barely changes their answer, while Kimi-Audio responds to flattening yet cites the voice in 3% of its explanations. Qwen2-Audio even cites intonation for audio whose pitch is flat. Across models, including three newer ones, citing the voice does not track the effect of flattening. These findings concern sensitivity to a pitch-and-energy intervention, not every prosodic cue. Explanations are claims to verify against matched interventions, not a record of the cues a model used.",
+  "abstractSha256": "1a73942fe10fa48a08f3dc3be5faf5541076dc3291ffd35f75576c4ef41a35d5",
+  "arxivId": "2612.43503",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.43503v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音情感识别",
+    "rankBucket": "前50%",
+    "score": 7.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.emotion-recognition",
+          "label": "语音情感识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.interpretability",
+          "label": "可解释性"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.audio-language",
+          "label": "音频大模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "语音情感识别",
+      "primaryTaskId": "task.emotion-recognition",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Graduate School of Information, Yonsei University, Seoul, Republic of Korea"
+      ],
+      "name": "Hyunjung Byun"
+    },
+    {
+      "affiliations": [
+        "Graduate School of Information, Yonsei University, Seoul, Republic of Korea"
+      ],
+      "name": "Gun Il Kim"
+    },
+    {
+      "affiliations": [
+        "Graduate School of Information, Yonsei University, Seoul, Republic of Korea"
+      ],
+      "name": "Beakcheol Jang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "该文以共享声码器路径的保留韵律与音高—能量压低重合成控制伪影，再加标签顺序筛查，检验音频大语言模型的情绪标签是否真正随声音变化，以及解释是否报告该线索；结论把可听、可用、可说拆成可分别失败的三类判断，但其因果范围只限于音高—能量干预，并受刺激自然度、提示词和评分口径限制。",
+  "originalTitle": "Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations",
+  "pdfUrl": "https://arxiv.org/pdf/2612.43503v1.pdf",
+  "readerTitle": "音频大语言模型的音高—能量解释忠实性审计",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

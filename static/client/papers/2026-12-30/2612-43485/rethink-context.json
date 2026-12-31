@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.43485v1",
+  "abstract": "Speech encoders process long sequences of audio frames, making inference costly even for relatively small models. Neighbouring frames often carry redundant information, and as representations become contextualised across layers, even initially informative frames may become redundant. We investigate learned frame compression in pretrained speech encoders. We progressively shorten the sequence by either pruning individual frame representations or merging neighbouring ones. We train these decisions jointly with the downstream task using a sparsity objective and cumulative masking to exclude removed frames from subsequent layers. We evaluate multilingual speech recognition with Whisper-small and Qwen3-ASR and speech translation with Whisper-small. Both policies improve task performance and reduce latency relative to encoder depth reduction. Learned merging also consistently outperforms similarity-based merging on both tasks. Pruning achieves lower latency, while merging learns to compress earlier and generally preserves performance better at comparable sparsity. We also analyse which frames the models retain. Silence is compressed early. Surprisingly, consonant frames are removed more frequently than vowel frames, despite vowels typically exhibiting slower acoustic changes. This suggests that learned compression decisions reflect more than local acoustic redundancy.",
+  "abstractSha256": "baf72d688905466e8a28eb69aa61b4bbc945fb4f0a1b4cd20e8259f5330d05ac",
+  "arxivId": "2612.43485",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.43485v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "动态计算与早退",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.dynamic-computation",
+          "label": "动态计算与早退"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-translation",
+          "label": "语音翻译"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.multilingual",
+          "label": "多语言"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "动态计算与早退",
+      "primaryMethodId": "method.dynamic-computation",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Hosein Mohebbi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Grzegorz Chrupała"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Willem Zuidema"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Ivan Titov"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在高稀疏度下以任务损失学习逐层剪枝或分组加权合并，可在保持或改善识别与翻译质量的同时降低编码器延迟，但剪枝与合并在质量和速度上各有代价。",
+  "originalTitle": "Learning Progressive Frame Compression in Speech Encoders",
+  "pdfUrl": "https://arxiv.org/pdf/2612.43485v1.pdf",
+  "readerTitle": "学习式逐层帧压缩：语音编码器中的剪枝、合并与延迟权衡",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

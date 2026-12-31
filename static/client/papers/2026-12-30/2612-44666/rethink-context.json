@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.44666v1",
+  "abstract": "In few-shot learning, including N-way K-shot classification, there is limited research regarding acoustic event classification under realistic background noise conditions. In this paper, we propose two shot augmentation techniques towards noise-robust few-shot classification, along with a framework and a useful measure to quantify the performance of classification systems on N-way K-shot classification tasks under various noisy conditions. First, we apply multi-condition training to the support set by mixing shots with noise at signal-to-noise ratios (SNRs) drawn from a sampling distribution, of which we systematically compare 12. Second, we present a shot repetition strategy to further increase noise variance in the support set, without needing more clean shots. We extensively evaluate SNR sampling strategies using six N-way K-shot classification systems and perform ablations, including two signal datasets, noise domain mismatch (cross-noise) experiments, and shot repetition ablations on the strongest system. We find that one sampling strategy is consistently at or near the best for all six systems and both signal datasets within our evaluated SNR range. Further, we demonstrate that using shot repetition in addition to SNR sampling can yield better performance while simultaneously requiring even fewer unique shots than just using SNR sampling.",
+  "abstractSha256": "cb8999bbd572326020eb293f1f5f9e5236cb05581616afc9da04d38c3ad96276",
+  "arxivId": "2612.44666",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.44666v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "数据增强",
+    "primaryTask": "音频分类",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "method",
+          "id": "method.augmentation",
+          "label": "数据增强"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.few-shot",
+          "label": "少样本"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.environmental",
+          "label": "环境声"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据增强",
+      "primaryMethodId": "method.augmentation",
+      "primaryTask": "音频分类",
+      "primaryTaskId": "task.audio-classification",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Institute for Communications Technology, Technische Universität Braunschweig Schleinitzstraße 22, 38106 Braunschweig, Germany"
+      ],
+      "name": "Julian Miguel von Aspern"
+    },
+    {
+      "affiliations": [
+        "NXP Semiconductors, Interleuvenlaan 80, 3001 Leuven, Belgium"
+      ],
+      "name": "Bruno Defraene"
+    },
+    {
+      "affiliations": [
+        "NXP Semiconductors, Interleuvenlaan 80, 3001 Leuven, Belgium"
+      ],
+      "name": "Anastasios Vafeiadis"
+    },
+    {
+      "affiliations": [
+        "Institute for Communications Technology, Technische Universität Braunschweig Schleinitzstraße 22, 38106 Braunschweig, Germany"
+      ],
+      "name": "Tim Fingscheidt"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文在两套信号数据集和三种冻结编码器上表明，对同一批支持样本先重复 R 次，再按 U(12,6) 采样 SNR 混入不同噪声，可在不增加唯一支持样本的情况下提升跨查询 SNR 的分类稳健性，但代价是编码器推断次数按 R 增加，且跨噪声域并不保证逐列最优。",
+  "originalTitle": "Noise-Robust N-way K-shot Acoustic Event Classification with Multi-Condition Support Set and Shot Repetition",
+  "pdfUrl": "https://arxiv.org/pdf/2612.44666v1.pdf",
+  "readerTitle": "噪声条件下的 N 路 K 样本声学事件分类：支持集重复与 SNR 采样",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

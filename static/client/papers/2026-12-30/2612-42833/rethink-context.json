@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.42833v1",
+  "abstract": "Encoder-free multimodal large language models (MLLMs) process perceptual and language tokens inside one LLM backbone, embedding the perception-to-language interface implicitly across Transformer layers. When a modality underperforms, task accuracy alone cannot distinguish missing encoding, failed cross-modal transfer, and post-transfer underutilization. Building on prior observations of virtual encoders, we formalize this handoff as a virtual adapter. We use linear probes to assess which perceptual cues are decodable from hidden states and causal knockouts to test whether these cues influence predictions. Our analysis suggests distinct bottlenecks in Gemma-4: a utilization bottleneck for vision and a transfer bottleneck for non-speech audio. Guided by this diagnosis, virtual adapter repair introduces trainable parameters totaling less than 0.003% of the backbone parameter count while preserving non-target outputs bit-for-bit, more than doubling average sound recognition on Gemma-4 and consistently improving zero-shot visual reasoning across backbones. Post-repair analyses are consistent with improved transfer of acoustic cues and more effective use of visual cues.",
+  "abstractSha256": "acc23fc4bdcd3389131992758355bbcdcf0d1f1c6a1bccc847f708c771fb52a0",
+  "arxivId": "2612.42833",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.42833v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "参数高效微调",
+    "primaryTask": "通用多模态问答",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.generic-multimodal-qa",
+          "label": "通用多模态问答"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "method",
+          "id": "method.peft",
+          "label": "参数高效微调"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "method",
+          "id": "method.activation-intervention",
+          "label": "激活因果干预"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "参数高效微调",
+      "primaryMethodId": "method.peft",
+      "primaryTask": "通用多模态问答",
+      "primaryTaskId": "task.generic-multimodal-qa",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "The University of Osaka"
+      ],
+      "name": "Katsuya Ogata"
+    },
+    {
+      "affiliations": [
+        "The University of Osaka"
+      ],
+      "name": "Yuta Nakashima"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用线性探针与因果敲除区分声音传输瓶颈和视觉利用瓶颈，并以只在目标模态出现时更新的发送端与接收端低秩模块，在保持非目标输出逐位相同的同时提升声音识别和视觉推理，但跨模态组合、语音保持与部署成本仍有明确边界。",
+  "originalTitle": "Diagnosing and Repairing Virtual Adapters in Encoder-Free MLLMs",
+  "pdfUrl": "https://arxiv.org/pdf/2612.42833v1.pdf",
+  "readerTitle": "无独立编码器多模态大模型中的虚拟适配器诊断与修复",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

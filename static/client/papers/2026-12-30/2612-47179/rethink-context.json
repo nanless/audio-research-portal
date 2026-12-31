@@ -1,0 +1,62 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.47179v1",
+  "abstract": "Finite-difference time-domain (FDTD) schemes are widely used to simulate room acoustics. Their time step is limited by a stability condition, which in free space follows from von Neumann analysis. For bounded domains such as rooms, stability up to the free-space limit has been proven only for a few schemes. For the face-centered cubic scheme and the commonly used interpolated schemes, the proven limit is 18% to 24% lower, although simulations at the free-space limit show no sign of instability. We prove that with one-sided boundary closures, any two-step (leapfrog) FDTD scheme with non-negative stencil coefficients that is stable in free space is also stable on a staircased domain of arbitrary shape. The result holds for rigid walls and for passive, frequency-dependent impedance walls integrated with the trapezoidal rule. The proof embeds the domain in a periodic one and uses standard eigenvalue inequalities for symmetric matrices. The free-space limit can thus be used for any geometry, without computing eigenvalues. Numerical examples illustrate stability at the free-space limit, and show that it can be lost with centered closures or with negative coefficients.",
+  "abstractSha256": "f801d3aa7d96bb79923a98ad88104f22c747daa757f4f501433268f8043cb2d2",
+  "arxivId": "2612.47179",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.47179v1",
+  "assessment": {
+    "documentType": "理论研究",
+    "primaryMethod": "形式化分析",
+    "primaryTask": "声传播场预测",
+    "rankBucket": "前25%",
+    "score": 8.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.acoustic-propagation-prediction",
+          "label": "声传播场预测"
+        },
+        {
+          "facet": "method",
+          "id": "method.formal-analysis",
+          "label": "形式化分析"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.theory",
+          "label": "理论分析"
+        },
+        {
+          "facet": "scientific_topic",
+          "id": "scientific_topic.physical-acoustics",
+          "label": "物理声学与声信号机理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "形式化分析",
+      "primaryMethodId": "method.formal-analysis",
+      "primaryTask": "声传播场预测",
+      "primaryTaskId": "task.acoustic-propagation-prediction",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Eindhoven University of Technology"
+      ],
+      "name": "Jan Wouter Smits"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以非负两步蛙跳格式和单侧边界闭合，把自由空间稳定极限推广到任意阶梯房间；代价是排除中心闭合、负系数模板和未经验证的部署细节。",
+  "originalTitle": "Stability at the free-space limit of FDTD schemes for the wave equation on arbitrary staircased domains",
+  "pdfUrl": "https://arxiv.org/pdf/2612.47179v1.pdf",
+  "readerTitle": "阶梯房间中的波场仿真：自由空间稳定极限为何仍可成立",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

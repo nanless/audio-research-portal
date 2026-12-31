@@ -1,0 +1,115 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.45749v1",
+  "abstract": "Many machine learning systems must satisfy competing objectives. A recommender balances engagement against long-term satisfaction, while a language model may need to forget selected information without losing other capabilities. A weighted sum is a common starting point, but its weights can be costly to tune, and it can miss Pareto-optimal solutions on nonconvex fronts. This tutorial connects the geometry of Pareto optimality and stationarity to the design and analysis of multi-objective optimization algorithms for modern machine learning. We explain how scalarization, multiple-gradient methods, and preference-guided approaches select different trade-offs. We then examine how to reduce the cost of computing and combining objective gradients, how to coordinate updates when clients hold different data or objectives, and how to handle multiple objectives at either or both levels of a bilevel problem. Throughout, we relate algorithmic choices to their assumptions, computational costs, and convergence guarantees. Applications in ranking and recommendation, multilingual speech processing, wireless networking, language model unlearning, and reinforcement learning illustrate how problem structure shapes the choice of method.",
+  "abstractSha256": "75fd7d18385d9f3474816173c8b0dca91fff5893e0e7ab10d0c262786a9a9004",
+  "arxivId": "2612.45749",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.45749v1",
+  "assessment": {
+    "documentType": "综述",
+    "primaryMethod": "约束数值优化",
+    "primaryTask": "通用项目推荐",
+    "rankBucket": "前50%",
+    "score": 6.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.general-recommendation",
+          "label": "通用项目推荐"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-translation",
+          "label": "语音翻译"
+        },
+        {
+          "facet": "method",
+          "id": "method.constrained-numerical-optimization",
+          "label": "约束数值优化"
+        },
+        {
+          "facet": "method",
+          "id": "method.multitask",
+          "label": "多任务学习"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "约束数值优化",
+      "primaryMethodId": "method.constrained-numerical-optimization",
+      "primaryTask": "通用项目推荐",
+      "primaryTaskId": "task.general-recommendation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Liuyuan Jiang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Zhen Qin"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Peiyao Xiao"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Zhiyao Zhang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Lisha Chen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Tianyi Chen"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Chaosheng Dong"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Kaiyi Ji"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Jia Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "这篇教程用帕累托最优、共同下降方向与可扩展梯度聚合，说明如何在共享模型上处理相互冲突的目标，并以多语言语音和推荐系统展示收益、代价与适用边界。",
+  "originalTitle": "A Tutorial on Multi-Objective Optimization for Modern Machine Learning: Foundations, Recent Advances, and Emerging Applications",
+  "pdfUrl": "https://arxiv.org/pdf/2612.45749v1.pdf",
+  "readerTitle": "多目标优化入门：从共享语音编码器的梯度冲突到任务权衡",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

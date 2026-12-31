@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.43522v1",
+  "abstract": "Pretrained generative models are increasingly used to support robot learning, but a downstream gain does not by itself identify which component of a generation pipeline provides the benefit. We study this attribution problem in a controlled human-action recognition setting. We synthesize audio for every clip of NTU RGB+D 60 with a quality-gated pipeline (Qwen3-VL prompting followed by MMAudio); an RGB+audio recognizer trained on it improves over a reproduced RGB-only baseline on X-Sub and loses accuracy significantly when its audio is removed (McNemar $p<10^{-7}$). However, a waveform-free control that directly provides the action label predicted by the vision-language model during synthesis achieves slightly higher accuracy (95.89% vs. 95.78% on X-Sub; 98.23% vs. 98.18% on X-View) with no statistically significant difference on either protocol ($p=0.43$ and $0.66$), and label smoothing without any audio performs comparably. We release the dataset and propose adaptations of this comparison for evaluating generative priors in robot learning, leaving their policy-level validation to future work.",
+  "abstractSha256": "b20f5e1504e4134113cfc57eb7fa8543a2d27c0d0956ec23d92fc9bd7c487d0f",
+  "arxivId": "2612.43522",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.43522v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "视频动作识别",
+    "rankBucket": "前50%",
+    "score": 6.4,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-action-recognition",
+          "label": "视频动作识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "视频动作识别",
+      "primaryTaskId": "task.video-action-recognition",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "HDC LABS, Republic of Korea"
+      ],
+      "name": "Dongsik Yoon"
+    },
+    {
+      "affiliations": [
+        "HDC LABS, Republic of Korea"
+      ],
+      "name": "Jongeun Kim"
+    },
+    {
+      "affiliations": [
+        "HDC LABS, Republic of Korea"
+      ],
+      "name": "Bogyung Park"
+    },
+    {
+      "affiliations": [
+        "HDC LABS, Republic of Korea"
+      ],
+      "name": "Sukyung Kim"
+    },
+    {
+      "affiliations": [
+        "HDC LABS, Republic of Korea"
+      ],
+      "name": "Suntae Hwang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文在 NTU RGB+D 60 上先以视觉语言模型和视频到音频模型合成并筛选音轨，再训练残差门控视听识别器；虽然移除或跨类打乱音频会显著掉分，但单种子配对对照未发现合成音频优于只输入生成器预测标签嵌入的准确率，标签平滑也相近，因此收益不能直接归因于声学内容，而离线生成、质量重试与额外音频支路带来的成本却未被完整量化。",
+  "originalTitle": "Does Synthesized Audio Help Action Recognition Beyond Its Predicted Label?",
+  "pdfUrl": "https://arxiv.org/pdf/2612.43522v1.pdf",
+  "readerTitle": "合成音频能否在预测标签之外帮助动作识别",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

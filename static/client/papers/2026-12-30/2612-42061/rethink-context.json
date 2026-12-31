@@ -1,0 +1,103 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.42061v1",
+  "abstract": "Continuous autoregressive models have shown strong performance in speech synthesis, yet maintaining reading accuracy and speaker consistency over long generations remains challenging. We investigate two mechanisms of error accumulation. Text delivery can progressively outpace speech, while acoustic deviations can propagate as the model repeatedly conditions on its own speech. We present LongSpeak, a continuous autoregressive model for long-form zero-shot text-to-speech. Adaptive Interleaving allows the model to request text at its own speaking pace. On-Policy Continuation Training decouples history generation from continuation supervision, allowing the model to generate a variable-length acoustic history while retaining a fixed, recorded continuation from the same speaker. Our analysis shows that, under a shared supervision target, the flow-matching objective implicitly penalizes disagreement between predictions across generated histories. In controlled replays with ten unseen speakers, on-policy training reduces this disagreement by 78.9%, even after the generated history leaves the decoder's local context. We introduce Long-VoiceClone-ZH, a benchmark comprising 750 Mandarin text-prompt pairs. Across these pairs, on-policy training reduces the number of generations reaching the per-block duration limit from 154 to one. LongSpeak and VoxCPM2 achieve comparable character error rates (7.29% and 7.57%), while LongSpeak exhibits a 79% smaller decline in speaker embedding similarity.",
+  "abstractSha256": "2cff39cc40bc043764523edbdc60b5cbbb3f42fec3f115613b40b250e4e388ee",
+  "arxivId": "2612.42061",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.42061v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自回归模型",
+    "primaryTask": "文本到语音",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "method",
+          "id": "method.autoregressive",
+          "label": "自回归模型"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.zero-shot",
+          "label": "零样本"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.long-audio",
+          "label": "长音频处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "自回归模型",
+      "primaryMethodId": "method.autoregressive",
+      "primaryTask": "文本到语音",
+      "primaryTaskId": "task.tts",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Qwen Business Unit of Alibaba"
+      ],
+      "name": "Yiqing Lu"
+    },
+    {
+      "affiliations": [
+        "Qwen Business Unit of Alibaba"
+      ],
+      "name": "Jiaxin Li"
+    },
+    {
+      "affiliations": [
+        "Qwen Business Unit of Alibaba"
+      ],
+      "name": "Chen Ye"
+    },
+    {
+      "affiliations": [
+        "Qwen Business Unit of Alibaba"
+      ],
+      "name": "Ziqi Liang"
+    },
+    {
+      "affiliations": [
+        "Qwen Business Unit of Alibaba"
+      ],
+      "name": "Tao Zhang"
+    },
+    {
+      "affiliations": [
+        "Qwen Business Unit of Alibaba"
+      ],
+      "name": "Jinyan Chen"
+    },
+    {
+      "affiliations": [
+        "Qwen Business Unit of Alibaba"
+      ],
+      "name": "Guanjun Jiang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "LongSpeak 通过自适应交织文本请求与自身生成历史上的续写训练，分别抑制供文时序失步和声学偏差沿历史累积，在普通话长文零样本克隆中改善字错误率与说话人嵌入保持，但证据基于神经相似度指标且尚未分离两项机制的独立贡献。",
+  "originalTitle": "LongSpeak: Mitigating Error Accumulation in Continuous Autoregressive Models for Long-Form TTS",
+  "pdfUrl": "https://arxiv.org/pdf/2612.42061v1.pdf",
+  "readerTitle": "LongSpeak 如何在长文语音合成中抑制时序与声学误差累积",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

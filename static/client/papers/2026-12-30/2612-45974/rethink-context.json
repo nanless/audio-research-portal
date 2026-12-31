@@ -1,0 +1,80 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.45974v1",
+  "abstract": "Target speaker extraction (TSE) typically assumes a clean target-only enrollment, which is difficult to obtain in noisy multi-speaker environments. Recent work uses Positive and Negative (PN) Enrollments that differ in whether the target speaker is present, but has focused on discriminative approaches. Generative approaches have recently shown strong performance in conventional TSE, yet remain unexplored in this setting. We propose the first flow-based TSE framework for PN Enrollments that performs one-step inference using an estimated mixing ratio (MR). We introduce MR-Jitter for robustness to MR estimation errors, Dual Data-Space Optimization (DualDSO) for endpoint and trajectory supervision, and Distribution-Skewed Speaker Sampling (DSSS) to increase repeated speaker exposure while preserving speaker diversity. Across four mixture/enrollment conditions, our framework improves SI-SNRi by 2.32 to 2.41 dB over the P/N baseline, with consistent gains in STOI and DNSMOS.",
+  "abstractSha256": "e183204203c66e0ce6617eea9cefff79fe9c63a638b4ad7408a134f861795a28",
+  "arxivId": "2612.45974",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.45974v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "流匹配",
+    "primaryTask": "目标说话人提取",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.target-speaker",
+          "label": "目标说话人提取"
+        },
+        {
+          "facet": "method",
+          "id": "method.flow-matching",
+          "label": "流匹配"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.single-channel",
+          "label": "单通道"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "流匹配",
+      "primaryMethodId": "method.flow-matching",
+      "primaryTask": "目标说话人提取",
+      "primaryTaskId": "task.target-speaker",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of AI, University of Seoul, Seoul, South Korea"
+      ],
+      "name": "GaRam Lee"
+    },
+    {
+      "affiliations": [
+        "Department of AI, University of Seoul, Seoul, South Korea"
+      ],
+      "name": "Jiseong Woo"
+    },
+    {
+      "affiliations": [
+        "Department of AI, University of Seoul, Seoul, South Korea"
+      ],
+      "name": "Jaehyun Ahn"
+    },
+    {
+      "affiliations": [
+        "Department of AI, University of Seoul, Seoul, South Korea"
+      ],
+      "name": "Heeseung Kim"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在只能取得含目标和不含目标的两段嘈杂多说话人注册录音时，单步流匹配通过混合比抖动、双数据空间优化和偏斜说话人采样，在四类条件下把 SI-SNRi 较 Xu 等人基线提高 2.32–2.41 dB，但在两类两说话人混合条件下 SNRi 低 0.65 dB，且没有人工听测、实时延迟或作者开源证据。",
+  "originalTitle": "Flow-Based Target Speaker Extraction with Positive and Negative Enrollments",
+  "pdfUrl": "https://arxiv.org/pdf/2612.45974v1.pdf",
+  "readerTitle": "正负注册条件下的单步流匹配目标说话人提取",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

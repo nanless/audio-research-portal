@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.46762v1",
+  "abstract": "Deploying 7B-9B omnimodal LLMs on single-GPU workstations and edge servers (24-32 GB VRAM) remains costly on 30-180 s clips: 32-frame Qwen2.5-Omni-7B produces ~11,520 visual tokens plus audio, reserving 30.05 GiB VRAM and spending 59.9% of wall time on host decoding and preparation. In-LLM token pruners still decode and encode all 32 frames ($1.05\\times$-$1.08\\times$ speedup), while per-query semantic selectors add multi-second scoring overhead ($0.62\\times$) and block cross-query reuse.   We present FasterOmni, a training-free, codec-aware system removing upstream decoding, encoding, and pipeline bottlenecks in the compressed GOP domain. A dual-threshold I-frame supply gate ($N_{\\min}{=}4, N_{\\text{floor}}{=}24$) inspects keyframe counts before decoding, falling back to P/B-frame sampling on keyframe-scarce clips and enforcing a retention floor on sparse web videos. Query-agnostic uniform I-frame sampling achieves provably minimax-optimal temporal coverage, and gated seek-first decoding with KL-calibrated visual token withdrawal (layer-19 VTW19 on Qwen) integrates with input reuse, asynchronous CPU prefetch (PrefetchRingBuffer), and cross-query feature caching (EncoderCache).   Across 1,322 questions on 766 Video-MME, NExT-QA, and MVBench videos, FasterOmni-Full delivers $3.32\\times$ end-to-end speedup over 32-frame Qwen ($5.64\\times$ on follow-ups at 1.01 s/query; per-query FasterOmni-Core $1.52\\times$; $3.61\\times$ vs. OmniZip's $1.08\\times$ on 1,190 audio queries) and cuts peak reserved memory by 18.2% (30.05 to 24.58 GiB), retaining 76.85% vs. 78.21% accuracy ($p{=}0.063$) with exact Core-Full parity. Zero-shot gate transfer to MiniCPM-o 4.5 (9B) with calibrated VTW22 yields $2.16\\times$ speedup ($2.70\\times$ on Video-MME, $2.95\\times$ on follow-ups) at 77.00% vs. 77.76% accuracy ($p{=}0.295$). Code: https://github.com/holEeast979/FasterOmni",
+  "abstractSha256": "6cb279a00b58f7c76e85215026ce38ca0ce5e4e5bf9528433c4074fcdc9cd071",
+  "arxivId": "2612.46762",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.46762v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "信号处理",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前25%",
+    "score": 7.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.offline-inference",
+          "label": "离线推理"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.open-source-tool",
+          "label": "开源工具"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "信号处理",
+      "primaryMethodId": "method.signal-processing",
+      "primaryTask": "音视频问答",
+      "primaryTaskId": "task.av-question-answering",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "College of Information Science and Technology, Jinan University, Guangzhou, China"
+      ],
+      "name": "Haodong Zhang"
+    },
+    {
+      "affiliations": [
+        "College of Information Science and Technology, Jinan University, Guangzhou, China"
+      ],
+      "name": "Rui Xu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在单卡 24–32 GB 显存约束下，FasterOmni 把选帧前移到解码前的关键帧包表，并以跨查询缓存、异步预取和深层视觉词元撤回换取全集合 3.32×（追问最高 5.64×）的整链路加速，同时承担稀疏码流上的精度与部署边界。",
+  "originalTitle": "FasterOmni: Training-Free Codec-Aware and Pipeline-Accelerated Inference for Omnimodal Video Reasoning",
+  "pdfUrl": "https://arxiv.org/pdf/2612.46762v1.pdf",
+  "readerTitle": "压缩码流上的全模态视频推理加速：从 I 帧门控到视觉词元撤回",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

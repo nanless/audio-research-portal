@@ -1,0 +1,109 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.46179v1",
+  "abstract": "We study how to track individual speakers and recurring non-speech sounds in a conversation without speaker enrollment or a predefined event vocabulary. Within each window, we group speech intervals by speaker and non-speech intervals by sound category. We introduce UniDiar, which predicts both sets of anonymous tracks from single-channel audio. Speaker and event queries interact in a shared decoder. Each group has its own output heads and uses permutation-invariant matching. Across three meeting corpora, UniDiar achieves a macro-average speaker diarization error rate (DER) of 13.30%, compared with 13.06% for our clean speaker-only baseline. The same model achieves 38.31% audio DER on DESED. In a separate study on synthetic mixtures, UniDiar achieves 16.34% speaker DER and 28.68% non-speech event DER. Compared with a system that learns query roles, UniDiar reduces event DER by 1.94 percentage points at a cost of 0.10 points in speaker DER.",
+  "abstractSha256": "6b79d4b6460fa0b6159a5606d0947952a3e497790f504f1c4cff5d08f4808eff",
+  "arxivId": "2612.46179",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.46179v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多任务学习",
+    "primaryTask": "说话人分离标注",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.diarization",
+          "label": "说话人分离标注"
+        },
+        {
+          "facet": "method",
+          "id": "method.multitask",
+          "label": "多任务学习"
+        },
+        {
+          "facet": "task",
+          "id": "task.event-detection",
+          "label": "音频事件检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.single-channel",
+          "label": "单通道"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多任务学习",
+      "primaryMethodId": "method.multitask",
+      "primaryTask": "说话人分离标注",
+      "primaryTaskId": "task.diarization",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "University of Science and Technology of China, Hefei, China"
+      ],
+      "name": "Zihao Quan"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China, Hefei, China"
+      ],
+      "name": "Hang Chen"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China, Hefei, China"
+      ],
+      "name": "Jun Du"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China, Hefei, China"
+      ],
+      "name": "Qing Wang"
+    },
+    {
+      "affiliations": [
+        "University of Palermo, Palermo, Italy"
+      ],
+      "name": "Sabato Marco Siniscalchi"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China, Hefei, China"
+      ],
+      "name": "Ya Jiang"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China, Hefei, China"
+      ],
+      "name": "Boyuan Dong"
+    },
+    {
+      "affiliations": [
+        "University of Science and Technology of China, Hefei, China"
+      ],
+      "name": "Shuaipeng Zhang"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "UniDiar 以共享声学编码器、两类可互相注意的查询和类型内匹配，同时预测说话人轨道与段内匿名非语音事件轨道，在真实会议和合成混合中得到可量化的联合收益，但事件身份仍限于窗口且不同语料的说话人误差有增有减。",
+  "originalTitle": "UniDiar: Joint Diarization of Speakers and Anonymous Sound Events",
+  "pdfUrl": "https://arxiv.org/pdf/2612.46179v1.pdf",
+  "readerTitle": "UniDiar：在共同时间线上联合分离说话人与匿名声音事件",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,97 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.46332v1",
+  "abstract": "End-to-end spoken language models have demonstrated significant advances in speech understanding and generation. However, Gulf Arabic dialects remain underrepresented in existing research. We introduce NAJD (Najdi Audio for Joint Dialogue), a parameter-efficient end-to-end speech-to-speech assistant for Gulf Arabic, with a particular focus on Najdi, the dialect of central Saudi Arabia. It extends a released two-billion- parameter audio language model to listen to a question, answer it in Najdi text and speak the answer, while its language model stays frozen. Listening and answering train only 24.1M parameters, about 1.4% of the size of the language model. The voice is trained separately and switched on only after the answer is written, so it leaves the text unchanged. A frozen Arabic self-supervised encoder with a small adapter, together with a low-rank adapter on the frozen language model and more training speech, lowers the character error rate (CER) on held-out Najdi speech from 64.0% to 7.7%, the second-lowest of the six systems tested. After training on synthetic conversations, the share of replies that only repeat the question falls from 85% to at most 2%. The talker reads held-out texts with a CER of 3.5% by our listening model and 4.1% by Whisper large-v3. We also show why standard preference optimisation fails on a small talker, and present a guarded version whose CER is about 5 points lower than that of the standard version. On 500 spoken Najdi questions, the system answers 26.6% correctly, against 1.2% for the released model, and two native speakers rate the clarity of 30 spoken answers 3.7 out of 5.",
+  "abstractSha256": "338e2519d0ac2ddcbacf3c50acf2d8d376fe159e8894337a6987128d998e7c13",
+  "arxivId": "2612.46332",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.46332v1",
+  "assessment": {
+    "documentType": "系统技术报告",
+    "primaryMethod": "LoRA",
+    "primaryTask": "语音对话系统",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-dialogue",
+          "label": "语音对话系统"
+        },
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.tts",
+          "label": "文本到语音"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.low-resource",
+          "label": "低资源"
+        },
+        {
+          "facet": "method",
+          "id": "method.lora",
+          "label": "LoRA"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "LoRA",
+      "primaryMethodId": "method.lora",
+      "primaryTask": "语音对话系统",
+      "primaryTaskId": "task.speech-dialogue",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Naseej Innovation Lab, Naseej Technical Company, Riyadh, Saudi Arabia"
+      ],
+      "name": "Jumana Alsubhi"
+    },
+    {
+      "affiliations": [
+        "Naseej Innovation Lab, Naseej Technical Company, Riyadh, Saudi Arabia"
+      ],
+      "name": "Ahmed Alhusayni"
+    },
+    {
+      "affiliations": [
+        "Naseej Innovation Lab, Naseej Technical Company, Riyadh, Saudi Arabia"
+      ],
+      "name": "Abdulrahman Gharawi"
+    },
+    {
+      "affiliations": [
+        "Naseej Innovation Lab, Naseej Technical Company, Riyadh, Saudi Arabia"
+      ],
+      "name": "Israa Hamdine"
+    },
+    {
+      "affiliations": [
+        "Naseej Innovation Lab, Naseej Technical Company, Riyadh, Saudi Arabia"
+      ],
+      "name": "Ibrahim Aldailami"
+    },
+    {
+      "affiliations": [
+        "Naseej Innovation Lab, Naseej Technical Company, Riyadh, Saudi Arabia"
+      ],
+      "name": "Ahmad Shabana"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以冻结语言骨干承载聆听、应答与发声三个小部件，把纳吉迪听写 CER 从 64.0% 降到 7.7%，并使系统口说回答正确率达到 26.6%，但收益受合成对话、单一合成音色和分阶段非全双工执行约束。",
+  "originalTitle": "NAJD: A Parameter-Efficient End-to-End Speech-to-Speech Assistant for Gulf Arabic with a Focus on Najdi",
+  "pdfUrl": "https://arxiv.org/pdf/2612.46332v1.pdf",
+  "readerTitle": "NAJD：冻结骨干上的高效纳吉迪语音助手",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

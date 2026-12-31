@@ -1,0 +1,106 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.46222v1",
+  "abstract": "Diffusion models have achieved impressive results in video and multimodal generation, but their iterative denoising process incurs substantial computational costs. Existing caching-based acceleration methods typically reuse intermediate features across adjacent timesteps based primarily on magnitude similarity, while overlooking the fact that residuals with similar magnitudes may exhibit substantially different directions. This can lead to trajectory drift and noticeable degradation in visual quality. Therefore, we propose DCA$^{2}$ ($\\underline{D}$irection-$\\underline{C}$orrected $\\underline{A}$daptive $\\underline{Ca}$che Reuse), a training-free caching framework that performs fine-grained, direction-corrected feature reuse. DCA$^2$ dynamically determines whether a feature can be reused according to its temporal variation and an adaptive threshold. For feature reuse, we separate expensive feature computation from lightweight conditional modulation. General feature gating recomputes conditional modulation using current conditions, while full-cache error calibration corrects the feature content through ridge regression for subsequent reuse. Unlike directly reusing cached hidden states, our method preserves the computational benefits of caching while reducing the accumulated error caused by directional mismatch. We evaluate DCA$^2$ on text-to-video, text-to-image, and image editing tasks using multiple diffusion models, including Wan2.1, MiniMax-H3 and FLUX.1-dev. Across different experimental setups, DCA$^2$ consistently reduces inference latency while maintaining competitive generation quality.",
+  "abstractSha256": "214d808659033edeb78f6912cc7bab9f85ff25406fb6f8a4113bb6af0c529514",
+  "arxivId": "2612.46222",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.46222v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "动态计算与早退",
+    "primaryTask": "视频生成",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.video-generation",
+          "label": "视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.dynamic-computation",
+          "label": "动态计算与早退"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "动态计算与早退",
+      "primaryMethodId": "method.dynamic-computation",
+      "primaryTask": "视频生成",
+      "primaryTaskId": "task.video-generation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Soochow University",
+        "Meta-Stone (Pinghu) Co., Ltd."
+      ],
+      "name": "Morunliu Yang"
+    },
+    {
+      "affiliations": [
+        "Soochow University",
+        "Meta-Stone (Pinghu) Co., Ltd."
+      ],
+      "name": "Xiaoyang Weng"
+    },
+    {
+      "affiliations": [
+        "Soochow University"
+      ],
+      "name": "Yanyan Lu"
+    },
+    {
+      "affiliations": [
+        "Shiwen Zhiyu (Hangzhou) Network Technology Co., Ltd."
+      ],
+      "name": "Xuan Sun"
+    },
+    {
+      "affiliations": [
+        "Shiwen Zhiyu (Hangzhou) Network Technology Co., Ltd."
+      ],
+      "name": "Jin Tao"
+    },
+    {
+      "affiliations": [
+        "Soochow University"
+      ],
+      "name": "Kaien Peng"
+    },
+    {
+      "affiliations": [
+        "Soochow University",
+        "Meta-Stone (Pinghu) Co., Ltd."
+      ],
+      "name": "Juntao Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "DCA2 以首块探测触发刷新、当前条件门控和岭回归缓存校准，在冻结扩散模型上以较小在线开销提升去噪效率；MiniMax-H3 的同步音频余弦相似度在慢设置下为 0.9691，快设置会下降，且证据不含人工听测。",
+  "originalTitle": "DCA$^{2}$: $\\underline{D}$irection-$\\underline{C}$orrected $\\underline{A}$daptive $\\underline{Ca}$che Reuse for Efficient Multimodal Diffusion Inference",
+  "pdfUrl": "https://arxiv.org/pdf/2612.46222v1.pdf",
+  "readerTitle": "DCA2：方向校正的自适应缓存复用与多模态扩散加速",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

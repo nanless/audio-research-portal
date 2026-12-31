@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.44450v1",
+  "abstract": "The increasing demand for immersive VR environments has heightened the need for 360-degree video in which every sound comes from where, and when, its source is seen. However, 360-degree video generators produce no audio or only non-spatial audio, video-to-ambisonics methods require an existing video and paired training data, and training-free cascades rely on external segmenters and video-to-audio models that estimate the location and timing of each sound apart from the generation. We propose OmniEnv360, a training-free method that generates a looping 360-degree video together with object-level first-order ambisonics (FOA) from text with a single pretrained joint audio-video diffusion model (LTX-2.3). Our key observation is that, for generated content, the generator itself knows where and when each object sounds. We read the video-to-text attention of the model and aggregate it on the sphere, obtaining masks of the sounding objects without a detector. We then introduce in-generation object audio branches, in which the audio of each object attends through video-to-audio attention only to its own video tokens, so that every track follows the timing of its object while the video stays bit-identical; each track is encoded into FOA toward the direction where its object is seen. We also extend the latent shift of Mobius to both stages and to audio with a common physical time, and make every other module whose receptive field crosses the loop boundary periodic, so that the video and the FOA loop with the same 5-second period. Experiments show that our masks locate sounding objects with 42% lower error than a segmenter, and that our FOA lowers the direction error of OmniAudio by 41% and its audio-video desynchronization by 35%, and the desynchronization of a segmenter-based cascade by 21%, offering a training-free solution for immersive audio-visual scene creation.",
+  "abstractSha256": "03957481c4687d5b82cb3c16cb613b9c844e2846e1bb808605d19622fd3e337e",
+  "arxivId": "2612.44450",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.44450v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "注意力机制",
+    "primaryTask": "空间音频生成",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.spatial-audio-generation",
+          "label": "空间音频生成"
+        },
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.spatial-audio",
+          "label": "空间音频信号"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "注意力机制",
+      "primaryMethodId": "method.attention",
+      "primaryTask": "空间音频生成",
+      "primaryTaskId": "task.spatial-audio-generation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Chung-Ang University, Anseong, Republic of Korea"
+      ],
+      "name": "Minjae Kim"
+    },
+    {
+      "affiliations": [
+        "Chung-Ang University, Anseong, Republic of Korea"
+      ],
+      "name": "Sanghyun Seo"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "OmniEnv360 在冻结 LTX-2.3 权重的条件下，用生成器自身的视频到文本注意力取得发声对象球面掩码，以受限 V2A 的对象音频分支生成声轨并回放 A2V 保持视频逐位不变，再把两阶段去噪与解码周期化；在可见撞击场景中，其对象级方向误差较 OmniAudio 约低 41%，失步较 OmniAudio 与级联分别约低 35% 与 21%，但方向误差仍为 38.0°，每个对象每步增加一次去噪调用，且只验证了静态镜头与 5 s 周期。",
+  "originalTitle": "Hearing Where It Is Seen: Training-free Joint Generation of 360-degree Video and Object-level Spatial Audio for Virtual Reality",
+  "pdfUrl": "https://arxiv.org/pdf/2612.44450v1.pdf",
+  "readerTitle": "让声音来自被看见的位置：OmniEnv360 的全景视频与对象级空间音频",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

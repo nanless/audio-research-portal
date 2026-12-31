@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.46818v1",
+  "abstract": "Recognition of dysarthric speech remains challenging, partly because substantial variation in articulation, phonation, speaking rate, and rhythm makes it difficult for ASR systems to generalise from speakers seen during training to unseen speakers at test time. Unlike short utterances, long-form recordings naturally provide repeated examples from the same speaker, creating an opportunity for speaker-specific adaptation from the current recording at test time. However, dysarthric speech data is scarce, and naturally long-form data is not available for this domain. The Speech Accessibility Project dataset provides many short utterances from each speaker, so concatenating utterances from the same speaker provides a practical way to create long-form dysarthric speech recordings. This allows the benefit of long-form data to be studied by applying and comparing two recently proposed long-form ASR adaptation methods, on dysarthric speech: in-context adaptation (ICA) and test-time self-training (TTST). ICA uses very long input sequences, allowing the ASR model to adapt implicitly based on the context, whereas TTST updates the model on its own predictions on the test recording. These methods are unsupervised at test time and rely only on audio from the current recording. While both approaches improve recognition in all evaluated settings, the results show that TTST works best zero-shot, before dysarthric-speech fine-tuning, reducing WER by up to 18.8% relative, while ICA works best after fine-tuning, with average relative WER reductions of up to 18%. Analysis shows that gains vary across disorders, with relative WER reductions from adaptation exceeding 25% for ALS speakers after fine-tuning. These findings demonstrate the utility of long-form data for adaptation to dysarthric ASR.",
+  "abstractSha256": "cca88dbbce3613dc13e2c51e87c228527fb602965dfb029d81224a3fd1701c26",
+  "arxivId": "2612.46818",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.46818v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "测试时自适应",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.test-time-adaptation",
+          "label": "测试时自适应"
+        },
+        {
+          "facet": "method",
+          "id": "method.conformer",
+          "label": "Conformer"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.long-context",
+          "label": "长上下文"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.comparison",
+          "label": "模型比较"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "测试时自适应",
+      "primaryMethodId": "method.test-time-adaptation",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science, University of Sheffield, United Kingdom"
+      ],
+      "name": "Robert Flynn"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, University of Sheffield, United Kingdom"
+      ],
+      "name": "Wing-Zin Leung"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, University of Sheffield, United Kingdom"
+      ],
+      "name": "Heidi Christensen"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, University of Sheffield, United Kingdom"
+      ],
+      "name": "Anton Ragni"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在说话人差异大且长录音稀缺的构音障碍语音识别中，把同说话人短句拼成长录音后，零样本阶段测试时自训练可取得约 18.8% 的相对词错误率降低，SAP 微调后则是长上下文内适应收益更明显，但两者分别受微调后稳定性、上下文边际与拼接缺乏自然长程语言关联的限制。",
+  "originalTitle": "Long-Context Adaptation and Test-Time Self-Training for ASR on Dysarthric Speech",
+  "pdfUrl": "https://arxiv.org/pdf/2612.46818v1.pdf",
+  "readerTitle": "构音障碍语音识别中的长上下文适应与测试时自训练",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

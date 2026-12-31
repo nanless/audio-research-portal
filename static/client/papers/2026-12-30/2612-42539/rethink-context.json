@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.42539v1",
+  "abstract": "We present LTX2.5-SVS, to our knowledge the first model that jointly generates singing voice and video, and does so as a streaming generator. Our system is built from a bidirectional 22B audio-video diffusion foundation through a three-stage pipeline: (1) singing-voice synthesis (SVS) capability training on the bidirectional foundation, injecting lyric, melody, and singer-timbre conditioning; (2) block-causal adaptation, which converts the bidirectional model into a dual-stream, block-causal generator trained by teacher forcing with closed-loop error recycling; and (3) distribution-matching distillation (DMD) with self-forcing that compresses the block-causal generator to few denoising steps per block while preserving singing-driven lip sync. Trained on short (~5 s) clips, the block-causal generator produces minute- level audio-video, several times its training horizon, in a single autoregressive rollout. We evaluate the generated singing voice and video separately.",
+  "abstractSha256": "092960aa62b0214766ad5b4e4d0aa405324408c342a77985e45022169523bdae",
+  "arxivId": "2612.42539",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.42539v1",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "一致性模型与少步蒸馏",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.singing",
+          "label": "歌唱生成"
+        },
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.consistency-distillation",
+          "label": "一致性模型与少步蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.autoregressive",
+          "label": "自回归模型"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.streaming",
+          "label": "流式处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "一致性模型与少步蒸馏",
+      "primaryMethodId": "method.consistency-distillation",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Li Auto Inc."
+      ],
+      "name": "Gaobin Yang"
+    },
+    {
+      "affiliations": [
+        "Li Auto Inc."
+      ],
+      "name": "YingJie Sun"
+    },
+    {
+      "affiliations": [
+        "Li Auto Inc."
+      ],
+      "name": "Zhihao Lai"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "它用三阶段改造把 22B 双向音视频模型变成每块 4 步的流式歌唱视频生成器，在歌声指标接近专用系统、首块延迟显著缩短的同时，仍付出文本对齐、部分画面一致性与长时稳定性的代价。",
+  "originalTitle": "LTX2.5-SVS: Toward Streaming Joint Singing and Video Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.42539v1.pdf",
+  "readerTitle": "LTX2.5-SVS：从双向音视频基座到流式歌唱视频联合生成",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

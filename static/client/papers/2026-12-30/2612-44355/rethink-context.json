@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.44355v1",
+  "abstract": "In systems that record meetings, people who did not attend read a transcript produced by automatic speech recognition (ASR) and act on it. For these readers, errors are not equally serious: a missing filler rarely does harm, while a flipped negation tells them the opposite of what was said. Error rates, the most widely used measure, nevertheless count every error equally. We examine whether automatic ways of measuring the severity of errors agree with the judgment of Japanese readers. We prepared 112 transcripts of business utterances, each with a single error, and asked people to assign each error to one of three tiers and to rate it from 0 to 10. The tiers assigned by large language models (LLMs) match the human majority for 79% of the 80 items tested, and for almost all items in the highest tier. Human scores rise with the tier, but inside the highest tier negation is rated above dates, proper nouns and conditions. Character error rate (CER) and BERTScore do not follow the human scores, and sentence-embedding distance follows them only weakly, although reversals of meaning share a direction in embedding space. LLM scores correlate with the human scores at 0.92 and reproduce the human ordering well. Their level differs from that of humans, but about twenty human-rated items were enough to correct it in our data.",
+  "abstractSha256": "3c51d8acc8a18b1c76dbb5b78b2a78f505216e283560d0a923d440cf259b31cd",
+  "arxivId": "2612.44355",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.44355v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "主观评测",
+    "primaryTask": "语音识别",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.asr",
+          "label": "语音识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.subjective-evaluation",
+          "label": "主观评测"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.dataset",
+          "label": "数据集"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "主观评测",
+      "primaryMethodId": "method.subjective-evaluation",
+      "primaryTask": "语音识别",
+      "primaryTaskId": "task.asr",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Knowledge Work Inc."
+      ],
+      "name": "Taishi Yamaoka"
+    },
+    {
+      "affiliations": [
+        "Knowledge Work Inc."
+      ],
+      "name": "Jihun Choi"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文以 112 条各含 1 个受控错误的日语商务转写，对照三层级、0–10 分、LLM 与 CER、BERTScore、句向量等自动指标及人工判断，发现层级粗分约八成一致且 LLM 排序接近上限，但最高层内仍有类型差、绝对水平需少量人工评分校准，结论受单错误、单一领域和展示正确答案等条件限制。",
+  "originalTitle": "Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations",
+  "pdfUrl": "https://arxiv.org/pdf/2612.44355v1.pdf",
+  "readerTitle": "日语商务转写错误的严重度层级与 0–10 分：人评、LLM 与自动文本指标对照",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

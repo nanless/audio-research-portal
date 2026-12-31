@@ -1,0 +1,85 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.45054v1",
+  "abstract": "For a bank of singing voice converters, choosing among checkpoints saved by epoch 200 improved predicted singing quality more than extending training to epoch 500 and keeping the final model. We evaluated 22 checkpoints for each of 138 singers, selecting on development recordings and testing on performances by other singers. Among the original 96 singers, the mean SingMOS-Pro gain over epoch 200 was 0.007 points for the final model, 0.057 for selection among the first ten checkpoints and 0.081 for selection among all 22. Full search also improved SingMOS-Pro for 36 of 42 additional singers. In the original group, requiring the selected checkpoint to preserve the epoch-200 similarity to the target on development recordings reduced mean gains in SingMOS-Pro and predicted PESQ. Yet the number of singers who improved on both quality measures and target similarity rose from 38 to 49. With a fixed budget of trial conversions, screening checkpoints and retesting the finalists improved mean SingMOS-Pro over uniform testing. We also tested whether a checkpoint selected for one singer could serve as a starting point for another. After adaptation on 30 seconds of target vocals, mean SingMOS-Pro was higher with the selected checkpoints than with the same donors' epoch-200 models. At 40 updates in a separate 16-singer experiment, both quality predictors favored 30 over 900 seconds of audio on average under all four starting policies.",
+  "abstractSha256": "15eb8e9ff0ee46b6a7c4a294edbb59f1ca9d9464aed4786e1130303e3d853eb3",
+  "arxivId": "2612.45054",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.45054v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "评测协议",
+    "primaryTask": "语音转换",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.voice-conversion",
+          "label": "语音转换"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        },
+        {
+          "facet": "method",
+          "id": "method.evaluation-protocol",
+          "label": "评测协议"
+        },
+        {
+          "facet": "method",
+          "id": "method.statistical-analysis",
+          "label": "统计分析"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "评测协议",
+      "primaryMethodId": "method.evaluation-protocol",
+      "primaryTask": "语音转换",
+      "primaryTaskId": "task.voice-conversion",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Shinan Liu"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Fangqing Wan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yuming Zhang"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Qing Ling"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在 RVC v2 歌唱音色转换模型库中，用目标歌手自己的开发集试转来挑选 22 个检查点，比统一保留 E500 更能在未见源歌手的演唱上提高神经预测歌唱质量；代价是每歌手可达 440 次试转、相似度与质量存在取舍，而适配时把目标音频从 30 秒增至 900 秒在固定 40 次更新下反而降低两项质量预测，音色余弦变化取决于起始供体。",
+  "originalTitle": "Checkpoint Selection and Adaptation Dynamics in Singing Voice Conversion Banks",
+  "pdfUrl": "https://arxiv.org/pdf/2612.45054v1.pdf",
+  "readerTitle": "歌唱音色转换模型库中的检查点选择与适配动态",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

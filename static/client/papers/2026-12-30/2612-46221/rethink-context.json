@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.46221v1",
+  "abstract": "Speaker diarization and recognition (SDR) aims to jointly determine 'who spoke when and what was said,' figuring prominently in conversational speech. Recent advances in large language models (LLMs) have catalyzed the development of unified speech-language models (SLMs), recasting SDR into next-word prediction. Despite impressive progress, the performance of SLM-based SDR models remains capped in overlapping regions, resulting in degraded transcription quality and diarization accuracy. To this end, we propose RAPTORS (Robust Acoustic Prompting for Temporal Overlap-aware Recognition with SLMs), a novel SLM-based SDR system augmenting the backbone LLM with overlap acoustic cues. To seamlessly integrate with any off-the-shelf overlapping speech detector, we introduce an overlap event vector for adapting speech representations in overlapped regions. Furthermore, a perturbation training strategy is devised to bolster model robustness against potential detection errors. Experiments on AMI-SDM and AliMeeting across performance levels of overlapping speech detectors demonstrate the superiority of RAPTORS over several cutting-edge baselines.",
+  "abstractSha256": "3790061b5503eee63c81d153400b6f6563195ac36db27c33dfc6eca6014cbff0",
+  "arxivId": "2612.46221",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.46221v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "提示学习",
+    "primaryTask": "多说话人语音识别",
+    "rankBucket": "前50%",
+    "score": 6.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.multi-talker-asr",
+          "label": "多说话人语音识别"
+        },
+        {
+          "facet": "task",
+          "id": "task.diarization",
+          "label": "说话人分离标注"
+        },
+        {
+          "facet": "method",
+          "id": "method.prompt-learning",
+          "label": "提示学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.augmentation",
+          "label": "数据增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.peft",
+          "label": "参数高效微调"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "提示学习",
+      "primaryMethodId": "method.prompt-learning",
+      "primaryTask": "多说话人语音识别",
+      "primaryTaskId": "task.multi-talker-asr",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "National Taiwan Normal University, Taiwan"
+      ],
+      "name": "Jhih-Rong Guo"
+    },
+    {
+      "affiliations": [
+        "National Taiwan Normal University, Taiwan"
+      ],
+      "name": "Bi-Cheng Yan"
+    },
+    {
+      "affiliations": [
+        "National Taiwan Normal University, Taiwan"
+      ],
+      "name": "Tien-Hong Lo"
+    },
+    {
+      "affiliations": [
+        "National Chi Nan University, Taiwan"
+      ],
+      "name": "Jeih-weih Hung"
+    },
+    {
+      "affiliations": [
+        "National Taiwan Normal University, Taiwan"
+      ],
+      "name": "Berlin Chen"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "RAPTORS 在 Qwen2.5-Omni-7B 的低秩适配微调之上，用二元重叠掩码把可训练事件向量加到对应音频词元，并通过掩码扰动容忍检测误差；DiariZen 线索使 AMI-SDM 与 AliMeeting 的说话人分离错误率（DER）从有监督微调（SFT）的 18.20% 与 16.90% 降到 16.22% 与 14.91%，收益集中在重叠区漏检减少，但检测器质量、说话人数目准确率代价与并非处处最优的说话人归属差值限制了结论范围。",
+  "originalTitle": "RAPTORS: Overlap-aware Speech-augmented Language Modeling for Speaker Diarization and Recognition via Overlap Event Vector",
+  "pdfUrl": "https://arxiv.org/pdf/2612.46221v1.pdf",
+  "readerTitle": "RAPTORS：用重叠事件向量改善说话人分离与识别",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

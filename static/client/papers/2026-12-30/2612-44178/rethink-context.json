@@ -1,0 +1,82 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.44178v1",
+  "abstract": "Reverberation is a major factor that degrades speech quality, intelligibility, and downstream automatic speech recognition (ASR) performance in indoor speech communication and indoor human-machine interaction systems. For speech dereverberation, this paper proposes VING, a variational Bayesian inference (VBI) approach with multi-aspect neural guidance. Specifically, a probabilistic signal model is formulated under the convolutive transfer function (CTF) approximation, and the clean speech signal is estimated in a maximum a posteriori (MAP) manner. Unlike existing methods, such as VINP, that mainly use a neural speech prior to guide VBI, VING employs a multi-task network to provide both the neural speech prior and a neural initialization for VBI. Such initialization brings the inference process closer to the target speech from the start, reducing the difficulty of solving the probabilistic signal model, improving performance, and accelerating convergence. Particularly, a reverberation-aware CTF-length adjustment strategy is proposed to allocate computational resources according to the reverberation level, ensuring sufficient modeling capacity for highly reverberant conditions while avoiding unnecessary computational cost. Experimental results demonstrate that the proposed method achieves superior overall speech quality, intelligibility, and ASR performance, outperforming existing methods in terms of PESQ, ESTOI, and WER.",
+  "abstractSha256": "4d4dc5c7c1d14898f6bc9c5b948f08b1f79f596b54407469ad1976cb7edf8617",
+  "arxivId": "2612.44178",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.44178v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多任务学习",
+    "primaryTask": "去混响",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.dereverberation",
+          "label": "去混响"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "setting",
+          "id": "setting.single-channel",
+          "label": "单通道"
+        },
+        {
+          "facet": "method",
+          "id": "method.multitask",
+          "label": "多任务学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.signal-processing",
+          "label": "信号处理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多任务学习",
+      "primaryMethodId": "method.multitask",
+      "primaryTask": "去混响",
+      "primaryTaskId": "task.dereverberation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Zhejiang University, Hangzhou, China",
+        "Westlake University, Hangzhou, China"
+      ],
+      "name": "Pengyu Wang"
+    },
+    {
+      "affiliations": [
+        "Westlake University, Hangzhou, China",
+        "Tianjin University, Tianjin, China"
+      ],
+      "name": "Bing Yang"
+    },
+    {
+      "affiliations": [
+        "Westlake University, Hangzhou, China",
+        "Westlake Institute for Advanced Study, Hangzhou, China"
+      ],
+      "name": "Xiaofei Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "VING 在卷积传递函数概率模型下，用多任务网络同时提供语音先验与变分期望最大化初值，并按混响调节滤波器长度，在客观质量、可懂度和识别率上获得收益，但要承担迭代计算、重混响场景取舍以及缺乏人工听测和实时性验证的边界。",
+  "originalTitle": "Variational Bayesian Inference with Multi-Aspect Neural Guidance for Speech Dereverberation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.44178v1.pdf",
+  "readerTitle": "多任务神经引导的变分贝叶斯语音去混响",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

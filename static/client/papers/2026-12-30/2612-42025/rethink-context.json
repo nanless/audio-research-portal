@@ -1,0 +1,111 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.42025v1",
+  "abstract": "Human video generation often requires combining appearance, motion and voice from different sources. Yet a single reference can convey several attributes that require independent control. For example, a model may copy the performer's face from a video meant to guide motion alone, even when a portrait specifies the target identity. To enable selective control, we present LiveHuman-Omni, a unified audiovisual model with 56 input configurations in seven task families. Our Omni data pipeline pairs real target clips with references that decouple identity from motion and timbre from spoken content. Prompts specify how each reference applies to a character or the scene. Built on MiniMax H3, LiveHuman-Omni learns these combinations through multi-task supervision and refinement on high-quality clips. However, the model may still assign one character's face or voice to another despite the high audiovisual quality of the generated video. We address this via reinforcement learning (RL), rewarding identity preservation, voice matching and adherence to scripted speaking turns for each character. We also cap video preference weights for clips with confirmed identity or speaker errors, even when they score above the group mean. During RL, visual quality and identity preservation do not always improve together. We therefore use adaptive on-policy distillation to learn from an identity teacher and a quality teacher. In motion transfer, the preferred teacher can vary with initial noise, so we compare previews to select one for early video denoising. On HumanCtrl-Bench, LiveHuman-Omni ranks second among six models, four of them closed-source, with a mean generation rank of 3.00 versus 4.75 for H3. Under joint appearance, motion and voice control, target face similarity rises from 0.336 to 0.636 while mean timbre similarity remains at 0.577. The project page is at https://tjielee.github.io/LiveHuman-Omni/ .",
+  "abstractSha256": "01d294172cf93bf72b2718f90a1716e81378e140f4955a1b69ca91ca809b3501",
+  "arxivId": "2612.42025",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.42025v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "可验证奖励强化学习",
+    "primaryTask": "音视频生成",
+    "rankBucket": "前50%",
+    "score": 6.5,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-generation",
+          "label": "音视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.verifiable-reward-rl",
+          "label": "可验证奖励强化学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.distillation",
+          "label": "知识蒸馏"
+        },
+        {
+          "facet": "method",
+          "id": "method.multitask",
+          "label": "多任务学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "可验证奖励强化学习",
+      "primaryMethodId": "method.verifiable-reward-rl",
+      "primaryTask": "音视频生成",
+      "primaryTaskId": "task.av-generation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University",
+        "JD Technology"
+      ],
+      "name": "Tengjie Li"
+    },
+    {
+      "affiliations": [
+        "JD Technology"
+      ],
+      "name": "Tao Liu"
+    },
+    {
+      "affiliations": [
+        "JD Technology"
+      ],
+      "name": "Xiyang Li"
+    },
+    {
+      "affiliations": [
+        "JD Technology",
+        "Nankai University"
+      ],
+      "name": "Rong Qin"
+    },
+    {
+      "affiliations": [
+        "JD Technology"
+      ],
+      "name": "Ke Lin"
+    },
+    {
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ],
+      "name": "Shikui Tu"
+    },
+    {
+      "affiliations": [
+        "JD Technology"
+      ],
+      "name": "Youzheng Wu"
+    },
+    {
+      "affiliations": [
+        "JD Technology"
+      ],
+      "name": "Xiaodong He"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "LiveHuman-Omni 以可解耦的多参考数据、逐角色奖励和自适应同策略蒸馏，针对人物音视频生成中面部身份与声线被错误分配的问题，在 HumanCtrl-Bench 生成任务上把联合控制的目标身份从 0.336 提到 0.636、生成平均名次从 4.750 改善到 3.000，并使端点姿态达到 59.864 的最高值，但脚本字符错误率、动作与身份之间的落差、编辑任务退化以及缺少人工听测、置信区间和部署时延数据构成代价。",
+  "originalTitle": "LiveHuman-Omni: Towards Unified Control of Human Appearance, Motion and Voice in Audiovisual Generation",
+  "pdfUrl": "https://arxiv.org/pdf/2612.42025v1.pdf",
+  "readerTitle": "多参考人物音视频生成中的身份、动作与声线控制：LiveHuman-Omni 解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,91 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.42978v1",
+  "abstract": "Alzheimer's disease and related dementia (ADRD) remain largely undiagnosed, as early cognitive symptoms are rarely captured by structured clinical data. Natural speech offers a sensitive, non-invasive window into cognitive decline that structured clinical data cannot provide. This study validates conversational speech from phone calls and participant verbal communication as a biomarker for early cognitive impairment detection. Using an attention-based fusion model across 175 participants, structured clinical data alone achieved AUC = 0.74; adding phone calls improved performance (AUC = 0.76), and participant verbal communication yielded the largest gains (AUC = 0.90). The best configuration achieved AUC = 0.92 and F1 = 83.08, establishing naturalistic speech as a scalable, non-invasive biomarker in clinical settings.",
+  "abstractSha256": "7e9136f091dcbbfaba68e15e8495a77e7b92568686b635a23554ec3d9ef2fdfc",
+  "arxivId": "2612.42978",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.42978v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "病理语音评估",
+    "rankBucket": "后50%",
+    "score": 5.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.pathological-speech",
+          "label": "病理语音评估"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.attention",
+          "label": "注意力机制"
+        },
+        {
+          "facet": "application",
+          "id": "application.speech-biomarker",
+          "label": "语音生物标志物"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "病理语音评估",
+      "primaryTaskId": "task.pathological-speech",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Yasaman Haghbin"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Sina Rashidi"
+    },
+    {
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "name": "Ali Zolnour"
+    },
+    {
+      "affiliations": [
+        "Columbia University, United States"
+      ],
+      "name": "Margaret McDonald"
+    },
+    {
+      "affiliations": [
+        "Columbia University, United States"
+      ],
+      "name": "Maryam Zolnoori"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文在 175 名参与者的单一临床语料上，用 BioMedBERT、BERT 与 SpeechDETECT 抽取电子健康记录、签到电话和护患交流特征，再经五模态令牌的注意力瓶颈融合，最佳配置报告 AUC 0.92 ± 0.03、认知障碍类 F1 83.08 ± 3.59；代价是语音前端与角色映射误差未量化、插补和阈值细节缺失，且只有五次随机种子的标准差，缺少外部验证、显著性检验与公开资源确认。",
+  "originalTitle": "Natural Speech Encodes Early Markers of Cognitive Decline: Evidence from Clinical Conversations",
+  "pdfUrl": "https://arxiv.org/pdf/2612.42978v1.pdf",
+  "readerTitle": "临床自然对话中的多模态认知障碍识别",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

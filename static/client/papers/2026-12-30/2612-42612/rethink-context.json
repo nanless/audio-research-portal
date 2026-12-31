@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.42612v1",
+  "abstract": "The same words can express different focus or distinguish a statement from a question, yet these intonational contrasts can become much less accessible in semantic audio tokens. We investigate this bottleneck and introduce Hybrid Meaning Contrastive Semantic Tokenization (MCST), a controlled intervention at the semantic quantizer. A small adapter learns from triplets with the same word in which tune similarity conflicts with speaker similarity. Continuous and soft codeword contrastive losses, combined with framewise content preservation, improve native hard token representations while keeping the codec backbone, codebooks, and token rate fixed. Across five adapter runs, accuracy on five tune classes increases from 37.23% to 66.85% for Mimi and from 45.95% to 66.04% for SpeechTokenizer. Controlled pair separation reverses sign on both backbones, and matched ablations establish the roles of controlled pairing and quantization aware supervision. With the adapters frozen, independent downstream evaluation improves focus accuracy by 6.77 and 13.82 percentage points on unseen speakers and items. Sentence modality classification provides further transfer evidence for SpeechTokenizer. Reconstruction evaluation measures the preservation tradeoff and shows why sequential RVQ requires coherent residual recomputation. These results connect a diagnosed representation bottleneck to a targeted correction and independent evidence of prosodic utility.",
+  "abstractSha256": "36bedea3a209750ac151340c6750be5593ea068573615097a4c7e92767b02a7d",
+  "arxivId": "2612.42612",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.42612v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "语音离散词元化",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-tokenizer",
+          "label": "语音离散词元化"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-attributes",
+          "label": "语音属性识别"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.adapter",
+          "label": "Adapter"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对比学习",
+      "primaryMethodId": "method.contrastive",
+      "primaryTask": "语音离散词元化",
+      "primaryTaskId": "task.speech-tokenizer",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "SPRING Lab, Indian Institute of Technology Madras"
+      ],
+      "name": "Akash Paswan"
+    },
+    {
+      "affiliations": [
+        "SPRING Lab, Indian Institute of Technology Madras"
+      ],
+      "name": "Abhishek Singh"
+    },
+    {
+      "affiliations": [
+        "SPRING Lab, Indian Institute of Technology Madras"
+      ],
+      "name": "Srinivasan Umesh"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "在冻结 Mimi 与 SpeechTokenizer 的骨干、码本和标记速率下，作者以受控同词异调三元组、软码本监督与逐帧保持纠正语义量化入口，使硬语义标记更可区分不同语调，同时仍承担预测自然度与顺序残差重建的代价。",
+  "originalTitle": "Diagnosing and Mitigating the Intonation Bottleneck in Semantic Audio Tokens",
+  "pdfUrl": "https://arxiv.org/pdf/2612.42612v1.pdf",
+  "readerTitle": "诊断并缓解语义音频标记的语调瓶颈",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

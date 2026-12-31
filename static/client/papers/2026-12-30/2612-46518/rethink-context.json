@@ -1,0 +1,74 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.46518v1",
+  "abstract": "Distributed acoustic sensing (DAS) enables dense, continuous observations across natural and engineered environments. A common approach treats DAS records as generic images, overlooking the distinct but coupled physical roles of time and distance. Here we introduce DASFM, an axis-aware spatiotemporal foundation model that learns these relationships separately while allowing them to interact. In a controlled active-source experiment on one submarine cable, recorded under five acquisition settings with two instruments, all settings contributed unlabeled records to pretraining, and a detector trained with labels from only one transferred to the others with F1 gains over a conventional detector of up to 31.7 percentage points, including 23.4 points across instruments. The same pretrained encoder also improves whale-call segmentation, cross-year microseismic classification and signal denoising, with the latter two tasks using data excluded from pretraining.",
+  "abstractSha256": "aa15dc8075f503b289d8b543f5b874edb2ea039e9eb2c90061e78f5008c94031",
+  "arxivId": "2612.46518",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.46518v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "自监督学习",
+    "primaryTask": "音频事件检测",
+    "rankBucket": "前50%",
+    "score": 6.9,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.event-detection",
+          "label": "音频事件检测"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-classification",
+          "label": "音频分类"
+        },
+        {
+          "facet": "task",
+          "id": "task.audio-restoration",
+          "label": "音频修复"
+        },
+        {
+          "facet": "method",
+          "id": "method.self-supervised",
+          "label": "自监督学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.transformer",
+          "label": "Transformer"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "自监督学习",
+      "primaryMethodId": "method.self-supervised",
+      "primaryTask": "音频事件检测",
+      "primaryTaskId": "task.event-detection",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "State Key Laboratory of Ocean Sensing & Ocean College, Zhejiang University, Zhoushan 316021, China"
+      ],
+      "name": "Jintao Li"
+    },
+    {
+      "affiliations": [
+        "State Key Laboratory of Ocean Sensing & Ocean College, Zhejiang University, Zhoushan 316021, China",
+        "College of Information Science and Electronic Engineering, Zhejiang University, Hangzhou, China"
+      ],
+      "name": "Weichang Li"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "把时间与沿光纤距离分开建模，再用物理坐标和跨轴融合连接，可让无标签 DAS 预训练编码器在一个采集条件标注下跨仪器提升事件定位，并复用到分割、分类和去噪；代价是收益依赖目标采集的无标签记录进入预训练，物理坐标不能恢复被标距长度平均抹去的信息，训练细节与运行延迟仍披露不足。",
+  "originalTitle": "Axis-aware spatiotemporal foundation modeling for distributed acoustic sensing",
+  "pdfUrl": "https://arxiv.org/pdf/2612.46518v1.pdf",
+  "readerTitle": "轴向感知的 DASFM 如何跨采集条件复用表示",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

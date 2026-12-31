@@ -1,0 +1,139 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.43637v1",
+  "abstract": "How the brain encodes the flow of sensory information through high-dimensional patterns of neural activity remains largely undeciphered. Here, we introduce Brain Perception Decoder, a multimodal architecture that reconstructs continuous videos, sounds and language from up to 30 s of functional magnetic resonance imaging (fMRI) recorded while participants watch full-length movies. Although imperfect at the level of pixels, waveforms or words, our model often reconstructs the gist of movie scenes for individual participants. It outperforms existing decoders on almost all metrics and enables the automatic discovery of decodable features, such as the number of people on screen, the gender of voices and the topics of dialogue. Although visual, auditory and language representations are best decoded from their expected brain areas, this information is distributed over time and carried by both fine-grained, participant-specific patterns and large-scale patterns that are partly shared across participants. These findings establish generative decoding as a way to decipher what the brain represents of natural scenes, and how this information is organized in neural activity.",
+  "abstractSha256": "cd24b9bdafdbeb6f6fca2aa4ba3a052047219a109904fdb2c595dd15df7ad648",
+  "arxivId": "2612.43637",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.43637v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "言语神经解码",
+    "rankBucket": "前50%",
+    "score": 7.0,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.neural-speech-decoding",
+          "label": "言语神经解码"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.neural",
+          "label": "脑信号"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.generative",
+          "label": "生成模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "言语神经解码",
+      "primaryTaskId": "task.neural-speech-decoding",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Marlène Careil"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Joséphine Raugel"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Hubert Banville"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Simon Dahan"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Stéphane d'Ascoli"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Julien Gadonneix"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Shubh Khanna"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Jarod Lévy"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Jérémy Rapin"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Elisa Cascardi"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Valentin Wyart"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Yohann Benchetrit"
+    },
+    {
+      "affiliations": [
+        "机构信息未能从 arXiv PDF 文本可靠映射"
+      ],
+      "name": "Jean-Rémi King"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "Brain Perception Decoder 用 20 个 TR 的整皮层 fMRI 预测冻结编码器的多模态潜变量，再由适配生成器渲染视频、声音和语言；它在多数自动指标上领先并保留场景要旨，但结果依赖生成先验、4 名长时受试者和自动评测，像素、波形与原词仍不精确。",
+  "originalTitle": "Brain Perception Decoder: Reconstructing Long-Form Videos, Sounds and Language from fMRI",
+  "pdfUrl": "https://arxiv.org/pdf/2612.43637v1.pdf",
+  "readerTitle": "从 30 秒 fMRI 重建影片、声音与语言：Brain Perception Decoder 解读",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

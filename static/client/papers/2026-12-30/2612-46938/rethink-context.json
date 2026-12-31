@@ -1,0 +1,97 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.46938v1",
+  "abstract": "Truncating a pretrained speech encoder reduces inference cost in speech deepfake detection, but its impact on robustness to neural audio coding remains unclear. We investigate this trade-off by truncating a frozen WavLM Large encoder at different depths and training a separate attentive statistics pooling head for each. Retaining the first third of the encoder reduces median inference latency by 46\\% and achieves a mean equal error rate (EER) of 4.47\\% on the ASVspoof 2021 deepfake benchmark. Through paired evaluations of the same utterances, we find that increasing encoder depth reduces EER under EnCodec but increases it under Descript Audio Codec at 6 kb/s. Doubling the EnCodec bitrate reverses the EER ranking between the two depths, while the deeper detector consistently produces fewer false alarms at the original decision thresholds.",
+  "abstractSha256": "f353e18dbbc600ac6ec4f41fe9d4f0786e18de06daa3e6332a45d95cbf3abbb5",
+  "arxivId": "2612.46938",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.46938v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "表示探测",
+    "primaryTask": "语音伪造检测",
+    "rankBucket": "前50%",
+    "score": 6.7,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.speech-spoofing",
+          "label": "语音伪造检测"
+        },
+        {
+          "facet": "method",
+          "id": "method.representation-probing",
+          "label": "表示探测"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.comparison",
+          "label": "模型比较"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "表示探测",
+      "primaryMethodId": "method.representation-probing",
+      "primaryTask": "语音伪造检测",
+      "primaryTaskId": "task.speech-spoofing",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Yuheng Zhang"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Yuxuan Zhou"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Xinshuai Guo"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Tianchi Xu"
+    },
+    {
+      "affiliations": [
+        "Huawei Technologies"
+      ],
+      "name": "Fan Mo"
+    },
+    {
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "name": "Shu-Tao Xia"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "冻结 WavLM Large 的截断深度能否提高神经音频编码下的语音深伪检测，取决于编解码器与码率：截断可显著降低推理成本，但 6 kb/s 下深度收益会在 EnCodec 与 DAC 之间反号，固定阈值的虚警改善也不等于可重新选阈值后的判别优势。",
+  "originalTitle": "When Does Encoder Depth Improve Speech Deepfake Detection? A Study Across Neural Audio Codecs and Bitrates",
+  "pdfUrl": "https://arxiv.org/pdf/2612.46938v1.pdf",
+  "readerTitle": "编码器深度何时改善语音深伪检测：神经音频编解码器与码率的条件效应",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

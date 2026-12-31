@@ -1,0 +1,87 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.44220v1",
+  "abstract": "Referring Audio-Visual Segmentation (Ref-AVS) aims to segment object described by natural-language expressions in audio-visual scenes. A central challenge is audio grounding: even when expressions require acoustic evidence (e.g., the loudest sounding object), models may ignore audio by simply exploiting spurious visual-text correlations. To mitigate shortcut learning in Ref-AVS, we propose CATI, a data-centric counterfactual augmentation pipeline that re-pairs acoustic states with matched expressions via Counterfactual Audio-Text Intervention with three functional stages: isolating sound sources, intervening on acoustic attributes (e.g., volume), and recombining them with matched expressions to form counterfactual training samples. This process is designed to reduce reliance on spurious visual-text shortcuts by generating intervention-inspired training samples. To learn from the intervened data without sacrificing performance on standard tasks, we propose MISA, an audio-video MLLM-based segmentation framework. MISA aligns acoustic representations with language instructions, ensuring sensitivity to subtle acoustic cues in counterfactual scenarios while preserving robust multimodal behavior. To diagnose modality reliance, we introduce C-Ref-AVSBench, which splits test expressions into Audio-Centric, AV-Grounded, and Visual-Centric subsets. Experiments show that CATI and MISA consistently improve Audio-Centric performance, indicating more reliable use of the audio modality. Because a counterfactual pair requires several concurrent separable sources, the gains concentrate in the categories where such scenes are common, without degrading the other subsets. Project page: https://kyoyachuan.github.io/CATI/.",
+  "abstractSha256": "e7ba782c46410839b654fcc44beaf104d2610ccb04ebd13a8b4ed4a4bdeb2695",
+  "arxivId": "2612.44220",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.44220v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "数据增强",
+    "primaryTask": "音视频发声对象分割",
+    "rankBucket": "前25%",
+    "score": 7.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-sounding-object-segmentation",
+          "label": "音视频发声对象分割"
+        },
+        {
+          "facet": "method",
+          "id": "method.augmentation",
+          "label": "数据增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "artifact",
+          "id": "artifact.benchmark",
+          "label": "基准测试"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "数据增强",
+      "primaryMethodId": "method.augmentation",
+      "primaryTask": "音视频发声对象分割",
+      "primaryTaskId": "task.av-sounding-object-segmentation",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan"
+      ],
+      "name": "Jun-Chuan Chiew"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan"
+      ],
+      "name": "Ching-Chun Huang"
+    },
+    {
+      "affiliations": [
+        "Amazon"
+      ],
+      "name": "Chien-Yi Wang"
+    },
+    {
+      "affiliations": [
+        "Atmanity Inc."
+      ],
+      "name": "Yi-Hsuan Tsai"
+    },
+    {
+      "affiliations": [
+        "Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan",
+        "Reviewed on OpenReview: https: // openreview. net/ forum? id= J8039zf6Ym"
+      ],
+      "name": "Wei-Chen Chiu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "CATI 在固定画面下重排同时可听见声源的声学属性并配对匹配表达，MISA 以 MERT 音频编码和两阶段训练提高音频中心查询，但增益受可分离多声源场景、类别覆盖、拒绝规则与缺失部署开销限制。",
+  "originalTitle": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",
+  "pdfUrl": "https://arxiv.org/pdf/2612.44220v1.pdf",
+  "readerTitle": "固定画面中改写声景，让指示分割真正依赖声音",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

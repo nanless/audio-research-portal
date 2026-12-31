@@ -1,0 +1,73 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.46181v1",
+  "abstract": "This study examines the technique of playing uniform sound in percussion fundamental techniques. Some systems have dealt with loudness, rhythm, and playing form deviations to support practice. By contrast, this study focuses on timbre and expresses its uniformity through visualization. We propose a convolutional neural networks-based model using a contrastive loss, which reflects the human perception of air-conducted sound and discuss the difference in timbre uniformity between advanced players and beginners.",
+  "abstractSha256": "0bbd78254a1c9de8ce805f7a72bc7e7dff52da0bafb6e66a1800df3383b75b3b",
+  "arxivId": "2612.46181",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.46181v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "对比学习",
+    "primaryTask": "音频特征提取",
+    "rankBucket": "后50%",
+    "score": 4.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.audio-feature-extraction",
+          "label": "音频特征提取"
+        },
+        {
+          "facet": "method",
+          "id": "method.contrastive",
+          "label": "对比学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.psychoacoustic-experiment",
+          "label": "心理声学实验"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.evaluation",
+          "label": "模型评估"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.music",
+          "label": "音乐"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "对比学习",
+      "primaryMethodId": "method.contrastive",
+      "primaryTask": "音频特征提取",
+      "primaryTaskId": "task.audio-feature-extraction",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Shizuoka University"
+      ],
+      "name": "Akinori Maeda"
+    },
+    {
+      "affiliations": [
+        "Shizuoka University"
+      ],
+      "name": "Masafumi Nishimura"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "论文用接触麦克风橡胶垫录音的梅尔频谱和成对听觉标签训练四层卷积子网络，把每个单击映射到二维坐标，并报告模仿度 1.62、区分度 1.39，高于 VAE 的 1.35、1.12；但监督数据来自 1 名受试者与初学者 G 的录音，标签取值和损失式方向存在未解释歧义，且缺少不确定性与部署指标。",
+  "originalTitle": "Timbre Uniformity Visualization for Percussion Training Using Contrastive Loss",
+  "pdfUrl": "https://arxiv.org/pdf/2612.46181v1.pdf",
+  "readerTitle": "用成对听觉标签和对比损失绘制打击音色点云",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

@@ -1,0 +1,109 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.46199v1",
+  "abstract": "Audio-driven lip synchronization modifies mouth motion according to a target speech signal while preserving identity and head pose. Under facial occlusion, existing methods often distort or remove foreground occluders, since preserving occluder appearance conflicts with audio-driven control of mouth shape. We propose OR-Talk, which formulates occluder recovery as an appearance transport problem. Based on this formulation, we introduce Occlusion Adaptive Transport (OAT) to selectively transfer the appearance cues needed for occluder reconstruction from the identity features to the decoder. To avoid leaking mouth information during this process, we construct paired identity conditions with matched head poses but different mouth shapes. This design preserves occluder appearance while keeping the mouth shape controlled by the input audio. Experiments show competitive performance on standard benchmarks and substantially improved robustness to facial occlusion. Under 50--100\\% mouth occlusion, OR-Talk improves PSNR by 6.65dB and reduces OCC-E by 51.6\\% compared with X-Dub.",
+  "abstractSha256": "59f2a4ea2f2964ed7416826740f6757cce5ac23446b499f841b26532db673b6c",
+  "arxivId": "2612.46199",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.46199v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多模态学习",
+    "primaryTask": "语音驱动人像视频生成",
+    "rankBucket": "前50%",
+    "score": 6.6,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.talking-portrait",
+          "label": "语音驱动人像视频生成"
+        },
+        {
+          "facet": "method",
+          "id": "method.multimodal-learning",
+          "label": "多模态学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.augmentation",
+          "label": "数据增强"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.robustness",
+          "label": "鲁棒性"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.audiovisual",
+          "label": "音视频"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多模态学习",
+      "primaryMethodId": "method.multimodal-learning",
+      "primaryTask": "语音驱动人像视频生成",
+      "primaryTaskId": "task.talking-portrait",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "AiShiWeiLai AI Research, Beijing, China"
+      ],
+      "name": "Zhiming Gao"
+    },
+    {
+      "affiliations": [
+        "AiShiWeiLai AI Research, Beijing, China"
+      ],
+      "name": "Zhupeng Jiang"
+    },
+    {
+      "affiliations": [
+        "AiShiWeiLai AI Research, Beijing, China"
+      ],
+      "name": "Yujing Ren"
+    },
+    {
+      "affiliations": [
+        "AiShiWeiLai AI Research, Beijing, China"
+      ],
+      "name": "Xinyi Jiang"
+    },
+    {
+      "affiliations": [
+        "Jilin University, Changchun, China"
+      ],
+      "name": "Wenzhu Yang"
+    },
+    {
+      "affiliations": [
+        "South China University of Technology, Guangzhou, China"
+      ],
+      "name": "Yujian Liu"
+    },
+    {
+      "affiliations": [
+        "Northeastern University, Shenyang, China"
+      ],
+      "name": "Peng Cao"
+    },
+    {
+      "affiliations": [
+        "AiShiWeiLai AI Research, Beijing, China"
+      ],
+      "name": "Xiaoli Liu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "OR-Talk 把前景遮挡物的恢复改写成从身份分支到解码器的选择性外观搬运，并以姿态对齐但口型不同的成对身份条件抑制原口型泄漏，在遮挡鲁棒性上获利的同时仍依赖遮挡掩码、合成遮挡比例和额外第二阶段训练。",
+  "originalTitle": "OR-Talk: Occlusion-Robust Lip Synchronization via Selective Appearance Transport",
+  "pdfUrl": "https://arxiv.org/pdf/2612.46199v1.pdf",
+  "readerTitle": "遮挡下的口型同步：用选择性外观搬运分开遮挡物与音频口型",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

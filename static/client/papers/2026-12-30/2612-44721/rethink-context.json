@@ -1,0 +1,289 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.44721v2",
+  "abstract": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregressive and block diffusion objectives in a shared backbone for self-speculative decoding, while Talker achieves ~10~ms first-frame latency with fine-grained control over prosody, emotion, dialects, and paralinguistics. LLaDA3.0-Live scores 94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark (600~ms interruption and 990~ms resumption latencies) and 53 on Full-Duplex-Bench v3, while surpassing GPT-Realtime-2 in streaming speech synthesis quality.",
+  "abstractSha256": "8b5c4a06ec76bef0df393e2c373b3f722438e300b021e6b51692cfee46e9c13b",
+  "arxivId": "2612.44721",
+  "arxivVersion": 2,
+  "arxivVersionedId": "2612.44721v2",
+  "assessment": {
+    "documentType": "模型报告",
+    "primaryMethod": "扩散模型",
+    "primaryTask": "全双工语音交互",
+    "rankBucket": "前50%",
+    "score": 7.3,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.full-duplex",
+          "label": "全双工语音交互"
+        },
+        {
+          "facet": "task",
+          "id": "task.voice-agent-planning",
+          "label": "语音代理规划与工具使用"
+        },
+        {
+          "facet": "task",
+          "id": "task.speech-synthesis",
+          "label": "语音合成"
+        },
+        {
+          "facet": "method",
+          "id": "method.diffusion",
+          "label": "扩散模型"
+        },
+        {
+          "facet": "method",
+          "id": "method.moe",
+          "label": "混合专家模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "扩散模型",
+      "primaryMethodId": "method.diffusion",
+      "primaryTask": "全双工语音交互",
+      "primaryTaskId": "task.full-duplex",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Haoxing Chen"
+    },
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Kun Chen"
+    },
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Xueyi Chen"
+    },
+    {
+      "affiliations": [
+        "AntAfu"
+      ],
+      "name": "Zhiyu Cui"
+    },
+    {
+      "affiliations": [
+        "AntAfu"
+      ],
+      "name": "Jinjie Gu"
+    },
+    {
+      "affiliations": [
+        "Venus Team} Ant Group"
+      ],
+      "name": "Zhangxuan Gu"
+    },
+    {
+      "affiliations": [
+        "Venus Team} Ant Group"
+      ],
+      "name": "Yuge Huang"
+    },
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Yilei Jiang"
+    },
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Zhenzhong Lan"
+    },
+    {
+      "affiliations": [
+        "AntAfu"
+      ],
+      "name": "Hao Li"
+    },
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Jianguo Li"
+    },
+    {
+      "affiliations": [
+        "AntAfu"
+      ],
+      "name": "Yuke Li"
+    },
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Huabin Liu"
+    },
+    {
+      "affiliations": [
+        "AntAfu"
+      ],
+      "name": "Haoxuan Liu"
+    },
+    {
+      "affiliations": [
+        "AntAfu"
+      ],
+      "name": "Kaiyang Liu"
+    },
+    {
+      "affiliations": [
+        "Venus Team} Ant Group"
+      ],
+      "name": "Jian Liu"
+    },
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Lin Liu"
+    },
+    {
+      "affiliations": [
+        "Venus Team} Ant Group"
+      ],
+      "name": "Zihang Liu"
+    },
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Yuxuan Lou"
+    },
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Yuxin Ma"
+    },
+    {
+      "affiliations": [
+        "AntAfu"
+      ],
+      "name": "Guobin Ma"
+    },
+    {
+      "affiliations": [
+        "AntAfu"
+      ],
+      "name": "Xiusong Sun"
+    },
+    {
+      "affiliations": [
+        "Venus Team} Ant Group"
+      ],
+      "name": "Renhe Sun"
+    },
+    {
+      "affiliations": [
+        "AntAfu"
+      ],
+      "name": "Ye Tao"
+    },
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Qi Wang"
+    },
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Huanyu Wang"
+    },
+    {
+      "affiliations": [
+        "Venus Team} Ant Group"
+      ],
+      "name": "Weiqiang Wang"
+    },
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Lingxiao Wei"
+    },
+    {
+      "affiliations": [
+        "Venus Team} Ant Group"
+      ],
+      "name": "Jincenzi Wu"
+    },
+    {
+      "affiliations": [
+        "AntAfu"
+      ],
+      "name": "Rumeng Wu"
+    },
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Yipeng Xing"
+    },
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Chenyi Yan"
+    },
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Kai Yang"
+    },
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Yingtao Zhang"
+    },
+    {
+      "affiliations": [
+        "AntAfu"
+      ],
+      "name": "Zhihui Zhang"
+    },
+    {
+      "affiliations": [
+        "AntAfu"
+      ],
+      "name": "Yuan Zhou"
+    },
+    {
+      "affiliations": [
+        "Inclusion AI"
+      ],
+      "name": "Liwang Zhu"
+    },
+    {
+      "affiliations": [
+        "AntAfu"
+      ],
+      "name": "Pengcheng Zhu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "LLaDA3.0-Live 用统一因果时间线串联流式编码、共享骨干上的自回归与块扩散自推测解码以及流式语音合成，在交互、合成和委派上取得多项优势，同时仍受紧凑骨干、代理指标、评测条件和未披露复现细节的约束。",
+  "originalTitle": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+  "pdfUrl": "https://arxiv.org/pdf/2612.44721v2.pdf",
+  "readerTitle": "LLaDA3.0-Live 如何在实时全双工语音中兼顾听、说与异步委派",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

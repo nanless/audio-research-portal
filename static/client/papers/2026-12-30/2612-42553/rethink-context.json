@@ -1,0 +1,79 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.42553v1",
+  "abstract": "Token pruning speeds up omni-modal large language models by compressing their long audio and visual inputs. However, faster inference does not always use less energy, and pruning can turn correct answers into wrong ones. We account for accuracy by measuring GPU energy per correct answer. Tokens are pruned before and inside the decoder of Qwen2.5-Omni-7B. In video question answering, 4-bit weights alone save memory but use more energy per question than 16-bit weights. With the same weights, two-stage pruning lowers accuracy in both 4-bit formats. It still cuts energy per correct answer by about 35%. We also serve 16 active requests in vLLM on the H100 with 16-bit weights. Here, pruning only before the decoder maximizes throughput. Two-stage pruning instead minimizes energy per request, using 39.3% less than no pruning. The fastest configuration is not the most energy-efficient, so energy needs to be measured directly.",
+  "abstractSha256": "97795e405151a34ffcb38150db4bcdba4b0dfff0be807d1498ab7f30023cef21",
+  "arxivId": "2612.42553",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.42553v1",
+  "assessment": {
+    "documentType": "应用研究",
+    "primaryMethod": "模型剪枝",
+    "primaryTask": "音视频问答",
+    "rankBucket": "前50%",
+    "score": 6.2,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.av-question-answering",
+          "label": "音视频问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.pruning",
+          "label": "模型剪枝"
+        },
+        {
+          "facet": "method",
+          "id": "method.quantization",
+          "label": "模型量化"
+        },
+        {
+          "facet": "research_focus",
+          "id": "research_focus.efficiency",
+          "label": "高效推理"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.omni-multimodal",
+          "label": "全模态模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "模型剪枝",
+      "primaryMethodId": "method.pruning",
+      "primaryTask": "音视频问答",
+      "primaryTaskId": "task.av-question-answering",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Sungkyunkwan University, South Korea"
+      ],
+      "name": "Kyeongyoon Lee"
+    },
+    {
+      "affiliations": [
+        "Sungkyunkwan University, South Korea"
+      ],
+      "name": "Soohwan So"
+    },
+    {
+      "affiliations": [
+        "Sungkyunkwan University, South Korea"
+      ],
+      "name": "Sungeun Hong"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "Qwen2.5-Omni-7B 上的实测表明，解码器前与解码器内两阶段剪枝能降低每正确答案能耗，但收益取决于准确率门槛、权重精度与并发负载，且字幕任务付出事件相似度下降的代价。",
+  "originalTitle": "Faster Is Not Always Greener: Energy of Token Pruning in Omni-Modal LLMs",
+  "pdfUrl": "https://arxiv.org/pdf/2612.42553v1.pdf",
+  "readerTitle": "更快不等于更省电：全模态大模型词元剪枝的能耗与质量代价",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

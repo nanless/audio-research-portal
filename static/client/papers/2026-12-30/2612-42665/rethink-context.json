@@ -1,0 +1,70 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.42665v1",
+  "abstract": "Personal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated processing, but a representation useful for retrieval may omit details needed to answer a particular question. We call this mismatch \"the level-of-detail gap\" and introduce FileMem, a memory system that stores observations at multiple fidelities. For each required claim, FileMem assesses whether an observation is eligible for the claim type and whether its content supports the claim. When evidence is insufficient, it inspects the relevant source region under a cost budget and retains reusable observations for later questions. On HippoCamp, FileMem outperforms all evaluated research baselines in both file retrieval and answer accuracy on the factual-retention task, achieving 65.6 File F1 and 61.4% accuracy with a Qwen3.8-27B backbone. Compared with the closed-source ChatGPT Desktop (GPT-5.2), it nearly doubles File F1 (65.6 vs. 35.3) with answer accuracy within 1.4 percentage points (61.4% vs. 62.8%). Compared with a memory baseline, full FileMem reduces the unsupported-claim rate from 11.7% to 4.9%, and observation reuse reduces query-time perception wall time by 26.7% on a media-heavy question sequence.",
+  "abstractSha256": "073db18f72f2a2a72167c005eafb57e4bd6d7594acb9ee3f4881f0691dbd9a43",
+  "arxivId": "2612.42665",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.42665v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "检索增强",
+    "primaryTask": "通用多模态问答",
+    "rankBucket": "前50%",
+    "score": 6.8,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.generic-multimodal-qa",
+          "label": "通用多模态问答"
+        },
+        {
+          "facet": "method",
+          "id": "method.retrieval-augmented",
+          "label": "检索增强"
+        },
+        {
+          "facet": "method",
+          "id": "method.dynamic-computation",
+          "label": "动态计算与早退"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "检索增强",
+      "primaryMethodId": "method.retrieval-augmented",
+      "primaryTask": "通用多模态问答",
+      "primaryTaskId": "task.generic-multimodal-qa",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "S-Lab, Nanyang Technological University"
+      ],
+      "name": "Hoang-Nhat Nguyen"
+    },
+    {
+      "affiliations": [
+        "Hanoi University of Science"
+      ],
+      "name": "Nguyen Bao Anh"
+    },
+    {
+      "affiliations": [
+        "S-Lab, Nanyang Technological University",
+        "Synvo AI"
+      ],
+      "name": "Chen Change Loy"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "用多档观测记忆、主张类型资格与内容支持核验，再加预算内的源检查，把文件检索相关性与回答可证性分开，并以额外词元和耗时换取更低的无支持断言率。",
+  "originalTitle": "FileMem: Remembering Personal Files at the Right Level of Detail",
+  "pdfUrl": "https://arxiv.org/pdf/2612.42665v1.pdf",
+  "readerTitle": "FileMem：在恰当细节层级保存并核验个人文件证据",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}

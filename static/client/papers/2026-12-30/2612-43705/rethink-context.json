@@ -1,0 +1,116 @@
+{
+  "absUrl": "https://arxiv.org/abs/2612.43705v1",
+  "abstract": "Speech separation (SS) and target speaker extraction (TSE) share the goal of disentangling overlapping speakers, motivating unified modeling. However, existing unified systems either extend acoustically driven separation backbones with speaker-selection mechanisms, tying source attribution to acoustic evidence, or use single-stream language-model generation that requires repeated inference for multi-speaker SS without explicit cross-stream coordination. We introduce CoReSep, a unified SS and TSE system built on two ideas. First, a pretrained speech foundation model (SFM) performs separation, using its contextual prior to constrain source attribution beyond acoustic evidence. Second, an input composition mechanism enables joint multi-stream modeling by specifying each task through the input: replicating the mixture representation creates multiple jointly decoded streams for SS, while prefixing an enrollment representation anchors a single output stream to the target speaker for TSE. Thus, a standard single-stream SFM serves as a unified separator without architectural modification. A conditional flow-matching module restores acoustic detail conditioned on the separated representation and mixture Mel spectrogram, followed by a vocoder for waveform reconstruction. Experiments show that CoReSep outperforms task-specific and unified systems in linguistic integrity on SS and TSE while maintaining competitive perceptual quality. On Libri2Mix, it achieves differential word error rates (dWERs) of 0.85%/3.65% for SS and 1.22%/3.93% for TSE on the Mix-Clean/Mix-Both subsets, respectively. It also outperforms a strong discriminative SS baseline on three- and four-speaker mixtures and on all metrics on EchoSet, which has reverberation and random overlap ratios closer to real-world conditions. Code and audio samples: https://github.com/Toujours777/CoReSep",
+  "abstractSha256": "2f8ef146528aa752cc80f89a1801677b11e87cd4d6cb9850cafe69e07e0c41c7",
+  "arxivId": "2612.43705",
+  "arxivVersion": 1,
+  "arxivVersionedId": "2612.43705v1",
+  "assessment": {
+    "documentType": "方法研究",
+    "primaryMethod": "多任务学习",
+    "primaryTask": "目标说话人提取",
+    "rankBucket": "前50%",
+    "score": 7.1,
+    "tagMetadata": {
+      "concepts": [
+        {
+          "facet": "task",
+          "id": "task.target-speaker",
+          "label": "目标说话人提取"
+        },
+        {
+          "facet": "method",
+          "id": "method.multitask",
+          "label": "多任务学习"
+        },
+        {
+          "facet": "method",
+          "id": "method.transfer",
+          "label": "迁移学习"
+        },
+        {
+          "facet": "signal",
+          "id": "signal.speech",
+          "label": "语音"
+        },
+        {
+          "facet": "model_family",
+          "id": "model_family.speech",
+          "label": "语音大模型"
+        }
+      ],
+      "contract": "paper-tag-flat-tags",
+      "primaryMethod": "多任务学习",
+      "primaryMethodId": "method.multitask",
+      "primaryTask": "目标说话人提取",
+      "primaryTaskId": "task.target-speaker",
+      "registrySha256": "29a8c3e37d5cfebc43588a57ee94b2466591808d8731a4731df7605c5c9fd8f0",
+      "registryVersion": "paper-tag-catalog",
+      "schemaFingerprint": "27e36280a4b8d3df62ebe54d3ab037920f4d69feb2b554163f01bbae2caf4338",
+      "selectionContract": "paper-tag-selection"
+    }
+  },
+  "authors": [
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing, China"
+      ],
+      "name": "Jun Gao"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing, China"
+      ],
+      "name": "Xiaobin Rong"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing, China"
+      ],
+      "name": "Dahan Wang"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing, China"
+      ],
+      "name": "Yushi Wang"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing, China"
+      ],
+      "name": "Wentao Hua"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing, China"
+      ],
+      "name": "Yifei Yang"
+    },
+    {
+      "affiliations": [
+        "Qwen Business Unit of Alibaba, Hangzhou, China"
+      ],
+      "name": "Chengwei Liu"
+    },
+    {
+      "affiliations": [
+        "Key Laboratory of Modern Acoustics, Nanjing University, Nanjing, China",
+        "NJU-Horizon Intelligent Audio Lab, Horizon Robotics, Beijing, China"
+      ],
+      "name": "Jing Lu"
+    }
+  ],
+  "contract": "paper-research-context",
+  "oneSentenceThesis": "CoReSep 通过复制混合表示或前置注册表示，在不改 WavLM-Large 结构的前提下统一语音分离与目标说话人提取，并以较低 dWER 和混响集改善展示归属优势；其代价是重建后端限制说话人相似度、计算随流数增长，且人数误估与缺少人工听测和时延数据限制外推。",
+  "originalTitle": "CoReSep: Input Composition for Unifying Speech Separation and Target Speaker Extraction with a Pretrained Speech Foundation Model",
+  "pdfUrl": "https://arxiv.org/pdf/2612.43705v1.pdf",
+  "readerTitle": "CoReSep：用输入组成让预训练语音基础模型统一分离与目标提取",
+  "schemaFingerprint": "5d4e79f7d3ee65b39ccb38281548bf20a1b2041ab7a27625eaf97ab9909a8383"
+}
